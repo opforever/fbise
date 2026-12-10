@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15 604.8 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Box plots of the hours of exercise (from 0 to 8 ) and the BMI (from 20 to 30 ) of the gym members. More hours of exercise goes with a lower BMI, so the correlation is negative.">
+<title>Box plots of the hours of exercise (from 0 to 8 ) and the BMI (from 20 to 30 ) of the gym members. More hours of exercise goes with a lower BMI, so the correlation is negative.</title>
+<desc>Two vertical box plots. Hours of exercise: min 0, Q1 2, median 4, Q3 6, max 8. BMI in kilograms per square metre: min 20, Q1 22, median 25, Q3 28, max 30.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="110" y="28" class="t" text-anchor="middle">Hours of exercise</text><line x1="110" y1="220.0" x2="110" y2="177.5" stroke="currentColor" stroke-width="1.5"/><line x1="110" y1="92.5" x2="110" y2="50.0" stroke="currentColor" stroke-width="1.5"/><line x1="100" y1="220.0" x2="120" y2="220.0" stroke="currentColor" stroke-width="1.5"/><line x1="100" y1="50.0" x2="120" y2="50.0" stroke="currentColor" stroke-width="1.5"/><rect x="86" y="92.5" width="48" height="85.0" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="86" y1="135.0" x2="134" y2="135.0" stroke="currentColor" stroke-width="2.5"/><text x="142" y="224.0" class="t sm">0 h (min)</text><text x="142" y="181.5" class="t sm">2 h (Q₁)</text><text x="142" y="139.0" class="t sm">4 h (Q₂)</text><text x="142" y="96.5" class="t sm">6 h (Q₃)</text><text x="142" y="54.0" class="t sm">8 h (max)</text><text x="390" y="28" class="t" text-anchor="middle">BMI (kg/m²)</text><line x1="390" y1="220.0" x2="390" y2="186.0" stroke="currentColor" stroke-width="1.5"/><line x1="390" y1="84.0" x2="390" y2="50.0" stroke="currentColor" stroke-width="1.5"/><line x1="380" y1="220.0" x2="400" y2="220.0" stroke="currentColor" stroke-width="1.5"/><line x1="380" y1="50.0" x2="400" y2="50.0" stroke="currentColor" stroke-width="1.5"/><rect x="366" y="84.0" width="48" height="102.0" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="366" y1="135.0" x2="414" y2="135.0" stroke="currentColor" stroke-width="2.5"/><text x="422" y="224.0" class="t sm">20 (min)</text><text x="422" y="190.0" class="t sm">22 (Q₁)</text><text x="422" y="139.0" class="t sm">25 (Q₂)</text><text x="422" y="88.0" class="t sm">28 (Q₃)</text><text x="422" y="54.0" class="t sm">30 (max)</text>
+</svg>

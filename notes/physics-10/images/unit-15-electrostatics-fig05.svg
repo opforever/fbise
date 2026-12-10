@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12.6 582.4 235.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 15.5: Charge distribution. (a) On a spherical conductor the charge spreads out evenly; on other shapes it tends to move towards the more pointed surfaces. (b) On an insulator the charge remains where it was introduced.">
+<title>Figure 15.5: Charge distribution. (a) On a spherical conductor the charge spreads out evenly; on other shapes it tends to move towards the more pointed surfaces. (b) On an insulator the charge remains where it was introduced.</title>
+<desc>Three drawings: a sphere with plus signs spread evenly, a teardrop shaped conductor with plus signs crowded at the pointed end, and an insulating rod with plus signs at one spot only.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="85.0" cy="85.0" r="40" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="113.2" y="99.3" class="t" text-anchor="middle">+</text><text x="97.7" y="116.2" class="t" text-anchor="middle">+</text><text x="74.7" y="117.2" class="t" text-anchor="middle">+</text><text x="57.8" y="101.7" class="t" text-anchor="middle">+</text><text x="56.8" y="78.7" class="t" text-anchor="middle">+</text><text x="72.3" y="61.8" class="t" text-anchor="middle">+</text><text x="95.3" y="60.8" class="t" text-anchor="middle">+</text><text x="112.2" y="76.3" class="t" text-anchor="middle">+</text><path d="M301.0,85 L250.4,59.9 A28 28 0 1 0 250.4,110.1 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="293.0" y="89.0" class="t" text-anchor="middle">+</text><text x="282.0" y="81.0" class="t" text-anchor="middle">+</text><text x="282.0" y="97.0" class="t" text-anchor="middle">+</text><text x="271.0" y="76.0" class="t" text-anchor="middle">+</text><text x="271.0" y="102.0" class="t" text-anchor="middle">+</text><text x="232.0" y="72.0" class="t" text-anchor="middle">+</text><text x="232.0" y="106.0" class="t" text-anchor="middle">+</text><rect x="370.0" y="78.0" width="110.0" height="16.0" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="463.0" y="90.0" class="t" text-anchor="middle">+</text><text x="448.0" y="90.0" class="t" text-anchor="middle">+</text><text x="433.0" y="90.0" class="t" text-anchor="middle">+</text><text x="85.0" y="150.0" class="t" text-anchor="middle">(a) sphere:</text><text x="85.0" y="168.0" class="t sm mu" text-anchor="middle">charge spreads evenly</text><text x="250.0" y="150.0" class="t" text-anchor="middle">(a) pointed shape:</text><text x="250.0" y="168.0" class="t sm mu" text-anchor="middle">charge crowds at the point</text><text x="425.0" y="150.0" class="t" text-anchor="middle">(b) insulator:</text><text x="425.0" y="168.0" class="t sm mu" text-anchor="middle">charge stays where it was put</text>
+</svg>

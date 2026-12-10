@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.5 582.4 252" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Speed of the layers of a liquid flowing in a pipe. The layer at the wall is slowest.">
+<title>Speed of the layers of a liquid flowing in a pipe. The layer at the wall is slowest.</title>
+<desc>A horizontal pipe with dashed lines marking layers. Arrows show the speed of each layer: short arrows at the wall, which are accented, and the longest arrow in the centre.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u05-ex7a-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="c11u05-ex7a-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="40" y="30" width="300" height="160" fill="none" stroke="currentColor" stroke-width="2.5"/><line x1="40" y1="60" x2="340" y2="60" class="mu" stroke-width="1" stroke-dasharray="3 3"/><line x1="40" y1="95" x2="340" y2="95" class="mu" stroke-width="1" stroke-dasharray="3 3"/><line x1="40" y1="128" x2="340" y2="128" class="mu" stroke-width="1" stroke-dasharray="3 3"/><line x1="40" y1="160" x2="340" y2="160" class="mu" stroke-width="1" stroke-dasharray="3 3"/><line x1="60" y1="45" x2="130" y2="45" class="ac" stroke-width="1.5" marker-end="url(#c11u05-ex7a-ac)"/><line x1="60" y1="77" x2="200" y2="77" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u05-ex7a-ink)"/><line x1="60" y1="110" x2="280" y2="110" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u05-ex7a-ink)"/><line x1="60" y1="144" x2="200" y2="144" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u05-ex7a-ink)"/><line x1="60" y1="175" x2="130" y2="175" class="ac" stroke-width="1.5" marker-end="url(#c11u05-ex7a-ac)"/><text x="356" y="49" class="t">Layer at the wall:</text><text x="356" y="66" class="t">slowest</text><text x="356" y="114" class="t">Centre of the pipe:</text><text x="356" y="131" class="t">fastest</text><text x="40" y="212" class="t sm">Arrow length shows the speed of each layer</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -26.16 537.6 488.32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The five stages of drug discovery and development, in order.">
+<title>The five stages of drug discovery and development, in order.</title>
+<desc>Five boxes joined by arrows in order: drug discovery, preclinical development, clinical development, regulatory review, and post-marketing surveillance.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="lq1-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="40" y="12" width="400" height="56" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="60" y="36" class="t">1. Drug discovery</text><text x="60" y="55" class="t sm">Target, validation, hit and lead optimization</text><line x1="240" y1="68" x2="240" y2="98" stroke="currentColor" stroke-width="1.5" marker-end="url(#lq1-arr)"/><rect x="40" y="98" width="400" height="56" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="60" y="122" class="t">2. Preclinical development</text><text x="60" y="141" class="t sm">In vitro, in vivo, toxicology and formulation</text><line x1="240" y1="154" x2="240" y2="184" stroke="currentColor" stroke-width="1.5" marker-end="url(#lq1-arr)"/><rect x="40" y="184" width="400" height="56" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="60" y="208" class="t">3. Clinical development</text><text x="60" y="227" class="t sm">IND application, then phase 1 to 3 trials</text><line x1="240" y1="240" x2="240" y2="270" stroke="currentColor" stroke-width="1.5" marker-end="url(#lq1-arr)"/><rect x="40" y="270" width="400" height="56" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="60" y="294" class="t">4. Regulatory review</text><text x="60" y="313" class="t sm">New drug application for approval to market</text><line x1="240" y1="326" x2="240" y2="356" stroke="currentColor" stroke-width="1.5" marker-end="url(#lq1-arr)"/><rect x="40" y="356" width="400" height="56" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="60" y="380" class="t">5. Post-marketing surveillance (phase 4)</text><text x="60" y="399" class="t sm">Monitoring of long-term and rare side effects</text>
+</svg>

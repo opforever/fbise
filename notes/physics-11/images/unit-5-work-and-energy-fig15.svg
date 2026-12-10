@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -10.2 537.6 190.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The car slides down a plank inclined at 30^\circ from a height of 2\,\mathrm{m} to the ground.">
+<title>The car slides down a plank inclined at 30^\circ from a height of 2\,\mathrm{m} to the ground.</title>
+<desc>A plank at 30 degrees to the ground with a car on it and the vertical height of 2 m marked</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u05-num-q1-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><line x1="30" y1="150" x2="450" y2="150" stroke="currentColor" stroke-width="1.5"/><line x1="226.8" y1="150" x2="400" y2="50" class="ac" stroke-width="2.5"/><rect x="338.4" y="52.3" width="44" height="18" class="soft" stroke="currentColor" stroke-width="1.5" transform="rotate(-30 360.4 61.3)"/><text x="300" y="38" class="t sm">car, 1500 kg</text><text x="246" y="104" class="t"><tspan font-style="italic">d</tspan> = 4 m</text><text x="262" y="143" class="t sm">30°</text><line x1="402" y1="50" x2="432" y2="50" class="mu" stroke-width="1" stroke-dasharray="3 3"/><line x1="436" y1="50" x2="436" y2="150" stroke="currentColor" stroke-width="1" marker-start="url(#p11u05-num-q1-a)" marker-end="url(#p11u05-num-q1-a)"/><text x="444" y="104" class="t" font-style="italic">h</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15.6 537.6 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 2.7: The magnitude of A × B gives the area of the parallelogram with sides A and B.">
+<title>Figure 2.7: The magnitude of A × B gives the area of the parallelogram with sides A and B.</title>
+<desc>A parallelogram with one side A along the horizontal and an adjacent side B at angle theta above it. The shaded region is the area, labelled as the magnitude of A cross B.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u02-l4-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u02-l4-acc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><polygon points="90.0,230.0 320.0,230.0 434.7,66.2 204.7,66.2" class="soft" stroke="none"/><line x1="204.7" y1="66.2" x2="434.7" y2="66.2" class="mu" stroke-width="1" stroke-dasharray="3 3"/><line x1="320.0" y1="230.0" x2="434.7" y2="66.2" class="mu" stroke-width="1" stroke-dasharray="3 3"/><line x1="90.0" y1="230.0" x2="320.0" y2="230.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u02-l4-ink)"/><line x1="90.0" y1="230.0" x2="204.7" y2="66.2" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u02-l4-ink)"/><path d="M135.0,230.0 A45,45 0 0 0 115.8,193.1" fill="none" stroke="currentColor" stroke-width="1"/><text x="150.0" y="208.0" class="t">θ</text><text x="240.0" y="150.0" class="t ac">|A × B|</text><text x="326.0" y="246.0" class="t" font-style="italic">A</text><text x="186.7" y="58.2" class="t" font-style="italic">B</text>
+</svg>

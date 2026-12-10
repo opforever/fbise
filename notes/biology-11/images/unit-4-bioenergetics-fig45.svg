@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -18.6 604.8 347.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 4.9: Cyclic electron flow during photophosphorylation. The electrons (accent) return to P700, so only ATP is produced.">
+<title>Figure 4.9: Cyclic electron flow during photophosphorylation. The electrons (accent) return to P700, so only ATP is produced.</title>
+<desc>Cyclic electron flow: photosystem I (P700) is lit and its electrons go to the primary acceptor, then ferredoxin, then the cytochrome b6f complex where ATP is made, then plastocyanin, and back to photosystem I. No NADPH is made, water is not split and no oxygen is released.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u04pp-25b5-ar-2427c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b11u04pp-25b5-ac-2427c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="b11u04pp-25b5-mu-2427c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><rect x="40" y="200" width="110" height="60" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="95" y="226" class="t" text-anchor="middle">photosystem I</text><text x="95" y="244" class="t sm" text-anchor="middle">(P700)</text><rect x="40" y="40" width="110" height="50" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="95" y="60" class="t sm" text-anchor="middle">primary</text><text x="95" y="76" class="t sm" text-anchor="middle">electron acceptor</text><line x1="95" y1="198" x2="95" y2="92" class="ac" stroke-width="2.5" marker-end="url(#b11u04pp-25b5-ac-2427c)"/><text x="105" y="150" class="t ac" text-anchor="start">e⁻</text><path d="M10.0,290.0 L20.9,288.5 L23.1,274.7 L36.9,277.3 L39.1,263.5 L50.0,262.0" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04pp-25b5-ar-2427c)"/><text x="10" y="306" class="t sm" text-anchor="start">light</text><circle cx="260" cy="65" r="24" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="260" y="69" class="t" text-anchor="middle">Fd</text><line x1="152" y1="65" x2="234" y2="65" class="ac" stroke-width="2.5" marker-end="url(#b11u04pp-25b5-ac-2427c)"/><rect x="340" y="120" width="150" height="70" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="415" y="146" class="t" text-anchor="middle">cytochrome b₆f</text><text x="415" y="164" class="t sm" text-anchor="middle">complex (with PQ)</text><line x1="278" y1="82" x2="342" y2="128" class="ac" stroke-width="2.5" marker-end="url(#b11u04pp-25b5-ac-2427c)"/><circle cx="260" cy="230" r="24" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="260" y="234" class="t" text-anchor="middle">PC</text><line x1="380" y1="192" x2="284" y2="222" class="ac" stroke-width="2.5" marker-end="url(#b11u04pp-25b5-ac-2427c)"/><line x1="236" y1="230" x2="152" y2="230" class="ac" stroke-width="2.5" marker-end="url(#b11u04pp-25b5-ac-2427c)"/><text x="415" y="226" class="t sm" text-anchor="middle">ADP + Pi → ATP</text><line x1="415" y1="194" x2="415" y2="208" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04pp-25b5-ar-2427c)"/><text x="415" y="244" class="t sm" text-anchor="middle">(chemiosmosis)</text><text x="210" y="290" class="t sm" text-anchor="middle">No NADPH, no photolysis of water, no O₂</text>
+</svg>

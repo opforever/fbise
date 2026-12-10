@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.1 582.4 263.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.14: the chord AB divides the circle into the major segment and the minor segment (shaded).">
+<title>Figure 10.14: the chord AB divides the circle into the major segment and the minor segment (shaded).</title>
+<desc>A circle with a horizontal chord AB below the centre. The small region below the chord is shaded and labelled minor segment. The larger region above the chord is labelled major segment.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<path d="M173.8,152 A95,95 0 0 0 346.2,152 Z" class="soft" stroke="none"/>
+<circle cx="260" cy="112" r="95" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="173.8" y1="152" x2="346.2" y2="152" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="173.8" cy="152" r="3" class="ink"/>
+<circle cx="346.2" cy="152" r="3" class="ink"/>
+<text x="165.8" y="156" class="t" text-anchor="end">A</text>
+<text x="354.2" y="156" class="t" text-anchor="start">B</text>
+<text x="260" y="80" class="t" text-anchor="middle">Major segment</text>
+<text x="260" y="184" class="t sm" text-anchor="middle">Minor segment</text>
+
+</svg>

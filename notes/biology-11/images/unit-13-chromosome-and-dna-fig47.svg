@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -14.64 560 273.28" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure: normal and sickled red blood cells, with the codon change.">
+<title>Figure: normal and sickled red blood cells, with the codon change.</title>
+<desc>A normal disc-shaped red blood cell beside a sickled cell, with the point mutation that changes glutamic acid to valine in the beta globin chain.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u13-q18-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><ellipse cx="120" cy="88" rx="80" ry="42" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="120" cy="88" rx="34" ry="16" class="mu" fill="none" stroke-width="1.5"/><text x="120" y="158" class="t" text-anchor="middle">Normal red blood cell</text><path d="M300,60 Q460,70 450,100 Q440,130 300,130 Q400,110 400,95 Q400,80 300,60 Z" fill="none" class="ac" stroke-width="2"/><text x="370" y="158" class="t" text-anchor="middle">Sickled red blood cell</text><line x1="212" y1="92" x2="262" y2="92" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u13-q18-arr)"/><text x="20" y="196" class="t sm" text-anchor="start">Point mutation in the beta globin gene (sixth amino acid):</text><text x="20" y="214" class="t sm" text-anchor="start">DNA template CTT changes to CAT, so mRNA codon GAA changes to GUA.</text><text x="20" y="232" class="t sm" text-anchor="start">Glutamic acid is replaced by valine, so haemoglobin S forms fibres.</text>
+</svg>

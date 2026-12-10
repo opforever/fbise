@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-36 -25.2 672 470.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.1: Human male reproductive system, lateral view (schematic)">
+<title>Figure 11.1: Human male reproductive system, lateral view (schematic)</title>
+<desc>Side view of the male tract: bladder, seminal vesicle, prostate, urethra, penis, scrotum with testis and epididymis, and the vas deferens, with leader lines to each part.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<g transform="translate(40,0)">
+<path d="M96 258 C70 300 84 380 124 384 C160 386 182 340 176 290 C172 262 140 246 96 258 Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<ellipse cx="124" cy="326" rx="20" ry="32" class="soft" stroke="currentColor" stroke-width="1.5"/>
+<path d="M162 268 C156 220 178 190 226 166" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<path d="M162 268 C180 300 170 330 152 356" fill="none" stroke="currentColor" stroke-width="2.5"/>
+<path d="M330 128 C306 140 282 150 262 156" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<ellipse cx="352" cy="124" rx="22" ry="13" class="soft" stroke="currentColor" stroke-width="1.5"/>
+<ellipse cx="260" cy="58" rx="66" ry="34" class="soft" stroke="currentColor" stroke-width="1.5"/>
+<path d="M226 166 L260 178" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<ellipse cx="260" cy="186" rx="36" ry="14" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="284" cy="262" r="9" class="soft" stroke="currentColor" stroke-width="1.5"/>
+<rect x="246" y="300" width="28" height="92" rx="14" class="soft" stroke="currentColor" stroke-width="1.5"/>
+<path d="M260 92 V392" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<path d="M78 164 H222 M78 212 H170 M78 264 H164 M78 332 H104 M78 372 H88" fill="none" class="mu" stroke-width="1"/>
+<path d="M326 58 H396 M374 124 H396 M296 186 H396 M260 232 H396 M293 262 H396 M274 336 H396" fill="none" class="mu" stroke-width="1"/>
+</g>
+<text class="t" x="-30" y="168" transform="translate(40,0)">Ejaculatory duct</text>
+<text class="t" x="-30" y="216" transform="translate(40,0)">Vas deferens</text>
+<text class="t" x="-30" y="268" transform="translate(40,0)">Epididymis</text>
+<text class="t" x="-30" y="336" transform="translate(40,0)">Testis</text>
+<text class="t" x="-30" y="376" transform="translate(40,0)">Scrotum</text>
+<text class="t" x="402" y="62" transform="translate(40,0)">Urinary bladder</text>
+<text class="t" x="402" y="128" transform="translate(40,0)">Seminal vesicle</text>
+<text class="t" x="402" y="190" transform="translate(40,0)">Prostate gland</text>
+<text class="t" x="402" y="236" transform="translate(40,0)">Urethra</text>
+<text class="t" x="402" y="266" transform="translate(40,0)">Bulbourethral gland</text>
+<text class="t" x="402" y="340" transform="translate(40,0)">Penis</text>
+
+</svg>

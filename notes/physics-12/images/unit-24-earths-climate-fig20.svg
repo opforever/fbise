@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -17.4 604.8 324.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Equal beams of sunlight. At the equator the beam falls on a small area; near the pole the same energy is spread over a much larger area and passes through more of the atmosphere (dashed circle).">
+<title>Equal beams of sunlight. At the equator the beam falls on a small area; near the pole the same energy is spread over a much larger area and passes through more of the atmosphere (dashed circle).</title>
+<desc>A circle for the Earth with parallel beams of sunlight coming from the right: a beam at the equator lights a short arc, while an equal beam near the North Pole grazes the surface and lights a much longer arc.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="fbe-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><circle cx="190.0" cy="150.0" r="134" class="mu" fill="none" stroke-width="1" stroke-dasharray="3 4"/><circle cx="190.0" cy="150.0" r="120" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="70.0" y1="150.0" x2="310.0" y2="150.0" class="mu" stroke-width="1" stroke-dasharray="5 4"/><text x="80.0" y="145.0" class="t sm mu">equator</text><path d="M520,135 L309.1,135 A120,120 0 0,1 309.1,165 L520,165 Z" class="soft"/><path d="M520,30 L190.0,30 A120,120 0 0,1 269.4,60 L520,60 Z" class="soft"/><path d="M309.1,135 A120,120 0 0,1 309.1,165" class="ac" fill="none" stroke-width="2.5"/><path d="M190.0,30 A120,120 0 0,1 269.4,60" class="ac" fill="none" stroke-width="2.5"/><line x1="505.0" y1="150.0" x2="470.0" y2="150.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#fbe-a)"/><line x1="505.0" y1="45.0" x2="470.0" y2="45.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#fbe-a)"/><text x="515.0" y="20.0" class="t sm" text-anchor="end">sunlight from the Sun</text><text x="182.0" y="24.0" class="t" text-anchor="end">N</text><text x="318.0" y="86.0" class="t sm">near the pole: the same energy is</text><text x="318.0" y="100.0" class="t sm">spread over a larger area</text><text x="330.0" y="190.0" class="t sm">equator: small area,</text><text x="330.0" y="204.0" class="t sm">strong heating</text>
+</svg>

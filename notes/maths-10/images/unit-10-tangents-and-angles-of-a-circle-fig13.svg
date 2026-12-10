@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.5 582.4 252" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.13: the tangent PQ at the vertex A of the triangle ABC . The angles x , y and z (at C , B and A ) are to be found.">
+<title>Figure 10.13: the tangent PQ at the vertex A of the triangle ABC . The angles x , y and z (at C , B and A ) are to be found.</title>
+<desc>A circle with a horizontal tangent PQ touching it at A at the top. The chords AB to the lower left and AC to the lower right and BC form a triangle. The angle between PA and AB is 48 degrees and the angle between AQ and AC is 62 degrees. The triangle angles at B and C are marked y and x.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<circle cx="260" cy="125" r="85" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="110" y1="40" x2="410" y2="40" class="ac" stroke-width="1.5"/>
+<line x1="260" y1="40" x2="175.5" y2="133.9" stroke="currentColor" stroke-width="1.5"/>
+<line x1="260" y1="40" x2="330.5" y2="172.5" stroke="currentColor" stroke-width="1.5"/>
+<line x1="175.5" y1="133.9" x2="330.5" y2="172.5" stroke="currentColor" stroke-width="1.5"/>
+<path d="M236,40 A24,24 0 0 0 243.9,57.8" fill="none" class="mu" stroke-width="1"/>
+<text x="196" y="57" class="t sm" text-anchor="middle">48°</text>
+<path d="M271.3,61.2 A24,24 0 0 0 284,40" fill="none" class="mu" stroke-width="1"/>
+<text x="326" y="60" class="t sm" text-anchor="middle">62°</text>
+<path d="M250.6,50.4 A14,14 0 0 0 266.6,52.4" fill="none" class="mu" stroke-width="1"/>
+<text x="256.6" y="71.8" class="t ac" text-anchor="middle">z</text>
+<circle cx="260" cy="40" r="3" class="ink"/>
+<circle cx="175.5" cy="133.9" r="3" class="ink"/>
+<circle cx="330.5" cy="172.5" r="3" class="ink"/>
+<text x="260" y="32.5" class="t" text-anchor="middle">A</text>
+<text x="164.5" y="139.5" class="t" text-anchor="end">B</text>
+<text x="340.4" y="183.7" class="t" text-anchor="start">C</text>
+<text x="100" y="32" class="t" text-anchor="end">P</text>
+<text x="420" y="32" class="t" text-anchor="start">Q</text>
+<path d="M192.9,138.2 A18,18 0 0 0 187.5,120.5" fill="none" class="mu" stroke-width="1"/>
+<text x="206.1" y="128.5" class="t ac" text-anchor="start">y</text>
+<path d="M322,156.6 A18,18 0 0 0 313,168.2" fill="none" class="mu" stroke-width="1"/>
+<text x="305.3" y="156.8" class="t ac" text-anchor="end">x</text>
+
+</svg>

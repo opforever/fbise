@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -19.2 604.8 358.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Structural model of an antibody molecule (Figure 9.14): two heavy and two light chains form a Y; the variable segments at the tips are the two antigen-binding sites.">
+<title>Structural model of an antibody molecule (Figure 9.14): two heavy and two light chains form a Y; the variable segments at the tips are the two antigen-binding sites.</title>
+<desc>Y-shaped antibody drawn with two long heavy chains forming the stem and arms and two short light chains beside the arms. The tips of the arms are labelled antigen-binding sites and variable segments; the lower parts are labelled constant segment, heavy chain and light chain.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u09-ppB-q4a-m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><polygon points="236,300 258,300 258,214 236,214" class="soft" stroke="currentColor" stroke-width="1.5"/><polygon points="236,214 258,214 202.2,124.7 180.2,124.7" class="soft" stroke="currentColor" stroke-width="1.5"/><polygon points="180.2,124.7 202.2,124.7 168,70 146,70" class="acf" stroke="currentColor" stroke-width="1.5"/><polygon points="188,170.8 206,170.8 177.2,124.7 159.2,124.7" class="soft" stroke="currentColor" stroke-width="1.5"/><polygon points="159.2,124.7 177.2,124.7 143,70 125,70" class="acf" stroke="currentColor" stroke-width="1.5"/><polygon points="262,300 284,300 284,214 262,214" class="soft" stroke="currentColor" stroke-width="1.5"/><polygon points="262,214 284,214 339.8,124.7 317.8,124.7" class="soft" stroke="currentColor" stroke-width="1.5"/><polygon points="317.8,124.7 339.8,124.7 374,70 352,70" class="acf" stroke="currentColor" stroke-width="1.5"/><polygon points="314,170.8 332,170.8 360.8,124.7 342.8,124.7" class="soft" stroke="currentColor" stroke-width="1.5"/><polygon points="342.8,124.7 360.8,124.7 395,70 377,70" class="acf" stroke="currentColor" stroke-width="1.5"/><line x1="258" y1="244" x2="262" y2="244" stroke="currentColor" stroke-width="1.5"/><line x1="258" y1="262" x2="262" y2="262" stroke="currentColor" stroke-width="1.5"/><text x="260" y="18" class="t" text-anchor="middle">Antigen-binding sites</text><line x1="200" y1="24" x2="162" y2="60" class="mu" stroke-width="1"/><line x1="320" y1="24" x2="358" y2="60" class="mu" stroke-width="1"/><text x="404" y="92" class="t" text-anchor="start">Variable segment</text><line x1="402" y1="88" x2="360" y2="92" class="mu" stroke-width="1"/><text x="404" y="160" class="t" text-anchor="start">Light chain</text><line x1="402" y1="156" x2="350" y2="142" class="mu" stroke-width="1"/><text x="310" y="296" class="t" text-anchor="start">Heavy chain</text><line x1="308" y1="292" x2="284" y2="282" class="mu" stroke-width="1"/><text x="14" y="266" class="t" text-anchor="start">Constant</text><text x="14" y="282" class="t" text-anchor="start">segment</text><line x1="76" y1="262" x2="236" y2="262" class="mu" stroke-width="1"/>
+</svg>

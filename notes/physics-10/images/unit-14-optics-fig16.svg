@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -17.88 582.4 333.76" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 14.10: Shapes of lenses. A converging lens is thicker at the centre than at the edges; a diverging lens is thinner at the centre.">
+<title>Figure 14.10: Shapes of lenses. A converging lens is thicker at the centre than at the edges; a diverging lens is thinner at the centre.</title>
+<desc>Six lens outlines. Top row, thicker in the middle: bi-convex, plano-convex and convex meniscus. Bottom row, thinner in the middle: bi-concave, plano-concave and concave meniscus.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="20" y="22" class="t" text-anchor="start">Converging (convex) lenses</text><text x="20" y="170" class="t" text-anchor="start">Diverging (concave) lenses</text><path d="M80 36 A70 70 0 0 1 80 116 A70 70 0 0 1 80 36 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="80" y="138" class="t sm" text-anchor="middle">bi-convex</text><path d="M248 36 A70 70 0 0 1 248 116 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="260" y="138" class="t sm" text-anchor="middle">plano-convex</text><path d="M432 36 A55 55 0 0 1 432 116 A110 110 0 0 0 432 36 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="440" y="138" class="t sm" text-anchor="middle">convex meniscus</text><path d="M68 184 L92 184 A120 120 0 0 0 92 264 L68 264 A120 120 0 0 0 68 184 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="80" y="286" class="t sm" text-anchor="middle">bi-concave</text><path d="M246 184 L274 184 A120 120 0 0 0 274 264 L246 264 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="260" y="286" class="t sm" text-anchor="middle">plano-concave</text><path d="M426 184 L446 184 A110 110 0 0 1 446 264 L426 264 A60 60 0 0 0 426 184 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="440" y="286" class="t sm" text-anchor="middle">concave meniscus</text>
+</svg>

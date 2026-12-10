@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -17.4 604.8 324.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.4 (b), (c), (d): Conductor 1 (length l , area a ), conductor 2 (length 2l ) and conductor 3 (area 2a ). Doubling the length doubles R ; doubling the area halves it.">
+<title>Figure 11.4 (b), (c), (d): Conductor 1 (length l , area a ), conductor 2 (length 2l ) and conductor 3 (area 2a ). Doubling the length doubles R ; doubling the area halves it.</title>
+<desc>Three horizontal rods drawn to scale. Rod b has length l and thickness a with resistance R1 = rho l over a. Rod c is twice as long, resistance 2 R1. Rod d has the length l but twice the thickness, resistance R1 over 2.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u11-f114bcd-mu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker><marker id="p11u11-f114bcd-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><text x="14" y="54" class="t" font-weight="550" text-anchor="start">(b)</text><rect x="60" y="42" width="140" height="16" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="60" y1="22" x2="200" y2="22" class="mu" stroke-width="1" marker-end="url(#p11u11-f114bcd-mu)" marker-start="url(#p11u11-f114bcd-mu)"/><text x="130" y="14" class="t" text-anchor="middle">l</text><text x="212" y="54" class="t" text-anchor="start">a</text><text x="380" y="54" class="t" text-anchor="start">R<tspan font-size="11" dy="4">1</tspan><tspan dy="-4"></tspan> = ρl / a</text><text x="14" y="134" class="t" font-weight="550" text-anchor="start">(c)</text><rect x="60" y="122" width="280" height="16" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="60" y1="102" x2="340" y2="102" class="ac" stroke-width="1" marker-end="url(#p11u11-f114bcd-ac)" marker-start="url(#p11u11-f114bcd-ac)"/><text x="200" y="94" class="t ac" text-anchor="middle">2l</text><text x="352" y="134" class="t" text-anchor="start">a</text><text x="380" y="134" class="t" text-anchor="start">R<tspan font-size="11" dy="4">2</tspan><tspan dy="-4"></tspan> = ρ(2l) / a = 2R<tspan font-size="11" dy="4">1</tspan><tspan dy="-4"></tspan></text><text x="14" y="219" class="t" font-weight="550" text-anchor="start">(d)</text><rect x="60" y="199" width="140" height="32" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="60" y1="179" x2="200" y2="179" class="mu" stroke-width="1" marker-end="url(#p11u11-f114bcd-mu)" marker-start="url(#p11u11-f114bcd-mu)"/><text x="130" y="171" class="t" text-anchor="middle">l</text><line x1="214" y1="199" x2="214" y2="231" class="ac" stroke-width="1" marker-end="url(#p11u11-f114bcd-ac)" marker-start="url(#p11u11-f114bcd-ac)"/><text x="224" y="219" class="t ac" text-anchor="start">2a</text><text x="380" y="219" class="t" text-anchor="start">R<tspan font-size="11" dy="4">3</tspan><tspan dy="-4"></tspan> = ρl / (2a) = R<tspan font-size="11" dy="4">1</tspan><tspan dy="-4"></tspan> / 2</text>
+</svg>

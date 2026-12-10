@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -12 537.6 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="BD\perp AD and BD\perp BC ; AD=12.6 , CD=22.5 and \angle A=37^\circ . The required angle C is accent. Figures are sketches and not drawn to scale.">
+<title>BD\perp AD and BD\perp BC ; AD=12.6 , CD=22.5 and \angle A=37^\circ . The required angle C is accent. Figures are sketches and not drawn to scale.</title>
+<desc>Quadrilateral ABCD with right angles at D in triangle ABD and at B in triangle BCD</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polygon points="40.0,157.5 192.7,157.5 440.0,42.5 192.7,42.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><line x1="192.7" y1="42.5" x2="192.7" y2="157.5" stroke="currentColor" stroke-width="1.5"/><polyline points="192.7,51.5 201.7,51.5 201.7,42.5" fill="none" stroke="currentColor" stroke-width="1"/><polyline points="192.7,148.5 183.7,148.5 183.7,157.5" fill="none" stroke="currentColor" stroke-width="1"/><text class="t" x="32.0" y="161.5" text-anchor="end">A</text><text class="t" x="192.7" y="175.5" text-anchor="middle">D</text><text class="t" x="192.7" y="34.5" text-anchor="middle">B</text><text class="t" x="448.0" y="38.5" text-anchor="start">C</text><text class="t" x="116.4" y="175.5" text-anchor="middle">12.6 cm</text><text class="t" x="332.4" y="114.0" text-anchor="start">22.5 cm</text><path d="M74.0,157.5 A34,34 0 0 0 67.2,137.1" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="89.3" y="145.0" text-anchor="middle">37°</text><path d="M406.0,42.5 A34,34 0 0 0 409.2,56.8" fill="none" stroke="currentColor" stroke-width="1" class="ac"/><text class="t sm ac ac" x="387.3" y="58.1" text-anchor="middle">C</text>
+</svg>

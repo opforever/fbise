@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15 537.6 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="One oscillation of a pendulum: from the mean position O to the extreme A, back through O to the other extreme B, and back to O.">
+<title>One oscillation of a pendulum: from the mean position O to the extreme A, back through O to the other extreme B, and back to O.</title>
+<desc>Pendulum hanging from a support with the bob shown at the mean position O and at the two extreme positions A and B</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="s171-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="s171-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="195.0" y1="34.0" x2="285.0" y2="34.0" stroke="currentColor" stroke-width="1.5"/><line x1="197.0" y1="34.0" x2="205.0" y2="26.0" class="mu" stroke-width="1"/><line x1="207.0" y1="34.0" x2="215.0" y2="26.0" class="mu" stroke-width="1"/><line x1="217.0" y1="34.0" x2="225.0" y2="26.0" class="mu" stroke-width="1"/><line x1="227.0" y1="34.0" x2="235.0" y2="26.0" class="mu" stroke-width="1"/><line x1="237.0" y1="34.0" x2="245.0" y2="26.0" class="mu" stroke-width="1"/><line x1="247.0" y1="34.0" x2="255.0" y2="26.0" class="mu" stroke-width="1"/><line x1="257.0" y1="34.0" x2="265.0" y2="26.0" class="mu" stroke-width="1"/><line x1="267.0" y1="34.0" x2="275.0" y2="26.0" class="mu" stroke-width="1"/><line x1="277.0" y1="34.0" x2="285.0" y2="26.0" class="mu" stroke-width="1"/><line x1="240.0" y1="34.0" x2="240.0" y2="206.0" class="mu" stroke-width="1" stroke-dasharray="4 4"/><line x1="240.0" y1="34.0" x2="170.0" y2="191.1" class="mu" stroke-width="1" stroke-dasharray="4 4"/><line x1="240.0" y1="34.0" x2="310.0" y2="191.1" stroke="currentColor" stroke-width="1.5"/><path d="M170.0,191.1 A172,172 0 0,0 310.0,191.1" fill="none" class="mu" stroke-width="1" stroke-dasharray="3 4"/><circle cx="240.0" cy="206.0" r="11" class="soft mu" stroke-width="1"/><circle cx="170.0" cy="191.1" r="11" class="soft mu" stroke-width="1"/><circle cx="310.0" cy="191.1" r="11" class="ink"/><path d="M240.0,176.0 A142,142 0 0,0 286.2,168.3" fill="none" class="ac" stroke-width="1.5" marker-end="url(#s171-a)"/><text x="236.0" y="22.0" class="t sm mu" text-anchor="middle">support</text><text x="326.0" y="196.1" class="t">A</text><text x="144.0" y="196.1" class="t">B</text><text x="254.0" y="198.0" class="t">O</text><text x="318.0" y="221.1" class="t sm mu" text-anchor="middle">extreme position</text><text x="162.0" y="221.1" class="t sm mu" text-anchor="middle">extreme position</text><text x="240.0" y="236.0" class="t sm mu" text-anchor="middle">mean position</text>
+</svg>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -18 582.4 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.12: the tangents P A and P B from P are each 6 cm long.">
+<title>Figure 11.12: the tangents P A and P B from P are each 6 cm long.</title>
+<desc>A circle of radius 2.5 cm with centre O and an outside point P at 6.5 cm. A dotted circle on OP as diameter cuts it at A and B. The tangents PA and PB, in the accent colour, are labelled 6 cm. The radii OA and OB have right angle marks.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="m10u11-exe-ac" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs>
+<circle cx="173.6" cy="150" r="93.9" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="295.7" cy="150" r="122.1" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="173.6" y1="150" x2="417.8" y2="150" class="mu" stroke-width="1"/>
+<line x1="173.6" y1="150" x2="209.7" y2="63.3" class="mu" stroke-width="1"/>
+<line x1="173.6" y1="150" x2="209.7" y2="236.7" class="mu" stroke-width="1"/>
+<line x1="417.8" y1="150" x2="209.7" y2="63.3" class="ac" stroke-width="2.5"/>
+<line x1="417.8" y1="150" x2="209.7" y2="236.7" class="ac" stroke-width="2.5"/>
+<polyline points="206.6,70.7 214,73.7 217.1,66.4" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="173.6" cy="150" r="3" class="ink"/>
+<text x="164.6" y="154" class="t" text-anchor="end">O</text>
+<circle cx="417.8" cy="150" r="3" class="ink"/>
+<text x="426.8" y="154" class="t" text-anchor="start">P</text>
+<circle cx="295.7" cy="150" r="3" class="ink"/>
+<text x="300.7" y="164" class="t" text-anchor="start">Q</text>
+<circle cx="209.7" cy="63.3" r="3" class="acf"/>
+<text x="216.7" y="56.3" class="t" text-anchor="start">A</text>
+<circle cx="209.7" cy="236.7" r="3" class="acf"/>
+<text x="216.7" y="251.7" class="t" text-anchor="start">B</text>
+<text x="180.6" y="95.6" class="t sm" text-anchor="end">2.5 cm</text>
+<text x="318.8" y="97.6" class="t sm" text-anchor="start">6 cm</text>
+<text x="357.7" y="166" class="t sm" text-anchor="middle">6.5 cm</text>
+
+</svg>

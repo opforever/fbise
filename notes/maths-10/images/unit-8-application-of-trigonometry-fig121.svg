@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -10.2 537.6 190.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Triangles ABC and DEF with \angle B=30^\circ , \angle E=150^\circ , AB=DE and BC=EF . Figures are sketches and not drawn to scale.">
+<title>Triangles ABC and DEF with \angle B=30^\circ , \angle E=150^\circ , AB=DE and BC=EF . Figures are sketches and not drawn to scale.</title>
+<desc>Two triangles with angles 30 and 150 degrees and two equal sides</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polygon points="130.1,48.0 40.0,100.0 196.0,100.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><polygon points="209.9,48.0 300.0,100.0 456.0,100.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><text class="t" x="130.1" y="40.0" text-anchor="middle">A</text><text class="t" x="32.0" y="104.0" text-anchor="end">B</text><text class="t" x="204.0" y="104.0" text-anchor="start">C</text><text class="t" x="203.9" y="42.0" text-anchor="end">D</text><text class="t" x="302.0" y="116.0" text-anchor="start">E</text><text class="t" x="464.0" y="104.0" text-anchor="start">F</text><text class="t" x="77.0" y="70.0" text-anchor="end">AB</text><text class="t" x="118.0" y="118.0" text-anchor="middle">BC</text><text class="t" x="247.0" y="70.0" text-anchor="end">DE</text><text class="t" x="388.0" y="118.0" text-anchor="middle">EF</text><text class="t sm" x="118.0" y="142.0" text-anchor="middle">∠B = 30°</text><text class="t sm" x="378.0" y="142.0" text-anchor="middle">∠E = 150°</text>
+</svg>

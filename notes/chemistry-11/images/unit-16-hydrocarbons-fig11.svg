@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.56 582.4 253.12" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 16.8: Conjugation in hexa-1,3,5-triene. Every carbon is sp² hybridized and has an unhybridized p orbital; these overlap in a continuous bridge so the π electrons are delocalized over all six carbons.">
+<title>Figure 16.8: Conjugation in hexa-1,3,5-triene. Every carbon is sp² hybridized and has an unhybridized p orbital; these overlap in a continuous bridge so the π electrons are delocalized over all six carbons.</title>
+<desc>Row of six carbon atoms each with parallel p orbital lobes above and below, joined by dashed lines to show a continuous pi system.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<ellipse cx="60" cy="60" rx="12" ry="28" fill="none" class="ac" stroke-width="1.5"/><ellipse cx="60" cy="160" rx="12" ry="28" fill="none" class="ac" stroke-width="1.5"/><text x="60" y="115" class="t" text-anchor="middle">C1</text><line x1="74" y1="110" x2="122" y2="110" stroke="currentColor" stroke-width="1.5"/><ellipse cx="136" cy="60" rx="12" ry="28" fill="none" class="ac" stroke-width="1.5"/><ellipse cx="136" cy="160" rx="12" ry="28" fill="none" class="ac" stroke-width="1.5"/><text x="136" y="115" class="t" text-anchor="middle">C2</text><line x1="150" y1="110" x2="198" y2="110" stroke="currentColor" stroke-width="1.5"/><ellipse cx="212" cy="60" rx="12" ry="28" fill="none" class="ac" stroke-width="1.5"/><ellipse cx="212" cy="160" rx="12" ry="28" fill="none" class="ac" stroke-width="1.5"/><text x="212" y="115" class="t" text-anchor="middle">C3</text><line x1="226" y1="110" x2="274" y2="110" stroke="currentColor" stroke-width="1.5"/><ellipse cx="288" cy="60" rx="12" ry="28" fill="none" class="ac" stroke-width="1.5"/><ellipse cx="288" cy="160" rx="12" ry="28" fill="none" class="ac" stroke-width="1.5"/><text x="288" y="115" class="t" text-anchor="middle">C4</text><line x1="302" y1="110" x2="350" y2="110" stroke="currentColor" stroke-width="1.5"/><ellipse cx="364" cy="60" rx="12" ry="28" fill="none" class="ac" stroke-width="1.5"/><ellipse cx="364" cy="160" rx="12" ry="28" fill="none" class="ac" stroke-width="1.5"/><text x="364" y="115" class="t" text-anchor="middle">C5</text><line x1="378" y1="110" x2="426" y2="110" stroke="currentColor" stroke-width="1.5"/><ellipse cx="440" cy="60" rx="12" ry="28" fill="none" class="ac" stroke-width="1.5"/><ellipse cx="440" cy="160" rx="12" ry="28" fill="none" class="ac" stroke-width="1.5"/><text x="440" y="115" class="t" text-anchor="middle">C6</text><line x1="60" y1="30" x2="440" y2="30" class="ac" stroke-width="1" stroke-dasharray="4 3"/><line x1="60" y1="190" x2="440" y2="190" class="ac" stroke-width="1" stroke-dasharray="4 3"/><text x="250" y="16" class="t sm ac" text-anchor="middle">π electrons move along the bridge of p orbitals</text><text x="250" y="212" class="t sm mu" text-anchor="middle">σ framework: sp² carbons, C–C and C–H bonds in the plane</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -10.8 604.8 201.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Activation of pepsin.">
+<title>Activation of pepsin.</title>
+<desc>Flow chart: inactive pepsinogen is converted by hydrochloric acid into active pepsin, which breaks proteins into smaller peptide chains. A return arrow from pepsin to pepsinogen shows that pepsin already formed converts more pepsinogen.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="pp-26-D-q5-b-b12u01-fn-pepsin-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="pp-26-D-q5-b-b12u01-fn-pepsin-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="10" y="24" width="130" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="75.0" y="46.5" class="t" text-anchor="middle">Pepsinogen</text><text x="75.0" y="62.5" class="t" text-anchor="middle">inactive</text><rect x="230" y="24" width="120" height="52" rx="8" fill="none" class="ac" stroke-width="1.5"/><text x="290.0" y="46.5" class="t" text-anchor="middle">Pepsin</text><text x="290.0" y="62.5" class="t" text-anchor="middle">active</text><rect x="440" y="24" width="90" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="485.0" y="46.5" class="t" text-anchor="middle">Smaller</text><text x="485.0" y="62.5" class="t" text-anchor="middle">peptides</text><line x1="140" y1="50" x2="228" y2="50" stroke="currentColor" stroke-width="1.5" marker-end="url(#pp-26-D-q5-b-b12u01-fn-pepsin-a)"/><text x="184" y="42.0" class="t sm mu" text-anchor="middle">HCl</text><line x1="350" y1="50" x2="438" y2="50" stroke="currentColor" stroke-width="1.5" marker-end="url(#pp-26-D-q5-b-b12u01-fn-pepsin-a)"/><text x="394" y="29.5" class="t sm mu" text-anchor="middle">acts on</text><text x="394" y="42.5" class="t sm mu" text-anchor="middle">proteins</text><path d="M290,76 L290,120 L75,120 L75,78" fill="none" class="ac" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#pp-26-D-q5-b-b12u01-fn-pepsin-b)"/><text x="182" y="144.0" class="t sm mu" text-anchor="middle">pepsin already formed converts more pepsinogen</text>
+</svg>

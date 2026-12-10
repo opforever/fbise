@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -14.4 537.6 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The land is fenced on all sides and divided by two fences parallel to the width.">
+<title>The land is fenced on all sides and divided by two fences parallel to the width.</title>
+<desc>A rectangle of length x and width y divided into three plots by two fences parallel to the width.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<rect x="60" y="40" width="360" height="140" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="180" y1="40" x2="180" y2="180" stroke="currentColor" stroke-width="1.5"/>
+<line x1="300" y1="40" x2="300" y2="180" stroke="currentColor" stroke-width="1.5"/>
+<text x="42" y="115" class="t">y</text>
+<text x="186" y="115" class="t">y</text>
+<text x="306" y="115" class="t">y</text>
+<text x="428" y="115" class="t">y</text>
+<text x="236" y="202" class="t">x</text>
+<text x="236" y="30" class="t">x</text>
+<text x="140" y="232" class="t mu">fence: 2x + 4y = 8000 m</text>
+
+</svg>

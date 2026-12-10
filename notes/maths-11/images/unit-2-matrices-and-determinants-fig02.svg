@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -11.4 604.8 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The i th row of A is multiplied term by term with the j th column of B and the products are added to give c_{ij} .">
+<title>The i th row of A is multiplied term by term with the j th column of B and the products are added to give c_{ij} .</title>
+<desc>Row i of matrix A and column j of matrix B are shaded; their product sum gives the element c ij of matrix C.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<rect x="30" y="62" width="120" height="24" class="soft"/>
+<rect x="222" y="30" width="26" height="110" class="soft"/>
+<path d="M44,30 H32 V140 H44" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M136,30 H148 V140 H136" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<path d="M194,30 H182 V140 H194" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M276,30 H288 V140 H276" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<path d="M394,30 H382 V140 H394" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M506,30 H518 V140 H506" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="90" y="78" class="t" text-anchor="middle">a<tspan font-size="11" dy="4">i1</tspan><tspan dy="-4" dx="8">a</tspan><tspan font-size="11" dy="4">i2</tspan><tspan dy="-4" dx="8">...</tspan><tspan dx="8">a</tspan><tspan font-size="11" dy="4">in</tspan></text>
+<text x="235" y="58" class="t" text-anchor="middle">b<tspan font-size="11" dy="4">1j</tspan></text>
+<text x="235" y="84" class="t" text-anchor="middle">b<tspan font-size="11" dy="4">2j</tspan></text>
+<text x="235" y="110" class="t" text-anchor="middle">:</text>
+<text x="235" y="132" class="t" text-anchor="middle">b<tspan font-size="11" dy="4">nj</tspan></text>
+<text x="450" y="90" class="t ac" text-anchor="middle">c<tspan font-size="11" dy="4">ij</tspan></text>
+<text x="165" y="90" class="t" text-anchor="middle">×</text>
+<text x="340" y="90" class="t" text-anchor="middle">=</text>
+<text x="90" y="166" class="t sm" text-anchor="middle">A, order m × n (row i)</text>
+<text x="235" y="166" class="t sm" text-anchor="middle">B, order n × p (column j)</text>
+<text x="450" y="166" class="t sm" text-anchor="middle">C = AB, order m × p</text>
+
+</svg>

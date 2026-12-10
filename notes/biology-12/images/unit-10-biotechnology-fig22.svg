@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -24 537.6 448" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.5: Steps for the formation of a recombinant plasmid, its transformation into a host cell and the selection of transformed clones.">
+<title>Figure 10.5: Steps for the formation of a recombinant plasmid, its transformation into a host cell and the selection of transformed clones.</title>
+<desc>Flow diagram of seven steps: isolate gene and vector; cut both with the same enzyme; sticky ends pair and DNA ligase seals the recombinant plasmid; bacteria take up the plasmid; antibiotic medium selects transformed cells; the clone is multiplied and the gene expressed; the product is harvested and used.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u10-long-q2-f3-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="70" y="10" width="350" height="38" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="245" y="34" class="t" text-anchor="middle">Gene of interest and vector isolated</text><text x="50" y="34" class="t sm" text-anchor="middle">1</text><line x1="245" y1="48" x2="245" y2="66" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u10-long-q2-f3-arr)"/><rect x="70" y="66" width="350" height="38" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="245" y="90" class="t" text-anchor="middle">Both cut with the same restriction enzyme</text><text x="50" y="90" class="t sm" text-anchor="middle">2</text><line x1="245" y1="104" x2="245" y2="122" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u10-long-q2-f3-arr)"/><rect x="70" y="122" width="350" height="38" rx="8" fill="none" stroke="currentColor" stroke-width="2.5" class="ac"/><text x="245" y="146" class="t" text-anchor="middle">Sticky ends pair; DNA ligase seals the plasmid</text><text x="50" y="146" class="t sm" text-anchor="middle">3</text><line x1="245" y1="160" x2="245" y2="178" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u10-long-q2-f3-arr)"/><rect x="70" y="178" width="350" height="38" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="245" y="202" class="t" text-anchor="middle">Recombinant plasmid taken up by bacteria</text><text x="50" y="202" class="t sm" text-anchor="middle">4</text><line x1="245" y1="216" x2="245" y2="234" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u10-long-q2-f3-arr)"/><rect x="70" y="234" width="350" height="38" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="245" y="258" class="t" text-anchor="middle">Antibiotic medium: only transformed cells grow</text><text x="50" y="258" class="t sm" text-anchor="middle">5</text><line x1="245" y1="272" x2="245" y2="290" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u10-long-q2-f3-arr)"/><rect x="70" y="290" width="350" height="38" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="245" y="314" class="t" text-anchor="middle">Transformed clone multiplied; gene expressed</text><text x="50" y="314" class="t sm" text-anchor="middle">6</text><line x1="245" y1="328" x2="245" y2="346" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u10-long-q2-f3-arr)"/><rect x="70" y="346" width="350" height="38" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="245" y="370" class="t" text-anchor="middle">Product harvested, purified and used</text><text x="50" y="370" class="t sm" text-anchor="middle">7</text>
+</svg>

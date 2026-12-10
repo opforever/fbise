@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -9.12 604.8 170.24" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.5: Effective collision of molecules. The activated complex (dashed bonds) is the unstable high-energy species that breaks down into the products.">
+<title>Figure 7.5: Effective collision of molecules. The activated complex (dashed bonds) is the unstable high-energy species that breaks down into the products.</title>
+<desc>Three stages of an effective collision. Reactants A-A and B-B approach, form an activated complex with partial bonds drawn as dashed lines, then separate as two A-B molecules.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u07-col-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="c11u07-col-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><text x="50" y="40" class="t" text-anchor="middle">A</text><text x="130" y="40" class="t" text-anchor="middle">A</text><path d="M62,35 L118,35" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="90" y="70" class="t" text-anchor="middle">+</text><text x="50" y="100" class="t" text-anchor="middle">B</text><text x="130" y="100" class="t" text-anchor="middle">B</text><path d="M62,95 L118,95" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="90" y="138" class="t" text-anchor="middle">Reactants</text><path d="M160,68 L205,68" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u07-col-a)"/><text x="250" y="40" class="t ac" text-anchor="middle">A</text><text x="330" y="40" class="t ac" text-anchor="middle">A</text><path class="ac" d="M262,35 L318,35" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/><text x="250" y="100" class="t ac" text-anchor="middle">B</text><text x="330" y="100" class="t ac" text-anchor="middle">B</text><path class="ac" d="M262,95 L318,95" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/><path class="ac" d="M250,48 L250,84" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/><path class="ac" d="M330,48 L330,84" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/><text x="290" y="138" class="t ac" text-anchor="middle">Activated complex</text><path d="M368,68 L413,68" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u07-col-a)"/><text x="440" y="40" class="t" text-anchor="middle">A</text><path d="M440,48 L440,84" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="440" y="100" class="t" text-anchor="middle">B</text><text x="475" y="70" class="t" text-anchor="middle">+</text><text x="510" y="40" class="t" text-anchor="middle">A</text><path d="M510,48 L510,84" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="510" y="100" class="t" text-anchor="middle">B</text><text x="475" y="138" class="t" text-anchor="middle">Products</text>
+</svg>

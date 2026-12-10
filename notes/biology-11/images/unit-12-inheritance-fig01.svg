@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -9 582.4 168" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="From gene to polypeptide: transcription copies the template into mRNA in the nucleus, and translation at the ribosome builds the polypeptide.">
+<title>From gene to polypeptide: transcription copies the template into mRNA in the nucleus, and translation at the ribosome builds the polypeptide.</title>
+<desc>Three stages left to right: a gene drawn as two chains with rungs, with the lower chain marked as the template; an arrow labelled transcription to an mRNA strand divided into codons; an arrow labelled translation through a ribosome to a short chain of amino acids called a polypeptide.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u12-gene-acf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><text x="85" y="22" class="t" text-anchor="middle">Gene (part of DNA)</text><text x="285" y="22" class="t" text-anchor="middle">mRNA</text><text x="465" y="22" class="t" text-anchor="middle">Polypeptide</text><line x1="24" y1="72" x2="24" y2="92" class="mu" stroke-width="1"/><line x1="36" y1="72" x2="36" y2="92" class="mu" stroke-width="1"/><line x1="48" y1="72" x2="48" y2="92" class="mu" stroke-width="1"/><line x1="60" y1="72" x2="60" y2="92" class="mu" stroke-width="1"/><line x1="72" y1="72" x2="72" y2="92" class="mu" stroke-width="1"/><line x1="84" y1="72" x2="84" y2="92" class="mu" stroke-width="1"/><line x1="96" y1="72" x2="96" y2="92" class="mu" stroke-width="1"/><line x1="108" y1="72" x2="108" y2="92" class="mu" stroke-width="1"/><line x1="120" y1="72" x2="120" y2="92" class="mu" stroke-width="1"/><line x1="132" y1="72" x2="132" y2="92" class="mu" stroke-width="1"/><line x1="144" y1="72" x2="144" y2="92" class="mu" stroke-width="1"/><line x1="20" y1="72" x2="150" y2="72" stroke="currentColor" stroke-width="1.5"/><line x1="20" y1="92" x2="150" y2="92" stroke="currentColor" stroke-width="1.5"/><line x1="60" y1="92" x2="60" y2="112" class="mu" stroke-width="1"/><text x="66" y="116" class="t">template chain</text><text x="188" y="56" class="t" text-anchor="middle">transcription</text><line x1="158" y1="82" x2="222" y2="82" class="ac" stroke-width="1.5" marker-end="url(#b11u12-gene-acf)"/><line x1="226" y1="82" x2="346" y2="82" stroke="currentColor" stroke-width="1.5"/><rect x="236" y="72" width="30" height="20" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="270" y="72" width="30" height="20" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="304" y="72" width="30" height="20" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="250" y1="92" x2="250" y2="112" class="mu" stroke-width="1"/><text x="256" y="116" class="t">codon (three bases)</text><text x="386" y="56" class="t" text-anchor="middle">translation</text><line x1="352" y1="82" x2="362" y2="82" stroke="currentColor" stroke-width="1.5"/><ellipse cx="386" cy="82" rx="20" ry="13" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="406" y1="82" x2="428" y2="82" class="ac" stroke-width="1.5" marker-end="url(#b11u12-gene-acf)"/><text x="386" y="142" class="t" text-anchor="middle">ribosome</text><line x1="386" y1="95" x2="386" y2="128" class="mu" stroke-width="1"/><circle cx="440" cy="82" r="8" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="462" cy="82" r="8" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="484" cy="82" r="8" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="448" y1="82" x2="454" y2="82" stroke="currentColor" stroke-width="1.5"/><line x1="470" y1="82" x2="476" y2="82" stroke="currentColor" stroke-width="1.5"/>
+</svg>

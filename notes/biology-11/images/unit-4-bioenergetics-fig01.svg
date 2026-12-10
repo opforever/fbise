@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -9 604.8 168" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Overall reaction of photosynthesis: carbon dioxide is reduced, water is oxidised.">
+<title>Overall reaction of photosynthesis: carbon dioxide is reduced, water is oxidised.</title>
+<desc>The equation 6CO2 plus 12H2O gives C6H12O6 plus 6O2 plus 6H2O in the presence of light and chlorophyll. A bracket above from carbon dioxide to glucose is marked reduction and a bracket below from water to oxygen is marked oxidation.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u04a-ar-a05d7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b11u04a-ac-a05d7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><text x="40" y="82" class="t" text-anchor="middle">6CO₂</text><text x="78" y="82" class="t" text-anchor="middle">+</text><text x="125" y="82" class="t" text-anchor="middle">12H₂O</text><line x1="168" y1="78" x2="262" y2="78" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04a-ar-a05d7)"/><text x="215" y="70" class="t sm" text-anchor="middle">light</text><text x="215" y="98" class="t sm" text-anchor="middle">chlorophyll</text><text x="310" y="82" class="t" text-anchor="middle">C₆H₁₂O₆</text><text x="362" y="82" class="t" text-anchor="middle">+</text><text x="397" y="82" class="t" text-anchor="middle">6O₂</text><text x="430" y="82" class="t" text-anchor="middle">+</text><text x="472" y="82" class="t" text-anchor="middle">6H₂O</text><text x="40" y="106" class="t sm mu" text-anchor="middle">carbon dioxide</text><text x="125" y="106" class="t sm mu" text-anchor="middle">water</text><text x="310" y="106" class="t sm mu" text-anchor="middle">glucose</text><text x="397" y="106" class="t sm mu" text-anchor="middle">oxygen</text><text x="472" y="106" class="t sm mu" text-anchor="middle">water</text><path d="M40,62 L40,36 L310,36 L310,60" fill="none" class="ac" stroke-width="1.5" marker-end="url(#b11u04a-ac-a05d7)"/><text x="175" y="28" class="t ac" text-anchor="middle">reduction (CO₂ gains hydrogen)</text><path d="M125,114 L125,134 L397,134 L397,116" fill="none" class="ac" stroke-width="1.5" marker-end="url(#b11u04a-ac-a05d7)"/><text x="261" y="148" class="t ac" text-anchor="middle">oxidation (H₂O loses hydrogen and electrons)</text>
+</svg>

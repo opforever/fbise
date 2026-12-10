@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -11.4 537.6 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Partial charges on the carbonyl group of propanone: the electrophilic carbon (accent) is the target of the nucleophile, and the curved arrow shows the lone pair moving to it.">
+<title>Partial charges on the carbonyl group of propanone: the electrophilic carbon (accent) is the target of the nucleophile, and the curved arrow shows the lone pair moving to it.</title>
+<desc>Propanone with delta plus on carbon, delta minus on oxygen, a dipole arrow towards oxygen and a nucleophile arrow towards the carbon.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u19-x4-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="c11u19-x4-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><text x="250" y="52" class="t" text-anchor="middle">O</text><text x="266" y="46" class="t ac" text-anchor="start">δ⁻</text><line x1="246" y1="60" x2="246" y2="92" stroke="currentColor" stroke-width="1.5"/><line x1="254" y1="60" x2="254" y2="92" stroke="currentColor" stroke-width="1.5"/><text x="250" y="110" class="t ac" text-anchor="middle">C</text><text x="272" y="138" class="t ac" text-anchor="start">δ⁺</text><line x1="238" y1="106" x2="196" y2="106" stroke="currentColor" stroke-width="1.5"/><text x="190" y="111" class="t" text-anchor="end">CH₃</text><line x1="262" y1="106" x2="304" y2="106" stroke="currentColor" stroke-width="1.5"/><text x="310" y="111" class="t" text-anchor="start">CH₃</text><line x1="226" y1="98" x2="226" y2="62" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u19-x4-k)"/><text x="216" y="84" class="t sm mu" text-anchor="end">dipole</text><text x="40" y="170" class="t" text-anchor="start">Nu⁻</text><path d="M64,160 Q130,190 240,122" fill="none" class="ac" stroke-width="1.5" marker-end="url(#c11u19-x4-a)"/>
+</svg>

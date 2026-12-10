@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -16.2 537.6 302.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Downward is positive. s is the distance fallen at time t .">
+<title>Downward is positive. s is the distance fallen at time t .</title>
+<desc>A tower 20 m tall with a ball at the top, a dashed path down to the ground and an arrow showing g downward</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="u4-tw-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="u4-tw-arr-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs>
+<line x1="30" y1="236" x2="450" y2="236" stroke="currentColor" stroke-width="1.5"/>
+<path d="M40,236 l-8,10 M60,236 l-8,10 M80,236 l-8,10 M100,236 l-8,10 M120,236 l-8,10 M140,236 l-8,10 M160,236 l-8,10 M180,236 l-8,10 M200,236 l-8,10 M220,236 l-8,10 M240,236 l-8,10 M260,236 l-8,10 M280,236 l-8,10 M300,236 l-8,10" class="mu" stroke-width="1"/>
+<rect x="125" y="56" width="48" height="180" class="soft" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="192" cy="50" r="8" class="acf"/>
+<line x1="192" y1="62" x2="192" y2="226" class="ac" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#u4-tw-arr-ac)"/>
+<line x1="95" y1="58" x2="95" y2="234" stroke="currentColor" stroke-width="1" marker-start="url(#u4-tw-arr)" marker-end="url(#u4-tw-arr)"/>
+<text x="46" y="150" class="t">20 m</text>
+<text x="208" y="46" class="t">t = 0: v = 0, s = 0</text>
+<text x="208" y="224" class="t">ground: s = 20 m, v = ?</text>
+<line x1="330" y1="92" x2="330" y2="152" stroke="currentColor" stroke-width="1.5" marker-end="url(#u4-tw-arr)"/>
+<text x="342" y="120" class="t">g = 9.8 m/s²</text>
+<text x="342" y="140" class="t sm mu">downward taken as positive</text>
+<text x="208" y="130" class="t sm mu">s = distance fallen</text>
+
+</svg>

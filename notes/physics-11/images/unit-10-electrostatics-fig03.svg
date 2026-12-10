@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -11.76 582.4 219.52" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.2: (a) Charges with the same sign repel each other. (b) Charges with opposite signs attract each other.">
+<title>Figure 10.2: (a) Charges with the same sign repel each other. (b) Charges with opposite signs attract each other.</title>
+<desc>Panel a: two positive charges with force arrows pointing away from each other. Panel b: a negative and a positive charge with force arrows pointing towards each other.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u10-vf-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p11u10-vf-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="mu"/></marker></defs><circle cx="90" cy="80" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="90" y="84.5" class="t" text-anchor="middle">+</text><circle cx="180" cy="80" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="180" y="84.5" class="t" text-anchor="middle">+</text><line x1="78" y1="80" x2="30" y2="80" class="ac" stroke-width="1.5" marker-end="url(#p11u10-vf-a)"/><line x1="192" y1="80" x2="240" y2="80" class="ac" stroke-width="1.5" marker-end="url(#p11u10-vf-a)"/><text x="54" y="68" class="t ac" text-anchor="middle">F<tspan font-size="11" dy="4">12</tspan></text><text x="216" y="68" class="t ac" text-anchor="middle">F<tspan font-size="11" dy="4">21</tspan></text><text x="90" y="114" class="t" text-anchor="middle">q<tspan font-size="11" dy="4">1</tspan></text><text x="180" y="114" class="t" text-anchor="middle">q<tspan font-size="11" dy="4">2</tspan></text><line x1="90" y1="130" x2="180" y2="130" class="mu" stroke-width="1" marker-end="url(#p11u10-vf-k)" marker-start="url(#p11u10-vf-k)"/><text x="135" y="148" class="t mu" text-anchor="middle">r</text><text x="135" y="180" class="t" font-weight="550" text-anchor="middle">(a)</text><circle cx="310" cy="80" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="310" y="84.5" class="t" text-anchor="middle">−</text><circle cx="470" cy="80" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="470" y="84.5" class="t" text-anchor="middle">+</text><line x1="322" y1="80" x2="372" y2="80" class="ac" stroke-width="1.5" marker-end="url(#p11u10-vf-a)"/><line x1="458" y1="80" x2="408" y2="80" class="ac" stroke-width="1.5" marker-end="url(#p11u10-vf-a)"/><text x="347" y="68" class="t ac" text-anchor="middle">F<tspan font-size="11" dy="4">12</tspan></text><text x="433" y="68" class="t ac" text-anchor="middle">F<tspan font-size="11" dy="4">21</tspan></text><text x="310" y="114" class="t" text-anchor="middle">q<tspan font-size="11" dy="4">1</tspan></text><text x="470" y="114" class="t" text-anchor="middle">q<tspan font-size="11" dy="4">2</tspan></text><line x1="310" y1="130" x2="470" y2="130" class="mu" stroke-width="1" marker-end="url(#p11u10-vf-k)" marker-start="url(#p11u10-vf-k)"/><text x="390" y="148" class="t mu" text-anchor="middle">r</text><text x="390" y="180" class="t" font-weight="550" text-anchor="middle">(b)</text>
+</svg>

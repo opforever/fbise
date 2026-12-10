@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -9 604.8 168" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="General stages of succession: pioneers, seral communities, climax.">
+<title>General stages of succession: pioneers, seral communities, climax.</title>
+<desc>Flow of succession: a bare area is colonised by pioneers, then by several seral communities, ending in a relatively stable climax community.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u15-pp26b-q4-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<rect x="10" y="30" width="110" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="65" y="54" class="t" text-anchor="middle">Bare area</text><text x="65" y="72" class="t sm mu" text-anchor="middle">migration begins</text>
+<line x1="120" y1="58" x2="150" y2="58" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u15-pp26b-q4-arr)"/>
+<rect x="152" y="30" width="110" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="207" y="54" class="t" text-anchor="middle">Pioneers</text><text x="207" y="72" class="t sm mu" text-anchor="middle">first migrants</text>
+<line x1="262" y1="58" x2="292" y2="58" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u15-pp26b-q4-arr)"/>
+<rect x="294" y="30" width="120" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="354" y="54" class="t" text-anchor="middle">Seral communities</text><text x="354" y="72" class="t sm mu" text-anchor="middle">several seral stages</text>
+<line x1="414" y1="58" x2="440" y2="58" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u15-pp26b-q4-arr)"/>
+<rect x="442" y="30" width="90" height="56" rx="8" fill="none" class="ac" stroke-width="2.5"/><text x="487" y="54" class="t" text-anchor="middle">Climax</text><text x="487" y="72" class="t sm mu" text-anchor="middle">stable</text>
+<text x="270" y="120" class="t sm mu" text-anchor="middle">Each group changes the habitat until it suits the next group</text>
+</svg>

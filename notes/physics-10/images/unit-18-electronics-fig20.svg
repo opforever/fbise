@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -11.4 604.8 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 18.14: Operation of a solid state relay (a simplified block form of the three stages (a), (b) and (c) of the book figure).">
+<title>Figure 18.14: Operation of a solid state relay (a simplified block form of the three stages (a), (b) and (c) of the book figure).</title>
+<desc>Four blocks in a row: LED, photodiode array, control circuit and output transistor, joined by arrows and numbered 1 to 4.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u18-f1814-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="16" y="44" width="112" height="60" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="72" y="78" class="t" text-anchor="middle">LED</text><rect x="148" y="44" width="112" height="60" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="204" y="70" class="t" text-anchor="middle">photodiode</text><text x="204" y="86" class="t" text-anchor="middle">array</text><rect x="280" y="44" width="112" height="60" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="336" y="70" class="t" text-anchor="middle">control</text><text x="336" y="86" class="t" text-anchor="middle">circuit</text><rect x="412" y="44" width="112" height="60" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="468" y="70" class="t" text-anchor="middle">output</text><text x="468" y="86" class="t" text-anchor="middle">transistor</text><line x1="130" y1="74" x2="146" y2="74" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u18-f1814-ink)"/><line x1="262" y1="74" x2="278" y2="74" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u18-f1814-ink)"/><line x1="394" y1="74" x2="410" y2="74" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u18-f1814-ink)"/><text x="72" y="34" class="t" text-anchor="middle">1</text><text x="204" y="34" class="t" text-anchor="middle">2</text><text x="336" y="34" class="t" text-anchor="middle">3</text><text x="468" y="34" class="t" text-anchor="middle">4</text><text x="72" y="132" class="t sm mu" text-anchor="middle">input current</text><text x="72" y="148" class="t sm mu" text-anchor="middle">lights the LED</text><text x="204" y="132" class="t sm mu" text-anchor="middle">light becomes</text><text x="204" y="148" class="t sm mu" text-anchor="middle">a voltage</text><text x="336" y="132" class="t sm mu" text-anchor="middle">voltage drives</text><text x="336" y="148" class="t sm mu" text-anchor="middle">the gate</text><text x="468" y="132" class="t sm mu" text-anchor="middle">output is</text><text x="468" y="148" class="t sm mu" text-anchor="middle">switched on</text><text x="270" y="180" class="t sm mu" text-anchor="middle">no moving parts: the output is switched by light, not by a magnet</text>
+</svg>

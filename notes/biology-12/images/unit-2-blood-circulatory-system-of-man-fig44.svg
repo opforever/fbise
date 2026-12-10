@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -16.8 537.6 313.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 2.13: Hepatic portal system">
+<title>Figure 2.13: Hepatic portal system</title>
+<desc>Flow diagram of the hepatic portal system, from the capillaries of the digestive organs through the hepatic portal vein and the liver to the hepatic veins and inferior vena cava.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u02-portal-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="10" y="36" width="140" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="80" y="60" class="t" text-anchor="middle">Digestive organs:</text><text x="80" y="76" class="t" text-anchor="middle">stomach, intestine,</text><text x="80" y="92" class="t" text-anchor="middle">appendix</text><rect x="186" y="40" width="130" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="251" y="64" class="t" text-anchor="middle">Capillaries of the</text><text x="251" y="80" class="t" text-anchor="middle">viscera and spleen</text><rect x="338" y="40" width="132" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5" class="ac"/><text x="404" y="64" class="t ac" text-anchor="middle">Hepatic portal</text><text x="404" y="80" class="t ac" text-anchor="middle">vein</text><line x1="150" y1="68" x2="186" y2="68" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u02-portal-arr)"/><line x1="316" y1="68" x2="338" y2="68" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u02-portal-arr)"/><rect x="338" y="168" width="132" height="58" rx="8" fill="none" stroke="currentColor" stroke-width="1.5" class="ac"/><text x="404" y="192" class="t ac" text-anchor="middle">Liver: dilated</text><text x="404" y="208" class="t ac" text-anchor="middle">capillaries</text><rect x="186" y="168" width="130" height="58" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="251" y="192" class="t" text-anchor="middle">Hepatic</text><text x="251" y="208" class="t" text-anchor="middle">veins</text><rect x="10" y="168" width="140" height="58" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="80" y="192" class="t" text-anchor="middle">Inferior vena</text><text x="80" y="208" class="t" text-anchor="middle">cava</text><line x1="404" y1="96" x2="404" y2="166" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u02-portal-arr)"/><line x1="338" y1="197" x2="316" y2="197" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u02-portal-arr)"/><line x1="186" y1="197" x2="150" y2="197" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u02-portal-arr)"/><line x1="80" y1="228" x2="80" y2="250" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u02-portal-arr)"/><text x="80" y="268" class="t" text-anchor="middle">Right atrium</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -12 537.6 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="One triangular section of the roof. Figures are sketches and not drawn to scale.">
+<title>One triangular section of the roof. Figures are sketches and not drawn to scale.</title>
+<desc>Isosceles triangle with equal sides 22 ft and vertex angle 75 degrees</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polygon points="240.0,36.0 141.8,164.0 338.2,164.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><text class="t" x="240.0" y="28.0" text-anchor="middle">A</text><text class="t" x="133.8" y="180.0" text-anchor="end">B</text><text class="t" x="346.2" y="180.0" text-anchor="start">C</text><text class="t" x="182.9" y="104.0" text-anchor="end">22 ft</text><text class="t" x="297.1" y="104.0" text-anchor="start">22 ft</text><path d="M221.7,59.8 A30,30 0 0 0 258.3,59.8" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="240.0" y="92.0" text-anchor="middle">75°</text>
+</svg>

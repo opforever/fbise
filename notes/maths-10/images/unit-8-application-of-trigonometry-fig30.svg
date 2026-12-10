@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -18 627.2 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 8.17: Which rule to use for a triangle drawn inside a 3-D shape.">
+<title>Figure 8.17: Which rule to use for a triangle drawn inside a 3-D shape.</title>
+<desc>Flowchart: if the triangle has a right angle, use SOH CAH TOA when angles are involved, otherwise Pythagoras theorem; if it has no right angle, use the sine rule when a side and its opposite angle are known, otherwise the cosine rule.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="m10u08-s13-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="180.0" y="14.0" width="200" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="280" y="32.0" class="t" text-anchor="middle">Does the triangle contain</text><text x="280" y="48.0" class="t" text-anchor="middle">a right angle?</text><rect x="50.0" y="110.0" width="200" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="150" y="128.0" class="t" text-anchor="middle">Does the question involve</text><text x="150" y="144.0" class="t" text-anchor="middle">any other angles?</text><rect x="310.0" y="110.0" width="200" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="410" y="128.0" class="t" text-anchor="middle">Do you know a side and</text><text x="410" y="144.0" class="t" text-anchor="middle">its opposite angle?</text><rect x="10.0" y="230.0" width="120" height="36" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="70" y="252.0" class="t" text-anchor="middle">SOH CAH TOA</text><rect x="150.0" y="226.0" width="130" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="215" y="244.0" class="t" text-anchor="middle">Pythagoras'</text><text x="215" y="260.0" class="t" text-anchor="middle">theorem</text><rect x="300.0" y="230.0" width="110" height="36" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="355" y="252.0" class="t" text-anchor="middle">Sine rule</text><rect x="435.0" y="230.0" width="110" height="36" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="490" y="252.0" class="t" text-anchor="middle">Cosine rule</text><line x1="230" y1="58" x2="170" y2="108" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u08-s13-a)"/><text x="180" y="76" class="t sm" text-anchor="end">Yes</text><line x1="330" y1="58" x2="390" y2="108" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u08-s13-a)"/><text x="380" y="76" class="t sm" text-anchor="start">No</text><line x1="110" y1="154" x2="76" y2="228" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u08-s13-a)"/><text x="84" y="186" class="t sm" text-anchor="end">Yes</text><line x1="190" y1="154" x2="212" y2="226" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u08-s13-a)"/><text x="210" y="186" class="t sm" text-anchor="start">No</text><line x1="370" y1="154" x2="358" y2="228" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u08-s13-a)"/><text x="356" y="186" class="t sm" text-anchor="end">Yes</text><line x1="450" y1="154" x2="484" y2="228" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u08-s13-a)"/><text x="474" y="186" class="t sm" text-anchor="start">No</text>
+</svg>

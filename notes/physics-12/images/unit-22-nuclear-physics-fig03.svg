@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -11.76 627.2 219.52" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 22.3 (redrawn): alpha decay of uranium-238.">
+<title>Figure 22.3 (redrawn): alpha decay of uranium-238.</title>
+<desc>A uranium-238 nucleus becomes a thorium-234 nucleus and emits an alpha particle made of two protons and two neutrons.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u22-al-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><circle cx="80" cy="88" r="44" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="80" y="84" class="t" text-anchor="middle">U-238</text><text x="80" y="102" class="t sm" text-anchor="middle">92 p, 146 n</text><text x="80" y="152" class="t mu" text-anchor="middle">parent</text><line x1="132" y1="88" x2="188" y2="88" stroke="currentColor" stroke-width="1.5" marker-end="url(#u22-al-a)"/><circle cx="250" cy="88" r="42" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="250" y="84" class="t" text-anchor="middle">Th-234</text><text x="250" y="102" class="t sm" text-anchor="middle">90 p, 144 n</text><text x="250" y="152" class="t mu" text-anchor="middle">daughter</text><text x="318" y="94" class="t" text-anchor="middle">+</text><circle cx="362" cy="80" r="9" class="muf" stroke="currentColor" stroke-width="1"/><circle cx="380" cy="80" r="9" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="362" cy="97" r="9" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="380" cy="97" r="9" class="muf" stroke="currentColor" stroke-width="1"/><line x1="396" y1="88" x2="460" y2="88" stroke="currentColor" stroke-width="1.5" marker-end="url(#u22-al-a)"/><text x="371" y="132" class="t" text-anchor="middle">alpha particle</text><text x="371" y="150" class="t sm" text-anchor="middle">He-4 (2 p, 2 n)</text><text x="478" y="94" class="t">+  Q</text><text x="280" y="184" class="t ac" text-anchor="middle">Z falls by 2, A falls by 4:  238 = 234 + 4,  92 = 90 + 2</text>
+</svg>

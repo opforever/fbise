@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.16 582.4 264.32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.14: The refrigeration cycle. The refrigerant takes in heat from inside the fridge as it evaporates in the evaporator, is compressed, and gives out heat outside as it condenses in the condenser (heat flow in colour).">
+<title>Figure 11.14: The refrigeration cycle. The refrigerant takes in heat from inside the fridge as it evaporates in the evaporator, is compressed, and gives out heat outside as it condenses in the condenser (heat flow in colour).</title>
+<desc>Four boxes joined in a loop: evaporator, compressor, condenser and expansion valve, with heat entering at the evaporator and leaving at the condenser</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u11-ref-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p10u11-ref-i" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="30" y="76" width="120" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="90" y="106" class="t" text-anchor="middle">Evaporator</text><rect x="200" y="22" width="120" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="47" class="t" text-anchor="middle">Compressor</text><rect x="370" y="76" width="120" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="430" y="106" class="t" text-anchor="middle">Condenser</text><rect x="200" y="170" width="120" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="195" class="t" text-anchor="middle">Expansion valve</text><path d="M90,76 L90,42 L196,42" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u11-ref-i)"/><path d="M320,42 L430,42 L430,72" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u11-ref-i)"/><path d="M430,126 L430,190 L324,190" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u11-ref-i)"/><path d="M200,190 L90,190 L90,130" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u11-ref-i)"/><line x1="6" y1="101" x2="26" y2="101" class="ac" stroke-width="1.5" marker-end="url(#p10u11-ref-a)"/><text x="6" y="64" class="t ac">heat in</text><line x1="494" y1="101" x2="514" y2="101" class="ac" stroke-width="1.5" marker-end="url(#p10u11-ref-a)"/><text x="514" y="64" class="t ac" text-anchor="end">heat out</text><text x="16" y="216" class="t sm mu">low pressure</text><text x="504" y="216" class="t sm mu" text-anchor="end">high pressure</text>
+</svg>

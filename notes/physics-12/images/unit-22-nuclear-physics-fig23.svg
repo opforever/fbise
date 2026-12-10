@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -10.56 627.2 197.12" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Electron-positron annihilation produces two gamma photons moving in opposite directions.">
+<title>Electron-positron annihilation produces two gamma photons moving in opposite directions.</title>
+<desc>Electron and positron before; two 0.511 MeV photons in opposite directions after.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u22-l9-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="u22-l9-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><text x="135" y="26" class="t mu" font-weight="550" text-anchor="middle">before</text><text x="415" y="26" class="t mu" font-weight="550" text-anchor="middle">after</text><line x1="275" y1="36" x2="275" y2="170" class="mu" stroke-width="1" stroke-dasharray="4 4"/><circle cx="40" cy="92" r="9" class="ink"/><line x1="52" y1="92" x2="104" y2="92" stroke="currentColor" stroke-width="1.5" marker-end="url(#u22-l9-a)"/><text x="40" y="124" class="t sm" text-anchor="middle">electron e⁻</text><circle cx="232" cy="92" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="220" y1="92" x2="168" y2="92" stroke="currentColor" stroke-width="1.5" marker-end="url(#u22-l9-a)"/><text x="232" y="124" class="t sm" text-anchor="middle">positron e⁺</text><text x="135" y="158" class="t sm" text-anchor="middle">total momentum ≈ 0</text><circle cx="415" cy="92" r="4" class="ink"/><path d="M407.0,92.0 L405.0,87.6 L403.0,87.7 L400.9,92.2 L398.9,96.4 L396.9,96.2 L394.9,91.7 L392.9,87.5 L390.8,87.9 L388.8,92.5 L386.8,96.6 L384.8,96.0 L382.7,91.3 L380.7,87.4 L378.7,88.1 L376.7,92.8 L374.7,96.7 L372.6,95.8 L370.6,91.0 L368.6,87.2 L366.6,88.3 L364.6,93.2 L362.5,96.8 L360.5,95.6 L358.5,90.7 L356.5,87.1 L354.4,88.6 L352.4,93.5 L350.4,96.9 L348.4,95.3 L346.4,90.4 L344.3,87.1 L342.3,88.8 L340.3,93.8 L338.3,96.9 L336.3,95.1 L334.2,90.0 L332.2,87.0 L330.2,89.1 L328.2,94.1 L326.1,97.0 L324.1,94.8 L322.1,89.7 L320.1,87.0 L318.1,89.4 L316.0,94.4 L314.0,97.0 L312.0,94.5" fill="none" class="ac" stroke-width="1.5" /><line x1="314" y1="92" x2="300" y2="92" class="ac" stroke-width="1.5" marker-end="url(#u22-l9-b)"/><path d="M423.0,92.0 L425.0,96.4 L427.0,96.3 L429.1,91.8 L431.1,87.6 L433.1,87.8 L435.1,92.3 L437.1,96.5 L439.2,96.1 L441.2,91.5 L443.2,87.4 L445.2,88.0 L447.3,92.7 L449.3,96.6 L451.3,95.9 L453.3,91.2 L455.3,87.3 L457.4,88.2 L459.4,93.0 L461.4,96.8 L463.4,95.7 L465.4,90.8 L467.5,87.2 L469.5,88.4 L471.5,93.3 L473.5,96.9 L475.6,95.4 L477.6,90.5 L479.6,87.1 L481.6,88.7 L483.6,93.6 L485.7,96.9 L487.7,95.2 L489.7,90.2 L491.7,87.1 L493.7,88.9 L495.8,94.0 L497.8,97.0 L499.8,94.9 L501.8,89.9 L503.9,87.0 L505.9,89.2 L507.9,94.3 L509.9,97.0 L511.9,94.6 L514.0,89.6 L516.0,87.0 L518.0,89.5" fill="none" class="ac" stroke-width="1.5" /><line x1="516" y1="92" x2="530" y2="92" class="ac" stroke-width="1.5" marker-end="url(#u22-l9-b)"/><text x="340" y="70" class="t sm ac" text-anchor="middle">γ: 0.511 MeV</text><text x="492" y="70" class="t sm ac" text-anchor="middle">γ: 0.511 MeV</text><text x="415" y="128" class="t sm" text-anchor="middle">two photons in opposite</text><text x="415" y="144" class="t sm" text-anchor="middle">directions (180° apart)</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15.6 537.6 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 12.15: Refraction at a boundary. The ray bends away from the normal when the wave enters deep water, where it moves faster and its wavelength increases.">
+<title>Figure 12.15: Refraction at a boundary. The ray bends away from the normal when the wave enters deep water, where it moves faster and its wavelength increases.</title>
+<desc>Refraction of water waves at a boundary between shallow water on the left and deep water on the right. A ray from the upper left enters deep water and bends away from the normal.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u12-long5-arr" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="context-stroke"/></marker></defs><rect class="soft" x="40" y="30" width="200" height="200"/><line class="mu" x1="40" y1="130" x2="440" y2="130" stroke-dasharray="4 4" stroke-width="1"/><line x1="240" y1="30" x2="240" y2="230" stroke="currentColor" stroke-width="2.5"/><line class="ink" x1="90" y1="60" x2="240" y2="130" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u12-long5-arr)"/><line class="ac" x1="240" y1="130" x2="340" y2="220" stroke-width="1.5" marker-end="url(#p10u12-long5-arr)"/><text class="t sm mu" x="420" y="124">normal</text><text class="t sm" x="56" y="222">shallow water</text><text class="t sm" x="300" y="62">deep water</text><text class="t sm" x="246" y="246">boundary</text>
+</svg>

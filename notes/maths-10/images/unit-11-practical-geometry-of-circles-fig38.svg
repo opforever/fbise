@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-26.022 -25.782 485.744 481.264" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The tangent XY (accent) is perpendicular to the radial segment OP at P .">
+<title>The tangent XY (accent) is perpendicular to the radial segment OP at P .</title>
+<desc>A circle with centre O and radius 4 cm, a point P on it, the compass arcs about U and W, and the tangent XY at P perpendicular to OP.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="190" cy="239.7" r="160" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="190" y1="239.7" x2="370.2" y2="113.5" stroke="currentColor" stroke-width="1.5"/><line x1="238.5" y1="30" x2="403.7" y2="265.9" class="ac" stroke-width="2.5"/><path d="M353.5,215.4 A88,88 0 0 0 268.8,94.4" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 3"/><path d="M288.6,80.6 A88,88 0 0 0 373.3,201.5" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 3"/><polyline points="326.8,143.9 322.8,138.2 317,142.2" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="190" cy="239.7" r="3" class="ink"/><text x="182.2" y="252" class="t" text-anchor="end">O</text><circle cx="321.1" cy="148" r="3" class="ink"/><text x="333.9" y="154.7" class="t" text-anchor="start">P</text><text x="378.9" y="123" class="t" text-anchor="start">W</text><circle cx="370.2" cy="113.5" r="3" class="ink"/><circle cx="271.9" cy="182.4" r="3" class="ink"/><text x="270" y="197.7" class="t" text-anchor="middle">U</text><text x="245.5" y="186.3" class="t sm mu" text-anchor="end">4 cm</text><text x="236.7" y="24.7" class="t" text-anchor="middle">X</text><text x="405.6" y="281.2" class="t" text-anchor="middle">Y</text>
+</svg>

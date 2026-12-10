@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -9.36 582.4 174.72" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 8.1(a): Thermal equilibrium. Heat (coloured arrow) flows from the hot region to the cold region until both reach the same temperature, after which no more energy is transferred.">
+<title>Figure 8.1(a): Thermal equilibrium. Heat (coloured arrow) flows from the hot region to the cold region until both reach the same temperature, after which no more energy is transferred.</title>
+<desc>Two blocks side by side: 100 degrees C and 0 degrees C with an arrow showing heat flow from hot to cold, then the same two blocks both at 50 degrees C with no heat flow</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u08-te-aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><text x="20" y="24" class="t">(a) heat flows</text><rect x="20" y="56" width="110" height="60" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="130" y="56" width="110" height="60" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="75" y="92" class="t" text-anchor="middle">100 °C</text><text x="185" y="92" class="t" text-anchor="middle">0 °C</text><line x1="70" y1="40" x2="190" y2="40" class="ac" stroke-width="1.5" marker-end="url(#p11u08-te-aa)"/><text x="130" y="32" class="t ac" text-anchor="middle">heat</text><text x="130" y="140" class="t sm mu" text-anchor="middle">heat flows from hot to cold</text><text x="280" y="24" class="t">(b) after some time</text><rect x="280" y="56" width="110" height="60" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="390" y="56" width="110" height="60" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="335" y="92" class="t" text-anchor="middle">50 °C</text><text x="445" y="92" class="t" text-anchor="middle">50 °C</text><text x="390" y="140" class="t sm mu" text-anchor="middle">no net heat flow</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-34.8 -18 649.6 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 1.18: Golgi complex. Vesicles arrive at the cis (forming) face and leave from the trans (maturing) face.">
+<title>Figure 1.18: Golgi complex. Vesicles arrive at the cis (forming) face and leave from the trans (maturing) face.</title>
+<desc>Golgi complex: a stack of curved cisternae with the convex cis face at the top receiving transport vesicles, and the trans face at the bottom giving off secretory vesicles; newly forming vesicles bud from the edges.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u01-go-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><g transform="translate(30,0)"><path d="M110,130 Q250,100 390,130 L390,139 Q250,109 110,139 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M110,152 Q250,122 390,152 L390,161 Q250,131 110,161 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M110,174 Q250,144 390,174 L390,183 Q250,153 110,183 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M110,196 Q250,166 390,196 L390,205 Q250,175 110,205 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M110,218 Q250,188 390,218 L390,227 Q250,197 110,227 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="150" cy="76" r="6" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="196" cy="66" r="6" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="160" y1="82" x2="190" y2="104" class="ac" stroke-width="1.5" marker-end="url(#b11u01-go-arr)"/><circle cx="100" cy="224" r="6" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="94" cy="200" r="5" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="400" cy="214" r="5" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="300" cy="268" r="7" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="344" cy="258" r="7" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="384" cy="246" r="7" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="300" y1="236" x2="300" y2="258" class="ac" stroke-width="1.5" marker-end="url(#b11u01-go-arr)"/><line x1="202" y1="66" x2="262" y2="34" class="mu" stroke-width="1"/><text x="268" y="31" class="t">Incoming transport</text><text x="268" y="45" class="t">vesicle</text><line x1="330" y1="116" x2="430" y2="110" class="mu" stroke-width="1"/><text x="436" y="107" class="t">Cis face</text><text x="436" y="121" class="t">(forming face)</text><line x1="110" y1="160" x2="80" y2="150" class="mu" stroke-width="1"/><text x="74" y="154" class="t" text-anchor="end">Cisternae</text><line x1="250" y1="168" x2="430" y2="156" class="mu" stroke-width="1"/><text x="436" y="160" class="t">Lumen</text><line x1="395" y1="220" x2="430" y2="214" class="mu" stroke-width="1"/><text x="436" y="211" class="t">Trans face</text><text x="436" y="225" class="t">(maturing face)</text><line x1="94" y1="224" x2="80" y2="250" class="mu" stroke-width="1"/><text x="74" y="247" class="t" text-anchor="end">Newly forming</text><text x="74" y="261" class="t" text-anchor="end">vesicle</text><line x1="344" y1="266" x2="430" y2="276" class="mu" stroke-width="1"/><text x="436" y="280" class="t">Secretory vesicle</text></g>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.5 582.4 252" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 13.3: Production of sound. (a) A vibrating prong touching the water surface. (b) The vibrating fork dipped into the water. The coloured fork is the vibrating source.">
+<title>Figure 13.3: Production of sound. (a) A vibrating prong touching the water surface. (b) The vibrating fork dipped into the water. The coloured fork is the vibrating source.</title>
+<desc>A glass of water with a vibrating tuning fork touching the surface in panel a and dipped into the water in panel b.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="10" y="22" class="t" text-anchor="start" font-weight="550">(a) touching the water</text><rect x="40" y="130" width="100" height="75" rx="0" class="soft" stroke="none" stroke-width="1.5"/><path d="M40 100 L40 205 L140 205 L140 100" stroke="currentColor" fill="none" stroke-width="1.5"/><path d="M78 130 L78 70 Q78 62 90 62 Q102 62 102 70 L102 130" class="ac" fill="none" stroke-width="1.5"/><line x1="90" y1="40" x2="90" y2="62" class="ac" stroke-width="1.5"/><path d="M110 70 Q116 80 110 90" class="mu" fill="none" stroke-width="1"/><path d="M70 70 Q64 80 70 90" class="mu" fill="none" stroke-width="1"/><path d="M92 131 Q102 139 112 131" class="mu" fill="none" stroke-width="1"/><line x1="100" y1="125" x2="104" y2="114" class="mu" stroke-width="1"/><line x1="108" y1="125" x2="116" y2="117" class="mu" stroke-width="1"/><line x1="93" y1="57" x2="154" y2="57" class="mu" stroke-width="1"/><text x="160" y="52" class="t" text-anchor="start">vibrating</text><text x="160" y="69" class="t" text-anchor="start">tuning fork</text><line x1="140" y1="175" x2="154" y2="175" class="mu" stroke-width="1"/><text x="160" y="179" class="t" text-anchor="start">glass</text><line x1="110" y1="150" x2="154" y2="150" class="mu" stroke-width="1"/><text x="160" y="154" class="t" text-anchor="start">water</text><text x="270" y="22" class="t" text-anchor="start" font-weight="550">(b) dipped in the water</text><rect x="300" y="130" width="100" height="75" rx="0" class="soft" stroke="none" stroke-width="1.5"/><path d="M300 100 L300 205 L400 205 L400 100" stroke="currentColor" fill="none" stroke-width="1.5"/><path d="M338 160 L338 70 Q338 62 350 62 Q362 62 362 70 L362 160" class="ac" fill="none" stroke-width="1.5"/><line x1="350" y1="40" x2="350" y2="62" class="ac" stroke-width="1.5"/><path d="M370 70 Q376 80 370 90" class="mu" fill="none" stroke-width="1"/><path d="M330 70 Q324 80 330 90" class="mu" fill="none" stroke-width="1"/><path d="M324 144 Q316 158 324 172" class="mu" fill="none" stroke-width="1"/><path d="M376 144 Q384 158 376 172" class="mu" fill="none" stroke-width="1"/><line x1="353" y1="57" x2="414" y2="57" class="mu" stroke-width="1"/><text x="420" y="52" class="t" text-anchor="start">vibrating</text><text x="420" y="69" class="t" text-anchor="start">tuning fork</text><line x1="400" y1="175" x2="414" y2="175" class="mu" stroke-width="1"/><text x="420" y="179" class="t" text-anchor="start">glass</text><line x1="370" y1="150" x2="414" y2="150" class="mu" stroke-width="1"/><text x="420" y="154" class="t" text-anchor="start">water</text>
+</svg>

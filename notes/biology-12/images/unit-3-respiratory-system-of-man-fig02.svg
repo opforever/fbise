@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -13.8 604.8 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Properties of the respiratory surface. The surface itself (accent) is moist, permeable, thin and has a large area; ventilation and blood supply keep diffusion steep.">
+<title>Properties of the respiratory surface. The surface itself (accent) is moist, permeable, thin and has a large area; ventilation and blood supply keep diffusion steep.</title>
+<desc>Three boxes in a row: air with good ventilation, the respiratory surface which is moist, permeable, thin and of large area, and blood with a good blood supply. Oxygen arrows point from air through the surface to blood and carbon dioxide arrows point the other way.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u03-fn-surface-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b12u03-fn-surface-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="10" y="50" width="130" height="120" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="75" y="98.5" class="t" text-anchor="middle">Air</text><text x="75" y="119.0" class="t sm" text-anchor="middle">good ventilation</text><text x="75" y="132.0" class="t sm" text-anchor="middle">keeps the diffusion</text><text x="75" y="145.0" class="t sm" text-anchor="middle">steep</text><rect x="205" y="50" width="130" height="120" rx="8" fill="none" class="ac" stroke-width="1.5"/><text x="270" y="72.5" class="t" text-anchor="middle">Respiratory</text><text x="270" y="88.5" class="t" text-anchor="middle">surface</text><text x="270" y="117.0" class="t sm" text-anchor="middle">moist and permeable</text><text x="270" y="130.0" class="t sm" text-anchor="middle">thin: 1 mm or less</text><text x="270" y="143.0" class="t sm" text-anchor="middle">large surface area</text><rect x="400" y="50" width="130" height="120" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="465" y="98.5" class="t" text-anchor="middle">Blood</text><text x="465" y="119.0" class="t sm" text-anchor="middle">good blood supply</text><text x="465" y="132.0" class="t sm" text-anchor="middle">carries the gases</text><text x="465" y="145.0" class="t sm" text-anchor="middle">to and from it</text><line x1="142" y1="86" x2="203" y2="86" class="ac" stroke-width="1.5" marker-end="url(#b12u03-fn-surface-b)"/><text x="172" y="78.0" class="t sm" text-anchor="middle">O₂</text><line x1="203" y1="134" x2="142" y2="134" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u03-fn-surface-a)"/><text x="172" y="156.0" class="t sm" text-anchor="middle">CO₂</text><line x1="337" y1="86" x2="398" y2="86" class="ac" stroke-width="1.5" marker-end="url(#b12u03-fn-surface-b)"/><text x="367" y="78.0" class="t sm" text-anchor="middle">O₂</text><line x1="398" y1="134" x2="337" y2="134" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u03-fn-surface-a)"/><text x="367" y="156.0" class="t sm" text-anchor="middle">CO₂</text><text x="270" y="212.0" class="t sm mu" text-anchor="middle">Gases cross the surface by diffusion</text>
+</svg>

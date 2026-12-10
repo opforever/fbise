@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -18.6 537.6 347.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The disaster management cycle as shown in the book.">
+<title>The disaster management cycle as shown in the book.</title>
+<desc>Five stages in a loop linked by arrows: disaster, response, recovery, preparedness and mitigation, then back to disaster.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<g transform="translate(10,-8)">
+<defs><marker id="u3dm-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<rect x="180" y="20" width="100" height="32" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="230" y="41" class="t" text-anchor="middle">1. Disaster</text>
+<rect x="345" y="110" width="105" height="32" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="397.5" y="131" class="t" text-anchor="middle">2. Response</text>
+<rect x="300" y="262" width="105" height="32" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="352.5" y="283" class="t" text-anchor="middle">3. Recovery</text>
+<rect x="50" y="262" width="135" height="32" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="117.5" y="283" class="t" text-anchor="middle">4. Preparedness</text>
+<rect x="10" y="110" width="110" height="32" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="65" y="131" class="t" text-anchor="middle">5. Mitigation</text>
+<path d="M285,40 Q370,55 395,105" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#u3dm-a)"/>
+<path d="M400,145 Q400,220 365,258" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#u3dm-a)"/>
+<path d="M298,280 L190,280" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#u3dm-a)"/>
+<path d="M90,258 Q60,210 62,148" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#u3dm-a)"/>
+<path d="M70,108 Q100,45 176,37" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#u3dm-a)"/>
+</g>
+</svg>

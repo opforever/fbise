@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -14.4 537.6 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 14.20 (a): Synchrotron: the beam circulates in a ring, is bent by electromagnets and is speeded up by radio-frequency cavities.">
+<title>Figure 14.20 (a): Synchrotron: the beam circulates in a ring, is bent by electromagnets and is speeded up by radio-frequency cavities.</title>
+<desc>Synchrotron: a circular path with electromagnets around it, an accelerating cavity at the top, injection from the left and a detector at the right.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u14-y11-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><circle cx="240" cy="140" r="100" fill="none" class="ac" stroke-width="2.5"/><rect x="325.4" y="173.3" width="14" height="10" class="soft" stroke="currentColor" stroke-width="1" transform="rotate(112.5 332.4 178.3)"/><rect x="271.3" y="227.4" width="14" height="10" class="soft" stroke="currentColor" stroke-width="1" transform="rotate(157.5 278.3 232.4)"/><rect x="194.7" y="227.4" width="14" height="10" class="soft" stroke="currentColor" stroke-width="1" transform="rotate(202.5 201.7 232.4)"/><rect x="140.6" y="173.3" width="14" height="10" class="soft" stroke="currentColor" stroke-width="1" transform="rotate(247.5 147.6 178.3)"/><rect x="140.6" y="96.7" width="14" height="10" class="soft" stroke="currentColor" stroke-width="1" transform="rotate(292.5 147.6 101.7)"/><rect x="194.7" y="42.6" width="14" height="10" class="soft" stroke="currentColor" stroke-width="1" transform="rotate(337.5 201.7 47.6)"/><rect x="271.3" y="42.6" width="14" height="10" class="soft" stroke="currentColor" stroke-width="1" transform="rotate(382.5 278.3 47.6)"/><rect x="325.4" y="96.7" width="14" height="10" class="soft" stroke="currentColor" stroke-width="1" transform="rotate(427.5 332.4 101.7)"/><rect x="232" y="28" width="16" height="12" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="256" y="22" class="t sm">accelerating cavity</text><line x1="30" y1="140" x2="136" y2="140" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u14-y11-a)"/><text x="30" y="128" class="t sm">injection</text><rect x="362" y="124" width="34" height="32" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="346" y="174" class="t sm">detector</text><text x="356" y="84" class="t sm mu">electromagnets</text>
+</svg>

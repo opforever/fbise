@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -7.8 582.4 145.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Box and whisker plot: the box runs from Q_1=60 to Q_3=85 and the highlighted line is the median 75 .">
+<title>Box and whisker plot: the box runs from Q_1=60 to Q_3=85 and the highlighted line is the median 75 .</title>
+<desc>Box and whisker plot with Q1 60, median 75 and Q3 85.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="12" y="51.0" class="t">Scores</text><line x1="140.8" y1="47.0" x2="242.2" y2="47.0" stroke="currentColor" stroke-width="1.5"/><line x1="369.1" y1="47.0" x2="445.2" y2="47.0" stroke="currentColor" stroke-width="1.5"/><line x1="140.8" y1="38.0" x2="140.8" y2="56.0" stroke="currentColor" stroke-width="1.5"/><line x1="445.2" y1="38.0" x2="445.2" y2="56.0" stroke="currentColor" stroke-width="1.5"/><rect x="242.2" y="31.0" width="126.9" height="32" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="318.4" y1="31.0" x2="318.4" y2="63.0" class="ac" stroke-width="2.5"/><text x="140.8" y="25.0" class="t sm" text-anchor="middle">40</text><text x="242.2" y="25.0" class="t sm" text-anchor="middle">60</text><text x="318.4" y="25.0" class="t sm" text-anchor="middle">75</text><text x="369.1" y="25.0" class="t sm" text-anchor="middle">85</text><text x="445.2" y="25.0" class="t sm" text-anchor="middle">100</text><line x1="90" y1="88" x2="496" y2="88" stroke="currentColor" stroke-width="1.5"/><line x1="90.0" y1="88" x2="90.0" y2="93" stroke="currentColor" stroke-width="1"/><text x="90.0" y="107" class="t sm" text-anchor="middle">30</text><line x1="140.8" y1="88" x2="140.8" y2="93" stroke="currentColor" stroke-width="1"/><text x="140.8" y="107" class="t sm" text-anchor="middle">40</text><line x1="191.5" y1="88" x2="191.5" y2="93" stroke="currentColor" stroke-width="1"/><text x="191.5" y="107" class="t sm" text-anchor="middle">50</text><line x1="242.2" y1="88" x2="242.2" y2="93" stroke="currentColor" stroke-width="1"/><text x="242.2" y="107" class="t sm" text-anchor="middle">60</text><line x1="293.0" y1="88" x2="293.0" y2="93" stroke="currentColor" stroke-width="1"/><text x="293.0" y="107" class="t sm" text-anchor="middle">70</text><line x1="343.8" y1="88" x2="343.8" y2="93" stroke="currentColor" stroke-width="1"/><text x="343.8" y="107" class="t sm" text-anchor="middle">80</text><line x1="394.5" y1="88" x2="394.5" y2="93" stroke="currentColor" stroke-width="1"/><text x="394.5" y="107" class="t sm" text-anchor="middle">90</text><line x1="445.2" y1="88" x2="445.2" y2="93" stroke="currentColor" stroke-width="1"/><text x="445.2" y="107" class="t sm" text-anchor="middle">100</text><line x1="496.0" y1="88" x2="496.0" y2="93" stroke="currentColor" stroke-width="1"/><text x="496.0" y="107" class="t sm" text-anchor="middle">110</text><text x="293" y="125" class="t" text-anchor="middle">score</text>
+</svg>

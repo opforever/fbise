@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -12.84 627.2 239.68" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four bases of classification of lipids.">
+<title>Four bases of classification of lipids.</title>
+<desc>Tree diagram of the four bases of classification of lipids and their classes.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="200.0" y="6.0" width="160.0" height="30.0" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="280.0" y="26.0" class="t" text-anchor="middle">Classification of lipids</text><line x1="280.0" y1="36.0" x2="280.0" y2="48.0" stroke-width="1.5" stroke="currentColor"/><line x1="70.0" y1="48.0" x2="490.0" y2="48.0" stroke-width="1.5" stroke="currentColor"/><line x1="70.0" y1="48.0" x2="70.0" y2="58.0" stroke-width="1.5" stroke="currentColor"/><rect x="6.0" y="58.0" width="128.0" height="40.0" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="70.0" y="75.0" class="t sm" text-anchor="middle">Structure and</text><text x="70.0" y="90.0" class="t sm" text-anchor="middle">function based</text><text x="70.0" y="120.0" class="t sm" text-anchor="middle">triglycerides</text><text x="70.0" y="138.0" class="t sm" text-anchor="middle">phospholipids</text><text x="70.0" y="156.0" class="t sm" text-anchor="middle">steroids</text><text x="70.0" y="174.0" class="t sm" text-anchor="middle">waxes</text><text x="70.0" y="192.0" class="t sm" text-anchor="middle">terpenes</text><line x1="210.0" y1="48.0" x2="210.0" y2="58.0" stroke-width="1.5" stroke="currentColor"/><rect x="146.0" y="58.0" width="128.0" height="40.0" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="210.0" y="75.0" class="t sm" text-anchor="middle">Chemical</text><text x="210.0" y="90.0" class="t sm" text-anchor="middle">structure based</text><text x="210.0" y="120.0" class="t sm" text-anchor="middle">simple lipids</text><text x="210.0" y="138.0" class="t sm" text-anchor="middle">compound lipids</text><text x="210.0" y="156.0" class="t sm mu" text-anchor="middle">(phospholipids,</text><text x="210.0" y="174.0" class="t sm mu" text-anchor="middle">glycolipids)</text><text x="210.0" y="192.0" class="t sm" text-anchor="middle">derived lipids</text><line x1="350.0" y1="48.0" x2="350.0" y2="58.0" stroke-width="1.5" stroke="currentColor"/><rect x="286.0" y="58.0" width="128.0" height="40.0" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="350.0" y="75.0" class="t sm" text-anchor="middle">Function</text><text x="350.0" y="90.0" class="t sm" text-anchor="middle">based</text><text x="350.0" y="120.0" class="t sm" text-anchor="middle">energy-storing</text><text x="350.0" y="138.0" class="t sm" text-anchor="middle">structural</text><text x="350.0" y="156.0" class="t sm" text-anchor="middle">signalling</text><text x="350.0" y="174.0" class="t sm" text-anchor="middle">protective</text><line x1="490.0" y1="48.0" x2="490.0" y2="58.0" stroke-width="1.5" stroke="currentColor"/><rect x="426.0" y="58.0" width="128.0" height="40.0" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="490.0" y="75.0" class="t sm" text-anchor="middle">Physical</text><text x="490.0" y="90.0" class="t sm" text-anchor="middle">characteristics</text><text x="490.0" y="120.0" class="t sm" text-anchor="middle">saturated</text><text x="490.0" y="138.0" class="t sm mu" text-anchor="middle">glycerides</text><text x="490.0" y="156.0" class="t sm" text-anchor="middle">unsaturated</text><text x="490.0" y="174.0" class="t sm mu" text-anchor="middle">glycerides</text>
+</svg>

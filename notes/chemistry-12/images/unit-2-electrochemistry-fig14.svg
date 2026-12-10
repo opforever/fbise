@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -23.8 560 369.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Chain of redox reactions in the Winkler method.">
+<title>Chain of redox reactions in the Winkler method.</title>
+<desc>Flow chart of the Winkler method: water sample in a stoppered bottle; manganese(II) sulphate and alkaline iodide added, giving a brown precipitate of manganese dioxide; concentrated sulphuric acid added, freeing iodine; iodine titrated with sodium thiosulphate using starch.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="lq2-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="20" y="10" width="460" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="250" y="31" class="t" text-anchor="middle">Water sample in a full, stoppered BOD bottle</text><text x="250" y="50" class="t" text-anchor="middle">contains dissolved O₂</text><line x1="250" y1="60" x2="250" y2="82" stroke="currentColor" stroke-width="1.5" marker-end="url(#lq2-arr)"/><rect x="20" y="84" width="460" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="250" y="105" class="t" text-anchor="middle">Add MnSO₄ and alkaline KI (with azide)</text><text x="250" y="124" class="t ac" text-anchor="middle">2Mn²⁺ + 4OH⁻ + O₂ → 2MnO₂ + 2H₂O  (brown ppt)</text><line x1="250" y1="134" x2="250" y2="156" stroke="currentColor" stroke-width="1.5" marker-end="url(#lq2-arr)"/><rect x="20" y="158" width="460" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="250" y="179" class="t" text-anchor="middle">Add conc. H₂SO₄ and KI (acidify)</text><text x="250" y="198" class="t ac" text-anchor="middle">MnO₂ + 2I⁻ + 4H⁺ → Mn²⁺ + I₂ + 2H₂O  (iodine freed)</text><line x1="250" y1="208" x2="250" y2="230" stroke="currentColor" stroke-width="1.5" marker-end="url(#lq2-arr)"/><rect x="20" y="232" width="460" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="250" y="253" class="t" text-anchor="middle">Titrate I₂ with standard Na₂S₂O₃, starch near the end</text><text x="250" y="272" class="t ac" text-anchor="middle">2S₂O₃²⁻ + I₂ → S₄O₆²⁻ + 2I⁻  (blue → colourless)</text><text x="250" y="314" class="t" text-anchor="middle">1 mol O₂ ≡ 2 mol MnO₂ ≡ 2 mol I₂ ≡ 4 mol S₂O₃²⁻</text>
+</svg>

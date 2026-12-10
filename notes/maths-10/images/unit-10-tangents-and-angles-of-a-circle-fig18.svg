@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.5 582.4 252" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.18: F is on the minor arc CD . The angle x at F is half of the reflex angle 2x at O .">
+<title>Figure 10.18: F is on the minor arc CD . The angle x at F is half of the reflex angle 2x at O .</title>
+<desc>A circle with centre O. A chord CD lies above the centre and a point F on the small upper arc is joined to C and D. The diameter FH runs down through O to H. The obtuse angle CFD is marked x and the reflex angle COD on the lower side of O is marked 2x.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<circle cx="260" cy="115" r="80" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="260" y1="35" x2="311.4" y2="53.7" stroke="currentColor" stroke-width="1.5"/>
+<line x1="260" y1="35" x2="208.6" y2="53.7" stroke="currentColor" stroke-width="1.5"/>
+<line x1="260" y1="35" x2="260" y2="195" class="mu" stroke-width="1"/>
+<line x1="260" y1="115" x2="311.4" y2="53.7" stroke="currentColor" stroke-width="1.5"/>
+<line x1="260" y1="115" x2="208.6" y2="53.7" stroke="currentColor" stroke-width="1.5"/>
+<path d="M243.1,41.2 A18,18 0 0 0 276.9,41.2" fill="none" class="ac" stroke-width="1"/>
+<text x="260" y="71" class="t ac" text-anchor="middle">x</text>
+<path d="M248.4,101.2 A18,18 0 1 0 271.6,101.2" fill="none" class="ac" stroke-width="1"/>
+<text x="260" y="151" class="t ac" text-anchor="middle">2x</text>
+<circle cx="260" cy="115" r="3" class="ink"/>
+<circle cx="260" cy="35" r="3" class="ink"/>
+<circle cx="311.4" cy="53.7" r="3" class="ink"/>
+<circle cx="208.6" cy="53.7" r="3" class="ink"/>
+<circle cx="260" cy="195" r="3" class="ink"/>
+<text x="260" y="27.5" class="t" text-anchor="middle">F</text>
+<text x="318.5" y="49.8" class="t" text-anchor="start">C</text>
+<text x="201.5" y="49.8" class="t" text-anchor="end">D</text>
+<text x="260" y="213.5" class="t" text-anchor="middle">H</text>
+<text x="288" y="119.5" class="t" text-anchor="start">O</text>
+
+</svg>

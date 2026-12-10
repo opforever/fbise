@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The angle 15 0 ∘ has the reference angle 3 0 ∘ . The two points have the same height and opposite x -coordinates.">
+<title>The angle 15 0 ∘ has the reference angle 3 0 ∘ . The two points have the same height and opposite x -coordinates.</title>
+<desc>Unit circle with the terminal ray of 150 degrees and its mirror ray at 30 degrees.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="136" y1="125" x2="390" y2="125" stroke="currentColor" class="mu" stroke-width="1"/><line x1="260" y1="7" x2="260" y2="235" stroke="currentColor" class="mu" stroke-width="1"/><circle cx="260" cy="125" r="100" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="260" y1="125" x2="173.39745962155612" y2="75.0" stroke="currentColor" class="ac" stroke-width="1.5"/><line x1="260" y1="125" x2="346.6025403784439" y2="75.0" stroke="currentColor" stroke-width="1.5"/><line x1="173.39745962155612" y1="75.0" x2="173.39745962155612" y2="125" stroke="currentColor" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="346.6025403784439" y1="75.0" x2="346.6025403784439" y2="125" stroke="currentColor" class="mu" stroke-width="1" stroke-dasharray="4 3"/><path d="M286.0,125.0 A26,26 0 0 0 237.5,112.0" fill="none" stroke="currentColor" class="ac" stroke-width="1.5"/><path d="M215.0,99.0 A52,52 0 0 0 208.0,125.0" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="190" y="113" class="t" text-anchor="middle">30°</text><text x="268" y="81" class="t ac" text-anchor="middle">150°</text><text x="165.39745962155612" y="69.0" class="t" text-anchor="end">P(cos 150°, sin 150°)</text><text x="354.6025403784439" y="69.0" class="t" text-anchor="start">(cos 30°, sin 30°)</text><text x="390" y="119" class="t" text-anchor="end">x</text>
+</svg>

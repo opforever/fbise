@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -21.6 582.4 403.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Stroke from cause to treatment. The cerebral infarction (accent) is the tissue that dies when its blood supply is cut off.">
+<title>Stroke from cause to treatment. The cerebral infarction (accent) is the tissue that dies when its blood supply is cut off.</title>
+<desc>Vertical flow chart: risk factors, rupture of small cerebral arteries, blood supply cut off causing cerebral infarction, sudden loss of function with weakness, opposite-side paralysis and aphasia, then treatment with anticoagulants, aspirin and blood pressure management.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u05-stroke-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="80" y="12" width="360" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="29" class="t sm" text-anchor="middle">Risk factors: hypertension, smoking, diabetes mellitus,</text><text x="260" y="44" class="t sm" text-anchor="middle">high alcohol intake, thrombosis, blood disorders,</text><text x="260" y="59" class="t sm" text-anchor="middle">blood embolism, cocaine abuse</text><line x1="260" y1="70" x2="260" y2="88" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u05-stroke-arr)"/><rect x="80" y="90" width="360" height="36" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="112" class="t sm" text-anchor="middle">Rupture of small cerebral arteries</text><line x1="260" y1="128" x2="260" y2="146" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u05-stroke-arr)"/><rect x="80" y="148" width="360" height="48" rx="8" fill="none" class="ac" stroke-width="1.5"/><text x="260" y="168.5" class="t sm" text-anchor="middle">Blood supply to part of the brain is cut off:</text><text x="260" y="183.5" class="t sm" text-anchor="middle">that tissue dies (cerebral infarction)</text><line x1="260" y1="198" x2="260" y2="216" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u05-stroke-arr)"/><rect x="80" y="218" width="360" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="237" class="t sm" text-anchor="middle">Sudden loss of function in one region of the brain:</text><text x="260" y="252" class="t sm" text-anchor="middle">weakness, paralysis on the opposite side of the body,</text><text x="260" y="267" class="t sm" text-anchor="middle">aphasia</text><line x1="260" y1="280" x2="260" y2="298" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u05-stroke-arr)"/><rect x="80" y="300" width="360" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="320.5" class="t sm" text-anchor="middle">Treatment aims to prevent further attacks:</text><text x="260" y="335.5" class="t sm" text-anchor="middle">anticoagulants, aspirin, blood pressure management</text>
+</svg>

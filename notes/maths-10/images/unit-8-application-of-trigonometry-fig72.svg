@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -11.4 537.6 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="One side and two angles given; unknowns in accent.">
+<title>One side and two angles given; unknowns in accent.</title>
+<desc>Triangle ABC with one side and two angles given</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polygon points="142.7,150.0 337.3,150.0 273.8,40.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><text class="t" x="127.5" y="159.1" text-anchor="middle">A</text><text class="t" x="352.0" y="160.3" text-anchor="middle">B</text><text class="t" x="278.5" y="28.7" text-anchor="middle">C</text><text class="t" x="313.3" y="94.5" text-anchor="start">10</text><text class="t ac" x="202.5" y="87.1" text-anchor="end">b</text><text class="t ac" x="240.0" y="169.0" text-anchor="middle">c</text><path d="M164.7,150.0 A22,22 0 0 0 159.6,135.9" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="179.2" y="140.7" text-anchor="middle">40°</text><path d="M326.3,130.9 A22,22 0 0 0 315.3,150.0" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="306.1" y="136.0" text-anchor="middle">60°</text><path d="M256.9,54.1 A22,22 0 0 0 284.8,59.1" fill="none" stroke="currentColor" stroke-width="1" class="ac"/><text class="t sm ac" x="267.5" y="79.5" text-anchor="middle">γ</text>
+</svg>

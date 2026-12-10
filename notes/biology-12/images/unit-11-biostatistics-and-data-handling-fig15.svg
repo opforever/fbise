@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -18 604.8 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Simple pie chart of the same cotton data. Each slice is labelled with the variety, its production and its percentage; the slices are measured clockwise from the top.">
+<title>Simple pie chart of the same cotton data. Each slice is labelled with the variety, its production and its percentage; the slices are measured clockwise from the top.</title>
+<desc>Pie chart of six cotton varieties with slices of 20, 18.75, 17.5, 16.25, 15 and 12.5 percent.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u11-cotpie-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><path d="M270.0,150.0 L270.0,62.0 A88,88 0 0 1 353.7,122.8 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="321.7" y1="78.8" x2="331.1" y2="65.9" class="mu" stroke-width="1"/><text x="335.1" y="63.9" class="t" text-anchor="start">IR-NIBGE-370</text><text x="335.1" y="78.9" class="t sm" text-anchor="start">800 kg, 20%</text><path d="M270.0,150.0 L353.7,122.8 A88,88 0 0 1 327.2,216.9 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="354.7" y1="173.9" x2="370.1" y2="178.2" class="mu" stroke-width="1"/><text x="374.1" y="176.2" class="t" text-anchor="start">RH-647</text><text x="374.1" y="191.2" class="t sm" text-anchor="start">750 kg, 18.75%</text><path d="M270.0,150.0 L327.2,216.9 A88,88 0 0 1 236.3,231.3 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="283.8" y1="236.9" x2="286.3" y2="252.7" class="mu" stroke-width="1"/><text x="290.3" y="250.7" class="t" text-anchor="start">MNH-886</text><text x="290.3" y="265.7" class="t sm" text-anchor="start">700 kg, 17.5%</text><path d="M270.0,150.0 L236.3,231.3 A88,88 0 0 1 183.1,163.8 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="200.9" y1="204.5" x2="188.3" y2="214.4" class="mu" stroke-width="1"/><text x="184.3" y="212.4" class="t" text-anchor="end">FH-142</text><text x="184.3" y="227.4" class="t sm" text-anchor="end">650 kg, 16.25%</text><path d="M270.0,150.0 L183.1,163.8 A88,88 0 0 1 207.8,87.8 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="186.3" y1="122.8" x2="171.1" y2="117.9" class="mu" stroke-width="1"/><text x="167.1" y="115.9" class="t" text-anchor="end">IUB-2013</text><text x="167.1" y="130.9" class="t sm" text-anchor="end">600 kg, 15%</text><path d="M270.0,150.0 L207.8,87.8 A88,88 0 0 1 270.0,62.0 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="236.3" y1="68.7" x2="230.2" y2="53.9" class="mu" stroke-width="1"/><text x="226.2" y="51.9" class="t" text-anchor="end">FH-Lalazar</text><text x="226.2" y="66.9" class="t sm" text-anchor="end">500 kg, 12.5%</text>
+</svg>

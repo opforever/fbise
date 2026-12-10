@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -18.96 627.2 353.92" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two ways to obtain single-enantiomer thalidomide, and the problem that remains.">
+<title>Two ways to obtain single-enantiomer thalidomide, and the problem that remains.</title>
+<desc>Flow chart: racemic thalidomide separated by optical resolution (HPLC, crystallisation, enzymes) or made as one isomer by asymmetric synthesis with a chiral catalyst</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u7-rs-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="80" y="8" width="400" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="280.0" y="26.0" class="t" text-anchor="middle">Racemic thalidomide: 50% (+) and 50% (−)</text><text x="280.0" y="44.0" class="t sm" text-anchor="middle">(+) is the sedative; (−) causes birth defects (teratogenic)</text><line x1="200.0" y1="52.0" x2="150.0" y2="80.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#u7-rs-a)"/><line x1="360.0" y1="52.0" x2="410.0" y2="80.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#u7-rs-a)"/><rect x="15" y="82" width="250" height="142" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="140.0" y="102.0" class="t" text-anchor="middle" font-weight="550">Method 1: optical resolution</text><text x="27.0" y="124.0" class="t sm" text-anchor="start">• separates the two enantiomers</text><text x="27.0" y="141.0" class="t sm" text-anchor="start">• chiral HPLC column holds one</text><text x="36.0" y="158.0" class="t sm" text-anchor="start">isomer longer than the other</text><text x="27.0" y="175.0" class="t sm" text-anchor="start">• crystallisation with a chiral acid</text><text x="36.0" y="192.0" class="t sm" text-anchor="start">or base (diastereomeric salts)</text><text x="27.0" y="209.0" class="t sm" text-anchor="start">• enzymes act on one isomer only</text><line x1="140.0" y1="224.0" x2="140.0" y2="248.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#u7-rs-a)"/><rect x="295" y="82" width="250" height="142" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="420.0" y="102.0" class="t" text-anchor="middle" font-weight="550">Method 2: asymmetric synthesis</text><text x="307.0" y="124.0" class="t sm" text-anchor="start">• makes mainly the wanted isomer</text><text x="307.0" y="141.0" class="t sm" text-anchor="start">• precursor with a C=C bond + H₂</text><text x="307.0" y="158.0" class="t sm" text-anchor="start">• chiral catalyst: Rh or Pd with</text><text x="316.0" y="175.0" class="t sm" text-anchor="start">a BINOL-type chiral ligand</text><text x="307.0" y="192.0" class="t sm" text-anchor="start">• H₂ adds to one face of C=C only</text><text x="316.0" y="209.0" class="t sm" text-anchor="start">(one enantiomer is favoured)</text><line x1="420.0" y1="224.0" x2="420.0" y2="248.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#u7-rs-a)"/><rect x="22.0" y="251.0" width="236.0" height="30.0" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="140.0" y="270.5" class="t" text-anchor="middle">(+) kept; (−) removed</text><rect x="302.0" y="251.0" width="236.0" height="30.0" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="420.0" y="270.5" class="t" text-anchor="middle">mainly (+) formed</text><text x="280.0" y="306.0" class="t sm ac" text-anchor="middle">Limitation: in the body (+)- and (−)-thalidomide interconvert (racemisation).</text>
+</svg>

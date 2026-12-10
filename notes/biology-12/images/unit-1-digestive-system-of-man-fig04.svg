@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -18 582.4 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 1.3: Location of human taste buds on the tongue.">
+<title>Figure 1.3: Location of human taste buds on the tongue.</title>
+<desc>Tongue from above with regions for bitter at the back, sour at the sides, umami in the middle, salt at the front sides and sweet at the tip</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M170,36 C160,120 150,190 190,240 C225,284 295,284 330,240 C370,190 360,120 350,36 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="184" cy="46" r="1.8" class="ink"/><circle cx="197" cy="46" r="1.8" class="ink"/><circle cx="210" cy="46" r="1.8" class="ink"/><circle cx="223" cy="46" r="1.8" class="ink"/><circle cx="236" cy="46" r="1.8" class="ink"/><circle cx="249" cy="46" r="1.8" class="ink"/><circle cx="262" cy="46" r="1.8" class="ink"/><circle cx="275" cy="46" r="1.8" class="ink"/><circle cx="288" cy="46" r="1.8" class="ink"/><circle cx="301" cy="46" r="1.8" class="ink"/><circle cx="314" cy="46" r="1.8" class="ink"/><circle cx="327" cy="46" r="1.8" class="ink"/><text x="260" y="18" class="t sm mu" text-anchor="middle">Back of the tongue</text><text x="260" y="298" class="t sm mu" text-anchor="middle">Tip of the tongue</text><ellipse cx="260" cy="70" rx="52" ry="17" fill="none" stroke="currentColor" stroke-width="1"/><text x="260" y="75" class="t" text-anchor="middle">Bitter</text><ellipse cx="197" cy="140" rx="26" ry="38" fill="none" stroke="currentColor" stroke-width="1"/><text x="197" y="145" class="t" text-anchor="middle">Sour</text><ellipse cx="323" cy="140" rx="26" ry="38" fill="none" stroke="currentColor" stroke-width="1"/><text x="323" y="145" class="t" text-anchor="middle">Sour</text><ellipse cx="260" cy="125" rx="32" ry="17" fill="none" stroke="currentColor" stroke-width="1"/><text x="260" y="130" class="t" text-anchor="middle">Umami</text><ellipse cx="206" cy="208" rx="24" ry="17" fill="none" stroke="currentColor" stroke-width="1"/><text x="206" y="213" class="t" text-anchor="middle">Salt</text><ellipse cx="314" cy="208" rx="24" ry="17" fill="none" stroke="currentColor" stroke-width="1"/><text x="314" y="213" class="t" text-anchor="middle">Salt</text><ellipse cx="260" cy="252" rx="42" ry="18" fill="none" stroke="currentColor" stroke-width="1"/><text x="260" y="257" class="t" text-anchor="middle">Sweet</text>
+</svg>

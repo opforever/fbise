@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -17.64 604.8 329.28" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The six relations of Example 2. In t , p and q the faulty element or arrow is drawn in the accent colour.">
+<title>The six relations of Example 2. In t , p and q the faulty element or arrow is drawn in the accent colour.</title>
+<desc>Six arrow diagrams f, g, h, t, p and q. f, g and h give every element of the first set one arrow. t has two arrows from 0 and none from 2. p has none from b. q has two arrows from b.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="m10u06-six-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="m10u06-six-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<text x="90" y="14" class="t" font-weight="550" text-anchor="middle">f</text>
+<text x="41.4" y="32" class="t sm mu" text-anchor="middle">A</text>
+<text x="138.6" y="32" class="t sm mu" text-anchor="middle">B</text>
+<ellipse cx="41.4" cy="84" rx="22" ry="44" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<ellipse cx="138.6" cy="84" rx="22" ry="44" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="41.4" y="64.5" class="t" text-anchor="middle">0</text>
+<text x="41.4" y="88.5" class="t" text-anchor="middle">2</text>
+<text x="41.4" y="112.5" class="t" text-anchor="middle">4</text>
+<text x="138.6" y="64.5" class="t" text-anchor="middle">5</text>
+<text x="138.6" y="88.5" class="t" text-anchor="middle">7</text>
+<text x="138.6" y="112.5" class="t" text-anchor="middle">9</text>
+<line x1="55.4" y1="60" x2="124.6" y2="84" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u06-six-b)"/>
+<line x1="55.4" y1="84" x2="124.6" y2="108" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u06-six-b)"/>
+<line x1="55.4" y1="108" x2="124.6" y2="84" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u06-six-b)"/>
+<text x="270" y="14" class="t" font-weight="550" text-anchor="middle">g</text>
+<text x="221.4" y="32" class="t sm mu" text-anchor="middle">C</text>
+<text x="318.6" y="32" class="t sm mu" text-anchor="middle">D</text>
+<ellipse cx="221.4" cy="84" rx="22" ry="44" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<ellipse cx="318.6" cy="84" rx="22" ry="44" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="221.4" y="64.5" class="t" text-anchor="middle">0</text>
+<text x="221.4" y="88.5" class="t" text-anchor="middle">2</text>
+<text x="221.4" y="112.5" class="t" text-anchor="middle">4</text>
+<text x="318.6" y="76.5" class="t" text-anchor="middle">5</text>
+<text x="318.6" y="100.5" class="t" text-anchor="middle">7</text>
+<line x1="235.4" y1="60" x2="304.6" y2="96" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u06-six-b)"/>
+<line x1="235.4" y1="84" x2="304.6" y2="96" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u06-six-b)"/>
+<line x1="235.4" y1="108" x2="304.6" y2="72" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u06-six-b)"/>
+<text x="450" y="14" class="t" font-weight="550" text-anchor="middle">h</text>
+<text x="401.4" y="32" class="t sm mu" text-anchor="middle">X</text>
+<text x="498.6" y="32" class="t sm mu" text-anchor="middle">Y</text>
+<ellipse cx="401.4" cy="84" rx="22" ry="44" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<ellipse cx="498.6" cy="84" rx="22" ry="44" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="401.4" y="64.5" class="t" text-anchor="middle">0</text>
+<text x="401.4" y="88.5" class="t" text-anchor="middle">2</text>
+<text x="401.4" y="112.5" class="t" text-anchor="middle">4</text>
+<text x="498.6" y="64.5" class="t" text-anchor="middle">5</text>
+<text x="498.6" y="88.5" class="t" text-anchor="middle">7</text>
+<text x="498.6" y="112.5" class="t" text-anchor="middle">9</text>
+<line x1="415.4" y1="60" x2="484.6" y2="84" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u06-six-b)"/>
+<line x1="415.4" y1="84" x2="484.6" y2="108" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u06-six-b)"/>
+<line x1="415.4" y1="108" x2="484.6" y2="60" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u06-six-b)"/>
+<text x="90" y="158" class="t" font-weight="550" text-anchor="middle">t</text>
+<text x="41.4" y="176" class="t sm mu" text-anchor="middle">P</text>
+<text x="138.6" y="176" class="t sm mu" text-anchor="middle">Q</text>
+<ellipse cx="41.4" cy="228" rx="22" ry="44" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<ellipse cx="138.6" cy="228" rx="22" ry="44" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="41.4" y="208.5" class="t" text-anchor="middle">0</text>
+<text x="41.4" y="232.5" class="t ac" text-anchor="middle">2</text>
+<text x="41.4" y="256.5" class="t" text-anchor="middle">4</text>
+<text x="138.6" y="208.5" class="t" text-anchor="middle">5</text>
+<text x="138.6" y="232.5" class="t" text-anchor="middle">7</text>
+<text x="138.6" y="256.5" class="t" text-anchor="middle">9</text>
+<line x1="55.4" y1="204" x2="124.6" y2="228" class="ac" stroke-width="1.5" marker-end="url(#m10u06-six-a)"/>
+<line x1="55.4" y1="204" x2="124.6" y2="252" class="ac" stroke-width="1.5" marker-end="url(#m10u06-six-a)"/>
+<line x1="55.4" y1="252" x2="124.6" y2="204" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u06-six-b)"/>
+<text x="270" y="158" class="t" font-weight="550" text-anchor="middle">p</text>
+<text x="221.4" y="176" class="t sm mu" text-anchor="middle">L</text>
+<text x="318.6" y="176" class="t sm mu" text-anchor="middle">M</text>
+<ellipse cx="221.4" cy="228" rx="22" ry="44" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<ellipse cx="318.6" cy="228" rx="22" ry="44" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="221.4" y="208.5" class="t" text-anchor="middle">a</text>
+<text x="221.4" y="232.5" class="t ac" text-anchor="middle">b</text>
+<text x="221.4" y="256.5" class="t" text-anchor="middle">c</text>
+<text x="318.6" y="220.5" class="t" text-anchor="middle">2</text>
+<text x="318.6" y="244.5" class="t" text-anchor="middle">3</text>
+<line x1="235.4" y1="204" x2="304.6" y2="240" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u06-six-b)"/>
+<line x1="235.4" y1="252" x2="304.6" y2="216" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u06-six-b)"/>
+<text x="450" y="158" class="t" font-weight="550" text-anchor="middle">q</text>
+<text x="401.4" y="176" class="t sm mu" text-anchor="middle">S</text>
+<text x="498.6" y="176" class="t sm mu" text-anchor="middle">T</text>
+<ellipse cx="401.4" cy="228" rx="22" ry="44" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<ellipse cx="498.6" cy="228" rx="22" ry="44" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="401.4" y="208.5" class="t" text-anchor="middle">a</text>
+<text x="401.4" y="232.5" class="t" text-anchor="middle">b</text>
+<text x="401.4" y="256.5" class="t" text-anchor="middle">c</text>
+<text x="498.6" y="220.5" class="t" text-anchor="middle">2</text>
+<text x="498.6" y="244.5" class="t" text-anchor="middle">3</text>
+<line x1="415.4" y1="204" x2="484.6" y2="216" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u06-six-b)"/>
+<line x1="415.4" y1="228" x2="484.6" y2="216" class="ac" stroke-width="1.5" marker-end="url(#m10u06-six-a)"/>
+<line x1="415.4" y1="228" x2="484.6" y2="240" class="ac" stroke-width="1.5" marker-end="url(#m10u06-six-a)"/>
+<line x1="415.4" y1="252" x2="484.6" y2="240" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u06-six-b)"/>
+</svg>

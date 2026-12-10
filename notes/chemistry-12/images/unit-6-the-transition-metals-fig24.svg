@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -14.88 627.2 277.76" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The two shapes for coordination number 4.">
+<title>The two shapes for coordination number 4.</title>
+<desc>Left: tetrahedral CuCl4 2- with a 109.5 degree angle. Right: square planar Pt(NH3)2Cl2 with a 90 degree angle.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="140.0" y1="99.0" x2="140.0" y2="60.1" stroke="currentColor" stroke-width="1.5"/><text x="140.0" y="44.8" class="t" text-anchor="middle">Cl</text><line x1="130.0" y1="114.6" x2="91.8" y2="132.4" stroke="currentColor" stroke-width="1.5"/><text x="71.7" y="145.7" class="t" text-anchor="middle">Cl</text><polygon points="143.6,120.4 150.0,150.9 157.5,148.2" class="ink"/><text x="159.5" y="170.1" class="t" text-anchor="middle">Cl</text><line x1="150.4" y1="113.7" x2="188.2" y2="127.2" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2.5 2.5"/><text x="208.3" y="138.4" class="t" text-anchor="middle">Cl</text><text x="140.0" y="115.0" class="t" text-anchor="middle" font-weight="550">Cu</text><path d="M140,86 A24,24 0 0 0 118.5,120.5" stroke="currentColor" stroke-width="1" fill="none" class="ac"/><text x="110.0" y="92.0" class="t sm ac" text-anchor="end">109.5°</text><path d="M40,30 L32,30 L32,194 L40,194" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M240,30 L248,30 L248,194 L240,194" stroke="currentColor" stroke-width="1.5" fill="none"/><text x="252.0" y="38.0" class="t">2−</text><line x1="420.0" y1="99.0" x2="420.0" y2="65.3" stroke="currentColor" stroke-width="1.5"/><text x="420.0" y="51.0" class="t" text-anchor="middle">NH₃</text><line x1="420.0" y1="121.0" x2="420.0" y2="154.7" stroke="currentColor" stroke-width="1.5"/><text x="420.0" y="177.0" class="t" text-anchor="middle">Cl</text><line x1="409.0" y1="110.0" x2="368.4" y2="110.0" stroke="currentColor" stroke-width="1.5"/><text x="343.2" y="114.0" class="t" text-anchor="middle">Cl</text><line x1="431.0" y1="110.0" x2="471.6" y2="110.0" stroke="currentColor" stroke-width="1.5"/><text x="496.8" y="114.0" class="t" text-anchor="middle">NH₃</text><text x="420.0" y="115.0" class="t" text-anchor="middle" font-weight="550">Pt</text><path d="M436,110 L436,94 L420,94" stroke="currentColor" stroke-width="1" fill="none" class="ac"/><text x="440.0" y="90.0" class="t sm ac">90°</text><path d="M320,30 L312,30 L312,190 L320,190" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M520,30 L528,30 L528,190 L520,190" stroke="currentColor" stroke-width="1.5" fill="none"/><text x="140.0" y="222.0" class="t" text-anchor="middle">tetrahedral [CuCl₄]²⁻</text><text x="140.0" y="238.0" class="t sm" text-anchor="middle">tetrachlorocuprate(II) ion, 109.5°</text><text x="420.0" y="222.0" class="t" text-anchor="middle">square planar [Pt(NH₃)₂Cl₂]</text><text x="420.0" y="238.0" class="t sm" text-anchor="middle">diamminedichloroplatinum(II), 90°</text>
+</svg>

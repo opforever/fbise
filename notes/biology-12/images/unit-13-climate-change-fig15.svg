@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -14.52 604.8 271.04" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The AMOC. Warm surface water flows north, cools and sinks in the North Atlantic, and returns south as cold, deep water.">
+<title>The AMOC. Warm surface water flows north, cools and sinks in the North Atlantic, and returns south as cold, deep water.</title>
+<desc>A box of ocean. A warm surface arrow runs from the tropics to the North Atlantic, bends down where the water cools and sinks, then a cold deep arrow runs back towards the equator.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u13-am-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b12u13-am-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="20" y="50" width="500" height="160" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M60,92 L420,92 Q445,92 445,116" class="ac" fill="none" stroke-width="1.5"/><line x1="445" y1="116" x2="445" y2="118" class="ac" stroke-width="1.5" marker-end="url(#b12u13-am-b)"/><text x="240" y="82" class="t ac" text-anchor="middle">warm surface water flows north</text><line x1="445" y1="118" x2="445" y2="150" stroke="currentColor" stroke-width="1.5"/><path d="M445,150 Q445,176 420,176 L62,176" stroke="currentColor" fill="none" stroke-width="1.5" marker-end="url(#b12u13-am-a)"/><text x="452" y="128" class="t sm" text-anchor="start">cools</text><text x="452" y="142" class="t sm" text-anchor="start">and sinks</text><text x="240" y="166" class="t" text-anchor="middle">cold, deep water returns towards the equator</text><text x="60" y="230" class="t" text-anchor="middle">tropics</text><text x="440" y="230" class="t" text-anchor="middle">North Atlantic</text>
+</svg>

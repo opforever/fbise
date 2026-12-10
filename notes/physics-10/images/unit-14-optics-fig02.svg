@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12.6 582.4 235.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 14.2: Reflection from (a) a smooth surface and (b) a rough surface. Each ray obeys the law of reflection, but the normals of a rough surface point in many directions.">
+<title>Figure 14.2: Reflection from (a) a smooth surface and (b) a rough surface. Each ray obeys the law of reflection, but the normals of a rough surface point in many directions.</title>
+<desc>Left: parallel rays strike a smooth surface and leave parallel. Right: parallel rays strike a rough surface and are scattered in different directions.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u14-rd-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="20" y="22" class="t" text-anchor="start">(a) Regular reflection</text><line x1="30" y1="150" x2="230" y2="150" stroke="currentColor" stroke-width="2.5"/><line x1="40" y1="150" x2="32" y2="159" class="mu" stroke-width="1"/><line x1="56" y1="150" x2="48" y2="159" class="mu" stroke-width="1"/><line x1="72" y1="150" x2="64" y2="159" class="mu" stroke-width="1"/><line x1="88" y1="150" x2="80" y2="159" class="mu" stroke-width="1"/><line x1="104" y1="150" x2="96" y2="159" class="mu" stroke-width="1"/><line x1="120" y1="150" x2="112" y2="159" class="mu" stroke-width="1"/><line x1="136" y1="150" x2="128" y2="159" class="mu" stroke-width="1"/><line x1="152" y1="150" x2="144" y2="159" class="mu" stroke-width="1"/><line x1="168" y1="150" x2="160" y2="159" class="mu" stroke-width="1"/><line x1="184" y1="150" x2="176" y2="159" class="mu" stroke-width="1"/><line x1="200" y1="150" x2="192" y2="159" class="mu" stroke-width="1"/><line x1="216" y1="150" x2="208" y2="159" class="mu" stroke-width="1"/><line x1="46" y1="60" x2="80" y2="150" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u14-rd-ink)"/><line x1="80" y1="150" x2="114" y2="60" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u14-rd-ink)"/><line x1="96" y1="60" x2="130" y2="150" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u14-rd-ink)"/><line x1="130" y1="150" x2="164" y2="60" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u14-rd-ink)"/><line x1="146" y1="60" x2="180" y2="150" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u14-rd-ink)"/><line x1="180" y1="150" x2="214" y2="60" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u14-rd-ink)"/><text x="130" y="188" class="t sm mu" text-anchor="middle">parallel rays stay parallel</text><text x="290" y="22" class="t" text-anchor="start">(b) Diffused reflection</text><path d="M300 150 L318 142 L336 154 L354 143 L372 153 L390 142 L408 152 L426 144 L444 150 L460 150" fill="none" stroke="currentColor" stroke-width="2.5"/><line x1="284" y1="52" x2="318" y2="142" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u14-rd-ink)"/><line x1="320" y1="53" x2="354" y2="143" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u14-rd-ink)"/><line x1="356" y1="52" x2="390" y2="142" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u14-rd-ink)"/><line x1="392" y1="54" x2="426" y2="144" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u14-rd-ink)"/><line x1="318" y1="142" x2="306" y2="58" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u14-rd-ink)"/><line x1="354" y1="143" x2="374" y2="57" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u14-rd-ink)"/><line x1="390" y1="142" x2="440" y2="70" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u14-rd-ink)"/><line x1="426" y1="144" x2="498" y2="98" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u14-rd-ink)"/><text x="380" y="188" class="t sm mu" text-anchor="middle">reflected rays scatter</text>
+</svg>

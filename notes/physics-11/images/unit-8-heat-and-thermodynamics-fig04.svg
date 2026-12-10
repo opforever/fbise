@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.88 582.4 277.76" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 8.3: Work done by the gas. The gas pushes the piston up through a distance d with force F = P A , so the volume increases by Δ V = A d .">
+<title>Figure 8.3: Work done by the gas. The gas pushes the piston up through a distance d with force F = P A , so the volume increases by Δ V = A d .</title>
+<desc>A vertical cylinder with a piston that has risen a distance d, showing the force F equals PA on the piston, the cross-section area A and the volume change delta V equals A d</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u08-wk-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p11u08-wk-aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="150" y="70" width="100" height="130" class="soft" stroke-width="0"/><line x1="150" y1="30" x2="150" y2="200" stroke="currentColor" stroke-width="1.5"/><line x1="250" y1="30" x2="250" y2="200" stroke="currentColor" stroke-width="1.5"/><line x1="150" y1="200" x2="250" y2="200" stroke="currentColor" stroke-width="1.5"/><line x1="150" y1="70" x2="250" y2="70" stroke="currentColor" stroke-width="2.5"/><line x1="200.0" y1="22" x2="200.0" y2="70" stroke="currentColor" stroke-width="1.5"/><line x1="150" y1="110" x2="250" y2="110" class="mu" stroke-width="1" stroke-dasharray="4 3"/><text x="262" y="114" class="t sm mu">initial piston position</text><line x1="130" y1="70" x2="130" y2="110" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u08-wk-a)" marker-start="url(#p11u08-wk-a)"/><text x="120" y="94" class="t" text-anchor="end">d</text><text x="262" y="74" class="t sm mu">final position</text><line x1="190" y1="170" x2="190" y2="86" class="ac" stroke-width="1.5" marker-end="url(#p11u08-wk-aa)"/><text x="198" y="130" class="t ac">F = PA</text><text x="200" y="190" class="t" text-anchor="middle">P, V</text><line x1="150" y1="218" x2="250" y2="218" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u08-wk-a)" marker-start="url(#p11u08-wk-a)"/><text x="200" y="236" class="t" text-anchor="middle">A</text><text x="262" y="94" class="t">ΔV = Ad</text>
+</svg>

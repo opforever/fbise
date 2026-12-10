@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15 604.8 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 12.22: Chorionic villus sampling, transcervical and transabdominal.">
+<title>Figure 12.22: Chorionic villus sampling, transcervical and transabdominal.</title>
+<desc>Two side views of the uterus with the placenta. Left, transcervical: a catheter passes through the cervix to the placenta. Right, transabdominal: a needle passes through the abdominal wall to the placenta.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="130" y="16" class="t" text-anchor="middle">Transcervical</text><ellipse cx="130" cy="110" rx="70" ry="58" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M72,80 C56,105 56,135 78,160 L90,152 C74,132 74,106 86,86 Z" class="muf" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="150" cy="108" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="160" cy="128" rx="18" ry="10" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M118,166 L118,206 M142,166 L142,206" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="400" y="16" class="t" text-anchor="middle">Transabdominal</text><ellipse cx="400" cy="110" rx="70" ry="58" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M342,80 C326,105 326,135 348,160 L360,152 C344,132 344,106 356,86 Z" class="muf" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="420" cy="108" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="430" cy="128" rx="18" ry="10" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M388,166 L388,206 M412,166 L412,206" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M130,230 L130,170 C130,150 108,140 96,118" class="ac" fill="none" stroke-width="2.5"/><text x="150" y="224" class="t" text-anchor="start">catheter</text><line x1="470" y1="34" x2="346" y2="112" class="ac" stroke-width="1.5"/><line x1="474" y1="26" x2="462" y2="44" class="ac" stroke-width="2.5"/><text x="480" y="62" class="t">needle</text><text x="8" y="72" class="t sm">placenta</text><text x="278" y="72" class="t sm">placenta</text><text x="206" y="114" class="t sm">uterus</text><text x="476" y="114" class="t sm">uterus</text><text x="146" y="190" class="t sm">cervix</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -12 537.6 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The wire carries current to the right in a field into the page. The force (accent) is upwards.">
+<title>The wire carries current to the right in a field into the page. The force (accent) is upwards.</title>
+<desc>A horizontal wire with an arrow to the right, crosses in circles above and below it for the field into the page, and an accent arrow pointing upwards from the wire.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u19-flx-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p10u19-flx-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p10u19-flx-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><circle cx="110" cy="50" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="103.6" y1="43.6" x2="116.4" y2="56.4" stroke="currentColor" stroke-width="1.5"/><line x1="103.6" y1="56.4" x2="116.4" y2="43.6" stroke="currentColor" stroke-width="1.5"/><circle cx="110" cy="150" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="103.6" y1="143.6" x2="116.4" y2="156.4" stroke="currentColor" stroke-width="1.5"/><line x1="103.6" y1="156.4" x2="116.4" y2="143.6" stroke="currentColor" stroke-width="1.5"/><circle cx="180" cy="50" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="173.6" y1="43.6" x2="186.4" y2="56.4" stroke="currentColor" stroke-width="1.5"/><line x1="173.6" y1="56.4" x2="186.4" y2="43.6" stroke="currentColor" stroke-width="1.5"/><circle cx="180" cy="150" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="173.6" y1="143.6" x2="186.4" y2="156.4" stroke="currentColor" stroke-width="1.5"/><line x1="173.6" y1="156.4" x2="186.4" y2="143.6" stroke="currentColor" stroke-width="1.5"/><circle cx="340" cy="50" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="333.6" y1="43.6" x2="346.4" y2="56.4" stroke="currentColor" stroke-width="1.5"/><line x1="333.6" y1="56.4" x2="346.4" y2="43.6" stroke="currentColor" stroke-width="1.5"/><circle cx="340" cy="150" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="333.6" y1="143.6" x2="346.4" y2="156.4" stroke="currentColor" stroke-width="1.5"/><line x1="333.6" y1="156.4" x2="346.4" y2="143.6" stroke="currentColor" stroke-width="1.5"/><circle cx="410" cy="50" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="403.6" y1="43.6" x2="416.4" y2="56.4" stroke="currentColor" stroke-width="1.5"/><line x1="403.6" y1="56.4" x2="416.4" y2="43.6" stroke="currentColor" stroke-width="1.5"/><circle cx="410" cy="150" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="403.6" y1="143.6" x2="416.4" y2="156.4" stroke="currentColor" stroke-width="1.5"/><line x1="403.6" y1="156.4" x2="416.4" y2="143.6" stroke="currentColor" stroke-width="1.5"/><line x1="70" y1="100" x2="430" y2="100" stroke="currentColor" stroke-width="2.5" marker-end="url(#p10u19-flx-k)"/><text x="440" y="104" class="t">I</text><line x1="260" y1="92" x2="260" y2="56" class="ac" stroke-width="1.5" marker-end="url(#p10u19-flx-a)"/><text x="272" y="70" class="t ac">force F</text><text x="30" y="22" class="t sm mu">field B into the page</text><text x="30" y="186" class="t sm mu">current to the right</text>
+</svg>

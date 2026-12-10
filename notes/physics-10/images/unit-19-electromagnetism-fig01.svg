@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -11.4 582.4 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 19.1: Compass needles around a straight wire, seen from above. The needles show circular field lines. When the current is reversed, every needle turns round.">
+<title>Figure 19.1: Compass needles around a straight wire, seen from above. The needles show circular field lines. When the current is reversed, every needle turns round.</title>
+<desc>Two top views of a wire carrying current, with two circles around it and four compass needle arrows pointing anticlockwise when the current comes towards the viewer and clockwise when it goes away.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u19-w1-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p10u19-w1-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p10u19-w1-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><circle cx="130" cy="92" r="28" fill="none" class="mu" stroke-width="1"/><circle cx="130" cy="92" r="54" fill="none" class="mu" stroke-width="1"/><circle cx="130" cy="92" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="130" cy="92" r="2.5" class="ink"/><line x1="171" y1="101" x2="171" y2="83" class="ac" stroke-width="1.5" marker-end="url(#p10u19-w1-a)"/><line x1="139" y1="51" x2="121" y2="51" class="ac" stroke-width="1.5" marker-end="url(#p10u19-w1-a)"/><line x1="89" y1="83" x2="89" y2="101" class="ac" stroke-width="1.5" marker-end="url(#p10u19-w1-a)"/><line x1="121" y1="133" x2="139" y2="133" class="ac" stroke-width="1.5" marker-end="url(#p10u19-w1-a)"/><circle cx="390" cy="92" r="28" fill="none" class="mu" stroke-width="1"/><circle cx="390" cy="92" r="54" fill="none" class="mu" stroke-width="1"/><circle cx="390" cy="92" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="383.6" y1="85.6" x2="396.4" y2="98.4" stroke="currentColor" stroke-width="1.5"/><line x1="383.6" y1="98.4" x2="396.4" y2="85.6" stroke="currentColor" stroke-width="1.5"/><line x1="431" y1="83" x2="431" y2="101" class="ac" stroke-width="1.5" marker-end="url(#p10u19-w1-a)"/><line x1="381" y1="51" x2="399" y2="51" class="ac" stroke-width="1.5" marker-end="url(#p10u19-w1-a)"/><line x1="349" y1="101" x2="349" y2="83" class="ac" stroke-width="1.5" marker-end="url(#p10u19-w1-a)"/><line x1="399" y1="133" x2="381" y2="133" class="ac" stroke-width="1.5" marker-end="url(#p10u19-w1-a)"/><text x="130" y="174" class="t" text-anchor="middle">(a) current towards you</text><text x="390" y="174" class="t" text-anchor="middle">(b) current reversed</text><text x="200" y="22" class="t sm mu">compass needle</text><line x1="200" y1="26" x2="172" y2="52" class="mu" stroke-width="1"/>
+</svg>

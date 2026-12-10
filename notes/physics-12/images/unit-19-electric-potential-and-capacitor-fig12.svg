@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-60.8 -10.92 537.6 203.84" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="C1 = 3 microfarad in series with a parallel pair of C2 = 2 microfarad and C3 = 4 microfarad, between A and B.">
+<title>C1 = 3 microfarad in series with a parallel pair of C2 = 2 microfarad and C3 = 4 microfarad, between A and B.</title>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polyline points="25,90 80,90" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="90,90 145,90" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="80" y1="77" x2="80" y2="103" stroke="currentColor" stroke-width="2.5"/><line x1="90" y1="77" x2="90" y2="103" stroke="currentColor" stroke-width="2.5"/><text x="85" y="70" class="t" text-anchor="middle">C₁ = 3 μF</text><polyline points="145,40 145,140" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="145,40 230,40" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="240,40 325,40" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="145,140 230,140" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="240,140 325,140" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="230" y1="27" x2="230" y2="53" stroke="currentColor" stroke-width="2.5"/><line x1="240" y1="27" x2="240" y2="53" stroke="currentColor" stroke-width="2.5"/><text x="235" y="20" class="t" text-anchor="middle">C₂ = 2 μF</text><line x1="230" y1="127" x2="230" y2="153" stroke="currentColor" stroke-width="2.5"/><line x1="240" y1="127" x2="240" y2="153" stroke="currentColor" stroke-width="2.5"/><text x="235" y="172" class="t" text-anchor="middle">C₃ = 4 μF</text><polyline points="325,40 325,140" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="325,90 390,90" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="145" cy="90" r="3.5" class="ink"/><circle cx="325" cy="90" r="3.5" class="ink"/><circle cx="25" cy="90" r="3.5" class="ink"/><circle cx="390" cy="90" r="3.5" class="ink"/><text x="25" y="114" class="t" text-anchor="middle">A</text><text x="390" y="114" class="t" text-anchor="middle">B</text>
+</svg>

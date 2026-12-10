@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -7.8 627.2 145.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fig. 2.1: An array of 7 elements. The elements sit in contiguous memory locations 100 to 106, and each is reached by its index 0 to 6.">
+<title>Fig. 2.1: An array of 7 elements. The elements sit in contiguous memory locations 100 to 106, and each is reached by its index 0 to 6.</title>
+<desc>Seven boxes A to G side by side with memory addresses 100 to 106 above and indexes 0 to 6 below.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="10" y="40" class="t mu" text-anchor="start">Address</text><text x="10" y="76" class="t" text-anchor="start">Array</text><text x="10" y="112" class="t mu" text-anchor="start">Index</text><text x="118" y="40" class="t mu" text-anchor="middle">100</text><rect x="90" y="52" width="56" height="36" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="118" y="76" class="t" text-anchor="middle">A</text><text x="118" y="112" class="t ac" text-anchor="middle">0</text><text x="174" y="40" class="t mu" text-anchor="middle">101</text><rect x="146" y="52" width="56" height="36" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="174" y="76" class="t" text-anchor="middle">B</text><text x="174" y="112" class="t ac" text-anchor="middle">1</text><text x="230" y="40" class="t mu" text-anchor="middle">102</text><rect x="202" y="52" width="56" height="36" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="230" y="76" class="t" text-anchor="middle">C</text><text x="230" y="112" class="t ac" text-anchor="middle">2</text><text x="286" y="40" class="t mu" text-anchor="middle">103</text><rect x="258" y="52" width="56" height="36" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="286" y="76" class="t" text-anchor="middle">D</text><text x="286" y="112" class="t ac" text-anchor="middle">3</text><text x="342" y="40" class="t mu" text-anchor="middle">104</text><rect x="314" y="52" width="56" height="36" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="342" y="76" class="t" text-anchor="middle">E</text><text x="342" y="112" class="t ac" text-anchor="middle">4</text><text x="398" y="40" class="t mu" text-anchor="middle">105</text><rect x="370" y="52" width="56" height="36" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="398" y="76" class="t" text-anchor="middle">F</text><text x="398" y="112" class="t ac" text-anchor="middle">5</text><text x="454" y="40" class="t mu" text-anchor="middle">106</text><rect x="426" y="52" width="56" height="36" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="454" y="76" class="t" text-anchor="middle">G</text><text x="454" y="112" class="t ac" text-anchor="middle">6</text><text x="490" y="76" class="t sm" text-anchor="start">contiguous</text><text x="490" y="92" class="t sm" text-anchor="start">block</text>
+</svg>

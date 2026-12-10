@@ -1,0 +1,29 @@
+### 7. rate limiting: 60 rapid requests to one heavy page
+  status codes:
+         42 200
+         18 403
+  elapsed: 20.930492272s for 60 requests (parallel 10)
+
+### 8. rapid requests to the MCQ json (the bulk data endpoint)
+         40 403
+  elapsed: 3.068113263s for 40 requests
+
+### 9. right/wrong credentials / auth endpoints
+  /auth -> 403
+  /login -> 403
+  /signin -> 403
+  /api/auth/login -> 403
+  /supabase -> 403
+  /firebase -> 403
+  /graphql -> 403
+
+### 10. next/image external URL (open proxy test)
+  external url -> 403
+  protocol-relative -> 403
+  dotdot path -> 403
+
+### 11. vercel internals
+  /vercel.json -> 403
+  /.vercel/project.json -> 403
+  /_next/static/chunks -> 403
+  /_next/static/develop -> 403

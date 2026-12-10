@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -18 537.6 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 6.12: A tank filled with water with an orifice near the bottom. The top surface comes down with almost zero speed, and h is the depth of the orifice below the top surface.">
+<title>Figure 6.12: A tank filled with water with an orifice near the bottom. The top surface comes down with almost zero speed, and h is the depth of the orifice below the top surface.</title>
+<desc>A tank of water with the top surface at the top and a small orifice on the right wall near the bottom, from which a fast jet leaves</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u06-long-q9-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p11u06-long-q9-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><line x1="110" y1="252" x2="370" y2="252" class="mu" stroke-width="1"/><rect x="150" y="80" width="160" height="172" class="soft"/><path d="M150,50 L150,252 L310,252 L310,50" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="150" y1="80" x2="310" y2="80" stroke="currentColor" stroke-width="1.5"/><line x1="130" y1="80" x2="130" y2="232" stroke="currentColor" stroke-width="1" marker-start="url(#p11u06-long-q9-k)" marker-end="url(#p11u06-long-q9-k)"/><text x="122" y="160" class="t" text-anchor="end" font-style="italic">h</text><text x="200" y="116" class="t mu">v<tspan dy="3" font-size="11">1</tspan><tspan dy="-3"> ≈ 0</tspan></text><circle cx="310" cy="232" r="3" class="ink"/><path d="M310,232 C340,232 352,246 372,266" fill="none" class="ac" stroke-width="2.5" marker-end="url(#p11u06-long-q9-a)"/><text x="330" y="220" class="t ac" font-style="italic">v<tspan dy="3" font-size="11">2</tspan></text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -12 604.8 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Chlorine in hot concentrated sodium hydroxide: the electrons lost by one atom (5) equal those gained by the other five.">
+<title>Chlorine in hot concentrated sodium hydroxide: the electrons lost by one atom (5) equal those gained by the other five.</title>
+<desc>Three Cl2 at oxidation number 0 branching to one NaClO3 at +5 and five NaCl at -1.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u12-d-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="50" y="108" class="t" text-anchor="middle">3Cl₂</text><text x="50" y="128" class="t ac" text-anchor="middle">0</text><path d="M90,104 L130,104 L130,60 L330,60" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u12-d-arr)"/><path d="M90,104 L130,104 L130,150 L330,150" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u12-d-arr)"/><text x="140" y="46" class="t">1 Cl atom: 0 → +5, loses 5e⁻ (oxidised)</text><text x="345" y="64" class="t">NaClO₃</text><text x="410" y="64" class="t ac">+5</text><text x="345" y="154" class="t">5NaCl</text><text x="410" y="154" class="t ac">−1</text><text x="140" y="176" class="t">5 Cl atoms: 0 → −1, gain 1e⁻ each (reduced)</text>
+</svg>

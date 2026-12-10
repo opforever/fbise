@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -14.28 604.8 266.56" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 13.2: Milankovitch cycles. Precession (26,000 years), obliquity (41,000 years) and eccentricity (100,000 years).">
+<title>Figure 13.2: Milankovitch cycles. Precession (26,000 years), obliquity (41,000 years) and eccentricity (100,000 years).</title>
+<desc>Three panels. Precession shows the Earth with a tilted axis wobbling around a dashed circle, 26,000 years. Obliquity shows the tilted axis between 22.1 and 24.5 degrees from the vertical, 41,000 years. Eccentricity shows a near circular orbit and a more elliptical orbit around the Sun, 100,000 years.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u13-mi-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b12u13-mi-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><text x="90" y="24" class="t" text-anchor="middle">Precession</text><text x="255" y="24" class="t" text-anchor="middle">Obliquity</text><text x="440" y="24" class="t" text-anchor="middle">Eccentricity</text><circle cx="90" cy="128" r="28" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="70.0" y1="173.85" x2="113.2" y2="74.814" stroke="currentColor" stroke-width="1.5"/><ellipse cx="113" cy="70" rx="26" ry="8" class="mu" fill="none" stroke-width="1" stroke-dasharray="4 3"/><path d="M92,70 Q112,62 136,70" class="ac" fill="none" stroke-width="1.5" marker-end="url(#b12u13-mi-b)"/><text x="90" y="206" class="t sm mu" text-anchor="middle">wobble of the axis</text><text x="90" y="226" class="t ac" text-anchor="middle">26,000 years</text><circle cx="255" cy="128" r="28" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="255" y1="66" x2="255" y2="190" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="230.47617884109619" y1="184.9436756432714" x2="279.52382115890384" y2="71.0563243567286" stroke="currentColor" stroke-width="1.5"/><path d="M255,82 A46,46 0 0 1 273.2,85.8" class="ac" fill="none" stroke-width="1.5"/><text x="285" y="76" class="t sm" text-anchor="start">22.1° to 24.5°</text><text x="255" y="206" class="t sm mu" text-anchor="middle">tilt of the axis</text><text x="255" y="226" class="t ac" text-anchor="middle">41,000 years</text><circle cx="395" cy="128" r="56" class="mu" fill="none" stroke-width="1"/><ellipse cx="451" cy="128" rx="70" ry="42" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="395" cy="128" r="8" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="521" cy="128" r="5" class="ink"/><text x="411" y="132" class="t sm" text-anchor="start">Sun</text><text x="440" y="206" class="t sm mu" text-anchor="middle">orbit shape: circular to elliptical</text><text x="440" y="226" class="t ac" text-anchor="middle">100,000 years</text>
+</svg>

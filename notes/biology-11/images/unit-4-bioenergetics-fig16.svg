@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -8.4 604.8 156.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The four phases of aerobic respiration and what each yields (per glucose).">
+<title>The four phases of aerobic respiration and what each yields (per glucose).</title>
+<desc>Four boxes in a row: glycolysis in the cytoplasm, oxidation of pyruvate, Krebs cycle and electron transport chain, the last three inside the mitochondrion, with the products of each below.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u04-ar-79bf5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b11u04-ac-79bf5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="b11u04-mu-79bf5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><rect x="10" y="30" width="120" height="50" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="70.0" y="52.0" class="t" text-anchor="middle">1 Glycolysis</text><text x="70.0" y="68.0" class="t sm" text-anchor="middle">cytoplasm</text><line x1="130" y1="55" x2="150" y2="55" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04-ar-79bf5)"/><rect x="150" y="30" width="120" height="50" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="210.0" y="52.0" class="t" text-anchor="middle">2 Oxidation of</text><text x="210.0" y="68.0" class="t sm" text-anchor="middle">pyruvate (link)</text><line x1="270" y1="55" x2="290" y2="55" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04-ar-79bf5)"/><rect x="290" y="30" width="110" height="50" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="345.0" y="52.0" class="t" text-anchor="middle">3 Krebs</text><text x="345.0" y="68.0" class="t sm" text-anchor="middle">cycle</text><line x1="400" y1="55" x2="420" y2="55" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04-ar-79bf5)"/><rect x="420" y="30" width="110" height="50" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="475.0" y="52.0" class="t" text-anchor="middle">4 Electron</text><text x="475.0" y="68.0" class="t sm" text-anchor="middle">transport chain</text><text x="10" y="20" class="t sm mu" text-anchor="start">outside the mitochondrion</text><text x="340" y="20" class="t sm mu" text-anchor="middle">inside the mitochondrion</text><line x1="140" y1="10" x2="140" y2="100" class="mu" stroke-width="1" stroke-dasharray="4 4"/><text x="70" y="108" class="t sm" text-anchor="middle">glucose → 2 pyruvate</text><text x="70" y="124" class="t sm" text-anchor="middle">2 ATP (net), 2 NADH</text><text x="210" y="108" class="t sm" text-anchor="middle">pyruvate → acetyl-CoA</text><text x="210" y="124" class="t sm" text-anchor="middle">2 NADH, 2 CO₂</text><text x="345" y="108" class="t sm" text-anchor="middle">acetyl-CoA oxidised</text><text x="345" y="124" class="t sm" text-anchor="middle">2 ATP, 6 NADH, 2 FADH₂, 4 CO₂</text><text x="475" y="108" class="t sm" text-anchor="middle">O₂ final acceptor</text><text x="475" y="124" class="t sm" text-anchor="middle">32 ATP, H₂O</text>
+</svg>

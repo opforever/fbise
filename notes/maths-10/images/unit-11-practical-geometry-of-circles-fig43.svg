@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -21.078 582.4 393.456" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The circles touch at T , so the two transverse tangents become the single common tangent (accent) at T .">
+<title>The circles touch at T , so the two transverse tangents become the single common tangent (accent) at T .</title>
+<desc>Two touching circles of radius 3 cm, the dotted circle on AT, and the single transverse common tangent through the point of contact T.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="145" cy="175.7" r="115" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="375" cy="175.7" r="115" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="145" y1="175.7" x2="375" y2="175.7" stroke="currentColor" stroke-width="1.5"/><circle cx="202.5" cy="175.7" r="57.5" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="260" y1="321.3" x2="260" y2="30" class="ac" stroke-width="2.5"/><polyline points="253,175.7 253,168.7 260,168.7" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="145" cy="175.7" r="3" class="ink"/><circle cx="375" cy="175.7" r="3" class="ink"/><text x="137.2" y="187.9" class="t" text-anchor="end">A</text><text x="382.8" y="187.9" class="t" text-anchor="start">B</text><circle cx="260" cy="175.7" r="3" class="ink"/><text x="267.7" y="171" class="t" text-anchor="start">T</text><circle cx="202.5" cy="175.7" r="3" class="ink"/><text x="202.5" y="191.2" class="t" text-anchor="middle">D</text>
+</svg>

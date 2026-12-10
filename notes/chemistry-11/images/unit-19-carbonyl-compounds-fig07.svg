@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -9.6 604.8 179.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Base catalysed nucleophilic addition: the nucleophile adds to the \delta^+ carbon, forming an alkoxide that is protonated.">
+<title>Base catalysed nucleophilic addition: the nucleophile adds to the \delta^+ carbon, forming an alkoxide that is protonated.</title>
+<desc>Three boxes joined by arrows: a nucleophile and a carbonyl compound, then an alkoxide intermediate, then the addition product.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u19-q1-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="10" y="60" width="130" height="70" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="75" y="92" class="t" text-anchor="middle">Nu⁻ + R₂C=O</text><text x="75" y="114" class="t sm" text-anchor="middle">δ⁺ carbon</text><line x1="140" y1="95" x2="196" y2="95" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u19-q1-arr)"/><text x="168" y="86" class="t sm" text-anchor="middle">step 1</text><rect x="206" y="60" width="130" height="70" rx="8" fill="none" class="ac" stroke-width="2.5"/><text x="271" y="92" class="t" text-anchor="middle">R₂C(Nu)O⁻</text><text x="271" y="114" class="t sm" text-anchor="middle">alkoxide intermediate</text><line x1="336" y1="95" x2="392" y2="95" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u19-q1-arr)"/><text x="364" y="86" class="t sm" text-anchor="middle">step 2</text><rect x="402" y="60" width="128" height="70" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="466" y="92" class="t" text-anchor="middle">R₂C(Nu)OH</text><text x="466" y="114" class="t sm" text-anchor="middle">addition product</text>
+</svg>

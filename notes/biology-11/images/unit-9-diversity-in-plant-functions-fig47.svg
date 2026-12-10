@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -13.8 560 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Collenchyma cells with thickened corners (left) and sclerenchyma fibres with thick lignified walls and a narrow lumen (right).">
+<title>Collenchyma cells with thickened corners (left) and sclerenchyma fibres with thick lignified walls and a narrow lumen (right).</title>
+<desc>Left: four round collenchyma cells with dark thickened corners. Right: four elongated sclerenchyma fibres with thick walls and a narrow inner lumen.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs></defs><text x="120" y="22" class="t" text-anchor="middle">Collenchyma</text><circle cx="70" cy="80" r="38" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="42" cy="52" r="6" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="98" cy="52" r="6" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="42" cy="108" r="6" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="98" cy="108" r="6" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="170" cy="80" r="38" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="142" cy="52" r="6" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="198" cy="52" r="6" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="142" cy="108" r="6" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="198" cy="108" r="6" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="70" cy="160" r="38" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="42" cy="132" r="6" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="98" cy="132" r="6" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="42" cy="188" r="6" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="98" cy="188" r="6" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="170" cy="160" r="38" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="142" cy="132" r="6" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="198" cy="132" r="6" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="142" cy="188" r="6" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="198" cy="188" r="6" class="soft" stroke="currentColor" stroke-width="1"/><text x="380" y="22" class="t" text-anchor="middle">Sclerenchyma (fibres)</text><rect x="300" y="40" width="22" height="120" rx="2" fill="soft" stroke="currentColor" stroke-width="1.5"/><rect x="307" y="46" width="8" height="108" rx="0" fill="none" stroke="currentColor" stroke-width="1"/><rect x="340" y="60" width="22" height="120" rx="2" fill="soft" stroke="currentColor" stroke-width="1.5"/><rect x="347" y="66" width="8" height="108" rx="0" fill="none" stroke="currentColor" stroke-width="1"/><rect x="380" y="40" width="22" height="120" rx="2" fill="soft" stroke="currentColor" stroke-width="1.5"/><rect x="387" y="46" width="8" height="108" rx="0" fill="none" stroke="currentColor" stroke-width="1"/><rect x="420" y="60" width="22" height="120" rx="2" fill="soft" stroke="currentColor" stroke-width="1.5"/><rect x="427" y="66" width="8" height="108" rx="0" fill="none" stroke="currentColor" stroke-width="1"/><text x="120" y="214" class="t sm" text-anchor="middle">thin walls at the sides, thickened corners</text><text x="380" y="214" class="t sm" text-anchor="middle">thick lignified walls, narrow lumen</text>
+</svg>

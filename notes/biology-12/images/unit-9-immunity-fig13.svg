@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -16.2 627.2 302.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="How a fever develops and how it affects the defence against microbes (summary of section 9.2.4).">
+<title>How a fever develops and how it affects the defence against microbes (summary of section 9.2.4).</title>
+<desc>Flow chart. Pyrogens from microbes and endogenous pyrogens from white blood cells raise the set point of the hypothalamic thermostat. Heat is conserved and heat production rises, giving fever. A box lists the effects of fever: more active phagocytes, less iron in the blood so bacteria reproduce more slowly, more interferons made, and heat may inactivate viruses.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u09-fev-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="10" y="14" width="150" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="85" y="37" class="t sm" text-anchor="middle">Microbes release</text><text x="85" y="51" class="t sm" text-anchor="middle">pyrogens</text><rect x="10" y="80" width="150" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="85" y="103" class="t sm" text-anchor="middle">White blood cells release</text><text x="85" y="117" class="t sm" text-anchor="middle">endogenous pyrogens</text><line x1="160" y1="40" x2="194" y2="62" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-fev-a)"/><line x1="160" y1="106" x2="194" y2="86" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-fev-a)"/><rect x="196" y="48" width="160" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="276" y="71" class="t sm" text-anchor="middle">Hypothalamic thermostat:</text><text x="276" y="85" class="t sm" text-anchor="middle">set point rises</text><line x1="356" y1="74" x2="390" y2="74" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-fev-a)"/><rect x="392" y="48" width="150" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="467" y="71" class="t sm" text-anchor="middle">Heat is conserved and</text><text x="467" y="85" class="t sm" text-anchor="middle">heat production rises</text><line x1="467" y1="100" x2="467" y2="150" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-fev-a)"/><rect x="392" y="152" width="150" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="467" y="176" class="t sm" text-anchor="middle">Fever (pyrexia)</text><line x1="390" y1="172" x2="364" y2="172" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-fev-a)"/><rect x="10" y="152" width="352" height="100" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="22" y="172" class="t" text-anchor="start">Effects of fever on the defence</text><text x="22" y="192" class="t sm" text-anchor="start">more active phagocytes</text><text x="22" y="208" class="t sm" text-anchor="start">less iron in the blood, so bacteria reproduce slower</text><text x="22" y="224" class="t sm" text-anchor="start">more interferons made</text><text x="22" y="240" class="t sm" text-anchor="start">heat may inactivate viruses (especially enveloped)</text>
+</svg>

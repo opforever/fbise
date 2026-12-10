@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12.48 582.4 232.96" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="How tolerance develops. The diminished response (accent) is what makes a person need a higher dose, which starts the cycle again.">
+<title>How tolerance develops. The diminished response (accent) is what makes a person need a higher dose, which starts the cycle again.</title>
+<desc>Four boxes in a cycle with clockwise arrows: drug used repeatedly, body adapts to the continued presence of the drug, response is diminished (tolerance), higher doses are needed for the same effect, which leads back to repeated use.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u05-tol-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="60" y="16" width="170" height="62" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="145" y="43.5" class="t sm" text-anchor="middle">Drug is used</text><text x="145" y="58.5" class="t sm" text-anchor="middle">repeatedly</text><line x1="232" y1="47" x2="288" y2="47" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u05-tol-arr)"/><rect x="290" y="16" width="170" height="62" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="375" y="36" class="t sm" text-anchor="middle">Body adapts to the</text><text x="375" y="51" class="t sm" text-anchor="middle">continued presence</text><text x="375" y="66" class="t sm" text-anchor="middle">of the drug</text><line x1="375" y1="80" x2="375" y2="128" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u05-tol-arr)"/><rect x="290" y="130" width="170" height="62" rx="8" fill="none" class="ac" stroke-width="1.5"/><text x="375" y="150" class="t sm" text-anchor="middle">Response to the drug</text><text x="375" y="165" class="t sm" text-anchor="middle">is diminished</text><text x="375" y="180" class="t sm" text-anchor="middle">(tolerance)</text><line x1="288" y1="161" x2="232" y2="161" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u05-tol-arr)"/><rect x="60" y="130" width="170" height="62" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="145" y="150" class="t sm" text-anchor="middle">Higher doses are</text><text x="145" y="165" class="t sm" text-anchor="middle">needed for the</text><text x="145" y="180" class="t sm" text-anchor="middle">same effect</text><line x1="145" y1="128" x2="145" y2="80" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u05-tol-arr)"/>
+</svg>

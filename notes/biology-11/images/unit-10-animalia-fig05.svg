@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-25.2 -9.12 470.4 170.24" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cross-sections X and Y. P and Q are the fluid spaces.">
+<title>Cross-sections X and Y. P and Q are the fluid spaces.</title>
+<desc>Cross-section X with a ring-shaped space between mesoderm and the gut endoderm, and cross-section Y with a space completely lined by mesoderm and a mesentery.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M38.0,76 a52.0,52.0 0 1,0 104.0,0 a52.0,52.0 0 1,0 -104.0,0 M44.0,76 a46.0,46.0 0 1,0 92.0,0 a46.0,46.0 0 1,0 -92.0,0 Z" fill-rule="evenodd" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M44.0,76 a46.0,46.0 0 1,0 92.0,0 a46.0,46.0 0 1,0 -92.0,0 M52.0,76 a38.0,38.0 0 1,0 76.0,0 a38.0,38.0 0 1,0 -76.0,0 Z" fill-rule="evenodd" class="muf" stroke="currentColor" stroke-width="1.5"/><path d="M66.0,76 a24.0,24.0 0 1,0 48.0,0 a24.0,24.0 0 1,0 -48.0,0 M73.0,76 a17.0,17.0 0 1,0 34.0,0 a17.0,17.0 0 1,0 -34.0,0 Z" fill-rule="evenodd" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M248.0,76 a52.0,52.0 0 1,0 104.0,0 a52.0,52.0 0 1,0 -104.0,0 M254.0,76 a46.0,46.0 0 1,0 92.0,0 a46.0,46.0 0 1,0 -92.0,0 Z" fill-rule="evenodd" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M254.0,76 a46.0,46.0 0 1,0 92.0,0 a46.0,46.0 0 1,0 -92.0,0 M262.0,76 a38.0,38.0 0 1,0 76.0,0 a38.0,38.0 0 1,0 -76.0,0 Z" fill-rule="evenodd" class="muf" stroke="currentColor" stroke-width="1.5"/><path d="M274.0,76 a26.0,26.0 0 1,0 52.0,0 a26.0,26.0 0 1,0 -52.0,0 M280.0,76 a20.0,20.0 0 1,0 40.0,0 a20.0,20.0 0 1,0 -40.0,0 Z" fill-rule="evenodd" class="muf" stroke="currentColor" stroke-width="1.5"/><path d="M280.0,76 a20.0,20.0 0 1,0 40.0,0 a20.0,20.0 0 1,0 -40.0,0 M287.0,76 a13.0,13.0 0 1,0 26.0,0 a13.0,13.0 0 1,0 -26.0,0 Z" fill-rule="evenodd" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="298.0" y="38.0" width="4.0" height="12.0" class="muf" stroke="currentColor" stroke-width="1"/><rect x="298.0" y="102.0" width="4.0" height="12.0" class="muf" stroke="currentColor" stroke-width="1"/><text x="90" y="18" class="t" text-anchor="middle">X</text><text x="300" y="18" class="t" text-anchor="middle">Y</text><line x1="123" y1="76" x2="150" y2="76" class="mu" stroke-width="1"/><text x="156" y="80" class="t sm" text-anchor="start">P</text><line x1="332" y1="76" x2="360" y2="76" class="mu" stroke-width="1"/><text x="366" y="80" class="t sm" text-anchor="start">Q</text>
+</svg>

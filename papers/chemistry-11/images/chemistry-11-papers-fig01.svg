@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -12.3 604.8 229.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shapes of \ce{PCl3} (trigonal pyramidal, lone pair on P) and \ce{NH4+} (tetrahedral).">
+<title>Shapes of \ce{PCl3} (trigonal pyramidal, lone pair on P) and \ce{NH4+} (tetrahedral).</title>
+<desc>Left: a pyramid with phosphorus at the top, three chlorine atoms below and a lone pair above phosphorus. Right: a tetrahedron with nitrogen at the centre and four hydrogen atoms.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="135" y="18" class="t mu" text-anchor="middle">PCl₃: 3 bonding pairs, 1 lone pair</text><text x="405" y="18" class="t mu" text-anchor="middle">NH₄⁺: 4 bonding pairs, no lone pair</text><g transform="translate(-265,6)"><line x1="388.97" y1="96.727" x2="353.191" y2="112.061" stroke="currentColor" stroke-width="1.5"/><line x1="411.03" y1="96.727" x2="446.809" y2="112.061" stroke="currentColor" stroke-width="1.5"/><path d="M400,98 L396.5,138 L403.5,138 Z" class="ink"/><path d="M400.0,80.0 C412.6,74.4 412.6,52.0 400.0,52.0 C387.4,52.0 387.4,74.4 400.0,80.0 Z" class="ac" fill="none" stroke-width="1.5"/><circle cx="403" cy="63.2" r="1.8" class="acf"/><circle cx="397" cy="63.2" r="1.8" class="acf"/><circle cx="400" cy="92" r="12" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="400" y="96.5" class="t" text-anchor="middle">P</text><circle cx="344" cy="116" r="11" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="344" y="120.5" class="t" text-anchor="middle">Cl</text><circle cx="456" cy="116" r="11" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="456" y="120.5" class="t" text-anchor="middle">Cl</text><circle cx="400" cy="148" r="11" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="400" y="152.5" class="t" text-anchor="middle">Cl</text><text x="424" y="64" class="t sm ac" text-anchor="start">lone pair</text><text x="400" y="172" class="t sm" text-anchor="middle">less than 109.5°</text></g><g transform="translate(5,6)"><line x1="400" y1="88" x2="400" y2="52" stroke="currentColor" stroke-width="1.5"/><line x1="389.581" y1="105.954" x2="352.682" y2="127.039" stroke="currentColor" stroke-width="1.5"/><path d="M404.046,104.431 L432.673,140.975 L437.842,136.255 Z" class="ink"/><line x1="405.914" y1="98.8604" x2="406.022" y2="99.9048" stroke="currentColor" stroke-width="1"/><line x1="414.27" y1="97.3978" x2="414.5" y2="99.6259" stroke="currentColor" stroke-width="1"/><line x1="422.626" y1="95.9353" x2="422.979" y2="99.3471" stroke="currentColor" stroke-width="1"/><line x1="430.981" y1="94.4727" x2="431.457" y2="99.0682" stroke="currentColor" stroke-width="1"/><line x1="439.337" y1="93.0101" x2="439.935" y2="98.7893" stroke="currentColor" stroke-width="1"/><line x1="447.693" y1="91.5476" x2="448.413" y2="98.5104" stroke="currentColor" stroke-width="1"/><circle cx="400" cy="100" r="12" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="400" y="104.5" class="t" text-anchor="middle">N</text><circle cx="400" cy="42" r="10" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="400" y="46.5" class="t" text-anchor="middle">H</text><circle cx="344" cy="132" r="10" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="344" y="136.5" class="t" text-anchor="middle">H</text><circle cx="442" cy="146" r="10" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="442" y="150.5" class="t" text-anchor="middle">H</text><circle cx="458" cy="94" r="10" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="458" y="98.5" class="t" text-anchor="middle">H</text><text x="400" y="168" class="t sm" text-anchor="middle">109.5°</text></g><text x="135" y="198" class="t sm" text-anchor="middle">trigonal pyramidal</text><text x="405" y="198" class="t sm" text-anchor="middle">tetrahedral</text>
+</svg>

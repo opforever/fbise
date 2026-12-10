@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -14.4 604.8 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Types of tropic movement. The accent colour marks the stimulus: light, gravity, the touched support and the nutrient.">
+<title>Types of tropic movement. The accent colour marks the stimulus: light, gravity, the touched support and the nutrient.</title>
+<desc>Four small diagrams: a shoot bending towards light while the root bends away, a seedling with the shoot curving up and the root curving down under gravity, a stem coiled around a stick, and fungal hyphae growing towards a source of nutrients.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u09-trop-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b11u09-trop-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="20" y1="130" x2="120" y2="130" class="mu" stroke-width="1"/><path d="M70,130 C70,96 74,84 100,64" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M70,130 C68,148 58,158 44,164" fill="none" stroke="currentColor" stroke-width="2.5"/><line x1="148" y1="70" x2="112" y2="76" class="ac" stroke-width="1.5" marker-end="url(#b11u09-trop-a)"/><line x1="148" y1="46" x2="116" y2="56" class="ac" stroke-width="1.5" marker-end="url(#b11u09-trop-a)"/><line x1="148" y1="94" x2="116" y2="96" class="ac" stroke-width="1.5" marker-end="url(#b11u09-trop-a)"/><text x="70" y="196" class="t" text-anchor="middle">(a) Phototropism</text><text x="70" y="211" class="t sm mu" text-anchor="middle">Shoot towards light</text><text x="70" y="225" class="t sm mu" text-anchor="middle">Root away from light</text><text x="148" y="40" class="t ac" text-anchor="middle">Light</text><circle cx="200" cy="100" r="5" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M200,100 L222,100 C240,100 246,90 246,58" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M200,100 L178,100 C160,100 154,110 154,142" fill="none" stroke="currentColor" stroke-width="2.5"/><line x1="270" y1="40" x2="270" y2="100" class="ac" stroke-width="1.5" marker-end="url(#b11u09-trop-a)"/><text x="270" y="32" class="t ac" text-anchor="middle">Gravity</text><text x="200" y="196" class="t" text-anchor="middle">(b) Geotropism</text><text x="200" y="211" class="t sm mu" text-anchor="middle">Shoot up, root down</text><text x="200" y="225" class="t sm mu" text-anchor="middle">(gravitropism)</text><line x1="330" y1="40" x2="330" y2="150" class="ac" stroke-width="2.5"/><path d="M314,150 Q330,140 346,128 Q330,118 314,106 Q330,96 346,84 Q330,74 314,62" fill="none" stroke="currentColor" stroke-width="2"/><text x="330" y="196" class="t" text-anchor="middle">(c) Thigmotropism</text><text x="330" y="211" class="t sm mu" text-anchor="middle">Climbing stem coils</text><text x="330" y="225" class="t sm mu" text-anchor="middle">round a support</text><circle cx="496" cy="86" r="12" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="416" cy="120" rx="16" ry="42" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M430,100 C450,96 464,92 482,88" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M432,120 C454,118 470,102 484,93" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M430,140 C454,140 474,112 487,97" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="460" y="196" class="t" text-anchor="middle">(d) Chemotropism</text><text x="460" y="211" class="t sm mu" text-anchor="middle">Hyphae grow towards</text><text x="460" y="225" class="t sm mu" text-anchor="middle">the nutrients</text>
+</svg>

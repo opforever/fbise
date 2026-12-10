@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.2 582.4 246.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 19.12: End-on view of the coil in the field. The forces on the two sides form a couple and the coil turns clockwise.">
+<title>Figure 19.12: End-on view of the coil in the field. The forces on the two sides form a couple and the coil turns clockwise.</title>
+<desc>A coil seen edge-on between the N pole on the left and S pole on the right, with an accent upward force arrow at the left end, a downward force arrow at the right end and a curved clockwise rotation arrow.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u19-coil-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p10u19-coil-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p10u19-coil-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><rect x="30" y="40" width="70" height="130" class="soft" stroke-width="1.5" stroke="currentColor"/><text x="65" y="109.5" class="t" text-anchor="middle">N</text><rect x="440" y="40" width="70" height="130" class="soft" stroke-width="1.5" stroke="currentColor"/><text x="475" y="109.5" class="t" text-anchor="middle">S</text><line x1="108" y1="62" x2="432" y2="62" class="mu" stroke-width="1.5" marker-end="url(#p10u19-coil-m)"/><line x1="108" y1="148" x2="432" y2="148" class="mu" stroke-width="1.5" marker-end="url(#p10u19-coil-m)"/><line x1="180" y1="105" x2="340" y2="105" stroke="currentColor" stroke-width="2.5"/><circle cx="180" cy="105" r="9" fill="none" class="ac" stroke-width="1.5"/><circle cx="180" cy="105" r="2.5" class="acf"/><circle cx="340" cy="105" r="9" fill="none" class="ac" stroke-width="1.5"/><line x1="333.6" y1="98.6" x2="346.4" y2="111.4" class="ac" stroke-width="1.5"/><line x1="333.6" y1="111.4" x2="346.4" y2="98.6" class="ac" stroke-width="1.5"/><circle cx="260" cy="105" r="3" class="ink"/><line x1="180" y1="92" x2="180" y2="74" class="ac" stroke-width="1.5" marker-end="url(#p10u19-coil-a)"/><line x1="340" y1="118" x2="340" y2="136" class="ac" stroke-width="1.5" marker-end="url(#p10u19-coil-a)"/><text x="192" y="86" class="t sm ac">force on PQ</text><text x="328" y="134" class="t sm ac" text-anchor="end">force on RS</text><text x="170" y="126" class="t" text-anchor="end">PQ</text><text x="350" y="92" class="t">RS</text><path d="M282.5,118 A26,26 0 0 1 237.5,118" fill="none" class="ac" stroke-width="1.5" marker-end="url(#p10u19-coil-a)"/><text x="260" y="172" class="t ac" text-anchor="middle">turns clockwise</text><text x="260" y="204" class="t sm mu" text-anchor="middle">end-on view of the coil along its axis of rotation</text>
+</svg>

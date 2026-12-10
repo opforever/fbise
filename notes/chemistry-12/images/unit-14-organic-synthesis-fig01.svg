@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -20.4 627.2 380.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The main stages of drug discovery and development, and where AI tools help.">
+<title>The main stages of drug discovery and development, and where AI tools help.</title>
+<desc>Six stages of drug discovery in a vertical flow chart: target identification, hit discovery, lead optimisation, preclinical tests, clinical trials, approval and use; beside each, a note on how AI helps.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u14-pl-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="130.0" y="20.0" class="t mu" text-anchor="middle">Stage</text><text x="262.0" y="20.0" class="t mu" text-anchor="start">Where AI helps</text><rect x="25.0" y="32.0" width="210.0" height="32.0" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="130.0" y="52.5" class="t" text-anchor="middle">1. Target identification</text><line x1="242.0" y1="48.0" x2="256.0" y2="48.0" class="mu" stroke-width="1"/><text x="262.0" y="52.5" class="t sm" text-anchor="start">AI predicts protein shapes and finds targets</text><line x1="130.0" y1="64.0" x2="130.0" y2="84.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#u14-pl-a)"/><rect x="25.0" y="86.0" width="210.0" height="32.0" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="130.0" y="106.5" class="t" text-anchor="middle">2. Hit discovery</text><line x1="242.0" y1="102.0" x2="256.0" y2="102.0" class="mu" stroke-width="1"/><text x="262.0" y="106.5" class="t sm" text-anchor="start">virtual screening of millions of molecules</text><line x1="130.0" y1="118.0" x2="130.0" y2="138.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#u14-pl-a)"/><rect x="25.0" y="140.0" width="210.0" height="32.0" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="130.0" y="160.5" class="t" text-anchor="middle">3. Lead optimisation</text><line x1="242.0" y1="156.0" x2="256.0" y2="156.0" class="mu" stroke-width="1"/><text x="262.0" y="160.5" class="t sm" text-anchor="start">predicts how structural changes alter activity</text><line x1="130.0" y1="172.0" x2="130.0" y2="192.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#u14-pl-a)"/><rect x="25.0" y="194.0" width="210.0" height="32.0" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="130.0" y="214.5" class="t" text-anchor="middle">4. Preclinical tests</text><line x1="242.0" y1="210.0" x2="256.0" y2="210.0" class="mu" stroke-width="1"/><text x="262.0" y="214.5" class="t sm" text-anchor="start">predicts toxicity; fewer lab and animal tests</text><line x1="130.0" y1="226.0" x2="130.0" y2="246.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#u14-pl-a)"/><rect x="25.0" y="248.0" width="210.0" height="32.0" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="130.0" y="268.5" class="t" text-anchor="middle">5. Clinical trials</text><line x1="242.0" y1="264.0" x2="256.0" y2="264.0" class="mu" stroke-width="1"/><text x="262.0" y="268.5" class="t sm" text-anchor="start">helps choose patients and design trials</text><line x1="130.0" y1="280.0" x2="130.0" y2="300.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#u14-pl-a)"/><rect x="25.0" y="302.0" width="210.0" height="32.0" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="130.0" y="322.5" class="t" text-anchor="middle">6. Approval and use</text><line x1="242.0" y1="318.0" x2="256.0" y2="318.0" class="mu" stroke-width="1"/><text x="262.0" y="322.5" class="t sm" text-anchor="start">watches reports for side effects</text>
+</svg>

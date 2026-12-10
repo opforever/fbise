@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -12 604.8 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Apical dominance: auxin from the apical bud (accent line, ending in a bar) inhibits the lateral buds, and cytokinin from the lateral buds works against it.">
+<title>Apical dominance: auxin from the apical bud (accent line, ending in a bar) inhibits the lateral buds, and cytokinin from the lateral buds works against it.</title>
+<desc>Two boxes, apical bud and lateral buds. An accent line from the apical bud to the lateral buds ending in a bar represents auxin inhibiting growth, and an arrow from the lateral buds back to that line represents cytokinin working against the auxin.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u09-hormone-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b11u09-hormone-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="40" y="60" width="150" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="115" y="89" class="t" text-anchor="middle">Apical bud</text><rect x="350" y="60" width="150" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="425" y="89" class="t" text-anchor="middle">Lateral buds</text><line x1="194" y1="85" x2="340" y2="85" class="ac" stroke-width="2.5"/><line x1="344" y1="75" x2="344" y2="95" class="ac" stroke-width="2.5"/><text x="268" y="70" class="t ac" text-anchor="middle">Auxin inhibits growth</text><path d="M425,114 L425,160 L268,160 L268,96" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u09-hormone-k)"/><text x="346" y="182" class="t" text-anchor="middle">Cytokinin works against the auxin</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -19.2 627.2 358.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 2.5: Conducting system of the heart">
+<title>Figure 2.5: Conducting system of the heart</title>
+<desc>Frontal view of the heart showing the SA node, AV node, bundle of His, bundle branches and Purkinje fibres, with the path of the impulse marked.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u02-cond-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="170" y="56" width="92" height="84" rx="16" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="278" y="56" width="92" height="84" rx="16" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M170,150 L258,150 L258,286 Q258,302 240,302 L200,302 Q170,302 170,276 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M282,150 L370,150 L370,276 Q370,302 340,302 L300,302 Q282,302 282,276 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="216" y="104" class="t sm mu" text-anchor="middle">Right atrium</text><text x="324" y="104" class="t sm mu" text-anchor="middle">Left atrium</text><text x="210" y="186" class="t sm mu" text-anchor="middle">Right ventricle</text><text x="328" y="186" class="t sm mu" text-anchor="middle">Left ventricle</text><path d="M190,80 Q206,118 244,138" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3" marker-end="url(#b12u02-cond-arr)"/><ellipse cx="186" cy="72" rx="9" ry="6" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="254" cy="146" rx="9" ry="6" class="acf" stroke="currentColor" stroke-width="1"/><path d="M254,152 L262,184 L270,214" fill="none" class="ac" stroke="currentColor" stroke-width="2.5"/><path d="M270,214 L240,250 L206,280" fill="none" class="ac" stroke="currentColor" stroke-width="1.5"/><path d="M270,214 L300,250 L334,280" fill="none" class="ac" stroke="currentColor" stroke-width="1.5"/><path d="M206,280 Q214,300 236,300" fill="none" class="ac" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/><path d="M334,280 Q326,300 304,300" fill="none" class="ac" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/><line x1="152" y1="72" x2="177" y2="72" class="mu" stroke="currentColor" stroke-width="1"/><text x="148" y="76" class="t" text-anchor="end">SA node</text><line x1="152" y1="146" x2="244" y2="146" class="mu" stroke="currentColor" stroke-width="1"/><text x="148" y="150" class="t" text-anchor="end">AV node</text><line x1="274" y1="170" x2="398" y2="170" class="mu" stroke="currentColor" stroke-width="1"/><text x="402" y="174" class="t sm">AV bundle (bundle of His)</text><line x1="300" y1="250" x2="398" y2="250" class="mu" stroke="currentColor" stroke-width="1"/><text x="402" y="254" class="t sm">Bundle branches</text><line x1="322" y1="300" x2="398" y2="300" class="mu" stroke="currentColor" stroke-width="1"/><text x="402" y="304" class="t sm">Purkinje fibres</text>
+</svg>

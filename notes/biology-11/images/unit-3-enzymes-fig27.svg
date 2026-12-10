@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -13.8 604.8 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Feedback inhibition: threonine, the end product, switches off the first enzyme, E1, by binding its allosteric site.">
+<title>Feedback inhibition: threonine, the end product, switches off the first enzyme, E1, by binding its allosteric site.</title>
+<desc>A row of six boxes from left to right: aspartate, A, B, C, D and threonine, joined by arrows labelled E1 to E5. A curved accent arrow leads from threonine back to E1 and shows that threonine switches E1 off.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<marker id="b11u03-q12-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><rect x="12" y="110" width="62" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="43.0" y="132" class="t sm" text-anchor="middle">Aspartate</text><rect x="102" y="110" width="62" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="133.0" y="132" class="t sm" text-anchor="middle">A</text><rect x="192" y="110" width="62" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="223.0" y="132" class="t sm" text-anchor="middle">B</text><rect x="282" y="110" width="62" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="313.0" y="132" class="t sm" text-anchor="middle">C</text><rect x="372" y="110" width="62" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="403.0" y="132" class="t sm" text-anchor="middle">D</text><rect x="462" y="110" width="62" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="493.0" y="132" class="t sm" text-anchor="middle">Threonine</text><line x1="78" y1="127.0" x2="98" y2="127.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u03-q12-arr)"/><text x="88.0" y="102" class="t sm" text-anchor="middle">E1</text><line x1="168" y1="127.0" x2="188" y2="127.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u03-q12-arr)"/><text x="178.0" y="102" class="t sm" text-anchor="middle">E2</text><line x1="258" y1="127.0" x2="278" y2="127.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u03-q12-arr)"/><text x="268.0" y="102" class="t sm" text-anchor="middle">E3</text><line x1="348" y1="127.0" x2="368" y2="127.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u03-q12-arr)"/><text x="358.0" y="102" class="t sm" text-anchor="middle">E4</text><line x1="438" y1="127.0" x2="458" y2="127.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u03-q12-arr)"/><text x="448.0" y="102" class="t sm" text-anchor="middle">E5</text><path d="M493.0,108 C493.0,30 88.0,30 88.0,88" fill="none" class="ac" stroke-width="2.5" marker-end="url(#b11u03-q12-arr)"/><text x="300" y="24" class="t" text-anchor="middle">Feedback inhibition</text><text x="493.0" y="166" class="t sm" text-anchor="middle">end product</text><text x="270" y="200" class="t sm" text-anchor="middle">Threonine binds the allosteric site of E1 and switches it off.</text>
+</svg>

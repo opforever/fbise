@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15 537.6 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pie chart of the worked example: each slice angle is 3.6^\circ for every 1% of the total, starting at the 12 o&#x27;clock position and moving clockwise.">
+<title>Pie chart of the worked example: each slice angle is 3.6^\circ for every 1% of the total, starting at the 12 o&#x27;clock position and moving clockwise.</title>
+<desc>Pie chart of blood groups A, B, AB and O with slices of 90, 108, 36 and 126 degrees.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u11-bgpie-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><path d="M240.0,125.0 L240.0,45.0 A80,80 0 0 1 320.0,125.0 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="296.6" y1="68.4" x2="307.9" y2="57.1" class="mu" stroke-width="1"/><text x="311.9" y="55.1" class="t" text-anchor="start">Group A</text><text x="311.9" y="70.1" class="t sm" text-anchor="start">90°, 25%</text><path d="M240.0,125.0 L320.0,125.0 A80,80 0 0 1 215.3,201.1 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="287.0" y1="189.7" x2="296.4" y2="202.7" class="mu" stroke-width="1"/><text x="300.4" y="200.7" class="t" text-anchor="start">Group B</text><text x="300.4" y="215.7" class="t sm" text-anchor="start">108°, 30%</text><path d="M240.0,125.0 L215.3,201.1 A80,80 0 0 1 175.3,172.0 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="193.0" y1="189.7" x2="183.6" y2="202.7" class="mu" stroke-width="1"/><text x="179.6" y="200.7" class="t" text-anchor="end">Group AB</text><text x="179.6" y="215.7" class="t sm" text-anchor="end">36°, 10%</text><path d="M240.0,125.0 L175.3,172.0 A80,80 0 0 1 240.0,45.0 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="168.7" y1="88.7" x2="154.5" y2="81.4" class="mu" stroke-width="1"/><text x="150.5" y="79.4" class="t" text-anchor="end">Group O</text><text x="150.5" y="94.4" class="t sm" text-anchor="end">126°, 35%</text>
+</svg>

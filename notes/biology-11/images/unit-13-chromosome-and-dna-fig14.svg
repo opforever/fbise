@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -9.72 604.8 181.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The central dogma of molecular genetics: DNA makes protein through an intermediate RNA, by transcription and then translation. Proteins link the genotype to the phenotype.">
+<title>The central dogma of molecular genetics: DNA makes protein through an intermediate RNA, by transcription and then translation. Proteins link the genotype to the phenotype.</title>
+<desc>DNA with a loop arrow for replication, an arrow labelled transcription to RNA, an arrow labelled translation to protein, and below a long arrow from genotype to phenotype.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u13-cd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="120" y="50" width="70" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="155" y="74" class="t" text-anchor="middle">DNA</text><rect x="300" y="50" width="70" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="335" y="74" class="t" text-anchor="middle">RNA</text><rect x="440" y="50" width="90" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="485" y="74" class="t" text-anchor="middle">protein</text><line x1="192" y1="70" x2="298" y2="70" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u13-cd)"/><text x="245" y="60" class="t sm" text-anchor="middle">transcription</text><line x1="372" y1="70" x2="438" y2="70" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u13-cd)"/><text x="405" y="60" class="t sm" text-anchor="middle">translation</text><path d="M138,50 C138,14 172,14 172,50" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u13-cd)"/><text x="155" y="12" class="t sm" text-anchor="middle">replication</text><text x="155" y="112" class="t sm" text-anchor="middle">gene</text><text x="335" y="112" class="t sm" text-anchor="middle">mRNA</text><text x="485" y="112" class="t sm" text-anchor="middle">enzyme or other protein</text><line x1="12" y1="128" x2="528" y2="128" class="mu" stroke-width="1"/><text x="155" y="148" class="t" text-anchor="middle">genotype</text><text x="485" y="148" class="t" text-anchor="middle">phenotype</text><line x1="210" y1="144" x2="420" y2="144" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u13-cd)"/>
+</svg>

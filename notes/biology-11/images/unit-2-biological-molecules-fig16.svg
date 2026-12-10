@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -14.52 537.6 271.04" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 2.16: An example of enantiomers: D-glucose and L-glucose are mirror images. The circled –OH on the penultimate carbon (C5) decides D or L.">
+<title>Figure 2.16: An example of enantiomers: D-glucose and L-glucose are mirror images. The circled –OH on the penultimate carbon (C5) decides D or L.</title>
+<desc>Two vertical Fischer chains of glucose facing each other across a dashed mirror line; every H and OH is on the opposite side in the two molecules.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u02-f216-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b11u02-f216-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="110" y1="40" x2="110" y2="164" stroke="currentColor" stroke-width="1.5"/><text x="110" y="34" class="t" text-anchor="middle">CHO</text><text x="110" y="180" class="t" text-anchor="middle">CH₂OH</text><line x1="92" y1="64" x2="128" y2="64" stroke="currentColor" stroke-width="1.5"/><text x="88" y="68" class="t" text-anchor="end">H</text><text x="132" y="68" class="t">OH</text><line x1="92" y1="92" x2="128" y2="92" stroke="currentColor" stroke-width="1.5"/><text x="88" y="96" class="t" text-anchor="end">HO</text><text x="132" y="96" class="t">H</text><line x1="92" y1="120" x2="128" y2="120" stroke="currentColor" stroke-width="1.5"/><text x="88" y="124" class="t" text-anchor="end">H</text><text x="132" y="124" class="t">OH</text><line x1="92" y1="148" x2="128" y2="148" stroke="currentColor" stroke-width="1.5"/><text x="88" y="152" class="t" text-anchor="end">H</text><text x="132" y="152" class="t">OH</text><line x1="350" y1="40" x2="350" y2="164" stroke="currentColor" stroke-width="1.5"/><text x="350" y="34" class="t" text-anchor="middle">CHO</text><text x="350" y="180" class="t" text-anchor="middle">CH₂OH</text><line x1="332" y1="64" x2="368" y2="64" stroke="currentColor" stroke-width="1.5"/><text x="328" y="68" class="t" text-anchor="end">HO</text><text x="372" y="68" class="t">H</text><line x1="332" y1="92" x2="368" y2="92" stroke="currentColor" stroke-width="1.5"/><text x="328" y="96" class="t" text-anchor="end">H</text><text x="372" y="96" class="t">OH</text><line x1="332" y1="120" x2="368" y2="120" stroke="currentColor" stroke-width="1.5"/><text x="328" y="124" class="t" text-anchor="end">HO</text><text x="372" y="124" class="t">H</text><line x1="332" y1="148" x2="368" y2="148" stroke="currentColor" stroke-width="1.5"/><text x="328" y="152" class="t" text-anchor="end">HO</text><text x="372" y="152" class="t">H</text><line x1="230" y1="22" x2="230" y2="190" class="mu" stroke-width="1" stroke-dasharray="4 3"/><text x="230" y="16" class="t sm mu" text-anchor="middle">mirror</text><ellipse cx="142" cy="148" rx="17" ry="10" class="ac" fill="none" stroke-width="1.5"/><ellipse cx="318" cy="148" rx="19" ry="10" class="ac" fill="none" stroke-width="1.5"/><text x="110" y="210" class="t" text-anchor="middle">D-glucose</text><text x="350" y="210" class="t" text-anchor="middle">L-glucose</text><text x="110" y="227" class="t sm mu" text-anchor="middle">right-handed: C5 OH on the right</text><text x="350" y="227" class="t sm mu" text-anchor="middle">left-handed: C5 OH on the left</text>
+</svg>

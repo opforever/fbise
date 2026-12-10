@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12 582.4 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.22: in both cases the common tangent at the point of contact C is perpendicular to the line of centres.">
+<title>Figure 11.22: in both cases the common tangent at the point of contact C is perpendicular to the line of centres.</title>
+<desc>Two panels. On the left, two circles with centres A and B touch externally at C. On the right, two circles touch internally at C with B inside the larger circle. In both a vertical tangent through C, in the accent colour, is perpendicular to the line of centres AB through C.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="m10u11-act-ac" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs>
+<circle cx="72.2" cy="95" r="52.8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="158" cy="95" r="33" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="72.2" y1="95" x2="158" y2="95" class="mu" stroke-width="1"/>
+<line x1="125" y1="161" x2="125" y2="29" class="ac" stroke-width="2.5" marker-end="url(#m10u11-act-ac)" marker-start="url(#m10u11-act-ac)"/>
+<polyline points="125,88 132,88 132,95" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="72.2" cy="95" r="3" class="ink"/>
+<text x="72.2" y="84" class="t" text-anchor="middle">A</text>
+<circle cx="158" cy="95" r="3" class="ink"/>
+<text x="158" y="84" class="t" text-anchor="middle">B</text>
+<circle cx="125" cy="95" r="3" class="acf"/>
+<text x="132" y="114" class="t" text-anchor="start">C</text>
+<text x="125" y="183" class="t" text-anchor="middle">touching externally</text>
+<circle cx="323.4" cy="95" r="61.6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="354.2" cy="95" r="30.8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="323.4" y1="95" x2="385" y2="95" class="mu" stroke-width="1"/>
+<line x1="385" y1="161" x2="385" y2="29" class="ac" stroke-width="2.5" marker-end="url(#m10u11-act-ac)" marker-start="url(#m10u11-act-ac)"/>
+<polyline points="385,88 378,88 378,95" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="323.4" cy="95" r="3" class="ink"/>
+<text x="323.4" y="84" class="t" text-anchor="middle">A</text>
+<circle cx="354.2" cy="95" r="3" class="ink"/>
+<text x="354.2" y="84" class="t" text-anchor="middle">B</text>
+<circle cx="385" cy="95" r="3" class="acf"/>
+<text x="392" y="114" class="t" text-anchor="start">C</text>
+<text x="364.2" y="183" class="t" text-anchor="middle">touching internally</text>
+
+</svg>

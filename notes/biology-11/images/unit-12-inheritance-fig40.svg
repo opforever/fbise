@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -12.6 604.8 235.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="How the two genes decide the coat colour of a Labrador retriever: ee is epistatic and makes the dog yellow whatever its B gene.">
+<title>How the two genes decide the coat colour of a Labrador retriever: ee is epistatic and makes the dog yellow whatever its B gene.</title>
+<desc>Decision diagram: if the puppy is ee it is yellow whatever its B gene; otherwise, if it has a B allele it is black and if it is bb it is chocolate.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u12-pp25D-q5-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="270" y="20" class="t" text-anchor="middle">Genotype of a puppy</text><rect x="190" y="32" width="160" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270" y="54" class="t" text-anchor="middle">Is it ee ?</text><line x1="190" y1="49" x2="130" y2="49" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u12-pp25D-q5-arr)"/><text x="160" y="40" class="t sm" text-anchor="middle">yes</text><line x1="350" y1="49" x2="410" y2="49" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u12-pp25D-q5-arr)"/><text x="380" y="40" class="t sm" text-anchor="middle">no</text><rect x="20" y="32" width="108" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="2.5"/><text x="74" y="54" class="t" text-anchor="middle">yellow</text><rect x="412" y="32" width="110" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="467" y="54" class="t" text-anchor="middle">has B ?</text><line x1="484" y1="66" x2="484" y2="102" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u12-pp25D-q5-arr)"/><text x="506" y="90" class="t sm" text-anchor="middle">no</text><line x1="440" y1="66" x2="370" y2="102" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u12-pp25D-q5-arr)"/><text x="380" y="82" class="t sm" text-anchor="middle">yes</text><rect x="322" y="104" width="96" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="370" y="126" class="t" text-anchor="middle">black</text><rect x="436" y="104" width="96" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="484" y="126" class="t" text-anchor="middle">chocolate</text><text x="74" y="90" class="t sm">the E gene is epistatic:</text><text x="74" y="106" class="t sm">ee hides B and b</text><text x="270" y="186" class="t sm mu" text-anchor="middle">ee yellow (B and b hidden); E_ with B_ black; E_ with bb chocolate</text>
+</svg>

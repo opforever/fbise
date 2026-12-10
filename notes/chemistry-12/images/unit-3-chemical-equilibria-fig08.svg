@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -20.16 582.4 376.32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Partition of a solute X between ether (upper layer) and water (lower layer). At equilibrium the ratio of its concentrations in the two layers is constant.">
+<title>Partition of a solute X between ether (upper layer) and water (lower layer). At equilibrium the ratio of its concentrations in the two layers is constant.</title>
+<desc>Separatory funnel with an upper ether layer and a lower water layer. Solute particles are present in both layers, more in the ether layer. Labels show the stopcock and the equilibrium X in water to X in ether.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><clipPath id="u3-pc-clip"><path d="M190,55 C120,80 110,150 150,190 L193,238 L207,238 L250,190 C290,150 280,80 210,55 Z"/></clipPath></defs>
+<g clip-path="url(#u3-pc-clip)">
+<rect x="100" y="86" width="200" height="60" class="soft"/>
+<rect x="100" y="146" width="200" height="100" class="soft"/>
+<line x1="100" y1="146" x2="300" y2="146" stroke="currentColor" stroke-width="1"/>
+</g>
+<path d="M190,30 L190,55 C120,80 110,150 150,190 L193,238 L193,284 L207,284 L207,238 L250,190 C290,150 280,80 210,55 L210,30" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="184" y="16" width="32" height="15" rx="3" class="muf"/>
+<rect x="178" y="252" width="44" height="9" rx="2" class="muf"/>
+<circle cx="150" cy="108" r="4" class="acf"/>
+<circle cx="200" cy="100" r="4" class="acf"/>
+<circle cx="250" cy="108" r="4" class="acf"/>
+<circle cx="176" cy="130" r="4" class="acf"/>
+<circle cx="226" cy="128" r="4" class="acf"/>
+<circle cx="180" cy="172" r="4" class="acf"/>
+<circle cx="214" cy="200" r="4" class="acf"/>
+<line x1="270" y1="104" x2="314" y2="104" class="mu" stroke-width="1"/>
+<text x="320" y="108" class="t">ether layer (upper)</text>
+<text x="320" y="124" class="t sm mu">less dense than water</text>
+<line x1="246" y1="182" x2="314" y2="182" class="mu" stroke-width="1"/>
+<text x="320" y="186" class="t">water layer (lower)</text>
+<text x="320" y="202" class="t sm mu">denser</text>
+<circle cx="326" cy="232" r="4" class="acf"/>
+<text x="338" y="237" class="t">solute X</text>
+<text x="230" y="262" class="t sm">stopcock</text>
+<text x="20" y="306" class="t">X (in water) ⇌ X (in ether)</text>
+<text x="20" y="324" class="t">K<tspan font-size="11" dy="3">pc</tspan><tspan dy="-3"> = [X in ether] / [X in water]</tspan></text>
+
+</svg>

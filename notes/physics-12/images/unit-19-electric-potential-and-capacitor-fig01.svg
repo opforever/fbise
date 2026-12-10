@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -16.2 582.4 302.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fig. 19.1: A test charge + q 0 between oppositely charged plates. The field pushes it towards the negative plate, so moving it from B to A needs work, which is stored as potential energy.">
+<title>Fig. 19.1: A test charge + q 0 between oppositely charged plates. The field pushes it towards the negative plate, so moving it from B to A needs work, which is stored as potential energy.</title>
+<desc>Two horizontal plates, positive on top and negative below, with downward field lines. A positive test charge at B is moved up to A against the field; the field force q0E acts downward.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u19-epe-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker><marker id="u19-epe-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="u19-epe-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="40" y="22" width="440" height="16" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="40" y="232" width="440" height="16" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="60" y="35" class="t" text-anchor="middle">+</text><text x="60" y="245" class="t" text-anchor="middle">−</text><text x="100" y="35" class="t" text-anchor="middle">+</text><text x="100" y="245" class="t" text-anchor="middle">−</text><text x="140" y="35" class="t" text-anchor="middle">+</text><text x="140" y="245" class="t" text-anchor="middle">−</text><text x="180" y="35" class="t" text-anchor="middle">+</text><text x="180" y="245" class="t" text-anchor="middle">−</text><text x="220" y="35" class="t" text-anchor="middle">+</text><text x="220" y="245" class="t" text-anchor="middle">−</text><text x="260" y="35" class="t" text-anchor="middle">+</text><text x="260" y="245" class="t" text-anchor="middle">−</text><text x="300" y="35" class="t" text-anchor="middle">+</text><text x="300" y="245" class="t" text-anchor="middle">−</text><text x="340" y="35" class="t" text-anchor="middle">+</text><text x="340" y="245" class="t" text-anchor="middle">−</text><text x="380" y="35" class="t" text-anchor="middle">+</text><text x="380" y="245" class="t" text-anchor="middle">−</text><text x="420" y="35" class="t" text-anchor="middle">+</text><text x="420" y="245" class="t" text-anchor="middle">−</text><text x="460" y="35" class="t" text-anchor="middle">+</text><text x="460" y="245" class="t" text-anchor="middle">−</text><line x1="75" y1="42" x2="75" y2="226" class="mu" stroke-width="1.5" marker-end="url(#u19-epe-m)"/><line x1="135" y1="42" x2="135" y2="226" class="mu" stroke-width="1.5" marker-end="url(#u19-epe-m)"/><line x1="195" y1="42" x2="195" y2="226" class="mu" stroke-width="1.5" marker-end="url(#u19-epe-m)"/><line x1="455" y1="42" x2="455" y2="226" class="mu" stroke-width="1.5" marker-end="url(#u19-epe-m)"/><text x="205" y="140" class="t">E</text><circle cx="285" cy="70" r="3.5" class="ink"/><text x="297" y="75" class="t">A</text><circle cx="285" cy="175" r="8" class="acf"/><text x="270" y="180" class="t" text-anchor="end">+q<tspan font-size="11" dy="4">0</tspan></text><text x="298" y="180" class="t">B</text><line x1="285" y1="163" x2="285" y2="84" class="ac" stroke-width="1.5" marker-end="url(#u19-epe-a)"/><text x="297" y="115" class="t ac">moved from B to A</text><text x="297" y="132" class="t ac">(against E)</text><line x1="285" y1="187" x2="285" y2="222" stroke="currentColor" stroke-width="1.5" marker-end="url(#u19-epe-k)"/><text x="297" y="214" class="t">F = q<tspan font-size="11" dy="4">0</tspan><tspan dy="-4">E</tspan></text>
+</svg>

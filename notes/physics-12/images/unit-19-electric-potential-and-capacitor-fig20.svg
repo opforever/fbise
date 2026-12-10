@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -14.88 537.6 277.76" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fig. 19.7 (a): Charging circuit.">
+<title>Fig. 19.7 (a): Charging circuit.</title>
+<desc>RC circuit with the switch at 1: the battery charges the capacitor through the resistor.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u19-lq6c-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><polyline points="60,130 60,50 166,50" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="60,140 60,210 420,210 420,140" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="46" y1="130" x2="74" y2="130" stroke="currentColor" stroke-width="1.5"/><line x1="53" y1="140" x2="67" y2="140" stroke="currentColor" stroke-width="3.2"/><text x="38" y="140" class="t" text-anchor="end">ε</text><text x="80" y="126" class="t sm" text-anchor="middle">+</text><circle cx="170" cy="50" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="170" cy="92" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="170" y="36" class="t" text-anchor="middle">1</text><text x="158" y="97" class="t" text-anchor="end">2</text><polyline points="170,96 170,210" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="170" cy="210" r="3.5" class="ink"/><circle cx="215" cy="70" r="3.5" class="ink"/><line x1="215" y1="70" x2="174" y2="52" stroke="currentColor" stroke-width="1.5"/><polyline points="215,70 260,70" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="260,70 263.3,63 270.0,77 276.7,63 283.3,77 290.0,63 296.7,77 303.3,63 310.0,77 316.7,63 323.3,77 330.0,63 336.7,77 340,70" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="340,70 420,70 420,130" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="407" y1="130" x2="433" y2="130" stroke="currentColor" stroke-width="2.5"/><line x1="407" y1="140" x2="433" y2="140" stroke="currentColor" stroke-width="2.5"/><text x="442" y="140" class="t">C</text><text x="300" y="54" class="t" text-anchor="middle">R</text><polyline points="100,198 100,62 158,62 203,84 406,84 406,198 110,198" fill="none" class="ac" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#u19-lq6c-a)"/><text x="250" y="238" class="t ac" text-anchor="middle">charging current path (switch at 1)</text>
+</svg>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12.9 582.4 240.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.27: a cyclic trapezium ABCD with AB\parallel DC (arrows). The diagonals AC and BD are drawn lightly.">
+<title>Figure 10.27: a cyclic trapezium ABCD with AB\parallel DC (arrows). The diagonals AC and BD are drawn lightly.</title>
+<desc>A circle with a trapezium ABCD inscribed in it. The top side AB and the bottom side DC are parallel and are marked with arrows. The legs AD and BC are equal and the diagonals AC and BD are drawn lightly.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<circle cx="260" cy="100" r="80" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<polygon points="190.7,60 329.3,60 325.5,145.9 194.5,145.9" fill="none" class="ac" stroke-width="1.5"/>
+<polygon points="267,60 256,64 256,56" class="ink"/>
+<polygon points="267,145.9 256,149.9 256,141.9" class="ink"/>
+<line x1="190.7" y1="60" x2="325.5" y2="145.9" class="mu" stroke-width="1"/>
+<line x1="329.3" y1="60" x2="194.5" y2="145.9" class="mu" stroke-width="1"/>
+<circle cx="190.7" cy="60" r="3" class="ink"/>
+<circle cx="329.3" cy="60" r="3" class="ink"/>
+<circle cx="325.5" cy="145.9" r="3" class="ink"/>
+<circle cx="194.5" cy="145.9" r="3" class="ink"/>
+<text x="181.2" y="59" class="t" text-anchor="end">A</text>
+<text x="338.8" y="59" class="t" text-anchor="start">B</text>
+<text x="334.5" y="156.7" class="t" text-anchor="start">C</text>
+<text x="185.5" y="156.7" class="t" text-anchor="end">D</text>
+
+</svg>

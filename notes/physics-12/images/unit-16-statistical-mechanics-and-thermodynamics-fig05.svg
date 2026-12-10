@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -18 537.6 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hydrostatic equilibrium in a star. The outward pressure from the hot core balances the inward pull of gravity at every depth, so the star neither collapses nor expands (book Fig. 16.4).">
+<title>Hydrostatic equilibrium in a star. The outward pressure from the hot core balances the inward pull of gravity at every depth, so the star neither collapses nor expands (book Fig. 16.4).</title>
+<desc>A star drawn as a large circle with a small core. Accent arrows point outwards from the core labelled pressure. Dark arrows point inwards from outside labelled gravity. A legend lists outward gas, radiation and degeneracy pressure and inward gravity.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="u16-hydro-n-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="u16-hydro-n-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs>
+<circle cx="190" cy="150" r="110" class="soft" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="190" cy="150" r="28" class="soft"/>
+<text x="176" y="155" class="t">core</text>
+<line x1="224.0" y1="150.0" x2="282.0" y2="150.0" class="ac" stroke-width="2.5" marker-end="url(#u16-hydro-n-b)"/><line x1="190.0" y1="116.0" x2="190.0" y2="58.0" class="ac" stroke-width="2.5" marker-end="url(#u16-hydro-n-b)"/><line x1="156.0" y1="150.0" x2="98.0" y2="150.0" class="ac" stroke-width="2.5" marker-end="url(#u16-hydro-n-b)"/><line x1="190.0" y1="184.0" x2="190.0" y2="242.0" class="ac" stroke-width="2.5" marker-end="url(#u16-hydro-n-b)"/><line x1="297.5" y1="42.5" x2="270.6" y2="69.4" stroke="currentColor" stroke-width="2.5" marker-end="url(#u16-hydro-n-a)"/><line x1="82.5" y1="42.5" x2="109.4" y2="69.4" stroke="currentColor" stroke-width="2.5" marker-end="url(#u16-hydro-n-a)"/><line x1="82.5" y1="257.5" x2="109.4" y2="230.6" stroke="currentColor" stroke-width="2.5" marker-end="url(#u16-hydro-n-a)"/><line x1="297.5" y1="257.5" x2="270.6" y2="230.6" stroke="currentColor" stroke-width="2.5" marker-end="url(#u16-hydro-n-a)"/>
+<text x="302" y="36" class="t">gravity</text>
+<text x="228" y="134" class="t ac">pressure</text>
+<text x="330" y="160" class="t ac">Outward:</text>
+<text x="330" y="178" class="t sm">gas (thermal) pressure,</text>
+<text x="330" y="194" class="t sm">radiation pressure,</text>
+<text x="330" y="210" class="t sm">degeneracy pressure</text>
+<text x="330" y="240" class="t">Inward:</text>
+<text x="330" y="258" class="t sm">gravity of the star</text>
+
+</svg>

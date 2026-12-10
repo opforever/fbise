@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -20.16 604.8 376.32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Both kinds of respiration begin with glycolysis. The pyruvate then goes to one of two fates, depending on oxygen (accent: ATP yield).">
+<title>Both kinds of respiration begin with glycolysis. The pyruvate then goes to one of two fates, depending on oxygen (accent: ATP yield).</title>
+<desc>Flow chart: glucose to glycolysis in the cytoplasm to two pyruvate. Without oxygen the pyruvate gives lactic acid or ethanol plus carbon dioxide, with only 2 ATP (anaerobic respiration). With oxygen it gives carbon dioxide and water through the Krebs cycle and electron transport chain, with 36 ATP in eukaryotes or 38 ATP in prokaryotes (aerobic respiration).</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u04-ar-ed36e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b11u04-ac-ed36e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="b11u04-mu-ed36e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><rect x="190" y="14" width="160" height="34" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="270.0" y="36.0" class="t" text-anchor="middle">glucose</text><line x1="270" y1="48" x2="270" y2="78" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04-ar-ed36e)"/><rect x="170" y="78" width="200" height="34" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="270.0" y="100.0" class="t" text-anchor="middle">glycolysis (cytoplasm)</text><line x1="270" y1="112" x2="270" y2="142" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04-ar-ed36e)"/><rect x="190" y="142" width="160" height="34" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="270.0" y="164.0" class="t" text-anchor="middle">2 pyruvate</text><line x1="220" y1="176" x2="120" y2="222" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04-ar-ed36e)"/><text x="60" y="206" class="t sm" text-anchor="middle">no oxygen</text><line x1="320" y1="176" x2="420" y2="222" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04-ar-ed36e)"/><text x="480" y="206" class="t sm" text-anchor="middle">oxygen present</text><rect x="10" y="222" width="230" height="44" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="125.0" y="241.0" class="t" text-anchor="middle">lactic acid, or</text><text x="125.0" y="257.0" class="t sm" text-anchor="middle">ethanol + CO₂</text><rect x="300" y="222" width="230" height="44" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="415.0" y="241.0" class="t" text-anchor="middle">CO₂ + H₂O</text><text x="415.0" y="257.0" class="t sm" text-anchor="middle">(Krebs cycle, ETC)</text><text x="125" y="290" class="t" text-anchor="middle">anaerobic respiration</text><text x="125" y="308" class="t ac" text-anchor="middle">2 ATP only</text><text x="415" y="290" class="t" text-anchor="middle">aerobic respiration</text><text x="415" y="308" class="t ac" text-anchor="middle">36 ATP (eukaryotes)</text><text x="415" y="324" class="t ac" text-anchor="middle">38 ATP (prokaryotes)</text>
+</svg>

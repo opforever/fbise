@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -18 537.6 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 6.4: Islets of Langerhans among the acinar cells of the pancreas. Beta cells (insulin) form most of the islet, and alpha cells (glucagon) lie at its edge.">
+<title>Figure 6.4: Islets of Langerhans among the acinar cells of the pancreas. Beta cells (insulin) form most of the islet, and alpha cells (glucagon) lie at its edge.</title>
+<desc>A pale region of acinar cells with a large islet of Langerhans in the middle, containing many dark beta cells and fewer alpha cells at its edge.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u06-long-q9-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="ink" stroke="none"/></marker></defs><ellipse cx="150" cy="165" rx="140" ry="120" stroke="none" stroke-width="1.5" class="soft"/><circle cx="60" cy="110" r="6" class="muf" stroke="none"/><circle cx="90" cy="88" r="6" class="muf" stroke="none"/><circle cx="120" cy="126" r="6" class="muf" stroke="none"/><circle cx="60" cy="170" r="6" class="muf" stroke="none"/><circle cx="100" cy="192" r="6" class="muf" stroke="none"/><circle cx="140" cy="212" r="6" class="muf" stroke="none"/><circle cx="60" cy="224" r="6" class="muf" stroke="none"/><circle cx="170" cy="236" r="6" class="muf" stroke="none"/><circle cx="120" cy="252" r="6" class="muf" stroke="none"/><circle cx="200" cy="246" r="6" class="muf" stroke="none"/><circle cx="40" cy="262" r="6" class="muf" stroke="none"/><circle cx="230" cy="226" r="6" class="muf" stroke="none"/><circle cx="150" cy="70" r="6" class="muf" stroke="none"/><circle cx="120" cy="60" r="6" class="muf" stroke="none"/><circle cx="230" cy="130" r="52" class="soft ac" stroke-width="2.5"/><circle cx="214" cy="114" r="5" class="ink" stroke="none"/><circle cx="232" cy="108" r="5" class="ink" stroke="none"/><circle cx="250" cy="112" r="5" class="ink" stroke="none"/><circle cx="222" cy="128" r="5" class="ink" stroke="none"/><circle cx="242" cy="126" r="5" class="ink" stroke="none"/><circle cx="262" cy="128" r="5" class="ink" stroke="none"/><circle cx="212" cy="146" r="5" class="ink" stroke="none"/><circle cx="232" cy="146" r="5" class="ink" stroke="none"/><circle cx="252" cy="150" r="5" class="ink" stroke="none"/><circle cx="224" cy="162" r="5" class="ink" stroke="none"/><circle cx="246" cy="164" r="5" class="ink" stroke="none"/><circle cx="190" cy="104" r="5" class="muf" stroke="none"/><circle cx="262" cy="92" r="5" class="muf" stroke="none"/><circle cx="230" cy="84" r="5" class="muf" stroke="none"/><circle cx="272" cy="138" r="5" class="muf" stroke="none"/><circle cx="204" cy="166" r="5" class="muf" stroke="none"/><line x1="267" y1="92" x2="326" y2="92" stroke="currentColor" stroke-width="1" class="mu"/><text x="330" y="96" class="t" text-anchor="start">Alpha cells (glucagon)</text><line x1="255" y1="112" x2="326" y2="112" stroke="currentColor" stroke-width="1" class="mu"/><text x="330" y="116" class="t" text-anchor="start">Beta cells (insulin)</text><line x1="278" y1="150" x2="326" y2="150" stroke="currentColor" stroke-width="1" class="mu"/><text x="330" y="154" class="t" text-anchor="start">Islet of Langerhans</text><line x1="272" y1="200" x2="326" y2="200" stroke="currentColor" stroke-width="1" class="mu"/><circle cx="268" cy="200" r="6" class="muf" stroke="none"/><text x="330" y="204" class="t" text-anchor="start">Acinar cells</text>
+</svg>

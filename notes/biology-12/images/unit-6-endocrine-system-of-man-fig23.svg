@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -28.2 627.2 526.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 6.1: Major endocrine glands and their locations in the human body (schematic front view).">
+<title>Figure 6.1: Major endocrine glands and their locations in the human body (schematic front view).</title>
+<desc>Front view of the body with the endocrine glands marked by dots and labelled: pineal gland, hypothalamus, pituitary gland, parathyroid glands, thyroid gland, thymus, pancreas, adrenal glands and gonads.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u06-short-q9-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="ink" stroke="none"/></marker></defs><ellipse cx="280" cy="72" rx="38" ry="44" stroke="none" stroke-width="1.5" class="soft"/><rect x="262" y="110" width="36" height="24" rx="0" stroke="none" stroke-width="1.5" class="soft"/><rect x="212" y="128" width="136" height="178" rx="26" stroke="none" stroke-width="1.5" class="soft"/><rect x="158" y="140" width="44" height="170" rx="22" stroke="none" stroke-width="1.5" class="soft"/><rect x="358" y="140" width="44" height="170" rx="22" stroke="none" stroke-width="1.5" class="soft"/><rect x="226" y="296" width="48" height="160" rx="22" stroke="none" stroke-width="1.5" class="soft"/><rect x="286" y="296" width="48" height="160" rx="22" stroke="none" stroke-width="1.5" class="soft"/><line x1="276" y1="44" x2="150" y2="44" stroke="currentColor" stroke-width="1" class="mu"/><circle cx="280" cy="44" r="4.5" class="acf" stroke="none"/><text x="146" y="48" class="t" text-anchor="end">Pineal gland</text><line x1="272" y1="68" x2="150" y2="68" stroke="currentColor" stroke-width="1" class="mu"/><circle cx="276" cy="68" r="4.5" class="acf" stroke="none"/><text x="146" y="72" class="t" text-anchor="end">Hypothalamus</text><line x1="276" y1="90" x2="150" y2="90" stroke="currentColor" stroke-width="1" class="mu"/><circle cx="280" cy="90" r="4.5" class="acf" stroke="none"/><text x="146" y="94" class="t" text-anchor="end">Pituitary gland</text><line x1="258" y1="124" x2="150" y2="124" stroke="currentColor" stroke-width="1" class="mu"/><circle cx="262" cy="124" r="4.5" class="acf" stroke="none"/><text x="146" y="128" class="t" text-anchor="end">Parathyroid glands</text><line x1="232" y1="244" x2="150" y2="244" stroke="currentColor" stroke-width="1" class="mu"/><circle cx="236" cy="244" r="4.5" class="acf" stroke="none"/><text x="146" y="248" class="t" text-anchor="end">Adrenal glands</text><line x1="286" y1="116" x2="418" y2="116" stroke="currentColor" stroke-width="1" class="mu"/><circle cx="282" cy="116" r="4.5" class="acf" stroke="none"/><text x="422" y="120" class="t" text-anchor="start">Thyroid gland</text><line x1="284" y1="170" x2="418" y2="170" stroke="currentColor" stroke-width="1" class="mu"/><circle cx="280" cy="170" r="4.5" class="acf" stroke="none"/><text x="422" y="174" class="t" text-anchor="start">Thymus</text><line x1="308" y1="214" x2="418" y2="214" stroke="currentColor" stroke-width="1" class="mu"/><circle cx="304" cy="214" r="4.5" class="acf" stroke="none"/><text x="422" y="218" class="t" text-anchor="start">Pancreas</text><line x1="328" y1="244" x2="418" y2="244" stroke="currentColor" stroke-width="1" class="mu"/><circle cx="324" cy="244" r="4.5" class="acf" stroke="none"/><text x="422" y="248" class="t" text-anchor="start">Adrenal glands</text><line x1="284" y1="292" x2="418" y2="292" stroke="currentColor" stroke-width="1" class="mu"/><circle cx="280" cy="292" r="4.5" class="acf" stroke="none"/><text x="422" y="296" class="t" text-anchor="start">Gonads</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -5.04 582.4 94.08" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 4.5: Ali can travel any distance from 0 to 17.5 km . Both end points are included.">
+<title>Figure 4.5: Ali can travel any distance from 0 to 17.5 km . Both end points are included.</title>
+<desc>Number line from 0 to 20 with closed circles at 0 and 17.5 and the segment between them marked.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="m10u04-w1-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="m10u04-w1-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3.4" markerHeight="3.4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="12" y1="52" x2="508" y2="52" stroke="currentColor" stroke-width="1.5" marker-start="url(#m10u04-w1-a)" marker-end="url(#m10u04-w1-a)"/><line x1="36" y1="48" x2="36" y2="56" stroke="currentColor" stroke-width="1"/><text x="36" y="72" class="t sm" text-anchor="middle">0</text><line x1="148" y1="48" x2="148" y2="56" stroke="currentColor" stroke-width="1"/><text x="148" y="72" class="t sm" text-anchor="middle">5</text><line x1="260" y1="48" x2="260" y2="56" stroke="currentColor" stroke-width="1"/><text x="260" y="72" class="t sm" text-anchor="middle">10</text><line x1="372" y1="48" x2="372" y2="56" stroke="currentColor" stroke-width="1"/><text x="372" y="72" class="t sm" text-anchor="middle">15</text><line x1="428" y1="48" x2="428" y2="56" stroke="currentColor" stroke-width="1"/><text x="428" y="72" class="t sm" text-anchor="middle">17.5</text><line x1="484" y1="48" x2="484" y2="56" stroke="currentColor" stroke-width="1"/><text x="484" y="72" class="t sm" text-anchor="middle">20</text><line x1="36" y1="52" x2="428" y2="52" class="ac" stroke-width="2.5"/><circle cx="36" cy="52" r="4.5" class="acf"/><circle cx="428" cy="52" r="4.5" class="acf"/><text x="232" y="24" class="t ac" text-anchor="middle">0≤x≤17.5</text>
+</svg>

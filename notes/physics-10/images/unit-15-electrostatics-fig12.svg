@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -12 604.8 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A neutral ball is first attracted to a positive rod by polarization, then repelled after touching it.">
+<title>A neutral ball is first attracted to a positive rod by polarization, then repelled after touching it.</title>
+<desc>Left: a positive rod near a neutral foil ball on a thread, with minus on the near side and plus on the far side of the ball and an arrow towards the rod. Right: after contact the ball carries plus only and an arrow shows it moving away from the rod.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u15-polb-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ac"/></marker></defs><line x1="150.0" y1="14.0" x2="250.0" y2="14.0" stroke="currentColor" stroke-width="2.5"/><line x1="200.0" y1="14.0" x2="200.0" y2="64.0" class="mu" stroke-width="1"/><circle cx="200.0" cy="80.0" r="16" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="192.0" y="84.0" class="t sm" text-anchor="middle">−</text><text x="208.0" y="84.0" class="t sm" text-anchor="middle">+</text><rect x="30.0" y="72.0" width="90.0" height="16.0" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="48.0" y="84.0" class="t" text-anchor="middle">+</text><text x="72.0" y="84.0" class="t" text-anchor="middle">+</text><text x="96.0" y="84.0" class="t" text-anchor="middle">+</text><line x1="176.0" y1="80.0" x2="130.0" y2="80.0" class="ac" stroke-width="1.5" marker-end="url(#p10u15-polb-a)"/><text x="75.0" y="56.0" class="t sm" text-anchor="middle">positive rod</text><text x="200.0" y="120.0" class="t sm" text-anchor="middle">neutral foil ball</text><text x="200.0" y="170.0" class="t" text-anchor="middle">(a) ball swings to the rod</text><line x1="420.0" y1="14.0" x2="520.0" y2="14.0" stroke="currentColor" stroke-width="2.5"/><line x1="470.0" y1="14.0" x2="470.0" y2="64.0" class="mu" stroke-width="1"/><circle cx="470.0" cy="80.0" r="16" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="470.0" y="84.0" class="t sm" text-anchor="middle">+</text><rect x="300.0" y="72.0" width="90.0" height="16.0" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="318.0" y="84.0" class="t" text-anchor="middle">+</text><text x="342.0" y="84.0" class="t" text-anchor="middle">+</text><text x="366.0" y="84.0" class="t" text-anchor="middle">+</text><line x1="494.0" y1="80.0" x2="526.0" y2="80.0" class="ac" stroke-width="1.5" marker-end="url(#p10u15-polb-a)"/><text x="470.0" y="120.0" class="t sm" text-anchor="middle">ball now positive</text><text x="440.0" y="170.0" class="t" text-anchor="middle">(b) after touching: repelled</text>
+</svg>

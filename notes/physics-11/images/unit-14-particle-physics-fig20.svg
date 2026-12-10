@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -13.8 627.2 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 14.19: Linear accelerator. The drift tubes (marked + and − at one instant) are joined alternately to a high-frequency AC supply; the beam gains energy in the gaps between the tubes.">
+<title>Figure 14.19: Linear accelerator. The drift tubes (marked + and − at one instant) are joined alternately to a high-frequency AC supply; the beam gains energy in the gaps between the tubes.</title>
+<desc>A straight vacuum chamber with an ion source at the left, four drift tubes of increasing length joined alternately to the two terminals of a high-frequency AC supply, a particle beam passing through the tubes, and a target at the right.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u14-la-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u14-la-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="70" y="100" width="380" height="56" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="106" y="114" width="24" height="28" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="118" y="133" class="t sm" text-anchor="middle">+</text><rect x="172" y="114" width="36" height="28" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="190" y="133" class="t sm" text-anchor="middle">−</text><rect x="248" y="114" width="50" height="28" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="273" y="133" class="t sm" text-anchor="middle">+</text><rect x="340" y="114" width="64" height="28" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="372" y="133" class="t sm" text-anchor="middle">−</text><line x1="70" y1="128" x2="506" y2="128" class="ac" stroke-width="1.5" marker-end="url(#p11u14-la-a)"/><rect x="8" y="114" width="62" height="28" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="522" cy="128" r="12" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="280" cy="42" r="16" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M272,42 C275,34 278,34 280,42 C282,50 285,50 288,42" stroke="currentColor" stroke-width="1.5" fill="none"/><text x="280" y="14" class="t sm" text-anchor="middle">high-frequency AC supply</text><polyline points="264,42 118,42 118,114" stroke="currentColor" stroke-width="1" fill="none"/><line x1="253" y1="42" x2="253" y2="114" stroke="currentColor" stroke-width="1"/><polyline points="296,42 372,42 372,114" stroke="currentColor" stroke-width="1" fill="none"/><path d="M372,80 H259 A6 6 0 0 0 247 80 H190 V114" stroke="currentColor" stroke-width="1" fill="none"/><line x1="39" y1="186" x2="39" y2="160" class="mu" stroke-width="1"/><text x="39" y="200" class="t sm" text-anchor="middle">ion source</text><line x1="190" y1="186" x2="190" y2="144" class="mu" stroke-width="1"/><text x="190" y="200" class="t sm" text-anchor="middle">drift tubes</text><line x1="395" y1="186" x2="395" y2="160" class="mu" stroke-width="1"/><text x="395" y="200" class="t sm" text-anchor="middle">vacuum chamber</text><line x1="522" y1="186" x2="522" y2="144" class="mu" stroke-width="1"/><text x="522" y="200" class="t sm" text-anchor="middle">target</text><line x1="488" y1="98" x2="488" y2="124" class="mu" stroke-width="1"/><text x="488" y="90" class="t sm ac" text-anchor="middle">particle beam</text>
+</svg>

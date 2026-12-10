@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -17.76 560 331.52" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 5.1: Structure of bacteriophage. The head holds the DNA, the contractile sheath surrounds the hollow tail, and the base plate carries the tail pins and tail fibres that bind to the bacterium.">
+<title>Figure 5.1: Structure of bacteriophage. The head holds the DNA, the contractile sheath surrounds the hollow tail, and the base plate carries the tail pins and tail fibres that bind to the bacterium.</title>
+<desc>Drawing of a bacteriophage with an icosahedral head containing DNA, a collar, a striped contractile tail sheath, a base plate with tail pins and long bent tail fibres, each part labelled.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u05-phage-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><polygon points="230.0,12.0 188.4,36.0 188.4,84.0 230.0,108.0 271.6,84.0 271.6,36.0" class="soft" stroke="currentColor" stroke-width="1.5"/><polygon points="230.0,12.0 188.4,84.0 271.6,84.0" fill="none" class="mu" stroke-width="1"/><path d="M208 62 q4.5 -12 9 0 t9 0 t9 0 t9 0 t9 0" fill="none" class="ac" stroke-width="1.5"/><rect x="213" y="108" width="34" height="8" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="218" y="116" width="24" height="88" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="218" y1="126" x2="242" y2="126" class="mu" stroke-width="1"/><line x1="218" y1="136" x2="242" y2="136" class="mu" stroke-width="1"/><line x1="218" y1="146" x2="242" y2="146" class="mu" stroke-width="1"/><line x1="218" y1="156" x2="242" y2="156" class="mu" stroke-width="1"/><line x1="218" y1="166" x2="242" y2="166" class="mu" stroke-width="1"/><line x1="218" y1="176" x2="242" y2="176" class="mu" stroke-width="1"/><line x1="218" y1="186" x2="242" y2="186" class="mu" stroke-width="1"/><line x1="218" y1="196" x2="242" y2="196" class="mu" stroke-width="1"/><line x1="226" y1="204" x2="226" y2="204" class="mu" stroke-width="1"/><rect x="206" y="204" width="48" height="10" rx="0" class="soft" stroke="currentColor" stroke-width="2.5"/><line x1="216" y1="214" x2="216" y2="232" stroke="currentColor" stroke-width="1.5"/><line x1="244" y1="214" x2="244" y2="232" stroke="currentColor" stroke-width="1.5"/><path d="M208 214 L174 240 L146 280" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M252 214 L286 240 L314 280" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="271.6" y1="60" x2="160" y2="60" class="mu" stroke-width="1"/><text x="154" y="64" class="t" text-anchor="end">Head</text><line x1="271.6" y1="48" x2="300" y2="48" class="mu" stroke-width="1"/><text x="306" y="52" class="t" text-anchor="start">Capsid (protein coat)</text><line x1="254" y1="62" x2="300" y2="84" class="mu" stroke-width="1"/><text x="306" y="88" class="t" text-anchor="start">DNA</text><line x1="247" y1="112" x2="300" y2="112" class="mu" stroke-width="1"/><text x="306" y="116" class="t" text-anchor="start">Neck (collar)</text><line x1="242" y1="156" x2="300" y2="156" class="mu" stroke-width="1"/><text x="306" y="160" class="t" text-anchor="start">Tail: contractile sheath</text><line x1="254" y1="209" x2="300" y2="219" class="mu" stroke-width="1"/><text x="306" y="223" class="t" text-anchor="start">Base plate</text><line x1="244" y1="232" x2="244" y2="266" class="mu" stroke-width="1"/><text x="244" y="282" class="t" text-anchor="middle">Tail pins</text><line x1="174" y1="240" x2="160" y2="240" class="mu" stroke-width="1"/><text x="154" y="244" class="t" text-anchor="end">Tail fibre</text>
+</svg>

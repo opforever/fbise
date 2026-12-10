@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -12 537.6 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 14.19: Linear accelerator: the drift tubes alternate in polarity, and the beam is accelerated across each gap.">
+<title>Figure 14.19: Linear accelerator: the drift tubes alternate in polarity, and the beam is accelerated across each gap.</title>
+<desc>Linear accelerator: an ion source at the left, a row of drift tubes of increasing length inside a vacuum chamber, and a target at the right.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u14-l11-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><circle cx="240" cy="30" r="11" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M232 30 q4 -6 8 0 t8 0" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="262" y="34" class="t sm mu">oscillator</text><rect x="70" y="82" width="340" height="56" fill="none" class="mu" stroke-width="1"/><text x="300" y="158" class="t sm mu">vacuum chamber</text><rect x="100" y="92" width="30" height="36" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="115" y="74" text-anchor="middle" class="t">+</text><rect x="140" y="92" width="40" height="36" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="160" y="74" text-anchor="middle" class="t">−</text><rect x="190" y="92" width="54" height="36" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="217" y="74" text-anchor="middle" class="t">+</text><rect x="254" y="92" width="70" height="36" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="289" y="74" text-anchor="middle" class="t">−</text><rect x="334" y="92" width="66" height="36" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="367" y="74" text-anchor="middle" class="t">+</text><circle cx="52" cy="110" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="14" y="170" class="t sm">ion source</text><line x1="62" y1="110" x2="462" y2="110" class="ac" stroke-width="2.5" marker-end="url(#p11u14-l11-a)"/><rect x="464" y="92" width="10" height="36" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="418" y="74" class="t sm">target</text><text x="262" y="186" text-anchor="middle" class="t ac">accelerated beam</text>
+</svg>

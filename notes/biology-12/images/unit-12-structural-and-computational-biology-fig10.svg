@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-24 -6.72 448 125.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Alignment of two short sequences. Lines mark identical positions, crosses mark differences.">
+<title>Alignment of two short sequences. Lines mark identical positions, crosses mark differences.</title>
+<desc>Two rows X and Y of twelve amino acid letters with lines joining the identical letters and crosses at the three positions that differ.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="8" y="30" class="t">X</text><text x="8" y="78" class="t">Y</text><text x="70" y="30" class="t" text-anchor="middle">M</text><text x="70" y="78" class="t" text-anchor="middle">M</text><line x1="70" y1="38" x2="70" y2="60" class="ac" stroke-width="1.5"/><text x="96" y="30" class="t" text-anchor="middle">K</text><text x="96" y="78" class="t" text-anchor="middle">K</text><line x1="96" y1="38" x2="96" y2="60" class="ac" stroke-width="1.5"/><text x="122" y="30" class="t" text-anchor="middle">T</text><text x="122" y="78" class="t" text-anchor="middle">S</text><text x="122" y="54" class="t mu" text-anchor="middle">x</text><text x="148" y="30" class="t" text-anchor="middle">A</text><text x="148" y="78" class="t" text-anchor="middle">A</text><line x1="148" y1="38" x2="148" y2="60" class="ac" stroke-width="1.5"/><text x="174" y="30" class="t" text-anchor="middle">Y</text><text x="174" y="78" class="t" text-anchor="middle">Y</text><line x1="174" y1="38" x2="174" y2="60" class="ac" stroke-width="1.5"/><text x="200" y="30" class="t" text-anchor="middle">I</text><text x="200" y="78" class="t" text-anchor="middle">L</text><text x="200" y="54" class="t mu" text-anchor="middle">x</text><text x="226" y="30" class="t" text-anchor="middle">A</text><text x="226" y="78" class="t" text-anchor="middle">A</text><line x1="226" y1="38" x2="226" y2="60" class="ac" stroke-width="1.5"/><text x="252" y="30" class="t" text-anchor="middle">K</text><text x="252" y="78" class="t" text-anchor="middle">K</text><line x1="252" y1="38" x2="252" y2="60" class="ac" stroke-width="1.5"/><text x="278" y="30" class="t" text-anchor="middle">Q</text><text x="278" y="78" class="t" text-anchor="middle">Q</text><line x1="278" y1="38" x2="278" y2="60" class="ac" stroke-width="1.5"/><text x="304" y="30" class="t" text-anchor="middle">R</text><text x="304" y="78" class="t" text-anchor="middle">R</text><line x1="304" y1="38" x2="304" y2="60" class="ac" stroke-width="1.5"/><text x="330" y="30" class="t" text-anchor="middle">Q</text><text x="330" y="78" class="t" text-anchor="middle">E</text><text x="330" y="54" class="t mu" text-anchor="middle">x</text><text x="356" y="30" class="t" text-anchor="middle">I</text><text x="356" y="78" class="t" text-anchor="middle">I</text><line x1="356" y1="38" x2="356" y2="60" class="ac" stroke-width="1.5"/><text x="70" y="100" class="t sm mu" text-anchor="middle">1</text><text x="96" y="100" class="t sm mu" text-anchor="middle">2</text><text x="122" y="100" class="t sm mu" text-anchor="middle">3</text><text x="148" y="100" class="t sm mu" text-anchor="middle">4</text><text x="174" y="100" class="t sm mu" text-anchor="middle">5</text><text x="200" y="100" class="t sm mu" text-anchor="middle">6</text><text x="226" y="100" class="t sm mu" text-anchor="middle">7</text><text x="252" y="100" class="t sm mu" text-anchor="middle">8</text><text x="278" y="100" class="t sm mu" text-anchor="middle">9</text><text x="304" y="100" class="t sm mu" text-anchor="middle">10</text><text x="330" y="100" class="t sm mu" text-anchor="middle">11</text><text x="356" y="100" class="t sm mu" text-anchor="middle">12</text>
+</svg>

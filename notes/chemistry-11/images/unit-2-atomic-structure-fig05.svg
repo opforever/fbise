@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -20.16 582.4 376.32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The hydrogen emission spectrum: electrons falling to a lower level emit light. Each series of lines is made of jumps that end on the same lower level (arrows from n=6 are shown as examples).">
+<title>The hydrogen emission spectrum: electrons falling to a lower level emit light. Each series of lines is made of jumps that end on the same lower level (arrows from n=6 are shown as examples).</title>
+<desc>An energy level diagram with horizontal lines for n = 1 to 6. Five downward arrows start at n = 6 and end on n = 1, 2, 3, 4 and 5; they are labelled Lyman, Balmer, Paschen, Brackett and Pfund series.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="y11u02-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="y11u02-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><line x1="60" y1="290" x2="300" y2="290" stroke="currentColor" stroke-width="1.5"/><text x="50" y="294" class="t" text-anchor="end">n = 1</text><line x1="60" y1="210" x2="300" y2="210" stroke="currentColor" stroke-width="1.5"/><text x="50" y="214" class="t" text-anchor="end">n = 2</text><line x1="60" y1="150" x2="300" y2="150" stroke="currentColor" stroke-width="1.5"/><text x="50" y="154" class="t" text-anchor="end">n = 3</text><line x1="60" y1="104" x2="300" y2="104" stroke="currentColor" stroke-width="1.5"/><text x="50" y="108" class="t" text-anchor="end">n = 4</text><line x1="60" y1="70" x2="300" y2="70" stroke="currentColor" stroke-width="1.5"/><text x="50" y="74" class="t" text-anchor="end">n = 5</text><line x1="60" y1="36" x2="300" y2="36" stroke="currentColor" stroke-width="1.5"/><text x="50" y="40" class="t" text-anchor="end">n = 6</text><line x1="92" y1="36" x2="92" y2="288" class="ac" stroke-width="1.5" marker-end="url(#y11u02-a)"/><line x1="140" y1="36" x2="140" y2="208" stroke="currentColor" stroke-width="1.5" marker-end="url(#y11u02-k)"/><line x1="188" y1="36" x2="188" y2="148" stroke="currentColor" stroke-width="1.5" marker-end="url(#y11u02-k)"/><line x1="236" y1="36" x2="236" y2="102" stroke="currentColor" stroke-width="1.5" marker-end="url(#y11u02-k)"/><line x1="280" y1="36" x2="280" y2="68" stroke="currentColor" stroke-width="1.5" marker-end="url(#y11u02-k)"/><text x="312" y="294" class="t ac">Lyman series (ends at n = 1)</text><text x="312" y="214" class="t">Balmer series (ends at n = 2)</text><text x="312" y="154" class="t">Paschen series (ends at n = 3)</text><text x="312" y="108" class="t">Brackett series (ends at n = 4)</text><text x="312" y="74" class="t">Pfund series (ends at n = 5)</text><text x="312" y="40" class="t mu">electron starts at n = 6</text><text x="60" y="324" class="t sm mu">not to scale; each arrow is a photon emitted</text>
+</svg>

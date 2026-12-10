@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 5 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A strong acid is almost completely ionized; a weak acid is mostly present as un-ionized molecules (ions are shown in the accent colour).">
+<title>A strong acid is almost completely ionized; a weak acid is mostly present as un-ionized molecules (ions are shown in the accent colour).</title>
+<desc>Two beakers: the HCl beaker contains only H3O+ and Cl- ions; the HF beaker contains mostly HF molecules with one H3O+ and one F- ion.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<path d="M31,76 L229,76 L229,200 Q229,211 218,211 L42,211 Q31,211 31,200 Z" class="soft"/>
+<path d="M30,36 L30,200 Q30,212 42,212 L218,212 Q230,212 230,200 L230,36" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="46" y="104" class="t ac">H₃O⁺</text>
+<text x="118" y="100" class="t ac">Cl⁻</text>
+<text x="168" y="108" class="t ac">H₃O⁺</text>
+<text x="58" y="142" class="t ac">Cl⁻</text>
+<text x="104" y="148" class="t ac">H₃O⁺</text>
+<text x="182" y="144" class="t ac">Cl⁻</text>
+<text x="44" y="190" class="t ac">H₃O⁺</text>
+<text x="120" y="188" class="t ac">Cl⁻</text>
+<text x="166" y="192" class="t ac">H₃O⁺</text>
+<text x="30" y="236" class="t">HCl: strong acid</text>
+<text x="30" y="256" class="t sm mu">almost 100% ionized, no HCl molecules left</text>
+<path d="M291,76 L489,76 L489,200 Q489,211 478,211 L302,211 Q291,211 291,200 Z" class="soft"/>
+<path d="M290,36 L290,200 Q290,212 302,212 L478,212 Q490,212 490,200 L490,36" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="306" y="104" class="t">HF</text>
+<text x="370" y="100" class="t">HF</text>
+<text x="432" y="106" class="t">HF</text>
+<text x="318" y="146" class="t">HF</text>
+<text x="386" y="142" class="t ac">H₃O⁺</text>
+<text x="448" y="148" class="t">HF</text>
+<text x="306" y="190" class="t">HF</text>
+<text x="370" y="188" class="t ac">F⁻</text>
+<text x="432" y="192" class="t">HF</text>
+<text x="290" y="236" class="t">HF: weak acid</text>
+<text x="290" y="256" class="t sm mu">only a few % ionized, mostly HF molecules</text>
+
+</svg>

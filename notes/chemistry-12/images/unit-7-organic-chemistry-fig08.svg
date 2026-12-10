@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -10.92 627.2 203.84" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cisplatin, \ce{[Pt(NH3)2Cl2]} , is a cancer medicine; its trans isomer is not.">
+<title>Cisplatin, \ce{[Pt(NH3)2Cl2]} , is a cancer medicine; its trans isomer is not.</title>
+<desc>Square planar cisplatin with the two Cl on adjacent corners, and transplatin with the two Cl on opposite corners</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="140.0" y="83.0" class="t" text-anchor="middle">Pt</text><line x1="140.0" y1="65.0" x2="140.0" y2="38.0" stroke="currentColor" stroke-width="1.5"/><text x="140.0" y="27.0" class="t" text-anchor="middle">Cl</text><line x1="140.0" y1="91.0" x2="140.0" y2="118.0" stroke="currentColor" stroke-width="1.5"/><text x="140.0" y="139.0" class="t" text-anchor="middle">NH₃</text><line x1="127.0" y1="78.0" x2="96.0" y2="78.0" stroke="currentColor" stroke-width="1.5"/><text x="78.0" y="83.0" class="t" text-anchor="middle">Cl</text><line x1="153.0" y1="78.0" x2="184.0" y2="78.0" stroke="currentColor" stroke-width="1.5"/><text x="202.0" y="83.0" class="t" text-anchor="middle">NH₃</text><text x="140.0" y="158.0" class="t" text-anchor="middle">cisplatin</text><text x="140.0" y="174.0" class="t sm mu" text-anchor="middle">anticancer drug</text><text x="420.0" y="83.0" class="t" text-anchor="middle">Pt</text><line x1="420.0" y1="65.0" x2="420.0" y2="38.0" stroke="currentColor" stroke-width="1.5"/><text x="420.0" y="27.0" class="t" text-anchor="middle">Cl</text><line x1="420.0" y1="91.0" x2="420.0" y2="118.0" stroke="currentColor" stroke-width="1.5"/><text x="420.0" y="139.0" class="t" text-anchor="middle">Cl</text><line x1="407.0" y1="78.0" x2="376.0" y2="78.0" stroke="currentColor" stroke-width="1.5"/><text x="358.0" y="83.0" class="t" text-anchor="middle">H₃N</text><line x1="433.0" y1="78.0" x2="464.0" y2="78.0" stroke="currentColor" stroke-width="1.5"/><text x="482.0" y="83.0" class="t" text-anchor="middle">NH₃</text><text x="420.0" y="158.0" class="t" text-anchor="middle">transplatin</text><text x="420.0" y="174.0" class="t sm mu" text-anchor="middle">no anticancer action</text>
+</svg>

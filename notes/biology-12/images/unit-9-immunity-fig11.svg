@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -15.6 627.2 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 9.9: Action of interferon to control virus infection. A virus-infected cell releases interferon, which signals uninfected neighbours to destroy RNA and reduce protein synthesis, signals infected neighbours to undergo apoptosis, and activates immune cells.">
+<title>Figure 9.9: Action of interferon to control virus infection. A virus-infected cell releases interferon, which signals uninfected neighbours to destroy RNA and reduce protein synthesis, signals infected neighbours to undergo apoptosis, and activates immune cells.</title>
+<desc>A virus-infected cell on the left releases interferon. Three arrows lead to three cells: an uninfected cell that is told to destroy RNA and reduce protein synthesis, an infected cell that is told to undergo apoptosis, and an immune cell that is activated.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u09-ifn-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><circle cx="80" cy="140" r="52" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="56" cy="128" r="10" class="ink"/><circle cx="100" cy="112" r="3" class="ink"/><circle cx="108" cy="136" r="3" class="ink"/><circle cx="96" cy="160" r="3" class="ink"/><circle cx="70" cy="168" r="3" class="ink"/><circle cx="52" cy="156" r="3" class="ink"/><circle cx="24" cy="48" r="6" class="ink"/><text x="36" y="52" class="t sm" text-anchor="start">Virus</text><line x1="30" y1="56" x2="52" y2="96" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-ifn-a)"/><text x="80" y="214" class="t sm" text-anchor="middle">Virus-infected cell</text><circle cx="144" cy="128" r="2.6" class="acf"/><circle cx="150" cy="140" r="2.6" class="acf"/><circle cx="146" cy="152" r="2.6" class="acf"/><circle cx="158" cy="134" r="2.6" class="acf"/><circle cx="160" cy="148" r="2.6" class="acf"/><text x="150" y="176" class="t sm" text-anchor="middle">Interferon</text><line x1="170" y1="140" x2="270" y2="50" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-ifn-a)"/><circle cx="300" cy="50" r="24" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="300" cy="50" r="7" class="ink"/><text x="338" y="47" class="t sm" text-anchor="start">Signals neighbouring uninfected cells</text><text x="338" y="61" class="t sm" text-anchor="start">to destroy RNA and reduce protein synthesis</text><line x1="170" y1="140" x2="270" y2="140" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-ifn-a)"/><circle cx="300" cy="140" r="24" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="300" cy="140" r="7" class="ink"/><circle cx="286" cy="150" r="2.2" class="ink"/><circle cx="314" cy="128" r="2.2" class="ink"/><circle cx="312" cy="154" r="2.2" class="ink"/><text x="338" y="137" class="t sm" text-anchor="start">Signals neighbouring infected cells</text><text x="338" y="151" class="t sm" text-anchor="start">to undergo apoptosis</text><line x1="170" y1="140" x2="270" y2="230" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-ifn-a)"/><circle cx="300" cy="230" r="24" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="300" cy="230" r="7" class="ink"/><text x="338" y="234" class="t sm" text-anchor="start">Activates immune cells</text>
+</svg>

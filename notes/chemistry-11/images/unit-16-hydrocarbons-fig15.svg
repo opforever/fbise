@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 16.11: Stereoisomers of tartaric acid (2,3-dihydroxybutanedioic acid) in Fischer projection. I and II are mirror images (enantiomers); III has an internal plane of symmetry (dashed line) and is the meso form.">
+<title>Figure 16.11: Stereoisomers of tartaric acid (2,3-dihydroxybutanedioic acid) in Fischer projection. I and II are mirror images (enantiomers); III has an internal plane of symmetry (dashed line) and is the meso form.</title>
+<desc>Three Fischer projections of tartaric acid. The first two are mirror images across a dashed mirror line; the third is a meso form with a horizontal plane of symmetry.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="185" y1="20" x2="185" y2="235" class="mu" stroke-width="1" stroke-dasharray="4 4"/><text x="185" y="14" class="t sm mu" text-anchor="middle">mirror</text><text x="80" y="29" class="t" text-anchor="middle">COOH</text><line x1="80" y1="31" x2="80" y2="135" stroke="currentColor" stroke-width="1.5"/><text x="80" y="151" class="t" text-anchor="middle">COOH</text><line x1="50" y1="62" x2="110" y2="62" stroke="currentColor" stroke-width="1.5"/><text x="36" y="66" class="t" text-anchor="middle">H</text><text x="124" y="66" class="t" text-anchor="middle">OH</text><line x1="50" y1="112" x2="110" y2="112" stroke="currentColor" stroke-width="1.5"/><text x="36" y="116" class="t" text-anchor="middle">HO</text><text x="124" y="116" class="t" text-anchor="middle">H</text><text x="290" y="29" class="t" text-anchor="middle">COOH</text><line x1="290" y1="31" x2="290" y2="135" stroke="currentColor" stroke-width="1.5"/><text x="290" y="151" class="t" text-anchor="middle">COOH</text><line x1="260" y1="62" x2="320" y2="62" stroke="currentColor" stroke-width="1.5"/><text x="246" y="66" class="t" text-anchor="middle">HO</text><text x="334" y="66" class="t" text-anchor="middle">H</text><line x1="260" y1="112" x2="320" y2="112" stroke="currentColor" stroke-width="1.5"/><text x="246" y="116" class="t" text-anchor="middle">H</text><text x="334" y="116" class="t" text-anchor="middle">OH</text><text x="440" y="29" class="t" text-anchor="middle">COOH</text><line x1="440" y1="31" x2="440" y2="135" stroke="currentColor" stroke-width="1.5"/><text x="440" y="151" class="t" text-anchor="middle">COOH</text><line x1="410" y1="62" x2="470" y2="62" stroke="currentColor" stroke-width="1.5"/><text x="396" y="66" class="t" text-anchor="middle">H</text><text x="484" y="66" class="t" text-anchor="middle">OH</text><line x1="410" y1="112" x2="470" y2="112" stroke="currentColor" stroke-width="1.5"/><text x="396" y="116" class="t" text-anchor="middle">H</text><text x="484" y="116" class="t" text-anchor="middle">OH</text><line x1="395" y1="87" x2="485" y2="87" class="ac" stroke-width="1" stroke-dasharray="4 3"/><text x="80" y="222" class="t" text-anchor="middle">I (+)</text><text x="290" y="222" class="t" text-anchor="middle">II (−)</text><text x="440" y="222" class="t ac" text-anchor="middle">III meso</text><text x="80" y="238" class="t sm mu" text-anchor="middle">dextrorotatory</text><text x="290" y="238" class="t sm mu" text-anchor="middle">levorotatory</text><text x="440" y="238" class="t sm mu" text-anchor="middle">plane of symmetry</text>
+</svg>

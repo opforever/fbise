@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-34.8 -15.6 649.6 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The four members of the conic family and the cut that produces each one.">
+<title>The four members of the conic family and the cut that produces each one.</title>
+<desc>Four cones cut by planes: a horizontal plane gives a circle, a tilted plane gives an ellipse, a plane parallel to a generator gives a parabola, and a plane cutting both nappes of a double cone gives a hyperbola.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<g stroke-width="1.5">
+<ellipse cx="70" cy="40" rx="50" ry="10" fill="none" stroke="currentColor"/>
+<line x1="20" y1="40" x2="70" y2="200" stroke="currentColor"/><line x1="120" y1="40" x2="70" y2="200" stroke="currentColor"/>
+<polygon points="8,132 102,132 132,108 38,108" class="soft mu" stroke-width="1"/>
+<ellipse cx="70" cy="120" rx="25" ry="5" fill="none" class="ac" stroke-width="2.5"/>
+<ellipse cx="215" cy="40" rx="50" ry="10" fill="none" stroke="currentColor"/>
+<line x1="165" y1="40" x2="215" y2="200" stroke="currentColor"/><line x1="265" y1="40" x2="215" y2="200" stroke="currentColor"/>
+<polygon points="150,150 250,98 272,82 172,134" class="soft mu" stroke-width="1"/>
+<ellipse cx="212" cy="113" rx="33" ry="8" transform="rotate(-24 212 113)" fill="none" class="ac" stroke-width="2.5"/>
+<ellipse cx="360" cy="40" rx="50" ry="10" fill="none" stroke="currentColor"/>
+<line x1="310" y1="40" x2="360" y2="200" stroke="currentColor"/><line x1="410" y1="40" x2="360" y2="200" stroke="currentColor"/>
+<polygon points="318,34 400,34 386,164 334,164" class="soft mu" stroke-width="1"/>
+<path d="M 326,46 Q 356,232 394,46" fill="none" class="ac" stroke-width="2.5"/>
+<ellipse cx="505" cy="40" rx="42" ry="9" fill="none" stroke="currentColor"/>
+<ellipse cx="505" cy="210" rx="42" ry="9" fill="none" stroke="currentColor"/>
+<line x1="463" y1="40" x2="547" y2="210" stroke="currentColor"/><line x1="547" y1="40" x2="463" y2="210" stroke="currentColor"/>
+<polygon points="470,28 540,28 540,222 470,222" class="soft mu" stroke-width="1"/>
+<path d="M 474,46 Q 505,152 536,46" fill="none" class="ac" stroke-width="2.5"/>
+<path d="M 474,204 Q 505,98 536,204" fill="none" class="ac" stroke-width="2.5"/>
+</g>
+<text x="46" y="226" class="t">Circle</text>
+<text x="190" y="226" class="t">Ellipse</text>
+<text x="332" y="226" class="t">Parabola</text>
+<text x="472" y="238" class="t">Hyperbola</text>
+<text x="18" y="246" class="t sm mu">plane ⟂ axis</text>
+<text x="170" y="246" class="t sm mu">plane tilted</text>
+<text x="302" y="246" class="t sm mu">plane ∥ a generator</text>
+<text x="452" y="256" class="t sm mu">cuts both nappes</text>
+
+</svg>

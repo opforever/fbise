@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -9.24 582.4 172.48" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 8.20: Randomness of molecules. From left to right the molecules become less random: the disorder and the entropy fall. From right to left, the natural direction, they spread out and the entropy rises.">
+<title>Figure 8.20: Randomness of molecules. From left to right the molecules become less random: the disorder and the entropy fall. From right to left, the natural direction, they spread out and the entropy rises.</title>
+<desc>Four boxes with dots going from widely scattered on the left to one compact dot on the right, showing high randomness and entropy on the left and low on the right</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u08-en2-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="20" y="18" class="t">High randomness</text><text x="500" y="18" class="t" text-anchor="end">Low randomness</text><rect x="20" y="30" width="88" height="88" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="41" cy="53" r="3" class="ink "/><circle cx="63" cy="45" r="3" class="ink "/><circle cx="89" cy="55" r="3" class="ink "/><circle cx="47" cy="77" r="3" class="ink "/><circle cx="73" cy="83" r="3" class="ink "/><circle cx="95" cy="93" r="3" class="ink "/><circle cx="39" cy="103" r="3" class="ink "/><circle cx="65" cy="109" r="3" class="ink "/><circle cx="89" cy="113" r="3" class="ink "/><circle cx="55" cy="63" r="3" class="ink "/><line x1="116" y1="74" x2="142" y2="74" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u08-en2-k)"/><rect x="150" y="30" width="88" height="88" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="187" cy="67" r="3" class="ink "/><circle cx="199" cy="61" r="3" class="ink "/><circle cx="211" cy="71" r="3" class="ink "/><circle cx="193" cy="81" r="3" class="ink "/><circle cx="205" cy="85" r="3" class="ink "/><circle cx="215" cy="89" r="3" class="ink "/><circle cx="187" cy="93" r="3" class="ink "/><circle cx="199" cy="97" r="3" class="ink "/><circle cx="211" cy="99" r="3" class="ink "/><circle cx="199" cy="75" r="3" class="ink "/><line x1="246" y1="74" x2="272" y2="74" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u08-en2-k)"/><rect x="280" y="30" width="88" height="88" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="323" cy="73" r="2.5" class="ink "/><circle cx="329" cy="71" r="2.5" class="ink "/><circle cx="335" cy="75" r="2.5" class="ink "/><circle cx="325" cy="81" r="2.5" class="ink "/><circle cx="331" cy="79" r="2.5" class="ink "/><circle cx="337" cy="83" r="2.5" class="ink "/><circle cx="327" cy="87" r="2.5" class="ink "/><circle cx="333" cy="85" r="2.5" class="ink "/><circle cx="329" cy="77" r="2.5" class="ink "/><circle cx="331" cy="83" r="2.5" class="ink "/><line x1="376" y1="74" x2="402" y2="74" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u08-en2-k)"/><rect x="410" y="30" width="88" height="88" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="454" cy="74" r="13" class="ink "/><text x="20" y="140" class="t">High entropy, high disorder</text><text x="500" y="140" class="t" text-anchor="end">Low entropy, low disorder</text>
+</svg>

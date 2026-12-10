@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12 582.4 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 13.3 (a): the principle of the constancy of the speed of light. Whether the train is at rest ( v = 0 ) or moving with velocity v , the person outside measures the light from the source on the train to travel at c .">
+<title>Figure 13.3 (a): the principle of the constancy of the speed of light. Whether the train is at rest ( v = 0 ) or moving with velocity v , the person outside measures the light from the source on the train to travel at c .</title>
+<desc>Two train compartments, one stationary and one moving with velocity v, each carrying a light source emitting light at speed c, with a person standing outside each</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u13-light-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u13-light-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><text x="130" y="22" class="t" text-anchor="middle" font-weight="550">Stationary train</text><text x="390" y="22" class="t" text-anchor="middle" font-weight="550">Moving train</text><rect x="20" y="36" width="220" height="84" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="48" y1="84" x2="48" y2="120" stroke="currentColor" stroke-width="1.5"/><rect x="38" y="72" width="34" height="16" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="80" y1="80" x2="170" y2="80" class="ac" stroke-width="1.5" marker-end="url(#p11u13-light-b)"/><text x="125" y="70" class="t ac" text-anchor="middle"><tspan font-style="italic">c</tspan></text><rect x="280" y="36" width="220" height="84" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="308" y1="84" x2="308" y2="120" stroke="currentColor" stroke-width="1.5"/><rect x="298" y="72" width="34" height="16" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="340" y1="80" x2="430" y2="80" class="ac" stroke-width="1.5" marker-end="url(#p11u13-light-b)"/><text x="385" y="70" class="t ac" text-anchor="middle"><tspan font-style="italic">c</tspan></text><circle cx="100" cy="154" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="100" y1="160" x2="100" y2="178" stroke="currentColor" stroke-width="1.5"/><line x1="92" y1="168" x2="108" y2="168" stroke="currentColor" stroke-width="1.5"/><line x1="100" y1="178" x2="94" y2="192" stroke="currentColor" stroke-width="1.5"/><line x1="100" y1="178" x2="106" y2="192" stroke="currentColor" stroke-width="1.5"/><text x="120" y="186" class="t" text-anchor="start"><tspan font-style="italic">v</tspan> = 0</text><circle cx="420" cy="154" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="420" y1="160" x2="420" y2="178" stroke="currentColor" stroke-width="1.5"/><line x1="412" y1="168" x2="428" y2="168" stroke="currentColor" stroke-width="1.5"/><line x1="420" y1="178" x2="414" y2="192" stroke="currentColor" stroke-width="1.5"/><line x1="420" y1="178" x2="426" y2="192" stroke="currentColor" stroke-width="1.5"/><line x1="300" y1="170" x2="370" y2="170" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u13-light-a)"/><text x="335" y="160" class="t" text-anchor="middle"><tspan font-style="italic">v</tspan></text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -12.6 560 235.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 16.5: Shape of the ethene molecule. All six atoms lie in one plane and the H–C–H and H–C=C angles are about 120°. The double bond is one σ bond and one π bond.">
+<title>Figure 16.5: Shape of the ethene molecule. All six atoms lie in one plane and the H–C–H and H–C=C angles are about 120°. The double bond is one σ bond and one π bond.</title>
+<desc>Planar ethene molecule with a carbon carbon double bond labelled sigma and pi and four hydrogens at about 120 degrees.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="225" y1="116" x2="295" y2="116" class="ac" stroke-width="2.5"/><line x1="225" y1="124" x2="295" y2="124" stroke="currentColor" stroke-width="1.5"/><text x="215" y="125" class="t" text-anchor="middle">C</text><text x="305" y="125" class="t" text-anchor="middle">C</text><line x1="210" y1="111.3" x2="190" y2="76.7" stroke="currentColor" stroke-width="1.5"/><text x="185" y="64" class="t" text-anchor="middle">H</text><line x1="210" y1="128.7" x2="190" y2="163.3" stroke="currentColor" stroke-width="1.5"/><text x="185" y="185" class="t" text-anchor="middle">H</text><line x1="310" y1="111.3" x2="330" y2="76.7" stroke="currentColor" stroke-width="1.5"/><text x="335" y="64" class="t" text-anchor="middle">H</text><line x1="310" y1="128.7" x2="330" y2="163.3" stroke="currentColor" stroke-width="1.5"/><text x="335" y="185" class="t" text-anchor="middle">H</text><path d="M319 96 A28 28 0 0 1 319 144" fill="none" class="mu" stroke-width="1"/><text x="357" y="124" class="t sm mu" text-anchor="start">≈ 120°</text><line x1="260" y1="106" x2="260" y2="62" class="mu" stroke-width="1"/><text x="260" y="52" class="t ac" text-anchor="middle">π bond</text><line x1="260" y1="132" x2="260" y2="168" class="mu" stroke-width="1"/><text x="260" y="184" class="t" text-anchor="middle">σ bond</text>
+</svg>

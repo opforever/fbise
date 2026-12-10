@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -16.8 604.8 313.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.20: \overrightarrow{PQ} with P (x_1,y_1) and Q (x_2,y_2) . The horizontal part PR has length x_2-x_1 and the vertical part RQ has length y_2-y_1 .">
+<title>Figure 7.20: \overrightarrow{PQ} with P (x_1,y_1) and Q (x_2,y_2) . The horizontal part PR has length x_2-x_1 and the vertical part RQ has length y_2-y_1 .</title>
+<desc>A vector from P to Q with a right angle at R; the horizontal side PR is x2 minus x1 and the vertical side RQ is y2 minus y1.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="m10u07-rep-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="m10u07-rep-b2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs>
+<line x1="60" y1="250" x2="60" y2="24" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u07-rep-b)"/><line x1="60" y1="250" x2="520" y2="250" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u07-rep-b)"/><text x="70" y="22" class="t" text-anchor="start">y-axis</text><text x="450" y="272" class="t" text-anchor="start">x-axis</text><line x1="150" y1="170" x2="400" y2="170" class="mu" stroke-width="1.5"/><line x1="150" y1="170" x2="396" y2="66" class="ac" stroke-width="2.5" marker-end="url(#m10u07-rep-b2)"/><line x1="400" y1="170" x2="400" y2="66" class="mu" stroke-width="1.5"/><line x1="150" y1="170" x2="150" y2="250" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="400" y1="170" x2="400" y2="250" class="mu" stroke-width="1" stroke-dasharray="4 3"/><circle cx="150" cy="170" r="3.5" class="ink"/><circle cx="400" cy="170" r="3.5" class="ink"/><circle cx="400" cy="62" r="3.5" class="ink"/><circle cx="150" cy="250" r="3.5" class="ink"/><circle cx="400" cy="250" r="3.5" class="ink"/><text x="140" y="164" class="t" text-anchor="end">P(x₁, y₁)</text><text x="410" y="58" class="t" text-anchor="start">Q(x₂, y₂)</text><text x="410" y="164" class="t" text-anchor="start">R</text><text x="150" y="272" class="t" text-anchor="middle">S</text><text x="400" y="272" class="t" text-anchor="middle">T</text><text x="40" y="270" class="t" text-anchor="start">O</text><text x="275" y="242" class="t sm mu" text-anchor="middle">x₂ − x₁</text><text x="412" y="120" class="t sm mu" text-anchor="start">y₂ − y₁</text>
+
+</svg>

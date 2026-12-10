@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.6 582.4 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 9.27: the minor segment (shaded) is the sector OAB without the triangle OAB . Its boundary (accent) is the arc and the chord.">
+<title>Figure 9.27: the minor segment (shaded) is the sector OAB without the triangle OAB . Its boundary (accent) is the arc and the chord.</title>
+<desc>A circle with centre O and two radii OA and OB of 21 cm making 60 degrees. The shaded region between the chord AB and the arc AB is the segment. The arc and chord are drawn in accent colour and the radii are dashed.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<path d="M190,48.4 A100,100 0 0 1 290,48.4 Z" class="soft" stroke="none"/>
+<circle cx="240" cy="135" r="100" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="240" y1="135" x2="190" y2="48.4" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="240" y1="135" x2="290" y2="48.4" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="190" y1="48.4" x2="290" y2="48.4" class="ac" stroke-width="2.5"/>
+<path d="M290,48.4 A100,100 0 0 0 190,48.4" fill="none" class="ac" stroke-width="2.5"/>
+<path d="M251,115.9 A22,22 0 0 0 229,115.9" fill="none" stroke="currentColor" stroke-width="1"/>
+<text x="240" y="100" class="t sm" text-anchor="middle">60°</text>
+<circle cx="240" cy="135" r="3" class="ink"/>
+<circle cx="190" cy="48.4" r="3" class="ink"/>
+<circle cx="290" cy="48.4" r="3" class="ink"/>
+<text x="240" y="152" class="t" text-anchor="middle">O</text>
+<text x="181" y="50.4" class="t" text-anchor="end">A</text>
+<text x="299" y="50.4" class="t" text-anchor="start">B</text>
+<text x="209" y="103.7" class="t sm" text-anchor="end">21 cm</text>
+<text x="271" y="103.7" class="t sm" text-anchor="start">21 cm</text>
+
+</svg>

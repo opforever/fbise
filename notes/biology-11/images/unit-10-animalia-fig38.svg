@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -15 560 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Snail body plan with shell, mantle, visceral mass and foot.">
+<title>Snail body plan with shell, mantle, visceral mass and foot.</title>
+<desc>Side view of a snail: the head with tentacles, the muscular foot, the visceral mass under the spiral shell, and the mantle hanging from the shell edge.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="60" y="186" width="300" height="26" rx="13" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="290" cy="166" rx="56" ry="22" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="300" cy="112" r="56" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="300" cy="112" r="28" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="300" cy="112" r="14" fill="none" stroke="currentColor" stroke-width="1"/><path d="M244,130 C232,160 246,178 262,180" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="92" cy="170" rx="30" ry="20" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="76" y1="154" x2="62" y2="116" stroke="currentColor" stroke-width="1.5"/><line x1="100" y1="154" x2="110" y2="116" stroke="currentColor" stroke-width="1.5"/><text x="40" y="108" class="t">Tentacles</text><line x1="99" y1="108" x2="107" y2="108" class="mu" stroke="currentColor" stroke-width="1"/><text x="190" y="84" class="t" text-anchor="end">Mantle</text><line x1="194" y1="82" x2="240" y2="124" class="mu" stroke="currentColor" stroke-width="1"/><text x="372" y="52" class="t">Shell</text><line x1="368" y1="56" x2="344" y2="84" class="mu" stroke="currentColor" stroke-width="1"/><text x="372" y="168" class="t">Visceral mass</text><line x1="368" y1="166" x2="346" y2="166" class="mu" stroke="currentColor" stroke-width="1"/><text x="400" y="240" class="t">Foot</text><line x1="398" y1="234" x2="362" y2="206" class="mu" stroke="currentColor" stroke-width="1"/>
+</svg>

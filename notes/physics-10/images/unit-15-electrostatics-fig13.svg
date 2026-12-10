@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -16.2 582.4 302.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 15.11: Gold-leaf electroscope. The metal disk, rod and leaf are joined and held in an insulated housing by a plug.">
+<title>Figure 15.11: Gold-leaf electroscope. The metal disk, rod and leaf are joined and held in an insulated housing by a plug.</title>
+<desc>Gold-leaf electroscope with a horizontal metal disk on top of a vertical rod that passes through an insulating plug into a box, and a thin leaf hanging at an angle from the lower end of the rod.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="110.0" y="90.0" width="180.0" height="150.0" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="145.0" y1="50.0" x2="255.0" y2="50.0" stroke="currentColor" stroke-width="2.5"/><rect x="188.0" y="86.0" width="24.0" height="18.0" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="200.0" y1="50.0" x2="200.0" y2="170.0" stroke="currentColor" stroke-width="1.5"/><line x1="200.0" y1="170.0" x2="230.0" y2="220.0" stroke="currentColor" stroke-width="1.5"/><line x1="261.0" y1="50.0" x2="330.0" y2="50.0" class="mu" stroke-width="1"/><text x="336.0" y="54.0" class="t">metal disk</text><line x1="218.0" y1="95.0" x2="330.0" y2="95.0" class="mu" stroke-width="1"/><text x="336.0" y="99.0" class="t">insulating plug (cork)</text><line x1="206.0" y1="135.0" x2="330.0" y2="135.0" class="mu" stroke-width="1"/><text x="336.0" y="139.0" class="t">metal rod</text><line x1="226.0" y1="200.0" x2="330.0" y2="200.0" class="mu" stroke-width="1"/><text x="336.0" y="204.0" class="t">thin metal leaf</text><line x1="296.0" y1="230.0" x2="330.0" y2="230.0" class="mu" stroke-width="1"/><text x="336.0" y="234.0" class="t">insulated housing</text>
+</svg>

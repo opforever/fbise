@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -18 537.6 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Forces on a sphere at terminal velocity: the drag F_d balances the weight, so the net force and the acceleration are zero.">
+<title>Forces on a sphere at terminal velocity: the drag F_d balances the weight, so the net force and the acceleration are zero.</title>
+<desc>A sphere with weight W = mg pointing down and drag Fd pointing up, with the terminal velocity arrow</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u06-pp-25-D-q4-long-q6-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u06-pp-25-D-q4-long-q6-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="110" y1="110" x2="110" y2="190" class="ac" stroke-width="2.5" marker-end="url(#p11u06-pp-25-D-q4-long-q6-a)"/><text x="98" y="154" class="t ac" text-anchor="end" font-style="italic">v<tspan dy="3" font-size="11">t</tspan></text><circle cx="200" cy="150" r="40" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="200" y1="104" x2="200" y2="40" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u06-pp-25-D-q4-long-q6-k)"/><text x="212" y="76" class="t" font-style="italic">F<tspan dy="3" font-size="11">d</tspan></text><line x1="200" y1="196" x2="200" y2="262" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u06-pp-25-D-q4-long-q6-k)"/><text x="212" y="236" class="t">W = mg</text><text x="290" y="146" class="t mu">Net force = 0</text><text x="290" y="164" class="t mu">W − F<tspan dy="3" font-size="11">d</tspan><tspan dy="-3"> = 0</tspan></text>
+</svg>

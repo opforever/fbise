@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -12.72 604.8 237.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 12.17: Pedigree of recessive X-linked inheritance (drawn from the book&#x27;s rules): the trait skips a generation through carrier daughters.">
+<title>Figure 12.17: Pedigree of recessive X-linked inheritance (drawn from the book&#x27;s rules): the trait skips a generation through carrier daughters.</title>
+<desc>Pedigree of three generations. An affected father (filled square) and normal mother have carrier daughters and a normal son. A carrier daughter and a normal husband have an affected son, a normal daughter, a carrier daughter and a normal son. The second carrier daughter has a normal son and a carrier daughter.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="12" y="44" class="t">I</text><text x="12" y="114" class="t">II</text><text x="12" y="184" class="t">III</text><line x1="198" y1="40" x2="232" y2="40" stroke="currentColor" stroke-width="1.5"/><rect x="182.0" y="32.0" width="16" height="16" class="ink" stroke="currentColor" stroke-width="1.5"/><circle cx="240" cy="40" r="8.0" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="215" y1="40" x2="215" y2="75" stroke="currentColor" stroke-width="1.5"/><line x1="130" y1="75" x2="300" y2="75" stroke="currentColor" stroke-width="1.5"/><line x1="130" y1="75" x2="130" y2="102" stroke="currentColor" stroke-width="1.5"/><circle cx="130" cy="110" r="8.0" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="130" cy="110" r="2.5" class="ink"/><line x1="215" y1="75" x2="215" y2="102" stroke="currentColor" stroke-width="1.5"/><rect x="207.0" y="102.0" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="300" y1="75" x2="300" y2="102" stroke="currentColor" stroke-width="1.5"/><circle cx="300" cy="110" r="8.0" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="300" cy="110" r="2.5" class="ink"/><line x1="78" y1="110" x2="122" y2="110" stroke="currentColor" stroke-width="1.5"/><rect x="62.0" y="102.0" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="308" y1="110" x2="352" y2="110" stroke="currentColor" stroke-width="1.5"/><rect x="352.0" y="102.0" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="100" y1="110" x2="100" y2="145" stroke="currentColor" stroke-width="1.5"/><line x1="50" y1="145" x2="185" y2="145" stroke="currentColor" stroke-width="1.5"/><line x1="50" y1="145" x2="50" y2="172" stroke="currentColor" stroke-width="1.5"/><rect x="42.0" y="172.0" width="16" height="16" class="ink" stroke="currentColor" stroke-width="1.5"/><line x1="95" y1="145" x2="95" y2="172" stroke="currentColor" stroke-width="1.5"/><circle cx="95" cy="180" r="8.0" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="140" y1="145" x2="140" y2="172" stroke="currentColor" stroke-width="1.5"/><circle cx="140" cy="180" r="8.0" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="140" cy="180" r="2.5" class="ink"/><line x1="185" y1="145" x2="185" y2="172" stroke="currentColor" stroke-width="1.5"/><rect x="177.0" y="172.0" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="330" y1="110" x2="330" y2="145" stroke="currentColor" stroke-width="1.5"/><line x1="300" y1="145" x2="360" y2="145" stroke="currentColor" stroke-width="1.5"/><line x1="300" y1="145" x2="300" y2="172" stroke="currentColor" stroke-width="1.5"/><rect x="292.0" y="172.0" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="360" y1="145" x2="360" y2="172" stroke="currentColor" stroke-width="1.5"/><circle cx="360" cy="180" r="8.0" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="360" cy="180" r="2.5" class="ink"/>
+</svg>

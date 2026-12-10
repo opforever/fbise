@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -13.2 537.6 246.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The longer diagonal BD (accent) is opposite the larger angle 110^\circ . Figures are sketches and not drawn to scale.">
+<title>The longer diagonal BD (accent) is opposite the larger angle 110^\circ . Figures are sketches and not drawn to scale.</title>
+<desc>Parallelogram with sides 70 and 50 cm and angle 110 degrees</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polygon points="154.4,186.0 380.9,186.0 325.6,34.0 99.1,34.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><line x1="380.9" y1="186.0" x2="99.1" y2="34.0" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3" class="ac"/><line x1="154.4" y1="186.0" x2="325.6" y2="34.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" class="mu"/><text class="t" x="146.4" y="202.0" text-anchor="end">A</text><text class="t" x="388.9" y="202.0" text-anchor="start">B</text><text class="t" x="333.6" y="30.0" text-anchor="start">C</text><text class="t" x="91.1" y="30.0" text-anchor="end">D</text><text class="t" x="267.7" y="204.0" text-anchor="middle">70 cm</text><text class="t" x="118.8" y="114.0" text-anchor="end">50 cm</text><path d="M180.4,186.0 A26,26 0 0 0 145.5,161.6" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="179.7" y="154.0" text-anchor="middle">110°</text>
+</svg>

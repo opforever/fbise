@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -7.2 582.4 134.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 12.1: The three quartiles cut the ordered data into four parts with 25% of the values in each part.">
+<title>Figure 12.1: The three quartiles cut the ordered data into four parts with 25% of the values in each part.</title>
+<desc>A bar divided into four equal parts of 25 percent each by Q1, Q2 (the median) and Q3.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<rect x="40" y="40" width="440" height="30" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="150" y1="40" x2="150" y2="70" stroke="currentColor" stroke-width="1.5"/>
+<line x1="260" y1="40" x2="260" y2="70" stroke="currentColor" stroke-width="1.5"/>
+<line x1="370" y1="40" x2="370" y2="70" stroke="currentColor" stroke-width="1.5"/>
+<text x="95" y="60" class="t" text-anchor="middle">25%</text>
+<text x="205" y="60" class="t" text-anchor="middle">25%</text>
+<text x="315" y="60" class="t" text-anchor="middle">25%</text>
+<text x="425" y="60" class="t" text-anchor="middle">25%</text>
+<text x="150" y="30" class="t ac" text-anchor="middle">Q₁</text>
+<text x="260" y="30" class="t ac" text-anchor="middle">Q₂ (median)</text>
+<text x="370" y="30" class="t ac" text-anchor="middle">Q₃</text>
+<text x="40" y="92" class="t sm mu" text-anchor="middle">smallest</text>
+<text x="480" y="92" class="t sm mu" text-anchor="middle">largest</text>
+<text x="150" y="92" class="t sm mu" text-anchor="middle">n/4 th value</text>
+<text x="260" y="92" class="t sm mu" text-anchor="middle">n/2 th value</text>
+<text x="370" y="92" class="t sm mu" text-anchor="middle">3n/4 th value</text>
+
+</svg>

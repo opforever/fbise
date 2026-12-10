@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -12 537.6 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure: the base takes the beta-hydrogen, the C-H pair forms the C=C bond and the bromide leaves, giving ethene.">
+<title>Figure: the base takes the beta-hydrogen, the C-H pair forms the C=C bond and the bromide leaves, giving ethene.</title>
+<desc>Bromoethane drawn as H on the beta-carbon, then the alpha-carbon and Br in a row. An arrow from HO- points to the beta-hydrogen, which is highlighted. Two curved arrows show the C-H pair moving into the carbon-carbon bond and the C-Br pair leaving with the bromine. A downward arrow leads to the products ethene, water and bromide ion.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u17-lq3-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="16" y="26" class="t">HO⁻</text><line x1="58" y1="22" x2="112" y2="22" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u17-lq3-arr)"/><text x="130" y="20" class="t ac" text-anchor="middle">H</text><line x1="130" y1="28" x2="130" y2="60" class="ac" stroke-width="2.5"/><text x="130" y="74" class="t" text-anchor="middle">C</text><line x1="140" y1="68" x2="198" y2="68" stroke="currentColor" stroke-width="1.5"/><text x="210" y="74" class="t" text-anchor="middle">C</text><line x1="222" y1="68" x2="272" y2="68" stroke="currentColor" stroke-width="1.5"/><text x="290" y="74" class="t" text-anchor="middle">Br</text><path d="M136,40 Q168,34 178,62" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u17-lq3-arr)"/><path d="M250,62 Q262,46 280,56" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u17-lq3-arr)"/><text x="130" y="100" class="t sm mu" text-anchor="middle">β-carbon</text><text x="210" y="100" class="t sm mu" text-anchor="middle">α-carbon</text><text x="290" y="100" class="t sm mu" text-anchor="middle">leaving group</text><line x1="210" y1="116" x2="210" y2="146" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u17-lq3-arr)"/><text x="210" y="168" class="t" text-anchor="middle">CH2=CH2 + H2O + Br⁻</text>
+</svg>

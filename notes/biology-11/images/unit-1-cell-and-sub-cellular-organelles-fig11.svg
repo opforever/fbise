@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-34.8 -18 649.6 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 1.11: Protein signaling pathway. The signal stays on the surface; a second messenger carries the message inside.">
+<title>Figure 1.11: Protein signaling pathway. The signal stays on the surface; a second messenger carries the message inside.</title>
+<desc>Protein signaling pathway: a peptide hormone binds a receptor in the plasma membrane, relay molecules in the cytoplasm pass the signal on, and a second messenger reaches the nucleus to give a cellular response.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u01-psig-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="150" y="30" width="16" height="240" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="142" y="110" width="32" height="60" rx="8" class="soft ac" stroke-width="1.5"/><path d="M424,30 L424,120 M424,160 L424,270 M436,30 L436,120 M436,160 L436,270" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M96,128 L110,140 L96,152 L82,140 Z" class="acf"/><line x1="114" y1="140" x2="138" y2="140" class="ac" stroke-width="1.5" marker-end="url(#b11u01-psig-arr)"/><ellipse cx="232" cy="140" rx="12" ry="10" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="300" cy="140" rx="16" ry="13" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="370" cy="140" rx="20" ry="16" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="176" y1="140" x2="216" y2="140" class="ac" stroke-width="1.5" marker-end="url(#b11u01-psig-arr)"/><line x1="246" y1="140" x2="282" y2="140" class="ac" stroke-width="1.5" marker-end="url(#b11u01-psig-arr)"/><line x1="318" y1="140" x2="346" y2="140" class="ac" stroke-width="1.5" marker-end="url(#b11u01-psig-arr)"/><line x1="394" y1="140" x2="462" y2="140" class="ac" stroke-width="1.5" marker-end="url(#b11u01-psig-arr)"/><path d="M464,172 q6,-14 12,0 t12,0 t12,0 t12,0" class="mu" fill="none" stroke-width="1"/><line x1="486" y1="128" x2="520" y2="96" class="ac" stroke-width="1.5" marker-end="url(#b11u01-psig-arr)"/><text x="158" y="20" class="t" text-anchor="middle" font-weight="550">Reception</text><text x="300" y="20" class="t" text-anchor="middle" font-weight="550">Transduction</text><text x="498" y="20" class="t" text-anchor="middle" font-weight="550">Response</text><line x1="216" y1="32" x2="384" y2="32" class="mu" stroke-width="1"/><text x="96" y="178" class="t" text-anchor="middle">Peptide</text><text x="96" y="194" class="t" text-anchor="middle">hormone</text><line x1="146" y1="122" x2="110" y2="84" class="mu" stroke-width="1"/><text x="104" y="88" class="t" text-anchor="end">Receptor</text><text x="158" y="292" class="t" text-anchor="middle">Plasma membrane</text><line x1="300" y1="160" x2="300" y2="180" class="mu" stroke-width="1"/><text x="300" y="184" class="t" text-anchor="middle">Relay molecules</text><text x="300" y="232" class="t sm" text-anchor="middle">The number of molecules activated</text><text x="300" y="246" class="t sm" text-anchor="middle">increases at each step</text><text x="418" y="112" class="t sm" text-anchor="end">Second messenger</text><text x="520" y="84" class="t" text-anchor="middle">Cellular response</text><text x="300" y="284" class="t mu" text-anchor="middle">Cytoplasm</text><text x="498" y="284" class="t mu" text-anchor="middle">Nucleus</text><text x="498" y="216" class="t sm" text-anchor="middle">Cellular activity is</text><text x="498" y="230" class="t sm" text-anchor="middle">initiated indirectly</text><text x="498" y="244" class="t sm" text-anchor="middle">by second messengers</text>
+</svg>

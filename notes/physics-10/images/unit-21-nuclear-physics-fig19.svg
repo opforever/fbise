@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -11.76 604.8 219.52" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 21.20: Controlling thickness. A beta source and detector check a thin sheet; a gamma source and detector check a thick sheet. The detector reading is used to adjust the rollers.">
+<title>Figure 21.20: Controlling thickness. A beta source and detector check a thin sheet; a gamma source and detector check a thick sheet. The detector reading is used to adjust the rollers.</title>
+<desc>Two diagrams of a sheet passing under rollers with a radiation source above and a detector below, one with a beta source and a thin sheet, one with a gamma source and a thick sheet</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u21-th-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p10u21-th-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p10u21-th-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><text x="10.0" y="22.0" class="t" font-weight="550">(a) Thin sheet: beta source</text><rect x="100.0" y="34.0" width="30.0" height="26.0" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="145.0" y="52.0" class="t sm">beta source</text><line x1="115.0" y1="60.0" x2="115.0" y2="96.0" class="ac" stroke-width="1.5" marker-end="url(#p10u21-th-a)"/><rect x="20.0" y="100.0" width="220.0" height="4.0" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="130.0" y="120.0" class="t sm">sheet</text><rect x="100.0" y="138.0" width="30.0" height="22.0" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="145.0" y="154.0" class="t sm">detector</text><circle cx="44.0" cy="92.0" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="44.0" cy="112.0" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M98,149 L44,149 L44,124" fill="none" class="mu" stroke-width="1.0" stroke-dasharray="3 3" marker-end="url(#p10u21-th-m)"/><text x="44.0" y="180.0" class="t sm mu">detector reading adjusts the rollers</text><text x="280.0" y="22.0" class="t" font-weight="550">(b) Thick sheet: gamma source</text><rect x="370.0" y="34.0" width="30.0" height="26.0" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="415.0" y="52.0" class="t sm">gamma source</text><line x1="385.0" y1="60.0" x2="385.0" y2="96.0" class="ac" stroke-width="1.5" marker-end="url(#p10u21-th-a)"/><rect x="290.0" y="100.0" width="220.0" height="14.0" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="400.0" y="130.0" class="t sm">sheet</text><rect x="370.0" y="138.0" width="30.0" height="22.0" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="415.0" y="154.0" class="t sm">detector</text><circle cx="314.0" cy="92.0" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="314.0" cy="122.0" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M368,149 L314,149 L314,134" fill="none" class="mu" stroke-width="1.0" stroke-dasharray="3 3" marker-end="url(#p10u21-th-m)"/><text x="314.0" y="180.0" class="t sm mu">detector reading adjusts the rollers</text>
+</svg>

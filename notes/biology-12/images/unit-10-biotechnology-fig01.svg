@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.16 582.4 264.32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The three major fields in which genetic engineering is applied, with the book&#x27;s example for each.">
+<title>The three major fields in which genetic engineering is applied, with the book&#x27;s example for each.</title>
+<desc>A tree. The box genetic engineering, defined as adding, removing or editing specific genes, has three arrows leading to agriculture, medicine and industry, each with its applications listed.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u10-s02-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="60" y="12" width="400" height="62" rx="8" class="ac" fill="none" stroke-width="1.5"/><text x="260" y="34" class="t" text-anchor="middle">Genetic engineering</text><text x="260" y="52" class="t sm mu" text-anchor="middle">adding, removing or editing specific genes to give new traits,</text><text x="260" y="68" class="t sm mu" text-anchor="middle">improve existing traits or eliminate undesirable traits</text><line x1="260" y1="74" x2="260" y2="100" stroke="currentColor" stroke-width="1.5"/><line x1="90" y1="100" x2="430" y2="100" stroke="currentColor" stroke-width="1.5"/><line x1="90" y1="100" x2="90" y2="122" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u10-s02-a)"/><rect x="12" y="122" width="156" height="102" rx="8" stroke="currentColor" fill="none" stroke-width="1.5"/><text x="90" y="144" class="t" text-anchor="middle">Agriculture</text><text x="90" y="166" class="t sm" text-anchor="middle">GM crops resistant to</text><text x="90" y="182" class="t sm" text-anchor="middle">pests, diseases or</text><text x="90" y="198" class="t sm" text-anchor="middle">adverse environmental</text><text x="90" y="214" class="t sm" text-anchor="middle">stresses</text><line x1="260" y1="100" x2="260" y2="122" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u10-s02-a)"/><rect x="182" y="122" width="156" height="102" rx="8" stroke="currentColor" fill="none" stroke-width="1.5"/><text x="260" y="144" class="t" text-anchor="middle">Medicine</text><text x="260" y="166" class="t sm" text-anchor="middle">Gene therapies for</text><text x="260" y="182" class="t sm" text-anchor="middle">genetic disorders;</text><text x="260" y="198" class="t sm" text-anchor="middle">insulin, antibiotics</text><text x="260" y="214" class="t sm" text-anchor="middle">and vaccines</text><line x1="430" y1="100" x2="430" y2="122" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u10-s02-a)"/><rect x="352" y="122" width="156" height="102" rx="8" stroke="currentColor" fill="none" stroke-width="1.5"/><text x="430" y="144" class="t" text-anchor="middle">Industry</text><text x="430" y="166" class="t sm" text-anchor="middle">Biofuels; biodegradation</text><text x="430" y="182" class="t sm" text-anchor="middle">of industrial and sewage</text><text x="430" y="198" class="t sm" text-anchor="middle">waste; environment</text><text x="430" y="214" class="t sm" text-anchor="middle">friendly chemicals</text>
+</svg>

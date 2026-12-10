@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -8.76 582.4 163.52" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The chain: two beta decays (nucleon number unchanged, proton number up by 1 each time) followed by one alpha decay (nucleon number down by 4, proton number down by 2).">
+<title>The chain: two beta decays (nucleon number unchanged, proton number up by 1 each time) followed by one alpha decay (nucleon number down by 4, proton number down by 2).</title>
+<desc>Four boxes Pb-214, Bi-214, Po-214 and Pb-210 joined by arrows labelled beta, beta and alpha</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u21-ch-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="14.0" y="50.0" width="84.0" height="50.0" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="56.0" y="72.0" class="t" text-anchor="middle">Pb-214</text><text x="56.0" y="90.0" class="t sm mu" text-anchor="middle">82 p</text><rect x="150.0" y="50.0" width="84.0" height="50.0" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="192.0" y="72.0" class="t" text-anchor="middle">Bi-214</text><text x="192.0" y="90.0" class="t sm mu" text-anchor="middle">83 p</text><rect x="286.0" y="50.0" width="84.0" height="50.0" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="328.0" y="72.0" class="t" text-anchor="middle">Po-214</text><text x="328.0" y="90.0" class="t sm mu" text-anchor="middle">84 p</text><rect x="422.0" y="50.0" width="84.0" height="50.0" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="464.0" y="72.0" class="t" text-anchor="middle">Pb-210</text><text x="464.0" y="90.0" class="t sm mu" text-anchor="middle">82 p</text><path d="M101,75 L146,75" fill="none" class="ac" stroke-width="1.5" marker-end="url(#p10u21-ch-a)"/><text x="124.0" y="64.0" class="t ac" text-anchor="middle">beta</text><path d="M237,75 L282,75" fill="none" class="ac" stroke-width="1.5" marker-end="url(#p10u21-ch-a)"/><text x="260.0" y="64.0" class="t ac" text-anchor="middle">beta</text><path d="M373,75 L418,75" fill="none" class="ac" stroke-width="1.5" marker-end="url(#p10u21-ch-a)"/><text x="396.0" y="64.0" class="t ac" text-anchor="middle">alpha</text><text x="14.0" y="130.0" class="t sm">A = 214, 214, 214, 210 (alpha lowers it by 4)</text>
+</svg>

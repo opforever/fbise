@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -11.1 537.6 207.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Circle with centre O and radius 2 cm, tangents LM and LN with LM equal to 6 root 3 cm, and the distance d equal to OL.">
+<title>Circle with centre O and radius 2 cm, tangents LM and LN with LM equal to 6 root 3 cm, and the distance d equal to OL.</title>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="106.3" cy="92.3" r="62.3" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="106.3" y1="92.3" x2="436" y2="92.3" stroke="currentColor" stroke-width="1.5"/><line x1="106.3" y1="92.3" x2="118.1" y2="31.1" stroke="currentColor" stroke-width="1.5"/><line x1="106.3" y1="92.3" x2="118.1" y2="153.5" stroke="currentColor" stroke-width="1.5"/><line x1="118.1" y1="31.1" x2="436" y2="92.3" stroke="currentColor" stroke-width="1.5"/><line x1="118.1" y1="153.5" x2="436" y2="92.3" stroke="currentColor" stroke-width="1.5"/><polyline points="116.4,40 125.2,41.7 126.9,32.8" fill="none" stroke="currentColor" stroke-width="1"/><polyline points="116.4,144.7 125.2,143 126.9,151.8" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="106.3" cy="92.3" r="3" class="ink"/><circle cx="436" cy="92.3" r="3" class="ink"/><text x="96.3" y="96.8" class="t" text-anchor="end">O</text><text x="446" y="96.8" class="t" text-anchor="start">L</text><text x="120.3" y="23.8" class="t" text-anchor="middle">M</text><text x="120.3" y="169.8" class="t" text-anchor="middle">N</text><text x="101.4" y="64.1" class="t" text-anchor="end">2 cm</text><text x="280.1" y="50.5" class="t" text-anchor="middle">6√3 cm</text><text x="271.2" y="107.8" class="t ac" text-anchor="middle">d</text>
+</svg>

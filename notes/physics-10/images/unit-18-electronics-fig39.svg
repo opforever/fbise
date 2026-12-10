@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.4 582.4 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 18.11: an NPN transistor under normal operation. Electrons leave the emitter, cross the thin base and are collected by the collector.">
+<title>Figure 18.11: an NPN transistor under normal operation. Electrons leave the emitter, cross the thin base and are collected by the collector.</title>
+<desc>Layered diagram of an NPN transistor: n-type emitter, thin p-type base, n-type collector, with an arrow for electrons moving from the emitter across the base to the collector.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u18-npn-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="40" y="60" width="110" height="100" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="150" y="60" width="30" height="100" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="180" y="60" width="160" height="100" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="95" y="46" class="t sm mu" text-anchor="middle">emitter</text><text x="165" y="46" class="t sm mu" text-anchor="middle">base</text><text x="260" y="46" class="t sm mu" text-anchor="middle">collector</text><text x="95" y="118" class="t" text-anchor="middle">n</text><text x="165" y="118" class="t" text-anchor="middle">p</text><text x="260" y="118" class="t" text-anchor="middle">n</text><line x1="16" y1="110" x2="40" y2="110" stroke="currentColor" stroke-width="1.5"/><line x1="340" y1="110" x2="372" y2="110" stroke="currentColor" stroke-width="1.5"/><line x1="165" y1="160" x2="165" y2="200" stroke="currentColor" stroke-width="1.5"/><text x="12" y="102" class="t">E</text><text x="380" y="114" class="t">C</text><text x="172" y="216" class="t">B</text><line x1="120" y1="88" x2="300" y2="88" class="ac" stroke-width="2.5" marker-end="url(#p10u18-npn-a)"/><text x="210" y="80" class="t ac" text-anchor="middle">electrons</text><text x="95" y="186" class="t sm" text-anchor="middle">EBJ forward biased</text><text x="262" y="186" class="t sm" text-anchor="middle">CBJ reverse biased</text>
+</svg>

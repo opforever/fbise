@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -9 604.8 168" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The dative bond (accent arrow) in ozone and carbon monoxide. The arrow points from the atom that supplies the pair to the atom that receives it.">
+<title>The dative bond (accent arrow) in ozone and carbon monoxide. The arrow points from the atom that supplies the pair to the atom that receives it.</title>
+<desc>Left: ozone with a double bond between two oxygen atoms and an arrow from the central oxygen to the third oxygen. Right: carbon monoxide with a triple bond, one line of which is an arrow from oxygen to carbon.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u03-o3co-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><text x="130" y="18" class="t mu" text-anchor="middle">Ozone, O₃</text><text x="420" y="18" class="t mu" text-anchor="middle">Carbon monoxide, CO</text><text x="50" y="104.5" class="t" text-anchor="middle">O</text><text x="130" y="66.5" class="t" text-anchor="middle">O</text><text x="210" y="104.5" class="t" text-anchor="middle">O</text><line x1="58.3463" y1="94.2642" x2="120.281" y2="64.8453" stroke="currentColor" stroke-width="1.5"/><line x1="59.7193" y1="97.1547" x2="121.654" y2="67.7358" stroke="currentColor" stroke-width="1.5"/><circle cx="37.4815" cy="95.2538" r="1.7" class="ink"/><circle cx="41.115" cy="89.9852" r="1.7" class="ink"/><circle cx="52.1489" cy="113.214" r="1.7" class="ink"/><circle cx="45.7694" cy="112.702" r="1.7" class="ink"/><circle cx="126.8" cy="49" r="1.7" class="ink"/><circle cx="133.2" cy="49" r="1.7" class="ink"/><circle cx="214.321" cy="112.672" r="1.7" class="ink"/><circle cx="207.945" cy="113.229" r="1.7" class="ink"/><circle cx="223.134" cy="102.594" r="1.7" class="ink"/><circle cx="220.43" cy="108.394" r="1.7" class="ink"/><circle cx="218.814" cy="89.9222" r="1.7" class="ink"/><circle cx="222.484" cy="95.1648" r="1.7" class="ink"/><line x1="137" y1="70" x2="202" y2="92" class="ac" stroke-width="1.5" marker-end="url(#c11u03-o3co-a)"/><text x="370" y="89.5" class="t" text-anchor="middle">C</text><text x="470" y="89.5" class="t" text-anchor="middle">O</text><line x1="380" y1="79" x2="460" y2="79" stroke="currentColor" stroke-width="1.5"/><line x1="380" y1="85" x2="460" y2="85" stroke="currentColor" stroke-width="1.5"/><line x1="460" y1="91" x2="383" y2="91" class="ac" stroke-width="1.5" marker-end="url(#c11u03-o3co-a)"/><circle cx="357" cy="88.2" r="1.7" class="ink"/><circle cx="357" cy="81.8" r="1.7" class="ink"/><circle cx="483" cy="81.8" r="1.7" class="ink"/><circle cx="483" cy="88.2" r="1.7" class="ink"/><text x="410" y="128" class="t sm ac" text-anchor="middle">one of the three bonds is dative (O → C)</text>
+</svg>

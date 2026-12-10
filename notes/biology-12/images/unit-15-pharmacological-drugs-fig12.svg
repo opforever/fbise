@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -16.8 582.4 313.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A bacterial cell showing the four targets of the antibiotic classes.">
+<title>A bacterial cell showing the four targets of the antibiotic classes.</title>
+<desc>A bacterial cell drawn as a capsule with a cell wall, a loop of DNA and ribosomes, with four labelled targets: the cell wall, the folate pathway, the DNA and the ribosome.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="90" y="30" width="180" height="220" rx="90" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="102" y="42" width="156" height="196" rx="78" class="soft"/><ellipse cx="180" cy="150" rx="34" ry="16" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="150" cy="200" r="6" class="muf"/><circle cx="212" cy="196" r="6" class="muf"/><circle cx="176" cy="222" r="6" class="muf"/><line x1="262" y1="80" x2="296" y2="80" class="mu" stroke="currentColor" stroke-width="1"/><circle cx="261" cy="80" r="3" class="acf"/><text x="300" y="84" class="t">Cell wall: penicillins</text><line x1="203" y1="112" x2="296" y2="112" class="mu" stroke="currentColor" stroke-width="1"/><circle cx="200" cy="112" r="3" class="acf"/><text x="300" y="116" class="t">Folate pathway: sulfonamides</text><line x1="217" y1="150" x2="296" y2="150" class="mu" stroke="currentColor" stroke-width="1"/><circle cx="214" cy="150" r="3" class="acf"/><text x="300" y="154" class="t">DNA: fluoroquinolones</text><line x1="219" y1="196" x2="296" y2="196" class="mu" stroke="currentColor" stroke-width="1"/><circle cx="212" cy="196" r="3" class="acf"/><text x="300" y="200" class="t">Ribosome (30S): tetracyclines</text>
+</svg>

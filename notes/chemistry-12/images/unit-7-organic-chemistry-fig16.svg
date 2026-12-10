@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -14.4 627.2 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Steric repulsion in the cis isomer.">
+<title>Steric repulsion in the cis isomer.</title>
+<desc>cis- and trans-but-2-ene with steric repulsion between the methyl groups of the cis isomer</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="106.0" y1="116.0" x2="174.0" y2="116.0" stroke="currentColor" stroke-width="1.5"/><line x1="112.0" y1="124.0" x2="168.0" y2="124.0" stroke="currentColor" stroke-width="1.5"/><text x="110.0" y="144.0" class="t sm mu" text-anchor="middle">C</text><text x="170.0" y="144.0" class="t sm mu" text-anchor="middle">C</text><line x1="106.0" y1="120.0" x2="78.6" y2="73.9" stroke="currentColor" stroke-width="1.5"/><text x="71.8" y="67.4" class="t" text-anchor="middle">CH₃</text><line x1="174.0" y1="120.0" x2="201.4" y2="73.9" stroke="currentColor" stroke-width="1.5"/><text x="208.2" y="67.4" class="t" text-anchor="middle">CH₃</text><line x1="106.0" y1="120.0" x2="78.6" y2="166.1" stroke="currentColor" stroke-width="1.5"/><text x="71.8" y="182.6" class="t" text-anchor="middle">H</text><line x1="174.0" y1="120.0" x2="201.4" y2="166.1" stroke="currentColor" stroke-width="1.5"/><text x="208.2" y="182.6" class="t" text-anchor="middle">H</text><line x1="386.0" y1="116.0" x2="454.0" y2="116.0" stroke="currentColor" stroke-width="1.5"/><line x1="392.0" y1="124.0" x2="448.0" y2="124.0" stroke="currentColor" stroke-width="1.5"/><text x="390.0" y="144.0" class="t sm mu" text-anchor="middle">C</text><text x="450.0" y="144.0" class="t sm mu" text-anchor="middle">C</text><line x1="386.0" y1="120.0" x2="358.6" y2="73.9" stroke="currentColor" stroke-width="1.5"/><text x="351.8" y="67.4" class="t" text-anchor="middle">CH₃</text><line x1="454.0" y1="120.0" x2="481.4" y2="166.1" stroke="currentColor" stroke-width="1.5"/><text x="488.2" y="182.6" class="t" text-anchor="middle">CH₃</text><line x1="386.0" y1="120.0" x2="358.6" y2="166.1" stroke="currentColor" stroke-width="1.5"/><text x="351.8" y="182.6" class="t" text-anchor="middle">H</text><line x1="454.0" y1="120.0" x2="481.4" y2="73.9" stroke="currentColor" stroke-width="1.5"/><text x="488.2" y="67.4" class="t" text-anchor="middle">H</text><path d="M112,56 l6,-8 l6,8 l6,-8 l6,8 l6,-8 l6,8 l6,-8 l6,8" fill="none" class="ac" stroke-width="1.5"/><text x="140.0" y="30.0" class="t ac" text-anchor="middle">methyl groups crowd each other</text><text x="420.0" y="30.0" class="t" text-anchor="middle">methyl groups far apart</text><text x="140.0" y="214.0" class="t" text-anchor="middle">cis-but-2-ene: less stable</text><text x="140.0" y="232.0" class="t sm mu" text-anchor="middle">ΔH(hydrogenation) = −120 kJ mol⁻¹</text><text x="420.0" y="214.0" class="t" text-anchor="middle">trans-but-2-ene: more stable</text><text x="420.0" y="232.0" class="t sm mu" text-anchor="middle">ΔH(hydrogenation) = −116 kJ mol⁻¹</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -15.36 560 286.72" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Formation of sucrose (top) and its hydrolysis (bottom). The glycosidic bond joins C1 of α-glucose to C2 of β-fructose.">
+<title>Formation of sucrose (top) and its hydrolysis (bottom). The glycosidic bond joins C1 of α-glucose to C2 of β-fructose.</title>
+<desc>Top: α-glucose with its C1 OH and β-fructose with its C2 H join to form sucrose, with water released, arrow to the right. Bottom: sucrose and water split by hydrolysis into α-glucose and β-fructose.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u02-ex-long-q9-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="10" y="22" class="t">Formation: condensation between C1 of α-glucose and C2 of β-fructose</text><rect x="20" y="40" width="150" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5" class="ac"/><text x="95" y="64" class="t ac" text-anchor="middle">α-glucose C1–OH</text><text x="190" y="64" class="t" text-anchor="middle">+</text><rect x="210" y="40" width="150" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="285" y="64" class="t" text-anchor="middle">β-fructose C2–H</text><line x1="368" y1="60" x2="410" y2="60" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u02-ex-long-q9-arr)"/><rect x="416" y="40" width="74" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5" class="ac"/><text x="453" y="64" class="t ac" text-anchor="middle">Sucrose</text><text x="453" y="98" class="t sm mu" text-anchor="middle">α-1,2 linkage</text><text x="20" y="124" class="t sm">The O bridge between C1 and C2 is the glycosidic bond. Its water comes from the –OH and –H.</text><text x="10" y="158" class="t">Breakage: hydrolysis adds H₂O, and the bond splits back into the two sugars.</text><rect x="20" y="174" width="180" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="110" y="198" class="t" text-anchor="middle">Sucrose + H₂O</text><line x1="204" y1="194" x2="250" y2="194" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u02-ex-long-q9-arr)"/><rect x="256" y="174" width="96" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="304" y="198" class="t" text-anchor="middle">α-glucose</text><rect x="362" y="174" width="110" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="417" y="198" class="t" text-anchor="middle">β-fructose</text><text x="10" y="244" class="t sm">Sucrose has no free aldehyde or ketone group, so it is a non-reducing sugar.</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -16.56 582.4 309.12" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 20.4 (a): Satellite television communication. The ground station sends the TV signal to the satellite by microwaves; the satellite amplifies it and retransmits it to the dish on the house.">
+<title>Figure 20.4 (a): Satellite television communication. The ground station sends the TV signal to the satellite by microwaves; the satellite amplifies it and retransmits it to the dish on the house.</title>
+<desc>A ground station dish sends a microwave signal up to a satellite in orbit, which sends it down to a dish on a house</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u20-st-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><path d="M12 238 Q260 206 508 238 L508 244 L12 244 Z" class="soft" stroke-width="0"/><rect x="246" y="34" width="28" height="16" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="212" y="38" width="30" height="8" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="278" y="38" width="30" height="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="24" class="t" text-anchor="middle">satellite in orbit</text><path d="M56 198 Q68 220 84 206" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="70" y1="212" x2="70" y2="226" stroke="currentColor" stroke-width="1.5"/><line x1="62" y1="226" x2="78" y2="226" stroke="currentColor" stroke-width="1.5"/><text x="70" y="266" class="t" text-anchor="middle">ground station</text><path d="M412 200 L440 178 L468 200" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="416" y="200" width="48" height="32" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M480 206 Q492 228 508 214" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="494" y1="220" x2="494" y2="234" stroke="currentColor" stroke-width="1.5"/><line x1="486" y1="234" x2="502" y2="234" stroke="currentColor" stroke-width="1.5"/><text x="450" y="266" class="t" text-anchor="middle">house with dish</text><line x1="86" y1="190" x2="238" y2="56" class="ac" stroke-width="1.5" marker-end="url(#p10u20-st-a)"/><line x1="284" y1="56" x2="480" y2="206" class="ac" stroke-width="1.5" marker-end="url(#p10u20-st-a)"/><text x="142" y="126" class="t sm" text-anchor="end">microwave signal up</text><text x="372" y="86" class="t sm" text-anchor="start">signal amplified and</text><text x="372" y="98" class="t sm" text-anchor="start">retransmitted</text>
+</svg>

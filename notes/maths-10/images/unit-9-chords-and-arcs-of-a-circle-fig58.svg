@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -16.44 537.6 306.88" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Isosceles triangle ABC inscribed in a circle with centre O, and the line AD joined to the point D on the arc BC.">
+<title>Isosceles triangle ABC inscribed in a circle with centre O, and the line AD joined to the point D on the arc BC.</title>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="240" cy="137" r="105" fill="none" stroke="currentColor" stroke-width="1.5"/><polygon points="240,32 149.1,189.5 330.9,189.5" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="149.1" y1="189.5" x2="240" y2="242" stroke="currentColor" stroke-width="1.5"/><line x1="330.9" y1="189.5" x2="240" y2="242" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="32" x2="240" y2="242" class="ac" stroke-width="2.5"/><circle cx="240" cy="137" r="3" class="ink"/><text x="248" y="133" class="t" text-anchor="start">O</text><line x1="198" y1="112.8" x2="191.1" y2="108.8" stroke="currentColor" stroke-width="1"/><line x1="288.9" y1="108.8" x2="282" y2="112.8" stroke="currentColor" stroke-width="1"/><text x="240" y="19" class="t" text-anchor="middle">A</text><text x="140.4" y="202" class="t" text-anchor="end">B</text><text x="339.6" y="202" class="t" text-anchor="start">C</text><text x="240" y="263" class="t" text-anchor="middle">D</text><path d="M240,218 A24,24 0 0 0 219.2,230" fill="none" class="ac" stroke-width="1.5"/><path d="M240,212 A30,30 0 0 1 266,227" fill="none" class="ac" stroke-width="1.5"/>
+</svg>

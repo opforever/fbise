@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.6 582.4 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.10 (a): Chlamydomonas , a unicellular green alga with two flagella, a cup-shaped chloroplast, an eyespot and a pyrenoid surrounded by starch granules.">
+<title>Figure 7.10 (a): Chlamydomonas , a unicellular green alga with two flagella, a cup-shaped chloroplast, an eyespot and a pyrenoid surrounded by starch granules.</title>
+<desc>Labelled drawing of Chlamydomonas: an oval cell with two flagella, contractile vacuoles, eyespot, nucleus, mitochondrion, Golgi apparatus, a cup-shaped chloroplast with a pyrenoid and starch granules.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u07-chlamy-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><path d="M240,80 C290,80 310,130 300,180 C290,235 190,235 182,180 C175,130 195,80 240,80 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M232,82 C220,50 205,30 190,22" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M248,82 C260,50 275,30 290,22" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M194,155 C190,215 215,232 240,232 C265,232 292,215 290,155 C275,185 210,185 194,155 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="240" cy="128" r="15" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="240" cy="128" r="4" class="ink"/><circle cx="240" cy="205" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="226" cy="206" r="2.5" class="ink"/><circle cx="254" cy="206" r="2.5" class="ink"/><circle cx="240" cy="219" r="2.5" class="ink"/><ellipse cx="274" cy="105" rx="6" ry="3.5" class="ink"/><circle cx="228" cy="96" r="4" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="252" cy="96" r="4" fill="none" stroke="currentColor" stroke-width="1"/><ellipse cx="206" cy="148" rx="7" ry="4" fill="none" class="" stroke="currentColor" stroke-width="1"/><path d="M205,112 Q215,108 225,112 M205,118 Q215,114 225,118 M205,124 Q215,120 225,124" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="280" cy="168" r="5" fill="none" stroke="currentColor" stroke-width="1"/><text x="310" y="28" class="t" text-anchor="start">Flagellum</text><line x1="306" y1="25" x2="291" y2="25" class="mu" stroke-width="1"/><text x="310" y="75" class="t" text-anchor="start">Contractile vacuoles</text><line x1="306" y1="72" x2="256" y2="94" class="mu" stroke-width="1"/><text x="310" y="108" class="t" text-anchor="start">Eyespot</text><line x1="306" y1="105" x2="281" y2="105" class="mu" stroke-width="1"/><text x="310" y="138" class="t" text-anchor="start">Nucleus</text><line x1="306" y1="135" x2="255" y2="130" class="mu" stroke-width="1"/><text x="310" y="176" class="t" text-anchor="start">Starch granule</text><line x1="306" y1="173" x2="286" y2="170" class="mu" stroke-width="1"/><text x="310" y="215" class="t" text-anchor="start">Pyrenoid surrounded</text><text x="310" y="229" class="t" text-anchor="start">by starch granules</text><line x1="306" y1="212" x2="250" y2="206" class="mu" stroke-width="1"/><text x="170" y="150" class="t" text-anchor="end">Mitochondrion</text><line x1="174" y1="148" x2="199" y2="148" class="mu" stroke-width="1"/><text x="170" y="118" class="t" text-anchor="end">Golgi apparatus</text><line x1="174" y1="116" x2="204" y2="116" class="mu" stroke-width="1"/><text x="170" y="200" class="t ac" text-anchor="end">Chloroplast</text><line x1="174" y1="197" x2="198" y2="190" class="mu" stroke-width="1"/>
+</svg>

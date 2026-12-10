@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -5.88 582.4 109.76" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 15.15: 2D displayed formula of oxalic acid (ethanedioic acid).">
+<title>Figure 15.15: 2D displayed formula of oxalic acid (ethanedioic acid).</title>
+<desc>Displayed formula of oxalic acid: two carbon atoms joined by a single bond, each carrying a double-bonded oxygen and an OH group.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<g transform="translate(148.0 12.0)"><line x1="89.8" y1="19.0" x2="89.8" y2="35.0" stroke="currentColor" stroke-width="1.5"/><line x1="94.2" y1="19.0" x2="94.2" y2="35.0" stroke="currentColor" stroke-width="1.5"/><line x1="129.8" y1="19.0" x2="129.8" y2="35.0" stroke="currentColor" stroke-width="1.5"/><line x1="134.2" y1="19.0" x2="134.2" y2="35.0" stroke="currentColor" stroke-width="1.5"/><line x1="21.0" y1="44.0" x2="43.0" y2="44.0" stroke="currentColor" stroke-width="1.5"/><line x1="61.0" y1="44.0" x2="83.0" y2="44.0" stroke="currentColor" stroke-width="1.5"/><line x1="101.0" y1="44.0" x2="123.0" y2="44.0" stroke="currentColor" stroke-width="1.5"/><line x1="141.0" y1="44.0" x2="163.0" y2="44.0" stroke="currentColor" stroke-width="1.5"/><line x1="181.0" y1="44.0" x2="203.0" y2="44.0" stroke="currentColor" stroke-width="1.5"/><text x="92.0" y="14.5" class="t" text-anchor="middle">O</text><text x="132.0" y="14.5" class="t" text-anchor="middle">O</text><text x="12.0" y="48.5" class="t" text-anchor="middle">H</text><text x="52.0" y="48.5" class="t" text-anchor="middle">O</text><text x="92.0" y="48.5" class="t" text-anchor="middle">C</text><text x="132.0" y="48.5" class="t" text-anchor="middle">C</text><text x="172.0" y="48.5" class="t" text-anchor="middle">O</text><text x="212.0" y="48.5" class="t" text-anchor="middle">H</text></g><text x="260.0" y="82.0" class="t" text-anchor="middle">ethanedioic acid (oxalic acid)</text>
+</svg>

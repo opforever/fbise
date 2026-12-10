@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.6 582.4 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 8.9: Two triangles when \alpha is acute and h&lt;a&lt;b . The arc of radius a about C cuts the line from A at B and at B^{\prime} .">
+<title>Figure 8.9: Two triangles when \alpha is acute and h&lt;a&lt;b . The arc of radius a about C cuts the line from A at B and at B^{\prime} .</title>
+<desc>Angle alpha at A, side b to C, a dashed height h, and an arc of radius a about C meeting the base line at two points B and B prime.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="60" y1="185" x2="404.7608440456786" y2="185" stroke="currentColor" class="mu" stroke-width="1"/><line x1="70" y1="185" x2="253.8506663485547" y2="30.730973675230587" stroke="currentColor" stroke-width="1.5"/><line x1="253.8506663485547" y1="30.730973675230587" x2="142.9404886514308" y2="185" stroke="currentColor" stroke-width="1.5"/><line x1="253.8506663485547" y1="30.730973675230587" x2="364.7608440456786" y2="185" stroke="currentColor" class="ac" stroke-width="1.5"/><line x1="253.8506663485547" y1="30.730973675230587" x2="253.8506663485547" y2="185" stroke="currentColor" class="mu" stroke-width="1" stroke-dasharray="4 3"/><path d="M142.9,185 A190,190 0 0 0 364.8,185" fill="none" stroke="currentColor" class="mu" stroke-width="1" stroke-dasharray="4 3"/><path d="M104.0,185.0 A34,34 0 0 0 96.0,163.1" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="116" y="177" class="t" text-anchor="middle">α</text><text x="62" y="201" class="t" text-anchor="end">A</text><text x="253.8506663485547" y="20.730973675230587" class="t" text-anchor="middle">C</text><text x="142.9404886514308" y="203" class="t" text-anchor="middle">B</text><text x="364.7608440456786" y="203" class="t" text-anchor="middle">B′</text><text x="151.92533317427734" y="99.8654868376153" class="t" text-anchor="end">b</text><text x="190.39557749999275" y="107.8654868376153" class="t" text-anchor="end">a</text><text x="317.30575519711664" y="107.8654868376153" class="t" text-anchor="start">a</text><text x="259.8506663485547" y="113.8654868376153" class="t" text-anchor="start">h</text>
+</svg>

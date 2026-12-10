@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -10.8 604.8 201.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure: two routes from A to B on a rough table. The longer route (accent) gives more work against friction.">
+<title>Figure: two routes from A to B on a rough table. The longer route (accent) gives more work against friction.</title>
+<desc>Two paths between points A and B, a straight one of 4.0 metres and a curved one of 6.0 metres.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u05-x6-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u05-x6-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><text x="40" y="150" class="t" font-style="italic">A</text><text x="488" y="150" class="t" font-style="italic">B</text><circle cx="60" cy="130" r="3" class="ink"/><circle cx="480" cy="130" r="3" class="ink"/><line x1="60" y1="130" x2="480" y2="130" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u05-x6-k)"/><path d="M60,130 C160,30 380,30 480,130" fill="none" class="ac" stroke-width="1.5" marker-end="url(#p11u05-x6-a)"/><text x="270" y="152" class="t" text-anchor="middle">path 1: 4.0 m</text><text x="270" y="50" class="t ac" text-anchor="middle">path 2: 6.0 m</text>
+</svg>

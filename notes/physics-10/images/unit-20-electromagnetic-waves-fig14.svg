@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -11.16 604.8 208.32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The four waves placed on a frequency scale. The boundary at about 10^{15}\,\mathrm{Hz} (the lower limit of ultraviolet in Table 20.1) separates the non-ionising waves from the ionising ones.">
+<title>The four waves placed on a frequency scale. The boundary at about 10^{15}\,\mathrm{Hz} (the lower limit of ultraviolet in Table 20.1) separates the non-ionising waves from the ionising ones.</title>
+<desc>A frequency scale with a bar split at 10 to the power 15 hertz into a non-ionising part on the left and an ionising part on the right, with the four example waves marked above it</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="54" y="92" width="216" height="32" class="soft" stroke-width="0"/><rect x="270" y="92" width="216" height="32" class="ac" fill="none" stroke-width="1.5"/><text x="162" y="113" class="t" text-anchor="middle">non-ionising</text><text x="378" y="113" class="t ac" text-anchor="middle">ionising</text><line x1="162" y1="76" x2="162" y2="92" stroke="currentColor" stroke-width="1.5"/><text x="162" y="52" class="t" text-anchor="middle">microwave</text><text x="162" y="68" class="t sm" text-anchor="middle">1×10¹² Hz</text><line x1="262" y1="76" x2="262" y2="92" stroke="currentColor" stroke-width="1.5"/><text x="262" y="52" class="t" text-anchor="middle">visible</text><text x="262" y="68" class="t sm" text-anchor="middle">6×10¹⁴ Hz</text><line x1="316.8" y1="76" x2="316.8" y2="92" stroke="currentColor" stroke-width="1.5"/><text x="316.8" y="52" class="t" text-anchor="middle">UV</text><text x="316.8" y="68" class="t sm" text-anchor="middle">2×10¹⁶ Hz</text><line x1="395.2" y1="76" x2="395.2" y2="92" stroke="currentColor" stroke-width="1.5"/><text x="395.2" y="52" class="t" text-anchor="middle">X-ray</text><text x="395.2" y="68" class="t sm" text-anchor="middle">3×10¹⁸ Hz</text><line x1="54" y1="124" x2="54" y2="130" class="mu" stroke-width="1"/><text x="54" y="146" class="t sm" text-anchor="middle">10⁹</text><line x1="162" y1="124" x2="162" y2="130" class="mu" stroke-width="1"/><text x="162" y="146" class="t sm" text-anchor="middle">10¹²</text><line x1="270" y1="124" x2="270" y2="130" class="mu" stroke-width="1"/><text x="270" y="146" class="t sm" text-anchor="middle">10¹⁵</text><line x1="378" y1="124" x2="378" y2="130" class="mu" stroke-width="1"/><text x="378" y="146" class="t sm" text-anchor="middle">10¹⁸</text><line x1="486" y1="124" x2="486" y2="130" class="mu" stroke-width="1"/><text x="486" y="146" class="t sm" text-anchor="middle">10²¹</text><text x="54" y="172" class="t sm" text-anchor="start">frequency f (Hz), each step along the axis is a factor of 10 in f</text>
+</svg>

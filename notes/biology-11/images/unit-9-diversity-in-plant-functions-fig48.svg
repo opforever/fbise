@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -16.2 604.8 302.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Primary growth lengthens the shoot from the apex (left); secondary growth thickens the stem from the cambium ring (right).">
+<title>Primary growth lengthens the shoot from the apex (left); secondary growth thickens the stem from the cambium ring (right).</title>
+<desc>Left: a vertical shoot with an apical meristem at the tip and an accent arrow showing length increasing. Right: a stem cross-section with a vascular cambium ring in accent, secondary xylem inside and bark outside, and a cork cambium at the surface.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u09-l16-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="80" y="80" width="40" height="150" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="100" cy="74" rx="22" ry="14" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="100" y="78" class="t sm" text-anchor="middle">apex</text><line x1="134" y1="150" x2="134" y2="82" class="ac" stroke-width="2.5" marker-end="url(#b11u09-l16-arr)"/><text x="110" y="256" class="t sm" text-anchor="middle">primary growth: length</text><line x1="124" y1="74" x2="150" y2="56" class="mu" stroke-width="1"/><text x="154" y="60" class="t sm">apical meristem</text><circle cx="360" cy="130" r="70" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="360" cy="130" r="46" fill="none" class="ac" stroke-width="2.5"/><circle cx="360" cy="130" r="18" class="soft" stroke="currentColor" stroke-width="1"/><line x1="410" y1="84" x2="426" y2="56" class="mu" stroke-width="1"/><text x="430" y="60" class="t sm">cork cambium</text><line x1="406" y1="134" x2="434" y2="160" class="mu" stroke-width="1"/><text x="438" y="164" class="t sm">vascular cambium</text><line x1="346" y1="116" x2="302" y2="78" class="mu" stroke-width="1"/><text x="210" y="74" class="t sm">secondary xylem</text><line x1="394" y1="72" x2="380" y2="38" class="mu" stroke-width="1"/><text x="374" y="32" class="t sm">bark (phloem)</text><text x="360" y="256" class="t sm" text-anchor="middle">secondary growth: thickness</text>
+</svg>

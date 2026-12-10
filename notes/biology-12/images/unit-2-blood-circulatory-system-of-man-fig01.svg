@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -16.2 604.8 302.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The pericardium in section. The two layers (visceral layer in accent) enclose the fluid-filled pericardial cavity around the heart.">
+<title>The pericardium in section. The two layers (visceral layer in accent) enclose the fluid-filled pericardial cavity around the heart.</title>
+<desc>A heart drawn as a circle inside two concentric rings. The outer ring line is the parietal layer, the shaded space between is the pericardial cavity containing serous fluid, and the inner line on the surface of the heart is the visceral layer.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs></defs><path d="M42,130 a108,105 0 1,0 216,0 a108,105 0 1,0 -216,0 Z M58,130 a92,88 0 1,0 184,0 a92,88 0 1,0 -184,0 Z" fill-rule="evenodd" class="soft"/><ellipse cx="150" cy="130" rx="108" ry="105" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="150" cy="130" rx="92" ry="88" fill="none" class="ac" stroke-width="1.5"/><text x="150" y="134.5" class="t" text-anchor="middle">Heart</text><line x1="220.0" y1="50" x2="300" y2="50" class="mu" stroke-width="1"/><text x="306" y="48" class="t">Parietal layer</text><text x="306" y="63" class="t sm mu">outer part of the pericardium</text><line x1="234.4" y1="95" x2="300" y2="95" class="mu" stroke-width="1"/><text x="306" y="93" class="t">Visceral layer</text><text x="306" y="108" class="t sm mu">covers the heart directly</text><line x1="247.8" y1="150" x2="300" y2="150" class="mu" stroke-width="1"/><text x="306" y="148" class="t">Pericardial cavity</text><text x="306" y="163" class="t sm mu">contains serous fluid</text>
+</svg>

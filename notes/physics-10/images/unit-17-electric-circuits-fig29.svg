@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15 537.6 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 17.6: Potential divider">
+<title>Figure 17.6: Potential divider</title>
+<desc>A wire-wound resistor across a battery with a sliding contact C; the output is taken between C and B.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="70" y1="40" x2="70" y2="118" stroke="currentColor" stroke-width="1.5"/><line x1="58" y1="122" x2="82" y2="122" stroke="currentColor" stroke-width="2.5"/><line x1="63" y1="128" x2="77" y2="128" stroke="currentColor" stroke-width="2.5"/><line x1="70" y1="128" x2="70" y2="220" stroke="currentColor" stroke-width="1.5"/><text x="88" y="118" class="t">+</text><text x="40" y="134" class="t" font-style="italic">V</text><line x1="70" y1="40" x2="280" y2="40" stroke="currentColor" stroke-width="1.5"/><line x1="280" y1="40" x2="280" y2="60" stroke="currentColor" stroke-width="1.5"/><polyline points="280.0,60.0 280.0,72.0 285.0,81.7 275.0,91.3 285.0,101.0 275.0,110.7 285.0,120.3 275.0,130.0 285.0,139.7 275.0,149.3 285.0,159.0 275.0,168.7 285.0,178.3 280.0,188.0 280.0,200.0" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="280" y1="200" x2="280" y2="220" stroke="currentColor" stroke-width="1.5"/><line x1="70" y1="220" x2="400" y2="220" stroke="currentColor" stroke-width="1.5"/><circle cx="280" cy="120" r="2.5" class="ink"/><line x1="280" y1="120" x2="400" y2="120" stroke="currentColor" stroke-width="1.5"/><circle cx="400" cy="120" r="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="400" cy="220" r="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="292" y="52" class="t" font-style="italic">A</text><text x="300" y="238" class="t" font-style="italic">B</text><text x="262" y="98" class="t" text-anchor="end" font-style="italic">R<tspan dy="3" font-size="11">1</tspan></text><text x="262" y="170" class="t" text-anchor="end" font-style="italic">R<tspan dy="3" font-size="11">2</tspan></text><text x="412" y="124" class="t" font-style="italic">V<tspan dy="3" font-size="11">out</tspan></text>
+</svg>

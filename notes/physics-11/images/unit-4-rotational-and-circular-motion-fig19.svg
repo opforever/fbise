@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 4.16: a spinning ice skater. With the arms extended I is large and \omega small; pulling the arms in makes I small and \omega large, so that I\omega stays the same.">
+<title>Figure 4.16: a spinning ice skater. With the arms extended I is large and \omega small; pulling the arms in makes I small and \omega large, so that I\omega stays the same.</title>
+<desc>A skater with arms extended spinning slowly and the same skater with arms drawn in spinning faster</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="130" cy="68" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="130" y1="78" x2="130" y2="140" stroke="currentColor" stroke-width="1.5"/><line x1="60" y1="90" x2="200" y2="90" stroke="currentColor" stroke-width="1.5"/><line x1="130" y1="140" x2="120" y2="182" stroke="currentColor" stroke-width="1.5"/><line x1="130" y1="140" x2="140" y2="182" stroke="currentColor" stroke-width="1.5"/><circle cx="390" cy="68" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="390" y1="78" x2="390" y2="140" stroke="currentColor" stroke-width="1.5"/><line x1="372" y1="90" x2="408" y2="90" stroke="currentColor" stroke-width="1.5"/><line x1="390" y1="140" x2="380" y2="182" stroke="currentColor" stroke-width="1.5"/><line x1="390" y1="140" x2="400" y2="182" stroke="currentColor" stroke-width="1.5"/><ellipse cx="130" cy="94" rx="95" ry="12" fill="none" class="ac" stroke-width="1.5"/><ellipse cx="390" cy="94" rx="40" ry="12" fill="none" class="ac" stroke-width="1.5"/><text x="130" y="18" class="t" text-anchor="middle">arms extended</text><text x="390" y="18" class="t" text-anchor="middle">arms drawn in</text><text x="130" y="214" class="t ac" text-anchor="middle">I large, ω small</text><text x="390" y="214" class="t ac" text-anchor="middle">I small, ω large</text>
+</svg>

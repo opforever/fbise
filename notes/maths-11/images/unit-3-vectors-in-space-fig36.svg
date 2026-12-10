@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -14.7 537.6 274.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3.35: the plane&#x27;s velocity \vec P relative to the air, the wind \vec A , and the ground velocity \overrightarrow{OB}=\vec P+\vec A (not to scale).">
+<title>Figure 3.35: the plane&#x27;s velocity \vec P relative to the air, the wind \vec A , and the ground velocity \overrightarrow{OB}=\vec P+\vec A (not to scale).</title>
+<desc>Vector triangle from O: the plane&#x27;s velocity P at 20 degrees above east, then the wind vector A, and the resultant OB to the ground.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="m11u03-air" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="m11u03-airc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="40" y1="200" x2="440" y2="200" class="mu" stroke="currentColor" stroke-width="1"/><line x1="70" y1="232" x2="70" y2="20" class="mu" stroke="currentColor" stroke-width="1"/><line x1="70" y1="200" x2="315.49250000000006" y2="110.64699999999999" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u03-air)"/><line x1="315.49250000000006" y1="110.64699999999999" x2="277.3885" y2="88.64699999999999" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u03-air)"/><line x1="70" y1="200" x2="277.3885" y2="88.64699999999999" class="ac" stroke="currentColor" stroke-width="2.5" marker-end="url(#m11u03-airc)"/><path d="M130.0,200 A60,60 0 0 0 126.4,179.5" fill="none" class="mu" stroke="currentColor" stroke-width="1"/><text x="70" y="14" class="t" text-anchor="middle">N</text><text x="446" y="204" class="t" text-anchor="start">E</text><text x="58" y="204" class="t" text-anchor="end">O</text><text x="136" y="196" class="t" text-anchor="start">20°</text><text x="285.49250000000006" y="132.647" class="t" text-anchor="end" font-style="italic">P</text><text x="325.49250000000006" y="94.64699999999999" class="t" text-anchor="start" font-style="italic">A</text><text x="207.38850000000002" y="84.64699999999999" class="t" text-anchor="end" font-style="italic">OB</text><text x="273.3885" y="78.64699999999999" class="t" text-anchor="end">B</text>
+</svg>

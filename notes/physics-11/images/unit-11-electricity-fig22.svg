@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -12 537.6 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A 4\,\Omega resistor in series with a parallel pair ( 12\,\Omega and 6\,\Omega ) across a 16\,\mathrm{V} battery. The two parallel branches share the same potential difference.">
+<title>A 4\,\Omega resistor in series with a parallel pair ( 12\,\Omega and 6\,\Omega ) across a 16\,\mathrm{V} battery. The two parallel branches share the same potential difference.</title>
+<desc>Battery with a four ohm resistor in series with twelve ohm and six ohm resistors in parallel.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u11-x4-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u11-x4-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p11u11-x4-mu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><polyline points="60,40 100,40" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="100,40 110,40 111.66666666666667,48 115.0,32 118.33333333333333,48 121.66666666666667,32 125.0,48 128.33333333333334,32 131.66666666666666,48 135.0,32 138.33333333333334,48 141.66666666666666,32 145.0,48 148.33333333333334,32 150,40 160,40" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="160,40 360,40" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="60,40 60,62" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="46" y1="62" x2="74" y2="62" stroke="currentColor" stroke-width="1.5"/><line x1="52" y1="74" x2="68" y2="74" stroke="currentColor" stroke-width="3.2"/><polyline points="60,74 60,180 360,180" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="220,40 220,70" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="220,70 220,80 228,82.5 212,87.5 228,92.5 212,97.5 228,102.5 212,107.5 228,112.5 212,117.5 228,122.5 212,127.5 228,132.5 212,137.5 220,140 220,150" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="220,150 220,180" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="360,40 360,70" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="360,70 360,80 368,82.5 352,87.5 368,92.5 352,97.5 368,102.5 352,107.5 368,112.5 352,117.5 368,122.5 352,127.5 368,132.5 352,137.5 360,140 360,150" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="360,150 360,180" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="220" cy="40" r="3.5" class="ink"/><circle cx="220" cy="180" r="3.5" class="ink"/><text x="130" y="26" class="t" text-anchor="middle">4 Ω</text><text x="208" y="104" class="t" text-anchor="end">12 Ω</text><text x="372" y="104" class="t" text-anchor="start">6 Ω</text><text x="46" y="104" class="t" text-anchor="end">16 V</text><text x="290" y="118" class="t ac" text-anchor="middle">8 V</text><line x1="240" y1="92" x2="240" y2="134" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u11-x4-ink)"/><text x="250" y="120" class="t" text-anchor="start">I<tspan font-size="11" dy="4">1</tspan><tspan dy="-4"></tspan></text><line x1="340" y1="92" x2="340" y2="134" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u11-x4-ink)"/><text x="330" y="120" class="t" text-anchor="end">I<tspan font-size="11" dy="4">2</tspan><tspan dy="-4"></tspan></text>
+</svg>

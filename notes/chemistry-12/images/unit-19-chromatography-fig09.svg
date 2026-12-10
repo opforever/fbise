@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -21.9 582.4 408.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Column chromatography. The weakly held band A comes out first; the strongly held band B follows.">
+<title>Column chromatography. The weakly held band A comes out first; the strongly held band B follows.</title>
+<desc>A vertical glass column with a tap, packed with silica gel under a layer of eluent. Two bands have separated: band B near the top (held strongly) and band A lower down (held weakly). Drops are collected in a flask below.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="u19-col-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<path d="M170,20 V262 L192,290 V318" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<path d="M230,20 V262 L208,290 V318" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="171" y="36" width="58" height="40" class="soft"/>
+<rect x="171" y="76" width="58" height="176" class="soft"/>
+<line x1="171" y1="76" x2="229" y2="76" stroke="currentColor" stroke-width="1"/>
+<rect x="171" y="116" width="58" height="20" class="muf"/>
+<rect x="171" y="200" width="58" height="20" class="acf"/>
+<rect x="171" y="252" width="58" height="10" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 2"/>
+<rect x="180" y="296" width="40" height="8" class="ink"/>
+<circle cx="200" cy="326" r="3" class="acf"/>
+<path d="M188,334 V340 L174,356 H226 L212,340 V334" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="140" y1="70" x2="140" y2="240" stroke="currentColor" stroke-width="1" marker-end="url(#u19-col-arr)"/>
+<text x="132" y="150" class="t sm" text-anchor="end">eluent</text>
+<text x="132" y="164" class="t sm" text-anchor="end">flows down</text>
+<line x1="229" y1="56" x2="250" y2="56" class="mu" stroke-width="1"/>
+<text x="254" y="60" class="t sm">eluent (mobile phase) added at the top</text>
+<line x1="229" y1="95" x2="250" y2="95" class="mu" stroke-width="1"/>
+<text x="254" y="99" class="t sm">silica gel or alumina (stationary phase)</text>
+<line x1="229" y1="126" x2="250" y2="126" class="mu" stroke-width="1"/>
+<text x="254" y="130" class="t sm">band B: held strongly, moves slowly</text>
+<line x1="229" y1="210" x2="250" y2="210" class="mu" stroke-width="1"/>
+<text x="254" y="214" class="t sm">band A: held weakly, moves fast</text>
+<line x1="229" y1="257" x2="250" y2="257" class="mu" stroke-width="1"/>
+<text x="254" y="261" class="t sm">cotton wool plug</text>
+<line x1="220" y1="300" x2="250" y2="300" class="mu" stroke-width="1"/>
+<text x="254" y="304" class="t sm">tap</text>
+<line x1="226" y1="348" x2="250" y2="348" class="mu" stroke-width="1"/>
+<text x="254" y="352" class="t sm">fractions collected one by one</text>
+
+</svg>

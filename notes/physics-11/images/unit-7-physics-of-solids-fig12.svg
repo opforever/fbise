@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -18 537.6 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.10: Bulk modulus. Equal forces F act on every face of a body of volume V and reduce it to V − Δ V .">
+<title>Figure 7.10: Bulk modulus. Equal forces F act on every face of a body of volume V and reduce it to V − Δ V .</title>
+<desc>Cube with inward arrows on its faces, a dashed outer outline for volume V and an inner cube for V minus delta V</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u07-bulk-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="130" y1="240" x2="174" y2="208" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="174" y1="208" x2="174" y2="98" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="174" y1="208" x2="284" y2="208" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="130" y1="240" x2="240" y2="240" class="mu" stroke-width="1"/><line x1="130" y1="240" x2="130" y2="130" class="mu" stroke-width="1"/><line x1="130" y1="130" x2="240" y2="130" class="mu" stroke-width="1"/><line x1="130" y1="130" x2="174" y2="98" class="mu" stroke-width="1"/><line x1="240" y1="240" x2="284" y2="208" class="mu" stroke-width="1"/><line x1="240" y1="240" x2="240" y2="130" class="mu" stroke-width="1"/><line x1="174" y1="98" x2="284" y2="98" class="mu" stroke-width="1"/><line x1="240" y1="130" x2="284" y2="98" class="mu" stroke-width="1"/><line x1="284" y1="208" x2="284" y2="98" class="mu" stroke-width="1"/><line x1="146.9" y1="224.4" x2="181.3" y2="199.4" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="181.3" y1="199.4" x2="181.3" y2="113.6" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="181.3" y1="199.4" x2="267.1" y2="199.4" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="146.9" y1="224.4" x2="232.7" y2="224.4" stroke="currentColor" stroke-width="1.5"/><line x1="146.9" y1="224.4" x2="146.9" y2="138.6" stroke="currentColor" stroke-width="1.5"/><line x1="146.9" y1="138.6" x2="232.7" y2="138.6" stroke="currentColor" stroke-width="1.5"/><line x1="146.9" y1="138.6" x2="181.3" y2="113.6" stroke="currentColor" stroke-width="1.5"/><line x1="232.7" y1="224.4" x2="267.1" y2="199.4" stroke="currentColor" stroke-width="1.5"/><line x1="232.7" y1="224.4" x2="232.7" y2="138.6" stroke="currentColor" stroke-width="1.5"/><line x1="181.3" y1="113.6" x2="267.1" y2="113.6" stroke="currentColor" stroke-width="1.5"/><line x1="232.7" y1="138.6" x2="267.1" y2="113.6" stroke="currentColor" stroke-width="1.5"/><line x1="267.1" y1="199.4" x2="267.1" y2="113.6" stroke="currentColor" stroke-width="1.5"/><line x1="76.9" y1="181.5" x2="142.9" y2="181.5" class="ac" stroke-width="1.5" marker-end="url(#p11u07-bulk-b)"/><line x1="319.9" y1="169" x2="253.9" y2="169" class="ac" stroke-width="1.5" marker-end="url(#p11u07-bulk-b)"/><line x1="207" y1="66.1" x2="207" y2="122.1" class="ac" stroke-width="1.5" marker-end="url(#p11u07-bulk-b)"/><line x1="189.8" y1="264.4" x2="189.8" y2="228.4" class="ac" stroke-width="1.5" marker-end="url(#p11u07-bulk-b)"/><text x="62.9" y="185.5" class="t ac" font-style="italic">F</text><text x="325.9" y="173" class="t ac" font-style="italic">F</text><text x="215" y="82.1" class="t ac" font-style="italic">F</text><text x="197.8" y="256.4" class="t ac" font-style="italic">F</text><text x="330" y="60" class="t sm mu">outer outline: volume V</text><text x="330" y="80" class="t sm">inner cube: volume V − ΔV</text><text x="330" y="100" class="t sm">The same force F pushes</text><text x="330" y="116" class="t sm">on every face (area A).</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-36 -12.84 672 239.68" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Reference triangles. Draw the triangle that matches the substitution, then read off the other trigonometric ratios in terms of x to return to the variable x .">
+<title>Reference triangles. Draw the triangle that matches the substitution, then read off the other trigonometric ratios in terms of x to return to the variable x .</title>
+<desc>Three right triangles with angle theta: for x = a sin theta the hypotenuse is a, opposite x, adjacent root(a^2 - x^2); for x = a sec theta the hypotenuse is x, adjacent a, opposite root(x^2 - a^2); for x = a tan theta the opposite is x, adjacent a, hypotenuse root(x^2 + a^2).</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polygon points="20,150 130,150 130,40" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="120,150 120,140 130,140" fill="none" stroke="currentColor" stroke-width="1"/><path d="M44,150 A24,24 0 0 0 37,133" fill="none" stroke="currentColor" stroke-width="1"/><text x="49" y="145" class="t">θ</text><text x="64" y="88" class="t" text-anchor="end">a</text><text x="136" y="100" class="t">x</text><text x="75" y="170" class="t" text-anchor="middle">√(a² − x²)</text><text x="75" y="202" class="t ac" text-anchor="middle">x = a sin θ</text><polygon points="230,150 340,150 340,40" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="330,150 330,140 340,140" fill="none" stroke="currentColor" stroke-width="1"/><path d="M254,150 A24,24 0 0 0 247,133" fill="none" stroke="currentColor" stroke-width="1"/><text x="259" y="145" class="t">θ</text><text x="274" y="88" class="t" text-anchor="end">x</text><text x="346" y="118" class="t">√(x² − a²)</text><text x="285" y="170" class="t" text-anchor="middle">a</text><text x="285" y="202" class="t ac" text-anchor="middle">x = a sec θ</text><polygon points="440,150 550,150 550,40" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="540,150 540,140 550,140" fill="none" stroke="currentColor" stroke-width="1"/><path d="M464,150 A24,24 0 0 0 457,133" fill="none" stroke="currentColor" stroke-width="1"/><text x="469" y="145" class="t">θ</text><text x="484" y="80" class="t" text-anchor="end">√(x² + a²)</text><text x="556" y="100" class="t">x</text><text x="495" y="170" class="t" text-anchor="middle">a</text><text x="495" y="202" class="t ac" text-anchor="middle">x = a tan θ</text>
+</svg>

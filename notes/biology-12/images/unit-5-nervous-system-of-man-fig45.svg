@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -18 604.8 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 5.29 (a): Principle of a CT scan. An X-ray source and detectors rotate around the patient; a computer builds cross-sectional images from the many X-ray readings.">
+<title>Figure 5.29 (a): Principle of a CT scan. An X-ray source and detectors rotate around the patient; a computer builds cross-sectional images from the many X-ray readings.</title>
+<desc>Ring-shaped scanner seen from the front with a rotating X-ray source above the patient, a fan-shaped beam, detectors opposite the source and a motorised platform</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u05-ct529-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b12u05-ct529-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="b12u05-ct529-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><circle cx="260" cy="140" r="100" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="260" cy="140" r="70" fill="none" class="mu" stroke-width="1"/><ellipse cx="260" cy="150" rx="40" ry="26" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="170" y="178" width="180" height="10" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="260" cy="54" r="7" class="ink"/><path d="M260,60 L204,210 M260,60 L316,210" class="ac" fill="none" stroke-width="1.5"/><circle cx="310.5" cy="212.1" r="3" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="301.3" cy="217.7" r="3" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="291.5" cy="222.2" r="3" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="281.3" cy="225.4" r="3" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="270.7" cy="227.3" r="3" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="260.0" cy="228.0" r="3" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="249.3" cy="227.3" r="3" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="238.7" cy="225.4" r="3" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="228.5" cy="222.2" r="3" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="218.7" cy="217.7" r="3" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="209.5" cy="212.1" r="3" class="soft" stroke="currentColor" stroke-width="1"/><path d="M150,80 A112,112 0 0,1 230,30" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u05-ct529-a)"/><text x="372" y="48" class="t" text-anchor="start">Rotating X-ray source</text><line x1="266" y1="50" x2="368" y2="44" class="mu" stroke-width="1"/><text x="372" y="94" class="t" text-anchor="start">Fan-shaped X-ray beam</text><line x1="284" y1="94" x2="368" y2="90" class="mu" stroke-width="1"/><text x="372" y="228" class="t" text-anchor="start">Rotating X-ray detectors</text><line x1="300" y1="220" x2="368" y2="224" class="mu" stroke-width="1"/><text x="14" y="40" class="t" text-anchor="start">Direction of rotation</text><text x="14" y="210" class="t" text-anchor="start">Motorised platform</text><line x1="112" y1="206" x2="176" y2="186" class="mu" stroke-width="1"/><text x="14" y="170" class="t" text-anchor="start">Patient</text><line x1="60" y1="166" x2="222" y2="154" class="mu" stroke-width="1"/>
+</svg>

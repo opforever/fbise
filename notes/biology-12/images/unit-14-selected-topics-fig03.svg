@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -13.92 604.8 259.84" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The four kinds of impact of a biological attack on society.">
+<title>The four kinds of impact of a biological attack on society.</title>
+<desc>A central box, biological attack, with arrows to four boxes: health, economic, social and political impacts.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u14-imp-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="200" y="98" width="140" height="36" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270.0" y="120.0" class="t" text-anchor="middle">Biological attack</text><rect x="12" y="10" width="230" height="62" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="127.0" y="29.0" class="t" text-anchor="middle">Health</text><text x="127.0" y="45.0" class="t sm" text-anchor="middle">Illness and death; healthcare</text><text x="127.0" y="61.0" class="t sm" text-anchor="middle">systems destroyed</text><rect x="298" y="10" width="230" height="62" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="413.0" y="29.0" class="t" text-anchor="middle">Economic</text><text x="413.0" y="45.0" class="t sm" text-anchor="middle">Damage to industries and trade;</text><text x="413.0" y="61.0" class="t sm" text-anchor="middle">losses in farming and livestock</text><rect x="12" y="160" width="230" height="62" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="127.0" y="179.0" class="t" text-anchor="middle">Social</text><text x="127.0" y="195.0" class="t sm" text-anchor="middle">Fear, panic and anxiety;</text><text x="127.0" y="211.0" class="t sm" text-anchor="middle">breakdown of community trust</text><rect x="298" y="160" width="230" height="62" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="413.0" y="179.0" class="t" text-anchor="middle">Political</text><text x="413.0" y="195.0" class="t sm" text-anchor="middle">Tension between countries,</text><text x="413.0" y="211.0" class="t sm" text-anchor="middle">conflict and security measures</text><line x1="228" y1="98" x2="190" y2="76" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-imp-arr)"/><line x1="312" y1="98" x2="350" y2="76" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-imp-arr)"/><line x1="228" y1="134" x2="190" y2="156" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-imp-arr)"/><line x1="312" y1="134" x2="350" y2="156" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-imp-arr)"/>
+</svg>

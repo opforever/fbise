@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -12.96 627.2 241.92" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The bacterial cell part attacked by each of the four antibiotic groups.">
+<title>The bacterial cell part attacked by each of the four antibiotic groups.</title>
+<desc>A rod-shaped bacterial cell with leader lines to four targets: the cell wall (penicillins), the ribosomes with their 30S subunit (tetracyclines), DNA replication (fluoroquinolones) and folate synthesis (sulfonamides).</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="30" y="40" width="230" height="160" rx="40" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="38" y="48" width="214" height="144" rx="34" class="soft"/><circle cx="200" cy="112" r="4" class="ink" stroke-width="1.5"/><circle cx="214" cy="124" r="4" class="ink" stroke-width="1.5"/><circle cx="228" cy="114" r="4" class="ink" stroke-width="1.5"/><circle cx="206" cy="130" r="4" class="ink" stroke-width="1.5"/><ellipse cx="150" cy="150" rx="38" ry="16" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="150" y="186" class="t sm" text-anchor="middle">folate synthesis</text><line x1="262" y1="90" x2="290" y2="90" class="mu" stroke-width="1"/><text x="296" y="94" class="t" text-anchor="start">Cell wall synthesis</text><text x="296" y="108" class="t sm ac" text-anchor="start">penicillins</text><line x1="236" y1="120" x2="290" y2="120" class="mu" stroke-width="1"/><text x="296" y="124" class="t" text-anchor="start">Ribosome (30S subunit)</text><text x="296" y="138" class="t sm ac" text-anchor="start">tetracyclines</text><line x1="188" y1="150" x2="290" y2="150" class="mu" stroke-width="1"/><text x="296" y="154" class="t" text-anchor="start">DNA replication</text><text x="296" y="168" class="t sm ac" text-anchor="start">fluoroquinolones</text><line x1="198" y1="182" x2="290" y2="182" class="mu" stroke-width="1"/><text x="296" y="186" class="t" text-anchor="start">Folate synthesis</text><text x="296" y="200" class="t sm ac" text-anchor="start">sulfonamides</text><text x="145" y="62" class="t sm" text-anchor="middle">bacterial cell</text>
+</svg>

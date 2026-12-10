@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -11.4 537.6 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two legs given.">
+<title>Two legs given.</title>
+<desc>Right triangle with legs 50 cm and 25 cm</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polygon points="350.0,40.0 130.0,150.0 350.0,150.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><text class="t" x="361.3" y="32.7" text-anchor="middle">A</text><text class="t" x="114.5" y="157.9" text-anchor="middle">B</text><text class="t" x="364.3" y="161.2" text-anchor="middle">C</text><text class="t" x="240.0" y="169.0" text-anchor="middle">50 cm</text><text class="t" x="359.0" y="99.0" text-anchor="start">25 cm</text><text class="t ac" x="236.0" y="86.0" text-anchor="end">c</text><path d="M330.3,49.8 A22,22 0 0 0 350.0,62.0" fill="none" stroke="currentColor" stroke-width="1" class="ac"/><text class="t sm ac" x="331.1" y="74.6" text-anchor="middle">α</text><path d="M160.0,150.0 A30,30 0 0 0 156.8,136.6" fill="none" stroke="currentColor" stroke-width="1" class="ac"/><text class="t sm ac" x="172.8" y="143.9" text-anchor="middle">β</text><polyline points="341.0,150.0 341.0,141.0 350.0,141.0" fill="none" stroke="currentColor" stroke-width="1"/>
+</svg>

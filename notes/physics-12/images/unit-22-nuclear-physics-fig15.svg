@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -18 627.2 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figures 22.21 and 22.22 (redrawn): the two annihilation photons travel in opposite directions and strike opposite detectors in the ring.">
+<title>Figures 22.21 and 22.22 (redrawn): the two annihilation photons travel in opposite directions and strike opposite detectors in the ring.</title>
+<desc>A ring of detectors around a patient; from a tumour two photons travel in opposite directions to two detectors, which are connected to a coincidence unit and computer.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="190" cy="150" r="118" fill="none" class="mu" stroke-width="16" stroke-dasharray="13 4"/><ellipse cx="190" cy="160" rx="72" ry="52" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="214" cy="132" r="10" class="acf"/><path d="M224.6,126.4 L227.9,128.4 L229.1,126.3 L228.9,121.7 L230.1,119.7 L233.5,121.7 L236.8,123.7 L237.9,121.5 L237.8,116.9 L239.0,115.0 L242.4,117.1 L245.7,119.0 L246.8,116.7 L246.6,112.1 L247.9,110.3 L251.3,112.5 L254.6,114.3 L255.6,111.9 L255.4,107.4 L256.8,105.6 L260.2,107.8 L263.4,109.6 L264.4,107.2 L264.3,102.6 L265.7,100.9 L269.1,103.2 L272.3,104.9 L273.2,102.4 L273.1,97.8 L274.5,96.3 L278.0,98.6 L281.2,100.2 L282.1,97.6 L281.9,93.0" fill="none" class="ac" stroke-width="1.5" /><path d="M203.4,137.6 L200.0,135.6 L198.9,137.8 L199.1,142.4 L197.8,144.3 L194.3,142.1 L191.1,140.3 L190.1,142.8 L190.2,147.4 L188.8,149.0 L185.3,146.7 L182.1,145.0 L181.2,147.7 L181.4,152.3 L179.8,153.6 L176.2,151.2 L173.2,149.8 L172.4,152.7 L172.5,157.2 L170.8,158.2 L167.1,155.7 L164.2,154.5 L163.6,157.7 L163.7,162.1 L161.8,162.8 L158.1,160.2 L155.3,159.3 L154.8,162.7 L154.8,167.0 L152.7,167.4 L149.0,164.8 L146.4,164.1 L146.0,167.7 L145.9,171.8 L143.7,172.0 L140.0,169.3 L137.4,168.9 L137.2,172.7 L137.0,176.7 L134.7,176.6 L130.9,173.8 L128.5,173.7 L128.4,177.7 L128.1,181.5 L125.6,181.1 L121.9,178.4 L119.6,178.5 L119.6,182.7 L119.2,186.3 L116.6,185.7 L112.8,183.0 L110.8,183.4 L110.7,187.6 L110.3,191.1 L107.5,190.2 L103.8,187.6 L101.9,188.3 L101.9,192.6 L101.3,195.9 L98.4,194.7 L94.8,192.2 L93.0,193.2 L93.1,197.6" fill="none" class="ac" stroke-width="1.5" /><rect x="282.9" y="81.6" width="18" height="18" class="acf" transform="rotate(-28 291.9 90.6)"/><rect x="74.7" y="192.3" width="18" height="18" class="acf" transform="rotate(-28 83.7 201.3)"/><text x="180" y="194" class="t sm" text-anchor="middle">patient</text><text x="142" y="140" class="t sm">tumour</text><line x1="182" y1="136" x2="198" y2="133" class="mu" stroke-width="1"/><text x="368" y="28" class="t sm">ring of γ-ray detectors</text><line x1="366" y1="26" x2="290" y2="62" class="mu" stroke-width="1"/><text x="392" y="100" class="t sm">two 511 keV photons</text><text x="392" y="116" class="t sm">leave in opposite</text><text x="392" y="132" class="t sm">directions (180°)</text><line x1="291.9" y1="90.6" x2="440" y2="214" class="mu" stroke-width="1"/><line x1="83.7" y1="201.3" x2="83.7" y2="290" class="mu" stroke-width="1"/><line x1="83.7" y1="290" x2="440" y2="290" class="mu" stroke-width="1"/><line x1="440" y1="290" x2="440" y2="248" class="mu" stroke-width="1"/><rect x="392" y="214" width="150" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="467" y="229" class="t sm" text-anchor="middle">coincidence unit</text><text x="467" y="243" class="t sm" text-anchor="middle">and computer</text>
+</svg>

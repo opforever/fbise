@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -22.8 604.8 425.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Role of monocytes in the third line of defence">
+<title>Role of monocytes in the third line of defence</title>
+<desc>Flow chart: a monocyte in the blood becomes a macrophage or a dendritic cell in the tissue; the antigen-presenting cell shows antigen with MHC to a helper T cell stimulated by interleukin-1; helper T cells secrete interleukin-2, which activates B cells and cytotoxic T cells.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<marker id="b12u09-q7-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><rect x="160" y="14" width="220" height="46" rx="8" fill="none" stroke-width="1.5" stroke="currentColor"/><text x="270.0" y="32.0" class="t sm" text-anchor="middle">Monocyte in the blood</text><text x="270.0" y="50.0" class="t sm" text-anchor="middle">formed in bone marrow; 1 to 3 days</text><line x1="240" y1="60" x2="130" y2="100" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-q7-arr)"/><line x1="300" y1="60" x2="410" y2="100" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-q7-arr)"/><rect x="30" y="100" width="200" height="50" rx="8" fill="none" stroke-width="1.5" stroke="currentColor"/><text x="130.0" y="120.0" class="t sm" text-anchor="middle">Macrophage in tissue</text><text x="130.0" y="138.0" class="t sm" text-anchor="middle">engulfs microbes, shows antigen</text><rect x="310" y="100" width="200" height="50" rx="8" fill="none" stroke-width="1.5" stroke="currentColor"/><text x="410.0" y="120.0" class="t sm" text-anchor="middle">Dendritic cell in tissue</text><text x="410.0" y="138.0" class="t sm" text-anchor="middle">captures and presents antigen</text><line x1="130" y1="150" x2="130" y2="196" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-q7-arr)"/><line x1="410" y1="150" x2="410" y2="196" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-q7-arr)"/><rect x="90" y="196" width="360" height="44" rx="8" fill="none" stroke-width="1.5" class="ac"/><text x="270.0" y="213.0" class="t sm" text-anchor="middle">APC displays antigen with MHC to T cells;</text><text x="270.0" y="231.0" class="t sm" text-anchor="middle">macrophages secrete interleukin-1 (IL-1)</text><line x1="270" y1="240" x2="270" y2="262" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-q7-arr)"/><rect x="90" y="262" width="360" height="44" rx="8" fill="none" stroke-width="1.5" stroke="currentColor"/><text x="270.0" y="279.0" class="t sm" text-anchor="middle">Helper T cell stimulated by IL-1 secretes IL-2</text><text x="270.0" y="297.0" class="t sm" text-anchor="middle">IL-2 drives division of T cells and activates B cells</text><line x1="270" y1="306" x2="270" y2="326" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-q7-arr)"/><rect x="90" y="326" width="360" height="44" rx="8" fill="none" stroke-width="1.5" stroke="currentColor"/><text x="270.0" y="343.0" class="t sm" text-anchor="middle">Activated B cells make antibodies (humoral)</text><text x="270.0" y="361.0" class="t sm" text-anchor="middle">activated cytotoxic T cells attack infected cells</text>
+</svg>

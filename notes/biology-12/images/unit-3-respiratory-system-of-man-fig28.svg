@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -21.6 582.4 403.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Control of breathing. The breathing centre in the medulla sends signals to the inspiratory and expiratory centres, which act on the diaphragm and intercostal muscles.">
+<title>Control of breathing. The breathing centre in the medulla sends signals to the inspiratory and expiratory centres, which act on the diaphragm and intercostal muscles.</title>
+<desc>Flow diagram of the breathing centre controlling the inspiratory and expiratory centres and the muscles</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u03-long-q4-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="30" y="16" width="150" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="105" y="34" class="t" text-anchor="middle">Cerebral cortex</text><text x="105" y="50" class="t sm" text-anchor="middle">voluntary control</text><rect x="340" y="16" width="150" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="415" y="34" class="t" text-anchor="middle">Limbic system</text><text x="415" y="50" class="t sm" text-anchor="middle">emotions</text><rect x="140" y="100" width="240" height="50" rx="8" fill="none" class="ac" stroke-width="2.5"/><text x="260" y="130" class="t" text-anchor="middle">Breathing centre (medulla)</text><rect x="30" y="190" width="190" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="125" y="210" class="t" text-anchor="middle">Inspiratory centre</text><text x="125" y="228" class="t sm" text-anchor="middle">ventral portion</text><rect x="300" y="190" width="190" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="395" y="210" class="t" text-anchor="middle">Expiratory centre</text><text x="395" y="228" class="t sm" text-anchor="middle">dorsal and lateral portions</text><rect x="20" y="276" width="210" height="70" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="125" y="298" class="t" text-anchor="middle">Diaphragm contracts</text><text x="125" y="315" class="t sm" text-anchor="middle">external intercostals contract</text><text x="125" y="332" class="t sm" text-anchor="middle">Result: inspiration</text><rect x="290" y="276" width="210" height="70" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="395" y="298" class="t" text-anchor="middle">Diaphragm relaxes</text><text x="395" y="315" class="t sm" text-anchor="middle">internal intercostals contract</text><text x="395" y="332" class="t sm" text-anchor="middle">Result: expiration</text><line x1="105" y1="60" x2="180" y2="100" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u03-long-q4-arr)"/><line x1="415" y1="60" x2="340" y2="100" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u03-long-q4-arr)"/><line x1="200" y1="150" x2="150" y2="190" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u03-long-q4-arr)"/><line x1="320" y1="150" x2="370" y2="190" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u03-long-q4-arr)"/><line x1="300" y1="215" x2="222" y2="215" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u03-long-q4-arr)"/><text x="261" y="209" class="t sm" text-anchor="middle">inhibits</text><line x1="125" y1="240" x2="125" y2="276" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u03-long-q4-arr)"/><line x1="395" y1="240" x2="395" y2="276" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u03-long-q4-arr)"/>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -9 604.8 168" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The five parts of a reflex arc in order. The three neurons (accent) carry the impulse from receptor to effector.">
+<title>The five parts of a reflex arc in order. The three neurons (accent) carry the impulse from receptor to effector.</title>
+<desc>Five boxes in a row: receptor, sensory neuron, interneuron, motor neuron and effector</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u05-s10-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b12u05-s10-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="b12u05-s10-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><rect x="10" y="40" width="92" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="56" y="64" class="t" text-anchor="middle">Receptor</text><text x="56" y="82" class="t sm mu" text-anchor="middle">skin</text><line x1="104" y1="68" x2="114" y2="68" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u05-s10-a)"/><rect x="116" y="40" width="92" height="56" rx="8" class="ac" fill="none" stroke-width="1.5"/><text x="162" y="64" class="t" text-anchor="middle">Sensory</text><text x="162" y="82" class="t sm mu" text-anchor="middle">neuron</text><line x1="210" y1="68" x2="220" y2="68" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u05-s10-a)"/><rect x="222" y="40" width="92" height="56" rx="8" class="ac" fill="none" stroke-width="1.5"/><text x="268" y="64" class="t" text-anchor="middle">Interneuron</text><text x="268" y="82" class="t sm mu" text-anchor="middle">in the cord</text><line x1="316" y1="68" x2="326" y2="68" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u05-s10-a)"/><rect x="328" y="40" width="92" height="56" rx="8" class="ac" fill="none" stroke-width="1.5"/><text x="374" y="64" class="t" text-anchor="middle">Motor</text><text x="374" y="82" class="t sm mu" text-anchor="middle">neuron</text><line x1="422" y1="68" x2="432" y2="68" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u05-s10-a)"/><rect x="434" y="40" width="92" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="480" y="64" class="t" text-anchor="middle">Effector</text><text x="480" y="82" class="t sm mu" text-anchor="middle">muscle</text><text x="270" y="126" class="t sm mu" text-anchor="middle">stimulus  to  receptor  to  CNS  to  effector  to  response</text>
+</svg>

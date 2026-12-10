@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -29.34 627.2 547.68" role="img" aria-label="Figure 7.5: a vector $\vec u$ in the plane is the position vector of a unique point P(x, y), so $\vec u=\overrightarrow{OP}=[x,y]$." xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.5: a vector u in the plane is the position vector of a unique point P(x, y), so u = O P = [ x , y ] .">
+<title>Figure 7.5: a vector u in the plane is the position vector of a unique point P(x, y), so u = O P = [ x , y ] .</title>
+<desc>Figure 7.5: a vector $\vec u$ in the plane is the position vector of a unique point P(x, y), so $\vec u=\overrightarrow{OP}=[x,y]$.</desc>
+<style>
+.g-grid{stroke:#e4e4ea;stroke-width:1px}
+.g-axis{stroke:#444;stroke-width:1.2px}
+.g-tick{stroke:#444;stroke-width:1px}
+.g-arrowhead{fill:#444}
+.g-arrowhead-c1{fill:#2f6fdb}.g-arrowhead-c2{fill:#c0392b}
+.g-arrowhead-c3{fill:#2a9d8f}.g-arrowhead-c4{fill:#d68910}
+.g-curve,.g-seg,.g-guide{fill:none;stroke-width:2px;stroke-linecap:round;stroke-linejoin:round}
+.g-guide{stroke-width:1.3px}
+.g-dashed{stroke-dasharray:6 5}
+.g-dotted{stroke-dasharray:1.5 4.5}
+.g-area{fill:#2f6fdb;fill-opacity:.16;stroke:none}
+.g-poly{fill:#2f6fdb;fill-opacity:.16;stroke:#2f6fdb;stroke-width:1.5px}
+.g-poly.nofill{fill:none}
+.g-open{fill:#ffffff;stroke-width:1.8px}
+.g-closed{stroke-width:1.8px}
+.g-closed.c1{fill:#2f6fdb}.g-closed.c2{fill:#c0392b}
+.g-closed.c3{fill:#2a9d8f}.g-closed.c4{fill:#d68910}
+.c1{stroke:#2f6fdb}.c2{stroke:#c0392b}.c3{stroke:#2a9d8f}.c4{stroke:#d68910}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+rect:not([class]),circle:not([class]),path:not([class]),line:not([class]),
+polygon:not([class]),polyline:not([class]),ellipse:not([class]){fill:none;stroke:#444}
+</style>
+<defs><clipPath id="g159-clip"><rect x="18" y="32" width="508" height="423.3333333333333"/></clipPath><marker id="g159-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="g-arrowhead"/></marker><marker id="g159-arr1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="g-arrowhead-c1"/></marker><marker id="g159-arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="g-arrowhead-c2"/></marker><marker id="g159-arr3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="g-arrowhead-c3"/></marker><marker id="g159-arr4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="g-arrowhead-c4"/></marker></defs><line class="g-grid" x1="18" y1="32" x2="18" y2="455.3333333333333"/><line class="g-grid" x1="102.66666666666666" y1="32" x2="102.66666666666666" y2="455.3333333333333"/><line class="g-grid" x1="187.33333333333331" y1="32" x2="187.33333333333331" y2="455.3333333333333"/><line class="g-grid" x1="272" y1="32" x2="272" y2="455.3333333333333"/><line class="g-grid" x1="356.66666666666663" y1="32" x2="356.66666666666663" y2="455.3333333333333"/><line class="g-grid" x1="441.33333333333337" y1="32" x2="441.33333333333337" y2="455.3333333333333"/><line class="g-grid" x1="526" y1="32" x2="526" y2="455.3333333333333"/><line class="g-grid" x1="18" y1="455.3333333333333" x2="526" y2="455.3333333333333"/><line class="g-grid" x1="18" y1="370.6666666666667" x2="526" y2="370.6666666666667"/><line class="g-grid" x1="18" y1="286" x2="526" y2="286"/><line class="g-grid" x1="18" y1="201.33333333333334" x2="526" y2="201.33333333333334"/><line class="g-grid" x1="18" y1="116.66666666666667" x2="526" y2="116.66666666666667"/><line class="g-grid" x1="18" y1="32" x2="526" y2="32"/><line class="g-axis" x1="18" y1="370.6666666666667" x2="526" y2="370.6666666666667" marker-end="url(#g159-arr)"/><line class="g-axis" x1="102.66666666666666" y1="455.3333333333333" x2="102.66666666666666" y2="32" marker-end="url(#g159-arr)"/><line class="g-tick" x1="18" y1="367.6666666666667" x2="18" y2="373.6666666666667"/><line class="g-tick" x1="187.33333333333331" y1="367.6666666666667" x2="187.33333333333331" y2="373.6666666666667"/><line class="g-tick" x1="272" y1="367.6666666666667" x2="272" y2="373.6666666666667"/><line class="g-tick" x1="356.66666666666663" y1="367.6666666666667" x2="356.66666666666663" y2="373.6666666666667"/><line class="g-tick" x1="441.33333333333337" y1="367.6666666666667" x2="441.33333333333337" y2="373.6666666666667"/><line class="g-tick" x1="526" y1="367.6666666666667" x2="526" y2="373.6666666666667"/><line class="g-tick" x1="99.66666666666666" y1="455.3333333333333" x2="105.66666666666666" y2="455.3333333333333"/><line class="g-tick" x1="99.66666666666666" y1="286" x2="105.66666666666666" y2="286"/><line class="g-tick" x1="99.66666666666666" y1="201.33333333333334" x2="105.66666666666666" y2="201.33333333333334"/><line class="g-tick" x1="99.66666666666666" y1="116.66666666666667" x2="105.66666666666666" y2="116.66666666666667"/><line class="g-tick" x1="99.66666666666666" y1="32" x2="105.66666666666666" y2="32"/><g clip-path="url(#g159-clip)"><line class="g-seg c1" x1="102.66666666666666" y1="370.6666666666667" x2="441.33333333333337" y2="116.66666666666667" marker-end="url(#g159-arr1)"/><circle class="g-closed c2" cx="441.33333333333337" cy="116.66666666666667" r="3.6"/><circle class="g-closed c2" cx="102.66666666666666" cy="370.6666666666667" r="3.6"/></g>
+</svg>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -17.88 537.6 333.76" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Circle through A, B, C and D. The lines AD and BC are extended to meet at E. Angle ABE is 95 degrees and angle BAE is 65 degrees.">
+<title>Circle through A, B, C and D. The lines AD and BC are extended to meet at E. Angle ABE is 95 degrees and angle BAE is 65 degrees.</title>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="163.1" cy="149.1" r="119.1" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="44" y1="149.1" x2="436" y2="80" stroke="currentColor" stroke-width="1.5"/><line x1="122.4" y1="261.1" x2="436" y2="80" stroke="currentColor" stroke-width="1.5"/><line x1="44" y1="149.1" x2="122.4" y2="261.1" stroke="currentColor" stroke-width="1.5"/><line x1="280.4" y1="169.8" x2="275.1" y2="108.4" stroke="currentColor" stroke-width="1.5"/><circle cx="163.1" cy="149.1" r="3" class="ink"/><text x="163.1" y="142.6" class="t" text-anchor="middle">O</text><text x="32" y="153.6" class="t" text-anchor="end">A</text><text x="118.3" y="276.9" class="t" text-anchor="middle">B</text><text x="284.2" y="184.7" class="t" text-anchor="middle">C</text><text x="277" y="102.1" class="t" text-anchor="middle">D</text><text x="446" y="84.5" class="t" text-anchor="start">E</text><path d="M61.2 173.7 A30 30 0 0 0 73.5 143.9" fill="none" stroke="currentColor" stroke-width="1"/><text x="87.4" y="171.6" class="t" text-anchor="middle">65°</text><path d="M109.8 243.1 A22 22 0 0 1 141.4 250.1" fill="none" stroke="currentColor" stroke-width="1"/><text x="130.8" y="227.5" class="t" text-anchor="middle">95°</text>
+</svg>

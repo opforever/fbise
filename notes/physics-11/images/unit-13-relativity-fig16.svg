@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -24 537.6 448" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 13.4: Minkowski space in simplified form. Time runs up the page. The light cones through the observer show the events that light from the observer can reach (future cone) and the events that can send light to the observer (past cone).">
+<title>Figure 13.4: Minkowski space in simplified form. Time runs up the page. The light cones through the observer show the events that light from the observer can reach (future cone) and the events that can send light to the observer (past cone).</title>
+<desc>Diagram with time drawn vertically and space horizontally, an observer at the centre, a shaded future light cone above and a shaded past light cone below, with their edges drawn in accent colour at 45 degrees.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u13-long-q4-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><polygon points="240,200 60,20 420,20" class="soft"/><polygon points="240,200 60,380 420,380" class="soft"/><line x1="240" y1="200" x2="60" y2="20" class="ac" stroke-width="1.5"/><line x1="240" y1="200" x2="420" y2="20" class="ac" stroke-width="1.5"/><line x1="240" y1="200" x2="60" y2="380" class="ac" stroke-width="1.5"/><line x1="240" y1="200" x2="420" y2="380" class="ac" stroke-width="1.5"/><line x1="240" y1="392" x2="240" y2="26" stroke="currentColor" stroke-width="1" marker-end="url(#p11u13-long-q4-b)"/><text x="250" y="32" class="t">Time</text><line x1="20" y1="200" x2="460" y2="200" stroke="currentColor" stroke-width="1" marker-end="url(#p11u13-long-q4-b)"/><text x="410" y="190" class="t">Space</text><circle cx="240" cy="200" r="3" class="ink"/><line x1="208" y1="192" x2="236" y2="199" class="mu" stroke-width="1"/><text x="150" y="186" class="t">Observer</text><text x="232" y="50" text-anchor="end" class="t">Future light cone</text><text x="248" y="352" class="t">Past light cone</text>
+</svg>

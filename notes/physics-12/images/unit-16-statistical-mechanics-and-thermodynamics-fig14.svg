@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -15 627.2 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="How white dwarfs and neutron stars form. In both, gravity is finally balanced by degeneracy pressure (Pauli exclusion principle): of electrons in a white dwarf, of neutrons in a neutron star.">
+<title>How white dwarfs and neutron stars form. In both, gravity is finally balanced by degeneracy pressure (Pauli exclusion principle): of electrons in a white dwarf, of neutrons in a neutron star.</title>
+<desc>Two rows of boxes joined by arrows. Top row: star like the Sun, then fusion fuel used up, outer layers thrown off, core contracts, then white dwarf with electron degeneracy pressure balancing gravity. Bottom row: massive star, then gravity crushes atoms and electrons and protons combine to form neutrons, then neutron star with neutron degeneracy pressure balancing gravity.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="u16-lq6s-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<rect x="10" y="30" width="140" height="80" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="185" y="30" width="170" height="80" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="390" y="30" width="160" height="80" rx="8" fill="none" class="ac" stroke-width="1.5"/>
+<rect x="10" y="150" width="140" height="80" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="185" y="150" width="170" height="80" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="390" y="150" width="160" height="80" rx="8" fill="none" class="ac" stroke-width="1.5"/>
+<line x1="152" y1="70" x2="182" y2="70" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq6s-a)"/>
+<line x1="357" y1="70" x2="387" y2="70" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq6s-a)"/>
+<line x1="152" y1="190" x2="182" y2="190" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq6s-a)"/>
+<line x1="357" y1="190" x2="387" y2="190" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq6s-a)"/>
+<text x="10" y="20" class="t mu">Low- to intermediate-mass star</text>
+<text x="10" y="142" class="t mu">Massive star</text>
+<text x="80" y="58" text-anchor="middle" class="t">Star like</text><text x="80" y="74" text-anchor="middle" class="t">the Sun</text><text x="80" y="90" text-anchor="middle" class="t sm mu">fuel runs out</text>
+<text x="270" y="56" text-anchor="middle" class="t sm">fusion fuel used up,</text><text x="270" y="72" text-anchor="middle" class="t sm">outer layers thrown off,</text><text x="270" y="88" text-anchor="middle" class="t sm">core contracts</text>
+<text x="470" y="56" text-anchor="middle" class="t ac">White dwarf</text><text x="470" y="72" text-anchor="middle" class="t sm">electron degeneracy</text><text x="470" y="88" text-anchor="middle" class="t sm">pressure balances gravity</text>
+<text x="80" y="178" text-anchor="middle" class="t">Massive star</text><text x="80" y="194" text-anchor="middle" class="t sm mu">core collapses</text>
+<text x="270" y="176" text-anchor="middle" class="t sm">gravity crushes atoms,</text><text x="270" y="192" text-anchor="middle" class="t sm">electrons + protons</text><text x="270" y="208" text-anchor="middle" class="t sm">combine to form neutrons</text>
+<text x="470" y="176" text-anchor="middle" class="t ac">Neutron star</text><text x="470" y="192" text-anchor="middle" class="t sm">neutron degeneracy</text><text x="470" y="208" text-anchor="middle" class="t sm">pressure balances gravity</text>
+
+</svg>

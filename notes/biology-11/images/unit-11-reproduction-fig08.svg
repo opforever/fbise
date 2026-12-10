@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-36 -23.1 672 431.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.4: Hormones control sperm production in a negative feedback system. GnRH, then FSH and LH (marked +) stimulate the testis; testosterone and inhibin (coloured, marked −) inhibit the hypothalamus and the anterior pituitary.">
+<title>Figure 11.4: Hormones control sperm production in a negative feedback system. GnRH, then FSH and LH (marked +) stimulate the testis; testosterone and inhibin (coloured, marked −) inhibit the hypothalamus and the anterior pituitary.</title>
+<desc>Diagram: the hypothalamus sends GnRH to the anterior pituitary, which sends FSH to the Sertoli cells and LH to the Leydig cells of the testis; inhibin from the Sertoli cells and testosterone from the Leydig cells feed back negatively to the pituitary and the hypothalamus</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u11-f114-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b11u11-f114-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="225" y="10" width="150" height="32" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="300.0" y="30.0" class="t" text-anchor="middle">Hypothalamus</text><line x1="300" y1="42" x2="300" y2="94" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u11-f114-k)"/><text x="312" y="72" class="t">GnRH</text><rect x="215" y="96" width="170" height="32" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="300.0" y="116.0" class="t" text-anchor="middle">Anterior pituitary</text><rect x="200" y="252" width="200" height="50" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="200" y="302" width="200" height="50" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="300" y="272" class="t" text-anchor="middle">Sertoli cells</text><text x="300" y="288" class="t sm" text-anchor="middle">(spermatogenesis)</text><text x="300" y="332" class="t" text-anchor="middle">Leydig cells</text><text x="300" y="372" class="t" text-anchor="middle">Testis</text><path d="M215,120 L170,120 L170,277 L198,277" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u11-f114-k)"/><path d="M215,106 L130,106 L130,327 L198,327" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u11-f114-k)"/><text x="164" y="200" class="t" text-anchor="end">FSH</text><text x="124" y="200" class="t" text-anchor="end">LH</text><ellipse cx="170" cy="170" rx="9" ry="9" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="170" y="174" class="t" text-anchor="middle">+</text><ellipse cx="130" cy="170" rx="9" ry="9" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="130" y="174" class="t" text-anchor="middle">+</text><path d="M400,277 L440,277 L440,122 L387,122" fill="none" class="ac" stroke-width="1.5" marker-end="url(#b11u11-f114-a)"/><path d="M400,327 L500,327 L500,50 L377,28" fill="none" class="ac" stroke-width="1.5" marker-end="url(#b11u11-f114-a)"/><path d="M500,104 L387,104" fill="none" class="ac" stroke-width="1.5" marker-end="url(#b11u11-f114-a)"/><ellipse cx="440" cy="190" rx="9" ry="9" class="soft ac" stroke-width="1.5"/><text x="440" y="194" class="t ac" text-anchor="middle">−</text><ellipse cx="500" cy="190" rx="9" ry="9" class="soft ac" stroke-width="1.5"/><text x="500" y="194" class="t ac" text-anchor="middle">−</text><text x="434" y="224" class="t ac" text-anchor="end">Inhibin</text><text x="508" y="224" class="t ac">Testosterone</text>
+</svg>

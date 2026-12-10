@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -17.4 537.6 324.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Field of two charged particles, redrawn from the book. The regions A, B, C and D are marked.">
+<title>Field of two charged particles, redrawn from the book. The regions A, B, C and D are marked.</title>
+<desc>Two charged particles with the symbol question mark, joined by field lines with arrows. Four regions labelled A, B, C and D are marked.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u15-crq2-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><line x1="316" y1="116" x2="166" y2="116" stroke="currentColor" stroke-width="1" marker-end="url(#p10u15-crq2-arr)"/><line x1="316" y1="124" x2="166" y2="124" stroke="currentColor" stroke-width="1" marker-end="url(#p10u15-crq2-arr)"/><line x1="316" y1="132" x2="166" y2="132" stroke="currentColor" stroke-width="1" marker-end="url(#p10u15-crq2-arr)"/><line x1="316" y1="140" x2="166" y2="140" stroke="currentColor" stroke-width="1" marker-end="url(#p10u15-crq2-arr)"/><line x1="316" y1="148" x2="166" y2="148" stroke="currentColor" stroke-width="1" marker-end="url(#p10u15-crq2-arr)"/><line x1="316" y1="156" x2="166" y2="156" stroke="currentColor" stroke-width="1" marker-end="url(#p10u15-crq2-arr)"/><line x1="316" y1="164" x2="166" y2="164" stroke="currentColor" stroke-width="1" marker-end="url(#p10u15-crq2-arr)"/><path d="M330,124 C330,30 150,30 150,124" fill="none" stroke="currentColor" stroke-width="1" marker-end="url(#p10u15-crq2-arr)"/><path d="M330,130 C305,80 175,80 150,130" fill="none" stroke="currentColor" stroke-width="1" marker-end="url(#p10u15-crq2-arr)"/><path d="M330,156 C330,250 150,250 150,156" fill="none" stroke="currentColor" stroke-width="1" marker-end="url(#p10u15-crq2-arr)"/><path d="M330,150 C305,200 175,200 150,150" fill="none" stroke="currentColor" stroke-width="1" marker-end="url(#p10u15-crq2-arr)"/><line x1="346" y1="140" x2="440" y2="140" stroke="currentColor" stroke-width="1" marker-end="url(#p10u15-crq2-arr)"/><line x1="344" y1="126" x2="420" y2="84" stroke="currentColor" stroke-width="1" marker-end="url(#p10u15-crq2-arr)"/><line x1="344" y1="154" x2="420" y2="196" stroke="currentColor" stroke-width="1" marker-end="url(#p10u15-crq2-arr)"/><line x1="40" y1="140" x2="134" y2="140" stroke="currentColor" stroke-width="1" marker-end="url(#p10u15-crq2-arr)"/><line x1="60" y1="90" x2="131" y2="122" stroke="currentColor" stroke-width="1" marker-end="url(#p10u15-crq2-arr)"/><line x1="60" y1="190" x2="131" y2="158" stroke="currentColor" stroke-width="1" marker-end="url(#p10u15-crq2-arr)"/><circle cx="150" cy="140" r="16" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="150" y="145" class="t" text-anchor="middle">?</text><circle cx="330" cy="140" r="16" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="330" y="145" class="t" text-anchor="middle">?</text><circle cx="290" cy="178" r="9" class="muf"/><text x="290" y="182" class="t" text-anchor="middle">A</text><circle cx="210" cy="212" r="9" class="muf"/><text x="210" y="216" class="t" text-anchor="middle">B</text><circle cx="210" cy="72" r="9" class="muf"/><text x="210" y="76" class="t" text-anchor="middle">C</text><circle cx="370" cy="40" r="9" class="muf"/><text x="370" y="44" class="t" text-anchor="middle">D</text>
+</svg>

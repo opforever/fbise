@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -11.4 537.6 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The 6\,\Omega resistor is in parallel with the 2\,\Omega and 3\,\Omega resistors in series, and this combination is in series with the 4\,\Omega resistor.">
+<title>The 6\,\Omega resistor is in parallel with the 2\,\Omega and 3\,\Omega resistors in series, and this combination is in series with the 4\,\Omega resistor.</title>
+<desc>Between A and B: a 4 ohm resistor in series with a parallel combination of a 6 ohm resistor and a branch made of 2 ohm and 3 ohm in series.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="40" cy="100" r="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="40" y="84" class="t" text-anchor="middle">A</text><line x1="40" y1="100" x2="60" y2="100" stroke="currentColor" stroke-width="1.5"/><polyline points="60.0,100.0 72.0,100.0 76.7,105.0 81.3,95.0 86.0,105.0 90.7,95.0 95.3,105.0 100.0,95.0 104.7,105.0 109.3,95.0 114.0,105.0 118.7,95.0 123.3,105.0 128.0,100.0 140.0,100.0" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="140" y1="100" x2="150" y2="100" stroke="currentColor" stroke-width="1.5"/><circle cx="150" cy="100" r="2.5" class="ink"/><circle cx="370" cy="100" r="2.5" class="ink"/><line x1="150" y1="50" x2="150" y2="150" stroke="currentColor" stroke-width="1.5"/><line x1="370" y1="50" x2="370" y2="150" stroke="currentColor" stroke-width="1.5"/><line x1="150" y1="50" x2="180" y2="50" stroke="currentColor" stroke-width="1.5"/><polyline points="180.0,50.0 192.0,50.0 203.3,55.0 214.7,45.0 226.0,55.0 237.3,45.0 248.7,55.0 260.0,45.0 271.3,55.0 282.7,45.0 294.0,55.0 305.3,45.0 316.7,55.0 328.0,50.0 340.0,50.0" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="340" y1="50" x2="370" y2="50" stroke="currentColor" stroke-width="1.5"/><line x1="150" y1="150" x2="180" y2="150" stroke="currentColor" stroke-width="1.5"/><polyline points="180.0,150.0 192.0,150.0 195.0,155.0 198.0,145.0 201.0,155.0 204.0,145.0 207.0,155.0 210.0,145.0 213.0,155.0 216.0,145.0 219.0,155.0 222.0,145.0 225.0,155.0 228.0,150.0 240.0,150.0" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="150" x2="255" y2="150" stroke="currentColor" stroke-width="1.5"/><polyline points="255.0,150.0 267.0,150.0 270.8,155.0 274.7,145.0 278.5,155.0 282.3,145.0 286.2,155.0 290.0,145.0 293.8,155.0 297.7,145.0 301.5,155.0 305.3,145.0 309.2,155.0 313.0,150.0 325.0,150.0" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="325" y1="150" x2="370" y2="150" stroke="currentColor" stroke-width="1.5"/><line x1="370" y1="100" x2="440" y2="100" stroke="currentColor" stroke-width="1.5"/><circle cx="446" cy="100" r="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="446" y="84" class="t" text-anchor="middle">B</text><text x="100" y="86" class="t" text-anchor="middle">4 Ω</text><text x="260" y="38" class="t" text-anchor="middle">6 Ω</text><text x="210" y="174" class="t" text-anchor="middle">2 Ω</text><text x="290" y="174" class="t" text-anchor="middle">3 Ω</text>
+</svg>

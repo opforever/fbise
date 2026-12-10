@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.16 582.4 264.32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A laboratory demonstration of thermal expansion. When the water in the flask is heated it expands and rises up the narrow tube.">
+<title>A laboratory demonstration of thermal expansion. When the water in the flask is heated it expands and rises up the narrow tube.</title>
+<desc>Two flasks of coloured water, each with a narrow glass tube. Before heating the water level in the tube is low. After heating, with heat arrows under the flask, the level is higher than the old level.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u13-te-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b12u13-te-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><circle cx="110" cy="150" r="34" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="104" y="92" width="12" height="30" class="soft"/><path d="M103,44 L103,120 M117,44 L117,120" class="" stroke="currentColor" stroke-width="1.5" fill="none"/><text x="110" y="24" class="t" text-anchor="middle">before heating</text><circle cx="380" cy="150" r="34" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="374" y="56" width="12" height="66" class="soft"/><path d="M373,44 L373,120 M387,44 L387,120" class="" stroke="currentColor" stroke-width="1.5" fill="none"/><text x="380" y="24" class="t" text-anchor="middle">after heating</text><text x="152" y="96" class="t sm" text-anchor="start">level</text><line x1="373" y1="92" x2="387" y2="92" class="mu" stroke-width="1" stroke-dasharray="4 3"/><text x="400" y="96" class="t sm mu" text-anchor="start">old level</text><text x="400" y="60" class="t sm ac" text-anchor="start">level rises</text><text x="152" y="150" class="t sm" text-anchor="start">coloured water</text><text x="27" y="70" class="t sm" text-anchor="start">narrow</text><text x="27" y="84" class="t sm" text-anchor="start">tube</text><line x1="64" y1="77" x2="100" y2="77" class="mu" stroke-width="1"/><line x1="358" y1="222" x2="358" y2="194" class="ac" stroke-width="1.5" marker-end="url(#b12u13-te-b)"/><line x1="380" y1="222" x2="380" y2="194" class="ac" stroke-width="1.5" marker-end="url(#b12u13-te-b)"/><line x1="402" y1="222" x2="402" y2="194" class="ac" stroke-width="1.5" marker-end="url(#b12u13-te-b)"/><text x="420" y="214" class="t ac" text-anchor="start">heat</text>
+</svg>

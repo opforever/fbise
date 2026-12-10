@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.8 582.4 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.23: the rectangular components of \vec F . \overrightarrow{F_x}=\overrightarrow{OA} is the horizontal component and \overrightarrow{F_y}=\overrightarrow{AP} the vertical component.">
+<title>Figure 7.23: the rectangular components of \vec F . \overrightarrow{F_x}=\overrightarrow{OA} is the horizontal component and \overrightarrow{F_y}=\overrightarrow{AP} the vertical component.</title>
+<desc>Right triangle OAP with the vector F from O to P at angle theta to the x-axis, its horizontal component Fx along OA and vertical component Fy along AP.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="m10u07-rc-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="m10u07-rc-a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker><marker id="m10u07-rc-a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs>
+<line x1="60" y1="190" x2="60" y2="24" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u07-rc-a)"/><line x1="60" y1="190" x2="490" y2="190" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u07-rc-a)"/><text x="70" y="22" class="t" text-anchor="start">y-axis</text><text x="440" y="212" class="t" text-anchor="start">x-axis</text><line x1="60" y1="190" x2="330" y2="190" class="mu" stroke-width="1.5" marker-end="url(#m10u07-rc-a2)"/><line x1="330" y1="190" x2="330" y2="70" class="mu" stroke-width="1.5" marker-end="url(#m10u07-rc-a2)"/><line x1="60" y1="190" x2="326" y2="74" class="ac" stroke-width="2.5" marker-end="url(#m10u07-rc-a3)"/><path d="M318,190 L318,178 L330,178" fill="none" stroke="currentColor" stroke-width="1"/><path d="M110,190 A50,50 0 0 0 100,160" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="330" cy="70" r="3.5" class="acf"/><text x="342" y="66" class="t" text-anchor="start">P(x, y)</text><text x="40" y="210" class="t" text-anchor="start">O</text><text x="330" y="212" class="t" text-anchor="middle">A</text><text x="116" y="178" class="t" text-anchor="start">θ</text><text x="195" y="212" class="t mu" text-anchor="middle" font-style="italic">Fx</text><text x="342" y="134" class="t mu" text-anchor="start" font-style="italic">Fy</text><text x="170" y="126" class="t ac" text-anchor="end" font-style="italic">F</text>
+
+</svg>

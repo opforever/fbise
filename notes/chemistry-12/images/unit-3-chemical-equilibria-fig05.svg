@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 4.2 604.8 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Buffer action of \ce{CH3COOH} / \ce{CH3COONa} : each reserve removes one kind of added ion, so [\ce{H+}] hardly changes.">
+<title>Buffer action of \ce{CH3COOH} / \ce{CH3COONa} : each reserve removes one kind of added ion, so [\ce{H+}] hardly changes.</title>
+<desc>Two boxes, CH3COOH (acid reserve) and CH3COO- (base reserve). Added H+ goes to the acetate box and is turned into CH3COOH; added OH- goes to the acetic acid box and is turned into CH3COO- and water.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="u3-buf-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<text x="420" y="40" text-anchor="middle" class="t">added acid, H⁺</text>
+<line x1="420" y1="47" x2="420" y2="76" stroke="currentColor" stroke-width="1.5" marker-end="url(#u3-buf-arr)"/>
+<rect x="30" y="80" width="180" height="72" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="120" y="110" text-anchor="middle" class="t">CH₃COOH</text>
+<text x="120" y="132" text-anchor="middle" class="t sm mu">weak acid: acid reserve</text>
+<rect x="330" y="80" width="180" height="72" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="420" y="110" text-anchor="middle" class="t">CH₃COO⁻</text>
+<text x="420" y="132" text-anchor="middle" class="t sm mu">from CH₃COONa: base reserve</text>
+<line x1="328" y1="100" x2="214" y2="100" class="ac" stroke-width="1.5" marker-end="url(#u3-buf-arr)"/>
+<text x="270" y="92" text-anchor="middle" class="t ac">+ H⁺</text>
+<line x1="212" y1="134" x2="326" y2="134" class="ac" stroke-width="1.5" marker-end="url(#u3-buf-arr)"/>
+<text x="270" y="152" text-anchor="middle" class="t ac">+ OH⁻</text>
+<line x1="120" y1="182" x2="120" y2="156" stroke="currentColor" stroke-width="1.5" marker-end="url(#u3-buf-arr)"/>
+<text x="120" y="198" text-anchor="middle" class="t">added base, OH⁻</text>
+<text x="330" y="208" class="t sm">CH₃COO⁻ + H⁺ → CH₃COOH</text>
+<text x="330" y="230" class="t sm">CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O</text>
+
+</svg>

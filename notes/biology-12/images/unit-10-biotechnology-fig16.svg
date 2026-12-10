@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.2 582.4 246.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The three kinds of transgenic organism (10.6.1 to 10.6.3) and the objective of each.">
+<title>The three kinds of transgenic organism (10.6.1 to 10.6.3) and the objective of each.</title>
+<desc>A tree. Genetically modified organisms branch into transgenic bacteria, transgenic plants and transgenic animals, each box listing its objectives.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u10-s10-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="100" y="12" width="320" height="46" rx="8" class="ac" fill="none" stroke-width="1.5"/><text x="260" y="34" class="t" text-anchor="middle">Genetically modified organisms</text><text x="260" y="52" class="t sm mu" text-anchor="middle">genes inserted, removed or modified</text><line x1="260" y1="58" x2="260" y2="84" stroke="currentColor" stroke-width="1.5"/><line x1="90" y1="84" x2="430" y2="84" stroke="currentColor" stroke-width="1.5"/><line x1="90" y1="84" x2="90" y2="106" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u10-s10-a)"/><rect x="12" y="106" width="156" height="102" rx="8" stroke="currentColor" fill="none" stroke-width="1.5"/><text x="90" y="128" class="t" text-anchor="middle">Transgenic bacteria</text><text x="90" y="150" class="t sm" text-anchor="middle">Human proteins (insulin)</text><text x="90" y="166" class="t sm" text-anchor="middle">Better plant growth</text><text x="90" y="182" class="t sm" text-anchor="middle">Remove pollutants</text><text x="90" y="198" class="t sm" text-anchor="middle">Metals from low grade ores</text><line x1="260" y1="84" x2="260" y2="106" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u10-s10-a)"/><rect x="182" y="106" width="156" height="102" rx="8" stroke="currentColor" fill="none" stroke-width="1.5"/><text x="260" y="128" class="t" text-anchor="middle">Transgenic plants</text><text x="260" y="150" class="t sm" text-anchor="middle">New trait: resistance to</text><text x="260" y="166" class="t sm" text-anchor="middle">pests, diseases or</text><text x="260" y="182" class="t sm" text-anchor="middle">environmental conditions;</text><text x="260" y="198" class="t sm" text-anchor="middle">a nutrient or a drug</text><line x1="430" y1="84" x2="430" y2="106" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u10-s10-a)"/><rect x="352" y="106" width="156" height="102" rx="8" stroke="currentColor" fill="none" stroke-width="1.5"/><text x="430" y="128" class="t" text-anchor="middle">Transgenic animals</text><text x="430" y="150" class="t sm" text-anchor="middle">Better farm animals</text><text x="430" y="166" class="t sm" text-anchor="middle">Drugs: animals that make</text><text x="430" y="182" class="t sm" text-anchor="middle">human proteins or drugs</text><text x="430" y="198" class="t sm" text-anchor="middle">are transpharmer animals</text>
+</svg>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.5 582.4 252" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.10: tangents OP , OQ from O to the circle with centre S , and \angle POQ=40^\circ .">
+<title>Figure 10.10: tangents OP , OQ from O to the circle with centre S , and \angle POQ=40^\circ .</title>
+<desc>A circle with centre S on the left. A point O on the right is joined to the circle by two tangents OP above and OQ below, with right angle marks at P and Q. The angle POQ is marked 40 degrees. The radii SP and SQ, the chord PQ and the line SO are drawn.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<circle cx="130" cy="112" r="75" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="349.3" y1="112" x2="155.7" y2="41.5" class="ac" stroke-width="1.5"/>
+<line x1="349.3" y1="112" x2="155.7" y2="182.5" class="ac" stroke-width="1.5"/>
+<line x1="130" y1="112" x2="349.3" y2="112" class="mu" stroke-width="1"/>
+<line x1="130" y1="112" x2="155.7" y2="41.5" stroke="currentColor" stroke-width="1.5"/>
+<line x1="130" y1="112" x2="155.7" y2="182.5" stroke="currentColor" stroke-width="1.5"/>
+<line x1="155.7" y1="41.5" x2="155.7" y2="182.5" stroke="currentColor" stroke-width="1.5"/>
+<polyline points="152.6,50 161,53.1 164.1,44.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<polyline points="152.6,174 161,170.9 164.1,179.4" fill="none" stroke="currentColor" stroke-width="1"/>
+<path d="M307.9,97 A44,44 0 0 0 307.9,127" fill="none" class="ac" stroke-width="1"/>
+<text x="279.3" y="106" class="t sm" text-anchor="middle">40°</text>
+<circle cx="130" cy="112" r="3" class="ink"/>
+<circle cx="349.3" cy="112" r="3" class="ink"/>
+<circle cx="155.7" cy="41.5" r="3" class="ink"/>
+<circle cx="155.7" cy="182.5" r="3" class="ink"/>
+<text x="118" y="116.5" class="t" text-anchor="end">S</text>
+<text x="359.3" y="116.5" class="t" text-anchor="start">O</text>
+<text x="153.6" y="34.2" class="t" text-anchor="middle">P</text>
+<text x="153.2" y="200.8" class="t" text-anchor="middle">Q</text>
+
+</svg>

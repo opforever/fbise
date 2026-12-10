@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -8.4 604.8 156.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Each omics field studies the complete set of one kind of molecule in a cell or organism.">
+<title>Each omics field studies the complete set of one kind of molecule in a cell or organism.</title>
+<desc>Four boxes in a row joined by arrows: DNA studied by genomics, RNA by transcriptomics, proteins by proteomics, metabolites by metabolomics.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u14-omi-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="8" y="14" width="104" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="60.0" y="38.0" class="t" text-anchor="middle">DNA</text><line x1="112" y1="34" x2="148" y2="34" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-omi-arr)"/><line x1="60" y1="54" x2="60" y2="68" class="mu" stroke-width="1"/><text x="60" y="84" class="t ac" text-anchor="middle">Genomics</text><text x="60" y="102" class="t sm" text-anchor="middle">all the genes</text><rect x="148" y="14" width="104" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="200.0" y="38.0" class="t" text-anchor="middle">RNA</text><line x1="252" y1="34" x2="288" y2="34" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-omi-arr)"/><line x1="200" y1="54" x2="200" y2="68" class="mu" stroke-width="1"/><text x="200" y="84" class="t ac" text-anchor="middle">Transcriptomics</text><text x="200" y="102" class="t sm" text-anchor="middle">all RNA molecules</text><rect x="288" y="14" width="104" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="340.0" y="38.0" class="t" text-anchor="middle">Proteins</text><line x1="392" y1="34" x2="428" y2="34" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-omi-arr)"/><line x1="340" y1="54" x2="340" y2="68" class="mu" stroke-width="1"/><text x="340" y="84" class="t ac" text-anchor="middle">Proteomics</text><text x="340" y="102" class="t sm" text-anchor="middle">all proteins</text><rect x="428" y="14" width="104" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="480.0" y="38.0" class="t" text-anchor="middle">Metabolites</text><line x1="480" y1="54" x2="480" y2="68" class="mu" stroke-width="1"/><text x="480" y="84" class="t ac" text-anchor="middle">Metabolomics</text><text x="480" y="102" class="t sm" text-anchor="middle">small molecules</text><text x="480" y="116" class="t sm" text-anchor="middle">(end products)</text>
+</svg>

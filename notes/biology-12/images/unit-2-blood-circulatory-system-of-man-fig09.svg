@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-34.8 -10.2 649.6 190.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The three kinds of blood vessel in the path of blood: arteries and arterioles lead away from the heart, capillaries exchange materials with the tissues, and venules and veins return blood to the heart.">
+<title>The three kinds of blood vessel in the path of blood: arteries and arterioles lead away from the heart, capillaries exchange materials with the tissues, and venules and veins return blood to the heart.</title>
+<desc>Chain of boxes: heart, arteries, arterioles, capillaries, venules, veins, with an arrow returning from the veins to the heart</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u02-vl-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b12u02-vl-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="10" y="44" width="76" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="48.0" y="69" class="t" text-anchor="middle">Heart</text><line x1="87" y1="64" x2="105" y2="64" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u02-vl-a)"/><rect x="106" y="44" width="76" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="144.0" y="69" class="t" text-anchor="middle">Arteries</text><line x1="183" y1="64" x2="201" y2="64" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u02-vl-a)"/><rect x="202" y="44" width="76" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="240.0" y="69" class="t" text-anchor="middle">Arterioles</text><line x1="279" y1="64" x2="297" y2="64" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u02-vl-a)"/><rect x="298" y="44" width="76" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="336.0" y="69" class="t" text-anchor="middle">Capillaries</text><line x1="375" y1="64" x2="393" y2="64" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u02-vl-a)"/><rect x="394" y="44" width="76" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="432.0" y="69" class="t" text-anchor="middle">Venules</text><line x1="471" y1="64" x2="489" y2="64" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u02-vl-a)"/><rect x="490" y="44" width="76" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="528.0" y="69" class="t" text-anchor="middle">Veins</text><path d="M110,38 V32 H274 V38" fill="none" class="mu" stroke-width="1"/><text x="192.0" y="26" class="t sm" text-anchor="middle">away from the heart</text><path d="M302,38 V32 H370 V38" fill="none" class="mu" stroke-width="1"/><text x="336.0" y="26" class="t sm" text-anchor="middle">exchange</text><path d="M398,38 V32 H562 V38" fill="none" class="mu" stroke-width="1"/><text x="480.0" y="26" class="t sm" text-anchor="middle">towards the heart</text><path d="M528.0,85 V120 H48.0 V85" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#b12u02-vl-a)"/><text x="290" y="142" class="t sm mu" text-anchor="middle">Blood returns to the heart</text>
+</svg>

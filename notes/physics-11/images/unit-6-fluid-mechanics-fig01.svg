@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -17.4 582.4 324.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 6.2: Up-thrust acts on a cylinder immersed in a liquid. The liquid pushes down on the top face with force F 1 and up on the bottom face with the larger force F 2 .">
+<title>Figure 6.2: Up-thrust acts on a cylinder immersed in a liquid. The liquid pushes down on the top face with force F 1 and up on the bottom face with the larger force F 2 .</title>
+<desc>A solid cylinder of height h and cross-sectional area A fully immersed in a liquid of density rho. The top face is at depth h1 and the bottom face at depth h2. A downward force F1 acts on the top face and a longer upward force F2 acts on the bottom face.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u06-arch-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u06-arch-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="60" y="64" width="280" height="206" class="soft"/><path d="M60,40 L60,270 L340,270 L340,40" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="60" y1="64" x2="340" y2="64" class="mu" stroke-width="1" stroke-dasharray="4 3"/><text x="352" y="68" class="t">Surface of the fluid</text><rect x="170" y="120" width="90" height="84" fill="none" stroke="currentColor" stroke-width="2.5"/><text x="215" y="166" class="t" text-anchor="middle">Area A</text><line x1="215" y1="84" x2="215" y2="118" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u06-arch-k)"/><text x="225" y="104" class="t">F<tspan class="t sm" dy="4">1</tspan></text><line x1="215" y1="244" x2="215" y2="206" class="ac" stroke-width="1.5" marker-end="url(#p11u06-arch-a)"/><text x="225" y="236" class="t ac">F<tspan class="t sm" dy="4">2</tspan></text><line x1="130" y1="120" x2="170" y2="120" class="mu" stroke-width="1"/><line x1="90" y1="204" x2="170" y2="204" class="mu" stroke-width="1"/><line x1="130" y1="64" x2="130" y2="120" stroke="currentColor" stroke-width="1.5" marker-start="url(#p11u06-arch-k)" marker-end="url(#p11u06-arch-k)"/><text x="122" y="96" class="t" text-anchor="end">h<tspan class="t sm" dy="4">1</tspan></text><line x1="90" y1="64" x2="90" y2="204" stroke="currentColor" stroke-width="1.5" marker-start="url(#p11u06-arch-k)" marker-end="url(#p11u06-arch-k)"/><text x="82" y="138" class="t" text-anchor="end">h<tspan class="t sm" dy="4">2</tspan></text><line x1="260" y1="120" x2="296" y2="120" class="mu" stroke-width="1"/><line x1="260" y1="204" x2="296" y2="204" class="mu" stroke-width="1"/><line x1="290" y1="120" x2="290" y2="204" stroke="currentColor" stroke-width="1.5" marker-start="url(#p11u06-arch-k)" marker-end="url(#p11u06-arch-k)"/><text x="300" y="166" class="t">h</text><text x="200" y="258" class="t" text-anchor="middle">Density of fluid: ρ</text>
+</svg>

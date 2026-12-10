@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -10.2 537.6 190.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 14.15: Exchange of a gluon between two quarks.">
+<title>Figure 14.15: Exchange of a gluon between two quarks.</title>
+<desc>A down quark and an up quark joined by a wavy line labelled gluon.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="110" cy="80" r="22" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="110" y="85" class="t" text-anchor="middle">d</text><circle cx="370" cy="80" r="22" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="370" y="85" class="t" text-anchor="middle">u</text><polyline points="134,80 136,80.6 138,81.8 140,81.9 142,80 144,76.9 146,74.8 148,75.7 150,80 152,84.9 154,87 156,84.9 158,80 160,75.1 162,73 164,75.1 166,80 168,84.9 170,87 172,84.9 174,80 176,75.1 178,73 180,75.1 182,80 184,84.9 186,87 188,84.9 190,80 192,75.1 194,73 196,75.1 198,80 200,84.9 202,87 204,84.9 206,80 208,75.1 210,73 212,75.1 214,80 216,84.9 218,87 220,84.9 222,80 224,75.1 226,73 228,75.1 230,80 232,84.9 234,87 236,84.9 238,80 240,75.1 242,73 244,75.1 246,80 248,84.9 250,87 252,84.9 254,80 256,75.1 258,73 260,75.1 262,80 264,84.9 266,87 268,84.9 270,80 272,75.1 274,73 276,75.1 278,80 280,84.9 282,87 284,84.9 286,80 288,75.1 290,73 292,75.1 294,80 296,84.9 298,87 300,84.9 302,80 304,75.1 306,73 308,75.1 310,80 312,84.9 314,87 316,84.9 318,80 320,75.1 322,73 324,75.1 326,80 328,84.9 330,87 332,84.3 334,80 336,76.9 338,76.5 340,78.1 342,80 344,80.6 346,80" class="ac" stroke-width="1.5" fill="none"/><text x="240" y="52" class="t ac" text-anchor="middle">gluon</text><text x="110" y="128" class="t sm" text-anchor="middle">down quark</text><text x="370" y="128" class="t sm" text-anchor="middle">up quark</text>
+</svg>

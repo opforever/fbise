@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -14.7 604.8 274.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tree diagram for drawing two marbles without replacement from 3 red (R) and 2 blue (B). The probability of a leaf is the product of the probabilities along its path; the highlighted path is RR.">
+<title>Tree diagram for drawing two marbles without replacement from 3 red (R) and 2 blue (B). The probability of a leaf is the product of the probabilities along its path; the highlighted path is RR.</title>
+<desc>Tree diagram: first draw R with probability 3/5 or B with 2/5. After R, second draw R 2/4 or B 2/4; after B, second draw R 3/4 or B 1/4. Leaf probabilities 3/10, 3/10, 3/10 and 1/10.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="190" y="22" class="t sm mu" text-anchor="middle">first draw</text><text x="350" y="22" class="t sm mu" text-anchor="middle">second draw</text><text x="480" y="22" class="t sm mu" text-anchor="middle">probability</text><line x1="40" y1="135" x2="177" y2="85" stroke="currentColor" stroke-width="1.5"/><line x1="40" y1="135" x2="177" y2="185" stroke="currentColor" stroke-width="1.5"/><line x1="203" y1="85" x2="337" y2="50" class="ac" stroke-width="1.5"/><line x1="203" y1="85" x2="337" y2="120" stroke="currentColor" stroke-width="1.5"/><line x1="203" y1="185" x2="337" y2="150" stroke="currentColor" stroke-width="1.5"/><line x1="203" y1="185" x2="337" y2="220" stroke="currentColor" stroke-width="1.5"/><circle cx="40" cy="135" r="4" class="ink"/><circle cx="190" cy="85" r="13" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="190" y="89" class="t" text-anchor="middle">R</text><circle cx="190" cy="185" r="13" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="190" y="189" class="t" text-anchor="middle">B</text><circle cx="350" cy="50" r="13" fill="none" stroke="currentColor" stroke-width="1.5" class="ac"/><text x="350" y="54" class="t ac" text-anchor="middle">R</text><circle cx="350" cy="120" r="13" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="350" y="124" class="t" text-anchor="middle">B</text><circle cx="350" cy="150" r="13" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="350" y="154" class="t" text-anchor="middle">R</text><circle cx="350" cy="220" r="13" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="350" y="224" class="t" text-anchor="middle">B</text><text x="100" y="100" class="t sm" text-anchor="end">3/5</text><text x="100" y="176" class="t sm" text-anchor="end">2/5</text><text x="270" y="60" class="t sm" text-anchor="middle">2/4</text><text x="270" y="95" class="t sm" text-anchor="middle">2/4</text><text x="270" y="160" class="t sm" text-anchor="middle">3/4</text><text x="270" y="195" class="t sm" text-anchor="middle">1/4</text><text x="385" y="54" class="t sm ac">3/5 × 2/4 = 3/10</text><text x="385" y="124" class="t sm">3/5 × 2/4 = 3/10</text><text x="385" y="154" class="t sm">2/5 × 3/4 = 3/10</text><text x="385" y="224" class="t sm">2/5 × 1/4 = 1/10</text>
+</svg>

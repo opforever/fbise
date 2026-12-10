@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -9 582.4 168" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Filling r places in order from n distinct objects: each place has one choice fewer than the one before, and the rth place has n-r+1 choices.">
+<title>Filling r places in order from n distinct objects: each place has one choice fewer than the one before, and the rth place has n-r+1 choices.</title>
+<desc>Boxes for the 1st, 2nd, 3rd and rth places with n, n minus 1, n minus 2 and n minus r plus 1 choices; three dots between the third and the rth place.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="m11u06-nPr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="30" y="14" width="70" height="30" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="65" y="34" class="t" text-anchor="middle">1st</text><line x1="65" y1="44" x2="65" y2="86" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u06-nPr)"/><text x="65" y="108" class="t ac" text-anchor="middle">n choices</text><rect x="150" y="14" width="70" height="30" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="185" y="34" class="t" text-anchor="middle">2nd</text><line x1="185" y1="44" x2="185" y2="86" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u06-nPr)"/><text x="185" y="108" class="t ac" text-anchor="middle">n − 1 choices</text><rect x="270" y="14" width="70" height="30" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="305" y="34" class="t" text-anchor="middle">3rd</text><line x1="305" y1="44" x2="305" y2="86" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u06-nPr)"/><text x="305" y="108" class="t ac" text-anchor="middle">n − 2 choices</text><rect x="420" y="14" width="70" height="30" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="455" y="34" class="t" text-anchor="middle">rth</text><line x1="455" y1="44" x2="455" y2="86" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u06-nPr)"/><text x="455" y="108" class="t ac" text-anchor="middle">n − r + 1 choices</text><text x="380" y="34" class="t" text-anchor="middle">…</text><text x="260" y="138" class="t" text-anchor="middle">Total = n(n − 1)(n − 2) … (n − r + 1)</text>
+</svg>

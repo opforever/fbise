@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -25.2 582.4 470.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 5.20: Spinal cord (elongated view). It lies inside the vertebral column and ends in a bundle of nerves, the cauda equina.">
+<title>Figure 5.20: Spinal cord (elongated view). It lies inside the vertebral column and ends in a bundle of nerves, the cauda equina.</title>
+<desc>Brain at the top, the spinal cord running down through a stack of vertebrae and ending as a fan of nerves called the cauda equina</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u05-sc520-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b12u05-sc520-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="b12u05-sc520-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><path d="M120,92 C108,52 140,24 190,24 C240,24 268,50 266,86 C264,100 250,108 236,108 L156,110 C136,108 124,102 120,92 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="236" cy="112" rx="26" ry="16" class="soft" stroke="currentColor" stroke-width="1.5" transform="rotate(10 236 112)"/><path d="M168,112 L176,112 L178,340 L166,340 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="150" y="124" width="34" height="16" rx="3" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="150" y="146" width="34" height="16" rx="3" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="150" y="168" width="34" height="16" rx="3" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="150" y="190" width="34" height="16" rx="3" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="150" y="212" width="34" height="16" rx="3" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="150" y="234" width="34" height="16" rx="3" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="150" y="256" width="34" height="16" rx="3" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="150" y="278" width="34" height="16" rx="3" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="150" y="300" width="34" height="16" rx="3" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="150" y="322" width="34" height="16" rx="3" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="172" y1="340" x2="154.0" y2="408" stroke="currentColor" stroke-width="1"/><line x1="172" y1="340" x2="163.0" y2="402" stroke="currentColor" stroke-width="1"/><line x1="172" y1="340" x2="172.0" y2="396" stroke="currentColor" stroke-width="1"/><line x1="172" y1="340" x2="181.0" y2="402" stroke="currentColor" stroke-width="1"/><line x1="172" y1="340" x2="190.0" y2="408" stroke="currentColor" stroke-width="1"/><line x1="184" y1="200" x2="300" y2="200" class="mu" stroke-width="1"/><text x="306" y="204" class="t" text-anchor="start">Spinal cord</text><line x1="152" y1="236" x2="100" y2="236" class="mu" stroke-width="1"/><text x="94" y="240" class="t" text-anchor="end">Vertebra</text><line x1="176" y1="376" x2="300" y2="376" class="mu" stroke-width="1"/><text x="306" y="380" class="t" text-anchor="start">Cauda equina</text>
+</svg>

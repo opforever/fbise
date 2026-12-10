@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15.6 537.6 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Circle with centre O. AB and AC are tangents from A, touching at B and C. PB and CQ are the tangent lines extended. Angle PBD is 46 degrees, angle BDC is 66 degrees, x is angle A and y is angle QCD.">
+<title>Circle with centre O. AB and AC are tangents from A, touching at B and C. PB and CQ are the tangent lines extended. Angle PBD is 46 degrees, angle BDC is 66 degrees, x is angle A and y is angle QCD.</title>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="183" cy="130" r="78.1" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="150.5" y1="30" x2="375.1" y2="130" stroke="currentColor" stroke-width="1.5"/><line x1="150.5" y1="230" x2="375.1" y2="130" stroke="currentColor" stroke-width="1.5"/><line x1="214.8" y1="58.6" x2="214.8" y2="201.4" stroke="currentColor" stroke-width="1.5"/><line x1="214.8" y1="58.6" x2="110.5" y2="100.7" stroke="currentColor" stroke-width="1.5"/><line x1="214.8" y1="201.4" x2="110.5" y2="100.7" stroke="currentColor" stroke-width="1.5"/><circle cx="183" cy="130" r="3" class="ink"/><circle cx="375.1" cy="130" r="3" class="ink"/><text x="183" y="146.5" class="t" text-anchor="middle">O</text><text x="385.1" y="134.5" class="t" text-anchor="start">A</text><text x="219.8" y="54.4" class="t" text-anchor="start">B</text><text x="219.8" y="214.6" class="t" text-anchor="start">C</text><text x="100.7" y="103.5" class="t" text-anchor="end">D</text><text x="145.5" y="25.8" class="t" text-anchor="end">P</text><text x="141.9" y="239.5" class="t" text-anchor="end">Q</text><path d="M191 48 A26 26 0 0 0 190.7 68.3" fill="none" stroke="currentColor" stroke-width="1"/><text x="172.8" y="62.4" class="t" text-anchor="middle">46°</text><path d="M132.8 91.7 A24 24 0 0 1 127.8 117.4" fill="none" stroke="currentColor" stroke-width="1"/><text x="150.8" y="113" class="t" text-anchor="middle">66°</text><path d="M344.1 116.2 A34 34 0 0 0 344.1 143.8" fill="none" stroke="currentColor" stroke-width="1.5" class="t ac"/><text x="328.1" y="134.5" class="t ac" text-anchor="middle">x</text><path d="M197.5 184.7 A24 24 0 0 0 192.9 211.2" fill="none" stroke="currentColor" stroke-width="1.5" class="t ac"/><text x="178.4" y="199.5" class="t ac" text-anchor="middle">y</text>
+</svg>

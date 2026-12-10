@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -19.8 582.4 369.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Organ systems that keep the internal environment (blood and tissue fluid) steady.">
+<title>Organ systems that keep the internal environment (blood and tissue fluid) steady.</title>
+<desc>Diagram of six organ systems around a central box for blood and tissue fluid. Digestive system and pancreas supply substances to the blood. Respiratory system, liver and kidneys exchange substances with the blood in both directions. Nerves and hormones control the organs.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u08-long-q3-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><ellipse cx="260" cy="165" rx="70" ry="44" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="260" y="162" class="t" text-anchor="middle">Internal environment</text><text x="260" y="180" class="t sm" text-anchor="middle">blood and tissue fluid</text><rect x="10" y="20" width="150" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="85" y="43" class="t" text-anchor="middle">Digestive system</text><text x="85" y="61" class="t sm" text-anchor="middle">nutrients into blood</text><rect x="360" y="20" width="150" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="435" y="43" class="t" text-anchor="middle">Respiratory system</text><text x="435" y="61" class="t sm" text-anchor="middle">O2 in, CO2 out</text><rect x="10" y="140" width="150" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="85" y="163" class="t" text-anchor="middle">Liver</text><text x="85" y="181" class="t sm" text-anchor="middle">glucose to glycogen</text><rect x="360" y="140" width="150" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="435" y="163" class="t" text-anchor="middle">Pancreas</text><text x="435" y="181" class="t sm" text-anchor="middle">insulin and glucagon</text><rect x="10" y="260" width="150" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="85" y="283" class="t" text-anchor="middle">Kidneys</text><text x="85" y="301" class="t sm" text-anchor="middle">wastes and salts out</text><rect x="360" y="260" width="150" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="435" y="283" class="t" text-anchor="middle">Nerves and hormones</text><text x="435" y="301" class="t sm" text-anchor="middle">control the organs</text><line x1="160" y1="48" x2="211" y2="134" stroke="currentColor" stroke-width="1.5" fill="none" marker-end="url(#b12u08-long-q3-arr)"/><line x1="360" y1="48" x2="310" y2="134" stroke="currentColor" stroke-width="1.5" fill="none" marker-end="url(#b12u08-long-q3-arr)" marker-start="url(#b12u08-long-q3-arr)"/><line x1="160" y1="168" x2="190" y2="165" stroke="currentColor" stroke-width="1.5" fill="none" marker-end="url(#b12u08-long-q3-arr)" marker-start="url(#b12u08-long-q3-arr)"/><line x1="360" y1="168" x2="330" y2="165" stroke="currentColor" stroke-width="1.5" fill="none" marker-end="url(#b12u08-long-q3-arr)"/><line x1="160" y1="272" x2="211" y2="196" stroke="currentColor" stroke-width="1.5" fill="none" marker-end="url(#b12u08-long-q3-arr)" marker-start="url(#b12u08-long-q3-arr)"/><line x1="360" y1="284" x2="312" y2="196" class="mu" stroke-width="1.5" fill="none" marker-end="url(#b12u08-long-q3-arr)" stroke-dasharray="4 4"/>
+</svg>

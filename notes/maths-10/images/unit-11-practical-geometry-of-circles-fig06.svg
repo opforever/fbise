@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -19.8 582.4 369.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.6: the chord A B on the given arc P Q is stepped round with 12 0 ∘ angles at B , C , D , E , F . The six points A to F lie on the circle.">
+<title>Figure 11.6: the chord A B on the given arc P Q is stepped round with 12 0 ∘ angles at B , C , D , E , F . The six points A to F lie on the circle.</title>
+<desc>A hexagon ABCDEF drawn with a $120^\circ$ angle marked at B, C, D, E and F. A solid arc PQ near the bottom right passes through A and B, and the rest of the circle is dashed in the accent colour through all six vertices.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<path d="M210.4 273.4 A117.5 117.5 0 0 0 377.5 167" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<path d="M377.5 167 A117.5 117.5 0 1 0 210.4 273.4" fill="none" class="ac" stroke-width="2.5" stroke-dasharray="6 4"/>
+<line x1="260" y1="284.4" x2="361.7" y2="225.7" class="mu" stroke-width="1"/>
+<line x1="361.7" y1="225.7" x2="361.7" y2="108.2" class="mu" stroke-width="1"/>
+<line x1="361.7" y1="108.2" x2="260" y2="49.5" class="mu" stroke-width="1"/>
+<line x1="260" y1="49.5" x2="158.3" y2="108.2" class="mu" stroke-width="1"/>
+<line x1="158.3" y1="108.2" x2="158.3" y2="225.7" class="mu" stroke-width="1"/>
+<line x1="158.3" y1="225.7" x2="260" y2="284.4" class="mu" stroke-width="1"/>
+<circle cx="260" cy="284.4" r="3" class="ink"/>
+<text x="260" y="301.4" class="t" text-anchor="middle">A</text>
+<circle cx="361.7" cy="225.7" r="3" class="ink"/>
+<text x="368.7" y="240.7" class="t" text-anchor="start">B</text>
+<circle cx="361.7" cy="108.2" r="3" class="ink"/>
+<text x="368.7" y="101.2" class="t" text-anchor="start">C</text>
+<circle cx="260" cy="49.5" r="3" class="ink"/>
+<text x="260" y="40.5" class="t" text-anchor="middle">D</text>
+<circle cx="158.3" cy="108.2" r="3" class="ink"/>
+<text x="151.3" y="101.2" class="t" text-anchor="end">E</text>
+<circle cx="158.3" cy="225.7" r="3" class="ink"/>
+<text x="151.3" y="240.7" class="t" text-anchor="end">F</text>
+<circle cx="210.4" cy="273.4" r="3" class="ink"/>
+<text x="203.4" y="288.4" class="t" text-anchor="end">P</text>
+<circle cx="377.5" cy="167" r="3" class="ink"/>
+<text x="386.5" y="171" class="t" text-anchor="start">Q</text>
+<path d="M361.7 209.2 A16.4 16.4 0 0 0 347.5 233.9" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="329.5" y="211.1" class="t sm" text-anchor="middle">120°</text>
+<path d="M347.5 100 A16.4 16.4 0 0 0 361.7 124.7" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="329.5" y="130.8" class="t sm" text-anchor="middle">120°</text>
+<path d="M245.8 57.7 A16.4 16.4 0 0 0 274.2 57.7" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="260" y="90.7" class="t sm" text-anchor="middle">120°</text>
+<path d="M158.3 124.7 A16.4 16.4 0 0 0 172.5 100" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="190.5" y="130.8" class="t sm" text-anchor="middle">120°</text>
+<path d="M172.5 233.9 A16.4 16.4 0 0 0 158.3 209.2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="190.5" y="211.1" class="t sm" text-anchor="middle">120°</text>
+
+</svg>

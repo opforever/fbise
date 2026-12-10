@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -18 582.4 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The joggers and the right triangle they form with A.">
+<title>The joggers and the right triangle they form with A.</title>
+<desc>Right angle at A: the woman W moves north a distance y, the man M moves east a distance x, and z is the distance between them.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="e210q6-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<line x1="150" y1="260" x2="150" y2="28" stroke="currentColor" stroke-width="1.5" marker-end="url(#e210q6-ar)"/>
+<line x1="150" y1="260" x2="462" y2="260" stroke="currentColor" stroke-width="1.5" marker-end="url(#e210q6-ar)"/>
+<text x="160" y="34" class="t">North</text>
+<text x="468" y="265" class="t">East</text>
+<path d="M150,246 h14 v14" fill="none" stroke="currentColor" stroke-width="1"/>
+<line x1="150" y1="60" x2="270" y2="260" class="ac" stroke-width="1.5"/>
+<circle cx="150" cy="60" r="5" class="acf"/>
+<circle cx="270" cy="260" r="5" class="acf"/>
+<text x="130" y="280" class="t">A</text>
+<text x="132" y="165" class="t">y</text>
+<text x="204" y="282" class="t">x</text>
+<text x="220" y="150" class="t ac">z</text>
+<text x="162" y="66" class="t">W: woman, 10 km/hr</text>
+<text x="282" y="250" class="t">M: man, 9 km/hr</text>
+
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -18.72 560 349.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Structure of a nucleotide: pentose sugar with the base on C1′ (N-glycosidic bond), phosphate on C5′ and a free 3′ OH.">
+<title>Structure of a nucleotide: pentose sugar with the base on C1′ (N-glycosidic bond), phosphate on C5′ and a free 3′ OH.</title>
+<desc>A pentagon representing the sugar, with the ring oxygen at the top and carbons labelled 1 prime to 4 prime. A base box is attached to 1 prime at the upper right. A phosphate box is joined through a CH2 group at 5 prime at the upper left. The 3 prime OH is at the bottom left and the 2 prime H or OH at the bottom right.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polygon points="250.0,122.0 295.7,155.2 278.2,208.8 221.8,208.8 204.3,155.2" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="250.0" y="114.0" class="t" text-anchor="middle">O</text><text x="307.6507127821674" y="147.16718427000254" class="t sm">1′</text><text x="288.2136921100387" y="222.8328157299975" class="t sm">2′</text><text x="211.78630788996128" y="222.8328157299975" class="t sm" text-anchor="end">3′</text><text x="190.34928721783263" y="169.1671842700025" class="t sm" text-anchor="end">4′</text><line x1="295.6507127821674" y1="155.16718427000254" x2="352" y2="130" stroke="currentColor" stroke-width="1.5" class="ac"/><rect x="352" y="98" width="120" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5" class="ac"/><text x="412" y="118" class="t ac" text-anchor="middle">Nitrogenous</text><text x="412" y="134" class="t ac" text-anchor="middle">base</text><text x="412" y="158" class="t sm mu" text-anchor="middle">N-glycosidic bond</text><line x1="204.34928721783263" y1="155.1671842700025" x2="180" y2="134" stroke="currentColor" stroke-width="1.5"/><text x="176" y="128" class="t sm" text-anchor="end">5′ CH₂</text><line x1="108" y1="122" x2="124" y2="122" stroke="currentColor" stroke-width="1.5"/><rect x="28" y="104" width="80" height="36" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="68" y="127" class="t sm" text-anchor="middle">Phosphate</text><line x1="221.78630788996128" y1="208.8328157299975" x2="221.78630788996128" y2="244.8328157299975" stroke="currentColor" stroke-width="1.5"/><text x="221.78630788996128" y="260.8328157299975" class="t" text-anchor="middle">3′ OH</text><line x1="278.2136921100387" y1="208.8328157299975" x2="278.2136921100387" y2="244.8328157299975" stroke="currentColor" stroke-width="1.5"/><text x="278.2136921100387" y="260.8328157299975" class="t sm" text-anchor="middle">2′ H (DNA)</text><text x="278.2136921100387" y="274.8328157299975" class="t sm" text-anchor="middle">2′ OH (RNA)</text><text x="20" y="302" class="t sm">Nucleotide = phosphate + pentose sugar (ribose or deoxyribose) + nitrogenous base.</text>
+</svg>

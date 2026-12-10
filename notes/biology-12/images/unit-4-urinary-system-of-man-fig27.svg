@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -18 627.2 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 4.9: Peritoneal dialysis">
+<title>Figure 4.9: Peritoneal dialysis</title>
+<desc>Cross-section of the abdominal cavity: dialysis fluid enters through one catheter, wastes diffuse from the capillaries across the peritoneal membrane, and the fluid and waste leave through the second catheter.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u04-ex-pd-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="150" y="30" width="260" height="230" rx="60" stroke="currentColor" stroke-width="1.5" fill="none"/><rect x="190" y="60" width="200" height="170" rx="30" stroke="currentColor" stroke-width="2.5" fill="none" class="soft"/><circle cx="172" cy="88" r="7" stroke="currentColor" stroke-width="1.5" fill="none"/><circle cx="172" cy="140" r="7" stroke="currentColor" stroke-width="1.5" fill="none"/><circle cx="172" cy="172" r="7" stroke="currentColor" stroke-width="1.5" fill="none"/><line x1="20" y1="110" x2="186" y2="110" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u04-ex-pd-arr)"/><line x1="190" y1="200" x2="22" y2="200" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u04-ex-pd-arr)"/><text x="24" y="98" class="t sm">Dialysis fluid in</text><text x="24" y="190" class="t sm">Fluid plus waste out</text><line x1="186" y1="120" x2="206" y2="120" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u04-ex-pd-arr)"/><line x1="186" y1="150" x2="206" y2="150" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u04-ex-pd-arr)"/><text x="290" y="130" class="t" text-anchor="middle">Peritoneal cavity</text><text x="290" y="148" class="t sm" text-anchor="middle">filled with dialysate</text><text x="290" y="200" class="t sm" text-anchor="middle">Wastes diffuse from the</text><text x="290" y="216" class="t sm" text-anchor="middle">capillaries into the dialysate</text><text x="130" y="64" class="t" text-anchor="end">Capillary network</text><line x1="136" y1="60" x2="165" y2="88" class="mu" stroke-width="1"/><circle cx="165" cy="88" r="2" class="ink"/><text x="420" y="124" class="t" text-anchor="start">Peritoneal membrane</text><line x1="414" y1="120" x2="388" y2="120" class="mu" stroke-width="1"/><circle cx="388" cy="120" r="2" class="ink"/>
+</svg>

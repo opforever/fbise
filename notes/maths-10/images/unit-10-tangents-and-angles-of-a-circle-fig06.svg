@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.1 582.4 263.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.6: circles of radii 2 cm and 1 cm touching externally at C . The distance A B between the centres is A C + B C = 3 cm .">
+<title>Figure 10.6: circles of radii 2 cm and 1 cm touching externally at C . The distance A B between the centres is A C + B C = 3 cm .</title>
+<desc>Two circles touching on the outside at a point C. The larger circle has centre A and radius 2 cm and the smaller has centre B and radius 1 cm. The line AB passes through C.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<circle cx="240" cy="125" r="80" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="360" cy="125" r="40" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="240" y1="125" x2="360" y2="125" class="ac" stroke-width="1.5"/>
+<circle cx="240" cy="125" r="3" class="ink"/>
+<circle cx="360" cy="125" r="3" class="ink"/>
+<circle cx="320" cy="125" r="3" class="ink"/>
+<text x="240" y="115.5" class="t" text-anchor="middle">A</text>
+<text x="360" y="115.5" class="t" text-anchor="middle">B</text>
+<line x1="320" y1="125" x2="320" y2="72" class="mu" stroke-width="1"/>
+<text x="320" y="62" class="t" text-anchor="middle">C</text>
+<text x="280" y="143" class="t sm" text-anchor="middle">2 cm</text>
+<text x="348" y="143" class="t sm" text-anchor="middle">1 cm</text>
+
+</svg>

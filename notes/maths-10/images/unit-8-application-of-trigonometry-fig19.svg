@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AC=900\,\mathrm{m} , BD=1200\,\mathrm{m} , \angle A=32^\circ , \angle BCD=70^\circ . The unknowns are a=BC , c=AB and \angle D .">
+<title>AC=900\,\mathrm{m} , BD=1200\,\mathrm{m} , \angle A=32^\circ , \angle BCD=70^\circ . The unknowns are a=BC , c=AB and \angle D .</title>
+<desc>Triangle ABD with C on AD, AC 900 m, BD 1200 m, angle A 32 degrees, angle BCD 70 degrees.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="60" y1="200" x2="440" y2="200" stroke="currentColor" stroke-width="1.5"/><line x1="60" y1="200" x2="228.2703792519526" y2="94.85299717129564" stroke="currentColor" stroke-width="1.5"/><line x1="190" y1="200" x2="228.2703792519526" y2="94.85299717129564" stroke="currentColor" stroke-width="1.5"/><line x1="228.2703792519526" y1="94.85299717129564" x2="440" y2="200" stroke="currentColor" stroke-width="1.5"/><path d="M100.0,200.0 A40,40 0 0 0 93.9,178.8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="112" y="194" class="t sm" text-anchor="start">32°</text><path d="M220.0,200.0 A30,30 0 0 0 200.3,171.8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="226" y="180" class="t sm" text-anchor="start">70°</text><text x="228.2703792519526" y="84.85299717129564" class="t" text-anchor="middle">B</text><text x="54" y="216" class="t" text-anchor="end">A</text><text x="190" y="218" class="t" text-anchor="middle">C</text><text x="446" y="216" class="t" text-anchor="start">D</text><text x="125.0" y="218" class="t" text-anchor="middle">900 m</text><text x="344.1351896259763" y="141.42649858564783" class="t" text-anchor="start">1200 m</text><text x="134.1351896259763" y="139.42649858564783" class="t" text-anchor="end">c</text><text x="203.1351896259763" y="153.42649858564783" class="t" text-anchor="end">a</text>
+</svg>

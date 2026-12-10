@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -16.32 560 304.64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure: processing of the pre-mRNA in eukaryotes.">
+<title>Figure: processing of the pre-mRNA in eukaryotes.</title>
+<desc>Three rows of mRNA: the pre-mRNA with exons and introns, the same transcript with a cap and poly-A tail, and the mature mRNA with the introns removed and the exons joined.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u13-q14-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="10" y="44" class="t sm" text-anchor="start">Pre-mRNA: exons (coding) and introns (non-coding)</text><rect x="84" y="50" width="60" height="28" rx="4" class="soft" stroke-width="1.5"/><text x="114" y="68" class="t sm" text-anchor="middle">exon</text><line x1="144" y1="64" x2="194" y2="64" class="mu" stroke-width="1.5" stroke-dasharray="4,3"/><rect x="194" y="50" width="60" height="28" rx="4" class="soft" stroke-width="1.5"/><text x="224" y="68" class="t sm" text-anchor="middle">exon</text><line x1="254" y1="64" x2="304" y2="64" class="mu" stroke-width="1.5" stroke-dasharray="4,3"/><rect x="304" y="50" width="60" height="28" rx="4" class="soft" stroke-width="1.5"/><text x="334" y="68" class="t sm" text-anchor="middle">exon</text><text x="169" y="92" class="t sm" text-anchor="middle">intron</text><text x="279" y="92" class="t sm" text-anchor="middle">intron</text><line x1="240" y1="84" x2="240" y2="116" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u13-q14-arr)"/><text x="252" y="104" class="t sm" text-anchor="start">add 5' cap and 3' poly-A tail</text><text x="10" y="124" class="t sm" text-anchor="start">Cap added at the 5' end, poly-A tail at the 3' end</text><rect x="30" y="130" width="46" height="28" rx="14" class="ac" fill="none" stroke-width="1.5"/><text x="53.0" y="148" class="t sm" text-anchor="middle">cap</text><rect x="84" y="130" width="60" height="28" rx="4" class="soft" stroke-width="1.5"/><text x="114" y="148" class="t sm" text-anchor="middle">exon</text><line x1="144" y1="144" x2="194" y2="144" class="mu" stroke-width="1.5" stroke-dasharray="4,3"/><rect x="194" y="130" width="60" height="28" rx="4" class="soft" stroke-width="1.5"/><text x="224" y="148" class="t sm" text-anchor="middle">exon</text><line x1="254" y1="144" x2="304" y2="144" class="mu" stroke-width="1.5" stroke-dasharray="4,3"/><rect x="304" y="130" width="60" height="28" rx="4" class="soft" stroke-width="1.5"/><text x="334" y="148" class="t sm" text-anchor="middle">exon</text><rect x="372" y="130" width="76" height="28" rx="14" class="ac" fill="none" stroke-width="1.5"/><text x="410.0" y="148" class="t sm" text-anchor="middle">poly-A tail</text><line x1="240" y1="164" x2="240" y2="198" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u13-q14-arr)"/><text x="252" y="184" class="t sm" text-anchor="start">spliceosome removes introns</text><text x="10" y="204" class="t sm" text-anchor="start">Mature mRNA: exons joined by RNA ligase</text><rect x="30" y="210" width="46" height="28" rx="14" class="ac" fill="none" stroke-width="1.5"/><text x="53.0" y="228" class="t sm" text-anchor="middle">cap</text><rect x="84" y="210" width="60" height="28" rx="4" class="soft" stroke-width="1.5"/><text x="114" y="228" class="t sm" text-anchor="middle">exon</text><rect x="144" y="210" width="60" height="28" rx="4" class="soft" stroke-width="1.5"/><text x="174" y="228" class="t sm" text-anchor="middle">exon</text><rect x="204" y="210" width="60" height="28" rx="4" class="soft" stroke-width="1.5"/><text x="234" y="228" class="t sm" text-anchor="middle">exon</text><rect x="272" y="210" width="76" height="28" rx="14" class="ac" fill="none" stroke-width="1.5"/><text x="310.0" y="228" class="t sm" text-anchor="middle">poly-A tail</text><text x="10" y="262" class="t sm" text-anchor="start">The mature mRNA leaves the nucleus through a nuclear pore.</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -17.52 604.8 327.04" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pulse-echo method. Part of the pulse is reflected at the front boundary of the organ (echo 1) and part at its back boundary (echo 2). The time taken by each echo gives the depth of that boundary. Gel removes the air between the probe and the skin.">
+<title>Pulse-echo method. Part of the pulse is reflected at the front boundary of the organ (echo 1) and part at its back boundary (echo 2). The time taken by each echo gives the depth of that boundary. Gel removes the air between the probe and the skin.</title>
+<desc>A probe with gel on the skin sends a pulse into an organ; two dashed echoes return from its front and back boundaries at depths d1 and d2</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u25-pe-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="u25-pe-arra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><text x="14" y="88" class="t">probe</text><rect x="20" y="100" width="58" height="60" class="soft" stroke="currentColor" stroke-width="1"/><rect x="62" y="108" width="10" height="44" class="muf"/><text x="22" y="180" class="t sm">crystal</text><rect x="78" y="108" width="8" height="44" class="soft"/><text x="58" y="198" class="t sm">gel</text><line x1="86" y1="40" x2="86" y2="250" stroke="currentColor" stroke-width="1.5"/><text x="92" y="50" class="t sm">skin</text><ellipse cx="345" cy="135" rx="95" ry="80" class="soft" stroke="currentColor" stroke-width="1"/><text x="325" y="48" class="t">organ</text><line x1="90" y1="118" x2="244" y2="118" class="ac" stroke-width="1.5" marker-end="url(#u25-pe-arra)"/><text x="122" y="110" class="t ac">pulse</text><line x1="252" y1="118" x2="434" y2="118" class="ac" stroke-width="1.5" marker-end="url(#u25-pe-arra)"/><line x1="246" y1="136" x2="92" y2="136" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#u25-pe-arr)"/><text x="130" y="153" class="t">echo 1</text><line x1="436" y1="170" x2="92" y2="170" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#u25-pe-arr)"/><text x="296" y="188" class="t">echo 2</text><line x1="88" y1="225" x2="248" y2="225" stroke="currentColor" stroke-width="1" marker-start="url(#u25-pe-arr)" marker-end="url(#u25-pe-arr)"/><text x="160" y="219" class="t">d<tspan class="t sm" dy="4">1</tspan></text><line x1="88" y1="250" x2="438" y2="250" stroke="currentColor" stroke-width="1" marker-start="url(#u25-pe-arr)" marker-end="url(#u25-pe-arr)"/><text x="300" y="244" class="t">d<tspan class="t sm" dy="4">2</tspan></text><text x="20" y="282" class="t">echo time t gives the depth: d = vt/2</text>
+</svg>

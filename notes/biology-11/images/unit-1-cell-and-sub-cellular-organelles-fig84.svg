@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -16.5 604.8 308" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure for MCQ 4.">
+<title>Figure for MCQ 4.</title>
+<desc>A nucleus full of coiled chromatin with four parts marked P, Q, R and S.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="290" cy="135" r="100" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="290" cy="135" r="92" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="384.5" cy="151.7" r="3.5" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="351.7" cy="208.5" r="3.5" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="290.0" cy="231.0" r="3.5" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="228.3" cy="208.5" r="3.5" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="195.5" cy="151.7" r="3.5" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="206.9" cy="87.0" r="3.5" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="257.2" cy="44.8" r="3.5" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="322.8" cy="44.8" r="3.5" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="373.1" cy="87.0" r="3.5" class="soft" stroke="currentColor" stroke-width="1"/><path d="M240,95 q10,-12 18,0 q12,14 -4,18 q-18,-2 -14,-18" fill="none" stroke="currentColor" stroke-width="1"/><path d="M255,170 q10,-12 18,0 q12,14 -4,18 q-18,-2 -14,-18" fill="none" stroke="currentColor" stroke-width="1"/><path d="M300,175 q10,-12 18,0 q12,14 -4,18 q-18,-2 -14,-18" fill="none" stroke="currentColor" stroke-width="1"/><path d="M335,150 q10,-12 18,0 q12,14 -4,18 q-18,-2 -14,-18" fill="none" stroke="currentColor" stroke-width="1"/><path d="M225,140 q10,-12 18,0 q12,14 -4,18 q-18,-2 -14,-18" fill="none" stroke="currentColor" stroke-width="1"/><path d="M270,125 q10,-12 18,0 q12,14 -4,18 q-18,-2 -14,-18" fill="none" stroke="currentColor" stroke-width="1"/><path d="M320,105 q10,-12 18,0 q12,14 -4,18 q-18,-2 -14,-18" fill="none" stroke="currentColor" stroke-width="1"/><path d="M245,195 q10,-12 18,0 q12,14 -4,18 q-18,-2 -14,-18" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="335" cy="100" r="15" class="ink"/><line x1="136" y1="34" x2="214" y2="70" class="mu" stroke-width="1"/><text x="130" y="38" class="t" text-anchor="end">P</text><line x1="136" y1="108" x2="250" y2="112" class="mu" stroke-width="1"/><text x="130" y="112" class="t" text-anchor="end">Q</text><line x1="136" y1="196" x2="262" y2="185" class="mu" stroke-width="1"/><text x="130" y="200" class="t" text-anchor="end">R</text><line x1="414" y1="40" x2="342" y2="92" class="mu" stroke-width="1"/><text x="420" y="44" class="t">S</text>
+</svg>

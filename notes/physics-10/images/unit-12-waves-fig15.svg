@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -16.92 582.4 315.84" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 12.13: The ripple tank. A lamp shines through the shallow water tray, and the ripples show up as bright and dark lines on the screen below.">
+<title>Figure 12.13: The ripple tank. A lamp shines through the shallow water tray, and the ripples show up as bright and dark lines on the screen below.</title>
+<desc>Ripple tank with a lamp on a stand above a shallow water tray, a vibrator with a dipper touching the water, and a screen below showing the wave pattern</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="60.0" y1="40.0" x2="60.0" y2="214.0" stroke="currentColor" stroke-width="1.5"/><rect x="40.0" y="214.0" width="40.0" height="8.0" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="60.0" y1="40.0" x2="186.0" y2="40.0" stroke="currentColor" stroke-width="1.5"/><path d="M176,30 L232,30 L244,52 L164,52 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="250.0" y="28.0" class="t">lamp</text><text x="68.0" y="32.0" class="t sm mu">stand</text><line x1="205.0" y1="52.0" x2="120.0" y2="232.0" class="mu" stroke-width="1" stroke-dasharray="5 4"/><line x1="205.0" y1="52.0" x2="300.0" y2="232.0" class="mu" stroke-width="1" stroke-dasharray="5 4"/><rect x="120.0" y="146.0" width="220.0" height="22.0" class="soft"/><rect x="120.0" y="146.0" width="220.0" height="22.0" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="150.0" y="98.0" width="100.0" height="12.0" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="60.0" y1="88.0" x2="150.0" y2="102.0" class="mu" stroke-width="1"/><line x1="60.0" y1="112.0" x2="150.0" y2="108.0" class="mu" stroke-width="1"/><text x="68.0" y="80.0" class="t sm mu">elastic bands</text><line x1="180.0" y1="110.0" x2="180.0" y2="136.0" stroke="currentColor" stroke-width="1.5"/><line x1="220.0" y1="110.0" x2="220.0" y2="136.0" stroke="currentColor" stroke-width="1.5"/><rect x="165.0" y="136.0" width="70.0" height="10.0" class="ink"/><line x1="250.0" y1="104.0" x2="300.0" y2="104.0" class="mu" stroke-width="1"/><text x="306.0" y="108.0" class="t">vibrator</text><line x1="236.0" y1="141.0" x2="300.0" y2="141.0" class="mu" stroke-width="1"/><text x="306.0" y="145.0" class="t">dipper</text><line x1="340.0" y1="157.0" x2="370.0" y2="157.0" class="mu" stroke-width="1"/><text x="376.0" y="161.0" class="t">shallow water tray</text><rect x="100.0" y="232.0" width="260.0" height="10.0" fill="none" stroke="currentColor" stroke-width="2.5"/><line x1="140.0" y1="220.0" x2="140.0" y2="230.0" class="ac" stroke-width="1.5"/><line x1="154.0" y1="220.0" x2="154.0" y2="230.0" class="ac" stroke-width="1.5"/><line x1="168.0" y1="220.0" x2="168.0" y2="230.0" class="ac" stroke-width="1.5"/><line x1="182.0" y1="220.0" x2="182.0" y2="230.0" class="ac" stroke-width="1.5"/><line x1="196.0" y1="220.0" x2="196.0" y2="230.0" class="ac" stroke-width="1.5"/><line x1="210.0" y1="220.0" x2="210.0" y2="230.0" class="ac" stroke-width="1.5"/><line x1="224.0" y1="220.0" x2="224.0" y2="230.0" class="ac" stroke-width="1.5"/><line x1="238.0" y1="220.0" x2="238.0" y2="230.0" class="ac" stroke-width="1.5"/><line x1="252.0" y1="220.0" x2="252.0" y2="230.0" class="ac" stroke-width="1.5"/><line x1="266.0" y1="220.0" x2="266.0" y2="230.0" class="ac" stroke-width="1.5"/><line x1="280.0" y1="220.0" x2="280.0" y2="230.0" class="ac" stroke-width="1.5"/><line x1="294.0" y1="220.0" x2="294.0" y2="230.0" class="ac" stroke-width="1.5"/><line x1="308.0" y1="220.0" x2="308.0" y2="230.0" class="ac" stroke-width="1.5"/><line x1="322.0" y1="220.0" x2="322.0" y2="230.0" class="ac" stroke-width="1.5"/><line x1="360.0" y1="237.0" x2="376.0" y2="237.0" class="mu" stroke-width="1"/><text x="382.0" y="241.0" class="t">screen</text><text x="230.0" y="264.0" class="t ac" text-anchor="middle">wave pattern on screen</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -13.56 627.2 253.12" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 22.1 (redrawn): a proton, a neutron and an electron have more mass when they are separate than when they are bound together as a deuterium atom. The difference is the mass defect.">
+<title>Figure 22.1 (redrawn): a proton, a neutron and an electron have more mass when they are separate than when they are bound together as a deuterium atom. The difference is the mass defect.</title>
+<desc>Separate proton, neutron and electron with total mass 2.016490 u compared with a deuterium atom of mass 2.014102 u; mass defect 0.002388 u.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="24" y="24" class="t" font-weight="550">separate particles</text><circle cx="48" cy="56" r="13" class="soft" stroke="currentColor" stroke-width="1"/><text x="48" y="61" class="t" text-anchor="middle">p</text><text x="74" y="61" class="t">proton: 1.007276 u</text><circle cx="48" cy="96" r="13" class="soft" stroke="currentColor" stroke-width="1"/><text x="48" y="101" class="t" text-anchor="middle">n</text><text x="74" y="101" class="t">neutron: 1.008665 u</text><circle cx="48" cy="132" r="6" class="ink"/><text x="74" y="137" class="t">electron: 0.000549 u</text><line x1="24" y1="154" x2="240" y2="154" stroke="currentColor" stroke-width="1"/><text x="74" y="175" class="t">total: 2.016490 u</text><path d="M272,90 L290,101 L272,112" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="318" y="24" class="t" font-weight="550">deuterium atom (bound)</text><circle cx="420" cy="100" r="58" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 4"/><circle cx="407" cy="100" r="13" class="soft" stroke="currentColor" stroke-width="1"/><text x="407" y="105" class="t" text-anchor="middle">p</text><circle cx="433" cy="100" r="13" class="soft" stroke="currentColor" stroke-width="1"/><text x="433" y="105" class="t" text-anchor="middle">n</text><circle cx="461" cy="59" r="6" class="ink"/><text x="472" y="52" class="t sm">e</text><text x="362" y="178" class="t">mass: 2.014102 u</text><text x="280" y="214" class="t ac" text-anchor="middle">Mass defect: 2.016490 u − 2.014102 u = 0.002388 u</text>
+</svg>

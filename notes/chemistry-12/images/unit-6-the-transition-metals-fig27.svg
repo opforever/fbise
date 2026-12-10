@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -14.4 627.2 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="cis- and trans-diamminedichloroplatinum(II). cis-platin is an anticancer drug; trans-platin is not.">
+<title>cis- and trans-diamminedichloroplatinum(II). cis-platin is an anticancer drug; trans-platin is not.</title>
+<desc>Two square planar platinum complexes: cis with the two NH3 ligands next to each other, trans with them opposite.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="140.0" y1="93.0" x2="140.0" y2="59.3" stroke="currentColor" stroke-width="1.5"/><text x="140.0" y="45.0" class="t" text-anchor="middle">NH₃</text><line x1="140.0" y1="115.0" x2="140.0" y2="148.7" stroke="currentColor" stroke-width="1.5"/><text x="140.0" y="171.0" class="t" text-anchor="middle">Cl</text><line x1="129.0" y1="104.0" x2="88.4" y2="104.0" stroke="currentColor" stroke-width="1.5"/><text x="63.2" y="108.0" class="t" text-anchor="middle">Cl</text><line x1="151.0" y1="104.0" x2="191.6" y2="104.0" stroke="currentColor" stroke-width="1.5"/><text x="216.8" y="108.0" class="t" text-anchor="middle">NH₃</text><text x="140.0" y="109.0" class="t" text-anchor="middle" font-weight="550">Pt</text><path d="M40,24 L32,24 L32,184 L40,184" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M240,24 L248,24 L248,184 L240,184" stroke="currentColor" stroke-width="1.5" fill="none"/><line x1="420.0" y1="93.0" x2="420.0" y2="59.3" stroke="currentColor" stroke-width="1.5"/><text x="420.0" y="45.0" class="t" text-anchor="middle">NH₃</text><line x1="420.0" y1="115.0" x2="420.0" y2="148.7" stroke="currentColor" stroke-width="1.5"/><text x="420.0" y="171.0" class="t" text-anchor="middle">NH₃</text><line x1="409.0" y1="104.0" x2="368.4" y2="104.0" stroke="currentColor" stroke-width="1.5"/><text x="343.2" y="108.0" class="t" text-anchor="middle">Cl</text><line x1="431.0" y1="104.0" x2="471.6" y2="104.0" stroke="currentColor" stroke-width="1.5"/><text x="496.8" y="108.0" class="t" text-anchor="middle">Cl</text><text x="420.0" y="109.0" class="t" text-anchor="middle" font-weight="550">Pt</text><path d="M320,24 L312,24 L312,184 L320,184" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M520,24 L528,24 L528,184 L520,184" stroke="currentColor" stroke-width="1.5" fill="none"/><text x="140.0" y="212.0" class="t" text-anchor="middle">cis-[Pt(NH₃)₂Cl₂]</text><text x="420.0" y="212.0" class="t" text-anchor="middle">trans-[Pt(NH₃)₂Cl₂]</text><text x="140.0" y="228.0" class="t sm" text-anchor="middle">like ligands next to each other (90°)</text><text x="420.0" y="228.0" class="t sm" text-anchor="middle">like ligands opposite (180°)</text>
+</svg>

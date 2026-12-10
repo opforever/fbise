@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-24 -14.16 448 264.32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The virus particle: a coat (capsid protein, and an envelope in some viruses) around a core (DNA or RNA and various enzymes).">
+<title>The virus particle: a coat (capsid protein, and an envelope in some viruses) around a core (DNA or RNA and various enzymes).</title>
+<desc>Tree diagram. Virus particle divides into coat and core. Coat gives capsid protein and envelope not found in all viruses. Core gives DNA or RNA and various proteins that are enzymes.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u05-chr-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="10" y="92" width="86" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="53.0" y="114.0" class="t" text-anchor="middle" font-weight="550">Virus</text><text x="53.0" y="130.0" class="t sm" text-anchor="middle">particle</text><path d="M96 118 H112 M112 56 V180 M112 56 H128 M112 180 H128" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="128" y="34" width="70" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="163.0" y="60.0" class="t" text-anchor="middle" font-weight="550">Coat</text><rect x="128" y="158" width="70" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="163.0" y="184.0" class="t" text-anchor="middle" font-weight="550">Core</text><path d="M198 56 H214 M214 34 V78 M214 34 H230 M214 78 H230" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M198 180 H214 M214 158 V202 M214 158 H230 M214 202 H230" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="230" y="16" width="150" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="305.0" y="37.0" class="t sm" text-anchor="middle">Capsid protein</text><rect x="230" y="62" width="150" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="305" y="76" class="t sm" text-anchor="middle">Envelope</text><text x="305" y="90" class="t sm" text-anchor="middle">(not in all viruses)</text><rect x="230" y="140" width="150" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="305.0" y="161.0" class="t sm" text-anchor="middle">DNA or RNA</text><rect x="230" y="186" width="150" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="305" y="200" class="t sm" text-anchor="middle">Various proteins</text><text x="305" y="214" class="t sm" text-anchor="middle">(enzymes)</text>
+</svg>

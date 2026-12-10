@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -14.16 604.8 264.32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 9.19: Interconversion of the two forms of phytochrome. Pfr is the active form (accent outline); it leads to a physiological response such as seed germination, stomatal opening or flowering.">
+<title>Figure 9.19: Interconversion of the two forms of phytochrome. Pfr is the active form (accent outline); it leads to a physiological response such as seed germination, stomatal opening or flowering.</title>
+<desc>Two circles, Pr and Pfr. A top arrow labelled red light points from Pr to Pfr, a lower arrow labelled far-red light points from Pfr to Pr, and a dashed curved arrow labelled slow conversion in darkness also goes from Pfr to Pr.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u09-phy-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b11u09-phy-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><circle cx="80" cy="100" r="36" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="80" y="105" class="t" text-anchor="middle">Pr</text><text x="80" y="52" class="t sm mu" text-anchor="middle">P660</text><circle cx="300" cy="100" r="36" class="soft ac" stroke-width="2.5"/><text x="300" y="105" class="t" text-anchor="middle">Pfr</text><text x="300" y="52" class="t sm mu" text-anchor="middle">P730</text><line x1="122" y1="86" x2="258" y2="86" class="" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u09-phy-k)"/><text x="190" y="76" class="t" text-anchor="middle">Red light</text><line x1="258" y1="114" x2="122" y2="114" class="" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u09-phy-k)"/><text x="190" y="134" class="t" text-anchor="middle">Far-red light</text><path d="M300,142 C300,198 80,198 80,142" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#b11u09-phy-k)"/><text x="190" y="216" class="t" text-anchor="middle">Slow conversion in darkness</text><line x1="340" y1="100" x2="372" y2="100" class="ac" stroke-width="1.5" marker-end="url(#b11u09-phy-a)"/><rect x="376" y="40" width="150" height="110" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="451" y="66" class="t" text-anchor="middle">Physiological</text><text x="451" y="82" class="t" text-anchor="middle">response, such as</text><text x="451" y="98" class="t" text-anchor="middle">seed germination,</text><text x="451" y="114" class="t" text-anchor="middle">stomatal opening,</text><text x="451" y="130" class="t" text-anchor="middle">flowering etc.</text>
+</svg>

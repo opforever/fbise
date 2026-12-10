@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -9 604.8 168" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fig. 2.12: A queue. New elements join at the rear (enqueue 9); elements leave from the front (dequeue 2). The first in is the first out (FIFO).">
+<title>Fig. 2.12: A queue. New elements join at the rear (enqueue 9); elements leave from the front (dequeue 2). The first in is the first out (FIFO).</title>
+<desc>Row of boxes 3 to 8; element 2 leaving from the front on the left and element 9 joining at the rear on the right.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u2l2-que-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="130" y="26" class="t ac" text-anchor="middle">front (head)</text><text x="400" y="26" class="t ac" text-anchor="middle">rear (back, tail)</text><rect x="100" y="40" width="56" height="38" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="128" y="65" class="t" text-anchor="middle">3</text><rect x="156" y="40" width="56" height="38" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="184" y="65" class="t" text-anchor="middle">4</text><rect x="212" y="40" width="56" height="38" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="240" y="65" class="t" text-anchor="middle">5</text><rect x="268" y="40" width="56" height="38" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="296" y="65" class="t" text-anchor="middle">6</text><rect x="324" y="40" width="56" height="38" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="352" y="65" class="t" text-anchor="middle">7</text><rect x="380" y="40" width="56" height="38" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="408" y="65" class="t" text-anchor="middle">8</text><path d="M100,59 L60,59 L60,100" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#u2l2-que-arr)"/><rect x="40" y="104" width="40" height="34" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="60" y="126" class="t" text-anchor="middle">2</text><text x="90" y="128" class="t" text-anchor="start">dequeue</text><rect x="470" y="104" width="40" height="34" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="490" y="126" class="t" text-anchor="middle">9</text><path d="M490,104 L490,59 L440,59" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#u2l2-que-arr)"/><text x="462" y="128" class="t" text-anchor="end">enqueue</text>
+</svg>

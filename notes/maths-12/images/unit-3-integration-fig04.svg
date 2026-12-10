@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.32 582.4 248.64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A spring at its natural length (top) and stretched by an extension x (bottom). The force needed to hold it is F=kx , where x is measured from the natural length.">
+<title>A spring at its natural length (top) and stretched by an extension x (bottom). The force needed to hold it is F=kx , where x is measured from the natural length.</title>
+<desc>Two springs fixed to a wall: the top one at natural length with a block, the bottom one stretched by an extension x with a force F = kx pulling the block to the right.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="m3-spring-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="m3-spring-arr-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="40" y1="28" x2="40" y2="84" stroke="currentColor" stroke-width="1.5"/><line x1="40" y1="32" x2="32" y2="40" stroke="currentColor" stroke-width="1"/><line x1="40" y1="41" x2="32" y2="49" stroke="currentColor" stroke-width="1"/><line x1="40" y1="50" x2="32" y2="58" stroke="currentColor" stroke-width="1"/><line x1="40" y1="59" x2="32" y2="67" stroke="currentColor" stroke-width="1"/><line x1="40" y1="68" x2="32" y2="76" stroke="currentColor" stroke-width="1"/><line x1="40" y1="77" x2="32" y2="85" stroke="currentColor" stroke-width="1"/><path d="M40.0,56.0 L50.0,56.0 L57.5,65.0 L72.5,47.0 L87.5,65.0 L102.5,47.0 L117.5,65.0 L132.5,47.0 L147.5,65.0 L162.5,47.0 L177.5,65.0 L192.5,47.0 L207.5,65.0 L222.5,47.0 L230.0,56.0 L240.0,56.0" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="240" y="36" width="50" height="40" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="140" y="26" class="t mu" text-anchor="middle">natural length</text><line x1="40" y1="122" x2="40" y2="178" stroke="currentColor" stroke-width="1.5"/><line x1="40" y1="126" x2="32" y2="134" stroke="currentColor" stroke-width="1"/><line x1="40" y1="135" x2="32" y2="143" stroke="currentColor" stroke-width="1"/><line x1="40" y1="144" x2="32" y2="152" stroke="currentColor" stroke-width="1"/><line x1="40" y1="153" x2="32" y2="161" stroke="currentColor" stroke-width="1"/><line x1="40" y1="162" x2="32" y2="170" stroke="currentColor" stroke-width="1"/><line x1="40" y1="171" x2="32" y2="179" stroke="currentColor" stroke-width="1"/><path d="M40.0,150.0 L50.0,150.0 L60.8,159.0 L82.5,141.0 L104.2,159.0 L125.8,141.0 L147.5,159.0 L169.2,141.0 L190.8,159.0 L212.5,141.0 L234.2,159.0 L255.8,141.0 L277.5,159.0 L299.2,141.0 L310.0,150.0 L320.0,150.0" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="320" y="130" width="50" height="40" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="372" y1="150" x2="452" y2="150" class="ac" stroke-width="1.5" marker-end="url(#m3-spring-arr-ac)"/><text x="458" y="155" class="t ac">F = kx</text><line x1="240" y1="30" x2="240" y2="196" class="mu" stroke-width="1" stroke-dasharray="4 4"/><line x1="320" y1="176" x2="320" y2="196" class="mu" stroke-width="1" stroke-dasharray="4 4"/><line x1="243" y1="190" x2="317" y2="190" stroke="currentColor" stroke-width="1" marker-start="url(#m3-spring-arr)" marker-end="url(#m3-spring-arr)"/><text x="280" y="212" class="t" text-anchor="middle">extension x</text><text x="140" y="120" class="t mu" text-anchor="middle">stretched</text>
+</svg>

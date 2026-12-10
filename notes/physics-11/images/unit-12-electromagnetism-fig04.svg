@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 12.4: A current into the page in the field of a magnet (north pole below, south pole above). On the left the two fields add and the net field is stronger, on the right they oppose and it is weaker, so the force F acts to the right.">
+<title>Figure 12.4: A current into the page in the field of a magnet (north pole below, south pole above). On the left the two fields add and the net field is stronger, on the right they oppose and it is weaker, so the force F acts to the right.</title>
+<desc>A wire carrying current into the page sits between a south pole above and a north pole below, with uniform field lines pointing upward. The wire&#x27;s own clockwise circular field is drawn round it. The field is labelled stronger on the left and weaker on the right, and an arrow shows the force pointing right.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u12-cond-field-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u12-cond-field-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="70" y="12" width="380" height="22" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="260" y="28" class="t" text-anchor="middle">S</text><rect x="70" y="216" width="380" height="22" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="260" y="232" class="t" text-anchor="middle">N</text><line x1="110" y1="206" x2="110" y2="48" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u12-cond-field-k)"/><line x1="170" y1="206" x2="170" y2="48" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u12-cond-field-k)"/><line x1="350" y1="206" x2="350" y2="48" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u12-cond-field-k)"/><line x1="410" y1="206" x2="410" y2="48" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u12-cond-field-k)"/><text x="92" y="128" class="t" text-anchor="end">B</text><circle cx="260" cy="127" r="38" fill="none" class="mu" stroke-width="1"/><line x1="286.5" y1="99.8" x2="287.2" y2="100.5" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u12-cond-field-k)"/><line x1="232.8" y1="100.5" x2="233.5" y2="99.8" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u12-cond-field-k)"/><line x1="233.5" y1="154.2" x2="232.8" y2="153.5" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u12-cond-field-k)"/><line x1="287.2" y1="153.5" x2="286.5" y2="154.2" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u12-cond-field-k)"/><circle cx="260" cy="127" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="254.6" y1="121.6" x2="265.4" y2="132.4" stroke="currentColor" stroke-width="1.5"/><line x1="254.6" y1="132.4" x2="265.4" y2="121.6" stroke="currentColor" stroke-width="1.5"/><line x1="306" y1="127" x2="342" y2="127" class="ac" stroke-width="2.5" marker-end="url(#p11u12-cond-field-a)"/><text x="324" y="118" class="t ac" text-anchor="middle">F</text><text x="203" y="68" class="t sm" text-anchor="middle">stronger</text><text x="324" y="68" class="t sm" text-anchor="middle">weaker</text>
+</svg>

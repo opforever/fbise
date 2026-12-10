@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.8 582.4 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 21.3: Rutherford&#x27;s atomic model. Light electrons orbit a very small, heavy, positively charged nucleus.">
+<title>Figure 21.3: Rutherford&#x27;s atomic model. Light electrons orbit a very small, heavy, positively charged nucleus.</title>
+<desc>A small central nucleus with several electrons on circular orbits around it</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="170.0" cy="115.0" r="5" class="acf" stroke="currentColor" stroke-width="1"/><circle cx="170.0" cy="115.0" r="38" fill="none" class="mu" stroke-width="1" stroke-dasharray="3 3"/><circle cx="199.1" cy="90.6" r="4" class="ink"/><circle cx="170.0" cy="115.0" r="66" fill="none" class="mu" stroke-width="1" stroke-dasharray="3 3"/><circle cx="108.0" cy="137.6" r="4" class="ink"/><circle cx="170.0" cy="115.0" r="92" fill="none" class="mu" stroke-width="1" stroke-dasharray="3 3"/><circle cx="249.7" cy="161.0" r="4" class="ink"/><line x1="175.0" y1="114.0" x2="300.0" y2="70.0" class="mu" stroke-width="1"/><text x="306.0" y="74.0" class="t">Nucleus: all the positive charge</text><text x="306.0" y="92.0" class="t">and nearly all the mass</text><line x1="254.7" y1="162.0" x2="300.0" y2="162.0" class="mu" stroke-width="1"/><text x="306.0" y="166.0" class="t">Electron orbiting the nucleus</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -16.8 604.8 313.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3.23: Instantaneous dipole induced dipole forces. In (a) the charge clouds are symmetrical; in (b) more electron density is on the right-hand side of atom A (instantaneous dipole), which induces a dipole in atom B.">
+<title>Figure 3.23: Instantaneous dipole induced dipole forces. In (a) the charge clouds are symmetrical; in (b) more electron density is on the right-hand side of atom A (instantaneous dipole), which induces a dipole in atom B.</title>
+<desc>Two atoms drawn as circles with a plus nucleus in the middle (symmetrical clouds). Below, the same two atoms with the cloud shifted to the right and an arrow from delta plus to delta minus above each atom.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u03-idid-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><text x="80" y="24" class="t" text-anchor="middle">(a)</text><text x="80" y="160" class="t" text-anchor="middle">(b)</text><circle cx="200" cy="70" r="36" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="200" cy="70" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="200" y="74" class="t sm" text-anchor="middle">+</text><circle cx="360" cy="70" r="36" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="360" cy="70" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="360" y="74" class="t sm" text-anchor="middle">+</text><text x="200" y="128" class="t" text-anchor="middle">Atom A</text><text x="360" y="128" class="t" text-anchor="middle">Atom B</text><text x="280" y="146" class="t sm" text-anchor="middle">symmetrical distribution of the electronic charge cloud</text><ellipse cx="204" cy="215" rx="38" ry="32" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="186" cy="215" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="186" y="219" class="t sm" text-anchor="middle">+</text><ellipse cx="364" cy="215" rx="38" ry="32" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="346" cy="215" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="346" y="219" class="t sm" text-anchor="middle">+</text><line x1="180" y1="172" x2="222" y2="172" class="ac" stroke-width="1.5" marker-end="url(#c11u03-idid-a)"/><line x1="180" y1="168" x2="180" y2="176" class="ac" stroke-width="1.5"/><text x="176" y="176" class="t sm" text-anchor="end">δ+</text><text x="228" y="176" class="t sm" text-anchor="start">δ−</text><line x1="340" y1="172" x2="382" y2="172" class="ac" stroke-width="1.5" marker-end="url(#c11u03-idid-a)"/><line x1="340" y1="168" x2="340" y2="176" class="ac" stroke-width="1.5"/><text x="336" y="176" class="t sm" text-anchor="end">δ+</text><text x="388" y="176" class="t sm" text-anchor="start">δ−</text><text x="200" y="262" class="t sm" text-anchor="middle">Atom A: instantaneous dipole</text><text x="360" y="262" class="t sm" text-anchor="middle">Atom B: induced dipole</text>
+</svg>

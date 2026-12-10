@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -16.8 604.8 313.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 5.30: MRI scanner. The patient on a moveable table is placed inside a tube surrounded by a giant circular magnet.">
+<title>Figure 5.30: MRI scanner. The patient on a moveable table is placed inside a tube surrounded by a giant circular magnet.</title>
+<desc>Cutaway of an MRI scanner showing the magnet around a tube, the radio frequency coil, the patient lying on a table and the scanner</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u05-mri530-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b12u05-mri530-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="b12u05-mri530-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><rect x="120" y="60" width="240" height="120" rx="14" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="150" y="92" width="180" height="56" rx="10" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="100" y="110" width="300" height="14" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="230" cy="102" rx="50" ry="10" class="acf"/><line x1="150" y1="92" x2="150" y2="148" class="mu" stroke-width="1"/><line x1="330" y1="92" x2="330" y2="148" class="mu" stroke-width="1"/><text x="14" y="40" class="t" text-anchor="start">Radio frequency coil</text><line x1="100" y1="46" x2="170" y2="94" class="mu" stroke-width="1"/><text x="14" y="220" class="t" text-anchor="start">Magnet</text><line x1="60" y1="214" x2="142" y2="170" class="mu" stroke-width="1"/><text x="300" y="40" class="t" text-anchor="start">Patient</text><line x1="300" y1="46" x2="250" y2="98" class="mu" stroke-width="1"/><text x="420" y="140" class="t" text-anchor="start">Patient table</text><line x1="414" y1="136" x2="396" y2="122" class="mu" stroke-width="1"/><text x="150" y="240" class="t" text-anchor="start">Scanner</text><line x1="180" y1="232" x2="220" y2="182" class="mu" stroke-width="1"/>
+</svg>

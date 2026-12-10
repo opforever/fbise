@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15 604.8 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 2.8: Capillary. The wall is a single layer of endothelial cells and the red blood cells pass through one behind another.">
+<title>Figure 2.8: Capillary. The wall is a single layer of endothelial cells and the red blood cells pass through one behind another.</title>
+<desc>Longitudinal view of a capillary showing the endothelial wall and red blood cells in single file</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u02-f28-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b12u02-f28-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="30" y="86" width="400" height="10" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="30" y="144" width="400" height="10" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="120" y1="86" x2="120" y2="96" class="mu" stroke-width="1"/><line x1="250" y1="86" x2="250" y2="96" class="mu" stroke-width="1"/><line x1="350" y1="86" x2="350" y2="96" class="mu" stroke-width="1"/><line x1="180" y1="144" x2="180" y2="154" class="mu" stroke-width="1"/><line x1="300" y1="144" x2="300" y2="154" class="mu" stroke-width="1"/><line x1="400" y1="144" x2="400" y2="154" class="mu" stroke-width="1"/><ellipse cx="185" cy="91" rx="16" ry="3" fill="none" stroke="currentColor" stroke-width="1"/><ellipse cx="290" cy="149" rx="16" ry="3" fill="none" stroke="currentColor" stroke-width="1"/><ellipse cx="78" cy="120" rx="22" ry="15" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M70,120 Q78,115 86,120" class="mu" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="158" cy="120" rx="24" ry="15" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M150,120 Q158,115 166,120" class="mu" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="238" cy="120" rx="22" ry="15" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M230,120 Q238,115 246,120" class="mu" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="318" cy="120" rx="24" ry="15" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M310,120 Q318,115 326,120" class="mu" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="398" cy="120" rx="22" ry="15" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M390,120 Q398,115 406,120" class="mu" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><line x1="40" y1="190" x2="120" y2="190" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u02-f28-a)"/><text x="130" y="194.5" class="t">Direction of blood flow</text><line x1="452" y1="96" x2="452" y2="144" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u02-f28-a)"/><line x1="452" y1="144" x2="452" y2="96" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u02-f28-a)"/><text x="464" y="118" class="t sm">7 to 9 µm</text><text x="464" y="132" class="t sm">diameter</text><text x="185" y="48.5" class="t" text-anchor="middle">Endothelium (wall one cell thick)</text><line x1="185" y1="52" x2="185" y2="86" class="mu" stroke-width="1"/><text x="318" y="230.5" class="t" text-anchor="middle">Red blood cells in single file</text><line x1="318" y1="217" x2="318" y2="136" class="mu" stroke-width="1"/>
+</svg>

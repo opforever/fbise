@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -13.8 537.6 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The climber at P , the foot of the mountain at F and the two points A and B on opposite sides; the tunnel AB is accent. The angles of depression equal the angles of elevation at A and B (alternate angles). Figures are sketches and not drawn to scale.">
+<title>The climber at P , the foot of the mountain at F and the two points A and B on opposite sides; the tunnel AB is accent. The angles of depression equal the angles of elevation at A and B (alternate angles). Figures are sketches and not drawn to scale.</title>
+<desc>Mountain of height 680 metres with two points on opposite sides</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="62.4" y1="186.0" x2="190.3" y2="44.0" stroke="currentColor" stroke-width="1.5"/><line x1="190.3" y1="44.0" x2="417.6" y2="186.0" stroke="currentColor" stroke-width="1.5"/><line x1="62.4" y1="186.0" x2="417.6" y2="186.0" stroke="currentColor" stroke-width="2.5" class="ac"/><line x1="190.3" y1="44.0" x2="190.3" y2="186.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" class="mu"/><text class="t" x="190.3" y="36.0" text-anchor="middle">P</text><text class="t" x="54.4" y="190.0" text-anchor="end">A</text><text class="t" x="425.6" y="190.0" text-anchor="start">B</text><text class="t" x="190.3" y="202.0" text-anchor="middle">F</text><text class="t" x="184.3" y="119.0" text-anchor="end">680 m</text><text class="t ac" x="270.0" y="202.0" text-anchor="middle">tunnel</text><path d="M102.4,186.0 A40,40 0 0 0 89.2,156.3" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="119.1" y="164.8" text-anchor="middle">48°</text><path d="M383.6,164.8 A40,40 0 0 0 377.6,186.0" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="358.0" y="172.9" text-anchor="middle">32°</text>
+</svg>

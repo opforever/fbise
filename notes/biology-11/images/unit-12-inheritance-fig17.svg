@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15.12 604.8 282.24" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Crossing over between non-sister chromatids (drawn from the book&#x27;s description): the outer chromatids remain parental and the two inner chromatids become recombinant.">
+<title>Crossing over between non-sister chromatids (drawn from the book&#x27;s description): the outer chromatids remain parental and the two inner chromatids become recombinant.</title>
+<desc>Left: a pair of homologous chromosomes, each of two chromatids, the maternal pair carrying A at the top and B at the bottom, the paternal pair carrying a and b. Right: after crossing over, the two inner chromatids have swapped lower segments, giving four chromatids AB and ab (parental) and Ab and aB (recombinant).</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u12-co-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="130" y="18" class="t" text-anchor="middle">Before: homologous pair in prophase I</text><text x="400" y="18" class="t" text-anchor="middle">After crossing over</text><line x1="238" y1="120" x2="290" y2="120" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u12-co-ink)"/><line x1="100" y1="40" x2="100" y2="190" stroke="currentColor" stroke-width="2.5"/><line x1="116" y1="40" x2="116" y2="190" stroke="currentColor" stroke-width="2.5"/><line x1="144" y1="40" x2="144" y2="190" class="ac" stroke-width="2.5"/><line x1="160" y1="40" x2="160" y2="190" class="ac" stroke-width="2.5"/><circle cx="108" cy="115" r="4" class="ink" stroke="currentColor" stroke-width="1"/><circle cx="152" cy="115" r="4" class="acf" stroke="currentColor" stroke-width="1"/><text x="108" y="34" class="t sm" text-anchor="middle">A</text><text x="152" y="34" class="t sm" text-anchor="middle">a</text><text x="108" y="206" class="t sm" text-anchor="middle">B</text><text x="152" y="206" class="t sm" text-anchor="middle">b</text><text x="60" y="80" class="t sm" text-anchor="end">maternal</text><line x1="64" y1="80" x2="96" y2="80" class="mu" stroke-width="1"/><text x="200" y="80" class="t sm">paternal</text><line x1="164" y1="80" x2="196" y2="80" class="mu" stroke-width="1"/><line x1="330" y1="40" x2="330" y2="190" stroke="currentColor" stroke-width="2.5"/><line x1="430" y1="40" x2="430" y2="190" class="ac" stroke-width="2.5"/><path d="M358,40 L358,86 C358,104 402,104 402,122 L402,190" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M358,86 C358,104 402,104 402,122 L402,190" class="ac" fill="none" stroke-width="2.5"/><path d="M402,40 L402,86 C402,104 358,104 358,122 L358,190" class="ac" fill="none" stroke-width="2.5"/><path d="M402,86 C402,104 358,104 358,122 L358,190" fill="none" stroke="currentColor" stroke-width="2.5"/><text x="452" y="100" class="t sm">crossing</text><text x="452" y="114" class="t sm">over</text><line x1="436" y1="108" x2="448" y2="108" class="mu" stroke-width="1"/><text x="330" y="210" class="t sm" text-anchor="middle">AB</text><text x="358" y="210" class="t sm ac" text-anchor="middle">Ab</text><text x="402" y="210" class="t sm ac" text-anchor="middle">aB</text><text x="430" y="210" class="t sm" text-anchor="middle">ab</text><text x="380" y="244" class="t sm ac" text-anchor="middle">recombinant chromatids: Ab and aB</text>
+</svg>

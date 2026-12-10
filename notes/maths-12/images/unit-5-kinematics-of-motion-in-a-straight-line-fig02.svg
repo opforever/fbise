@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -33.06 627.2 617.12" role="img" aria-label="Axes in kilometres. Walking $3\,\mathrm{km}$ north and then $2\,\mathrm{km}$ west: the distance is $5\,\mathrm{km}$, but the displacement is only $\sqrt{3^2+2^2}=\sqrt{13}\approx3.61\,\mathrm{km}$ towards the north-west." xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Axes in kilometres. Walking 3 km north and then 2 km west: the distance is 5 km , but the displacement is only 3 2 + 2 2 = 13 ≈ 3.61 km towards the north-west.">
+<title>Axes in kilometres. Walking 3 km north and then 2 km west: the distance is 5 km , but the displacement is only 3 2 + 2 2 = 13 ≈ 3.61 km towards the north-west.</title>
+<desc>Axes in kilometres. Walking $3\,\mathrm{km}$ north and then $2\,\mathrm{km}$ west: the distance is $5\,\mathrm{km}$, but the displacement is only $\sqrt{3^2+2^2}=\sqrt{13}\approx3.61\,\mathrm{km}$ towards the north-west.</desc>
+<style>
+.g-grid{stroke:#e4e4ea;stroke-width:1px}
+.g-axis{stroke:#444;stroke-width:1.2px}
+.g-tick{stroke:#444;stroke-width:1px}
+.g-arrowhead{fill:#444}
+.g-arrowhead-c1{fill:#2f6fdb}.g-arrowhead-c2{fill:#c0392b}
+.g-arrowhead-c3{fill:#2a9d8f}.g-arrowhead-c4{fill:#d68910}
+.g-curve,.g-seg,.g-guide{fill:none;stroke-width:2px;stroke-linecap:round;stroke-linejoin:round}
+.g-guide{stroke-width:1.3px}
+.g-dashed{stroke-dasharray:6 5}
+.g-dotted{stroke-dasharray:1.5 4.5}
+.g-area{fill:#2f6fdb;fill-opacity:.16;stroke:none}
+.g-poly{fill:#2f6fdb;fill-opacity:.16;stroke:#2f6fdb;stroke-width:1.5px}
+.g-poly.nofill{fill:none}
+.g-open{fill:#ffffff;stroke-width:1.8px}
+.g-closed{stroke-width:1.8px}
+.g-closed.c1{fill:#2f6fdb}.g-closed.c2{fill:#c0392b}
+.g-closed.c3{fill:#2a9d8f}.g-closed.c4{fill:#d68910}
+.c1{stroke:#2f6fdb}.c2{stroke:#c0392b}.c3{stroke:#2a9d8f}.c4{stroke:#d68910}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+rect:not([class]),circle:not([class]),path:not([class]),line:not([class]),
+polygon:not([class]),polyline:not([class]),ellipse:not([class]){fill:none;stroke:#444}
+</style>
+<defs><clipPath id="g84-clip"><rect x="18" y="32" width="508" height="485.4222222222222"/></clipPath><marker id="g84-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="g-arrowhead"/></marker><marker id="g84-arr1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="g-arrowhead-c1"/></marker><marker id="g84-arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="g-arrowhead-c2"/></marker><marker id="g84-arr3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="g-arrowhead-c3"/></marker><marker id="g84-arr4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="g-arrowhead-c4"/></marker></defs><line class="g-grid" x1="18" y1="32" x2="18" y2="517.4222222222222"/><line class="g-grid" x1="130.88888888888889" y1="32" x2="130.88888888888889" y2="517.4222222222222"/><line class="g-grid" x1="243.77777777777777" y1="32" x2="243.77777777777777" y2="517.4222222222222"/><line class="g-grid" x1="356.66666666666663" y1="32" x2="356.66666666666663" y2="517.4222222222222"/><line class="g-grid" x1="469.55555555555554" y1="32" x2="469.55555555555554" y2="517.4222222222222"/><line class="g-grid" x1="18" y1="460.97777777777776" x2="526" y2="460.97777777777776"/><line class="g-grid" x1="18" y1="348.08888888888885" x2="526" y2="348.08888888888885"/><line class="g-grid" x1="18" y1="235.2" x2="526" y2="235.2"/><line class="g-grid" x1="18" y1="122.31111111111109" x2="526" y2="122.31111111111109"/><line class="g-axis" x1="18" y1="460.97777777777776" x2="526" y2="460.97777777777776" marker-end="url(#g84-arr)"/><line class="g-axis" x1="356.66666666666663" y1="517.4222222222222" x2="356.66666666666663" y2="32" marker-end="url(#g84-arr)"/><line class="g-tick" x1="18" y1="457.97777777777776" x2="18" y2="463.97777777777776"/><line class="g-tick" x1="130.88888888888889" y1="457.97777777777776" x2="130.88888888888889" y2="463.97777777777776"/><line class="g-tick" x1="243.77777777777777" y1="457.97777777777776" x2="243.77777777777777" y2="463.97777777777776"/><line class="g-tick" x1="469.55555555555554" y1="457.97777777777776" x2="469.55555555555554" y2="463.97777777777776"/><line class="g-tick" x1="353.66666666666663" y1="348.08888888888885" x2="359.66666666666663" y2="348.08888888888885"/><line class="g-tick" x1="353.66666666666663" y1="235.2" x2="359.66666666666663" y2="235.2"/><line class="g-tick" x1="353.66666666666663" y1="122.31111111111109" x2="359.66666666666663" y2="122.31111111111109"/><g clip-path="url(#g84-clip)"><line class="g-seg c2" x1="356.66666666666663" y1="460.97777777777776" x2="356.66666666666663" y2="122.31111111111109" marker-end="url(#g84-arr2)"/><line class="g-seg c2" x1="356.66666666666663" y1="122.31111111111109" x2="130.88888888888889" y2="122.31111111111109" marker-end="url(#g84-arr2)"/><line class="g-seg c1" x1="356.66666666666663" y1="460.97777777777776" x2="130.88888888888889" y2="122.31111111111109" marker-end="url(#g84-arr1)"/><circle class="g-closed c2" cx="356.66666666666663" cy="460.97777777777776" r="3.6"/><circle class="g-closed c2" cx="130.88888888888889" cy="122.31111111111109" r="3.6"/></g>
+</svg>

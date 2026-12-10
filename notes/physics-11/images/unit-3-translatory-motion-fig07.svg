@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.16 582.4 264.32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3.4: Rectangular components of the initial velocity v_i at angle \theta to the horizontal.">
+<title>Figure 3.4: Rectangular components of the initial velocity v_i at angle \theta to the horizontal.</title>
+<desc>A launch velocity vector at angle theta above the X axis with its horizontal component v i cos theta and vertical component v i sin theta marked, and the parabolic path</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u03-f34-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u03-f34-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="90" y1="210" x2="500" y2="210" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u03-f34-k)"/><line x1="90" y1="210" x2="90" y2="18" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u03-f34-k)"/><text x="504" y="214" class="t">X</text><text x="86" y="14" class="t" text-anchor="end">Y</text><text x="74" y="226" class="t" text-anchor="end">O</text><polyline points="90.0,210.0 99.5,197.3 109.0,185.3 118.5,173.9 128.0,163.2 137.5,153.1 147.0,143.7 156.5,134.9 166.0,126.8 175.5,119.3 185.0,112.5 194.5,106.3 204.0,100.8 213.5,95.9 223.0,91.7 232.5,88.1 242.0,85.2 251.5,82.9 261.0,81.3 270.5,80.3 280.0,80.0 289.5,80.3 299.0,81.3 308.5,82.9 318.0,85.2 327.5,88.1 337.0,91.7 346.5,95.9 356.0,100.8 365.5,106.3 375.0,112.5 384.5,119.3 394.0,126.8 403.5,134.9 413.0,143.7 422.5,153.1 432.0,163.2 441.5,173.9 451.0,185.3 460.5,197.3 470.0,210.0" fill="none" class="mu" stroke-width="1.5"/><line x1="172.28993532094626" y1="210" x2="172.28993532094626" y2="96.73762078750735" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="90" y1="96.73762078750735" x2="172.28993532094626" y2="96.73762078750735" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="90" y1="210" x2="172.28993532094626" y2="96.73762078750735" class="ac" stroke-width="2.5" marker-end="url(#p11u03-f34-a)"/><text x="180" y="93" class="t ac">vᵢ</text><path d="M124,210 A34,34 0 0 0 110.0,182.5" fill="none" stroke="currentColor" stroke-width="1"/><text x="130" y="196" class="t">θ</text><text x="101" y="228" class="t">vᵢ cosθ</text><text x="84" y="157" class="t" text-anchor="end">vᵢ sinθ</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -17.04 582.4 318.08" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The two phases of photosynthesis: the light dependent phase makes ATP and NADPH; the light independent phase uses them to make G3P from CO _2 .">
+<title>The two phases of photosynthesis: the light dependent phase makes ATP and NADPH; the light independent phase uses them to make G3P from CO _2 .</title>
+<desc>Flow diagram: inputs of water, light, ADP and NADP$^+$ enter the light dependent phase in the thylakoid, which gives ATP, NADPH and oxygen; these with CO2 enter the light independent phase in the stroma, which gives G3P.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u04-lq6-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="10" y="40" width="120" height="30" rx="4" fill="none" stroke="currentColor" stroke-width="1.5" class=""/><text x="70.0" y="60.0" class="t" text-anchor="middle">H₂O</text><rect x="10" y="92" width="120" height="30" rx="4" fill="none" stroke="currentColor" stroke-width="1.5" class=""/><text x="70.0" y="112.0" class="t" text-anchor="middle">Light</text><rect x="10" y="144" width="120" height="30" rx="4" fill="none" stroke="currentColor" stroke-width="1.5" class=""/><text x="70.0" y="164.0" class="t" text-anchor="middle">ADP + Pi, NADP⁺</text><line x1="130" y1="55" x2="186" y2="84" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04-lq6-arr)"/><line x1="130" y1="107" x2="186" y2="94" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04-lq6-arr)"/><line x1="130" y1="159" x2="186" y2="104" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04-lq6-arr)"/><rect x="186" y="60" width="160" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="2.5" class="ac"/><text x="266.0" y="87.0" class="t" text-anchor="middle">Light dependent phase</text><text x="266.0" y="103.0" class="t sm" text-anchor="middle">thylakoid membrane</text><line x1="266" y1="120" x2="266" y2="170" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04-lq6-arr)"/><text x="276" y="150" class="t sm" text-anchor="start">ATP, NADPH</text><rect x="186" y="172" width="160" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5" class=""/><text x="266.0" y="199.0" class="t" text-anchor="middle">Light independent phase</text><text x="266.0" y="215.0" class="t sm" text-anchor="middle">stroma</text><line x1="130" y1="203" x2="186" y2="202" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04-lq6-arr)"/><rect x="10" y="188" width="120" height="30" rx="4" fill="none" stroke="currentColor" stroke-width="1.5" class=""/><text x="70.0" y="208.0" class="t" text-anchor="middle">CO₂</text><line x1="346" y1="90" x2="380" y2="66" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04-lq6-arr)"/><rect x="380" y="46" width="130" height="30" rx="4" fill="none" stroke="currentColor" stroke-width="1.5" class=""/><text x="445.0" y="66.0" class="t" text-anchor="middle">O₂ released</text><line x1="346" y1="202" x2="380" y2="202" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04-lq6-arr)"/><rect x="380" y="186" width="130" height="30" rx="4" fill="none" stroke="currentColor" stroke-width="1.5" class=""/><text x="445.0" y="206.0" class="t" text-anchor="middle">G3P, then sugar</text><text x="260" y="270" class="t" text-anchor="middle">6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O  (light, chlorophyll)</text>
+</svg>

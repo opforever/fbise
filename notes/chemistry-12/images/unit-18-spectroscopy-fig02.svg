@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -10.56 582.4 197.12" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The two kinds of bond vibration. Stretching changes the bond length; bending changes the bond angle.">
+<title>The two kinds of bond vibration. Stretching changes the bond length; bending changes the bond angle.</title>
+<desc>Left: an O–H bond drawn as a spring whose length changes (stretching). Right: an H–C–H group whose bond angle changes (bending)</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u18-vib-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="135" y="22" class="t" font-weight="550" text-anchor="middle">stretching</text><text x="385" y="22" class="t" font-weight="550" text-anchor="middle">bending</text><path d="M98,80 L106,72 L114,88 L122,72 L130,88 L138,72 L146,88 L154,72 L162,88 L170,72 L178,80" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="80" cy="80" r="18" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="80" y="85" class="t" text-anchor="middle">O</text><circle cx="190" cy="80" r="12" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="190" y="85" class="t" text-anchor="middle">H</text><line x1="80" y1="118" x2="190" y2="118" stroke="currentColor" stroke-width="1" marker-start="url(#u18-vib-arr)" marker-end="url(#u18-vib-arr)"/><text x="135" y="138" class="t sm" text-anchor="middle">bond length changes</text><text x="135" y="160" class="t sm mu" text-anchor="middle">O–H stretch near 3300 cm⁻¹</text><line x1="373.3" y1="89.1" x2="344" y2="61.5" stroke="currentColor" stroke-width="1.5"/><line x1="396.7" y1="89.1" x2="426" y2="61.5" stroke="currentColor" stroke-width="1.5"/><circle cx="385" cy="100" r="16" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="385" y="105" class="t" text-anchor="middle">C</text><circle cx="336" cy="54" r="11" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="336" y="59" class="t" text-anchor="middle">H</text><circle cx="434" cy="54" r="11" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="434" y="59" class="t" text-anchor="middle">H</text><path d="M312,62 Q318,36 344,32" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#u18-vib-arr)"/><path d="M458,62 Q452,36 426,32" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#u18-vib-arr)"/><text x="385" y="138" class="t sm" text-anchor="middle">bond angle changes</text><text x="385" y="160" class="t sm mu" text-anchor="middle">C–H bend near 1450 cm⁻¹</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-34.8 -18 649.6 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 1.12: Steroid signaling pathway. The hormone itself crosses the membrane and its complex acts directly on DNA.">
+<title>Figure 1.12: Steroid signaling pathway. The hormone itself crosses the membrane and its complex acts directly on DNA.</title>
+<desc>Steroid signaling pathway: a steroid hormone crosses the plasma membrane, binds a receptor to form a hormone-receptor complex, enters the nucleus and binds chromatin to activate mRNA transcription.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u01-ssig-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="b11u01-ssig-arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="130" y="30" width="16" height="240" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M404,30 L404,120 M404,170 L404,270 M416,30 L416,120 M416,170 L416,270" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M76.4,156 L66,162 L55.6,156 L55.6,144 L66,138 L76.4,144 Z" class="acf"/><line x1="84" y1="150" x2="176" y2="150" class="ac" stroke-width="1.5" marker-end="url(#b11u01-ssig-arr)"/><path d="M206.4,156 L196,162 L185.6,156 L185.6,144 L196,138 L206.4,144 Z" class="acf"/><path d="M301.5,89.6 A15,15 0 1 1 301.5,70.4" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M311.5,169.6 A15,15 0 1 1 311.5,150.4" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M319.8,164.5 L312,169 L304.2,164.5 L304.2,155.5 L312,151 L319.8,155.5 Z" class="acf"/><line x1="214" y1="152" x2="280" y2="158" class="ac" stroke-width="1.5" marker-end="url(#b11u01-ssig-arr)"/><line x1="290" y1="100" x2="292" y2="140" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u01-ssig-arr2)"/><line x1="332" y1="160" x2="450" y2="160" class="ac" stroke-width="1.5" marker-end="url(#b11u01-ssig-arr)"/><path d="M452,176 q6,-14 12,0 t12,0 t12,0 t12,0" class="mu" fill="none" stroke-width="1"/><line x1="486" y1="148" x2="520" y2="112" class="ac" stroke-width="1.5" marker-end="url(#b11u01-ssig-arr)"/><text x="66" y="188" class="t" text-anchor="middle">Steroid</text><text x="66" y="204" class="t" text-anchor="middle">hormone</text><line x1="290" y1="64" x2="290" y2="46" class="mu" stroke-width="1"/><text x="290" y="38" class="t" text-anchor="middle">Steroid receptor</text><line x1="300" y1="178" x2="300" y2="198" class="mu" stroke-width="1"/><text x="300" y="202" class="t" text-anchor="middle">Hormone-receptor complex</text><text x="138" y="292" class="t" text-anchor="middle">Plasma membrane</text><text x="498" y="214" class="t sm" text-anchor="middle">Complex binds to sites on</text><text x="498" y="228" class="t sm" text-anchor="middle">chromatin, activating</text><text x="498" y="242" class="t sm" text-anchor="middle">mRNA transcription</text><text x="526" y="100" class="t" text-anchor="middle">Cellular response</text><text x="270" y="284" class="t mu" text-anchor="middle">Cytoplasm</text><text x="498" y="284" class="t mu" text-anchor="middle">Nucleus</text>
+</svg>

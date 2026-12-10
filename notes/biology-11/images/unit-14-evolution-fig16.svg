@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15.72 604.8 293.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fields that give evidence for evolution, as listed by the book. The three discussed in this unit (biogeography, molecular biology and comparative anatomy) are in the accent.">
+<title>Fields that give evidence for evolution, as listed by the book. The three discussed in this unit (biogeography, molecular biology and comparative anatomy) are in the accent.</title>
+<desc>A centre box labelled evidence in favour of evolution joined to seven fields: biogeography, molecular biology, comparative anatomy, comparative embryology, palaeontology, animal and plant breeding and taxonomy.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="190" y="100" width="160" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270" y="124" class="t" text-anchor="middle">Evidence in favour</text><text x="270" y="142" class="t" text-anchor="middle">of evolution</text><rect x="10" y="14" width="170" height="36" rx="8" fill="none" stroke-width="1.5" class="ac"/><text x="95" y="37" class="t" text-anchor="middle">Biogeography</text><line x1="180" y1="32" x2="190" y2="128" class="mu" stroke-width="1"/><rect x="10" y="76" width="170" height="36" rx="8" fill="none" stroke-width="1.5" class="ac"/><text x="95" y="99" class="t" text-anchor="middle">Molecular biology</text><line x1="180" y1="94" x2="190" y2="128" class="mu" stroke-width="1"/><rect x="10" y="138" width="170" height="36" rx="8" fill="none" stroke-width="1.5" class="ac"/><text x="95" y="161" class="t" text-anchor="middle">Comparative anatomy</text><line x1="180" y1="156" x2="190" y2="128" class="mu" stroke-width="1"/><rect x="10" y="200" width="170" height="36" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="95" y="223" class="t" text-anchor="middle">Comparative embryology</text><line x1="180" y1="218" x2="190" y2="128" class="mu" stroke-width="1"/><rect x="360" y="45" width="170" height="36" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="445" y="68" class="t" text-anchor="middle">Palaeontology</text><line x1="360" y1="63" x2="350" y2="128" class="mu" stroke-width="1"/><rect x="360" y="107" width="170" height="36" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="445" y="130" class="t" text-anchor="middle">Animal and plant breeding</text><line x1="360" y1="125" x2="350" y2="128" class="mu" stroke-width="1"/><rect x="360" y="169" width="170" height="36" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="445" y="192" class="t" text-anchor="middle">Taxonomy</text><line x1="360" y1="187" x2="350" y2="128" class="mu" stroke-width="1"/>
+</svg>

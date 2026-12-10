@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.72 582.4 293.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The pulse (dark arrow) goes down; the echoes (coloured arrows) return from the shoal after 0.24 s and from the sea bed after 0.90 s .">
+<title>The pulse (dark arrow) goes down; the echoes (coloured arrows) return from the shoal after 0.24 s and from the sea bed after 0.90 s .</title>
+<desc>A ship on the surface above a shoal of fish at 180 metres and a sea bed at 675 metres, with arrows for the two echoes.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<marker id="p10u13-sb-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p10u13-sb-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><rect x="20" y="58" width="330" height="186" rx="0" class="soft" stroke="none" stroke-width="1"/><line x1="20" y1="58" x2="350" y2="58" class="mu" stroke-width="1"/><path d="M50 42 L58 54 L124 54 L132 42 Z" stroke="currentColor" fill="none" stroke-width="1.5"/><rect x="72" y="30" width="32" height="12" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="90" y1="54" x2="90" y2="236" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u13-sb-a)"/><path d="M170 108 Q178 102 186 108 Q178 114 170 108 Z" stroke="currentColor" fill="none" stroke-width="1.5"/><path d="M196 118 Q204 112 212 118 Q204 124 196 118 Z" stroke="currentColor" fill="none" stroke-width="1.5"/><path d="M222 106 Q230 100 238 106 Q230 112 222 106 Z" stroke="currentColor" fill="none" stroke-width="1.5"/><path d="M246 116 Q254 110 262 116 Q254 122 246 116 Z" stroke="currentColor" fill="none" stroke-width="1.5"/><line x1="120" y1="112" x2="120" y2="60" class="ac" stroke-width="1.5" marker-end="url(#p10u13-sb-b)"/><line x1="150" y1="238" x2="150" y2="60" class="ac" stroke-width="1.5" marker-end="url(#p10u13-sb-b)"/><path d="M20 240 L80 232 L140 244 L220 234 L280 246 L350 236" stroke="currentColor" fill="none" stroke-width="2.5"/><line x1="360" y1="58" x2="360" y2="112" class="mu" stroke-width="1"/><line x1="360" y1="112" x2="360" y2="238" class="mu" stroke-width="1"/><line x1="354" y1="58" x2="366" y2="58" class="mu" stroke-width="1"/><line x1="354" y1="112" x2="366" y2="112" class="mu" stroke-width="1"/><line x1="354" y1="238" x2="366" y2="238" class="mu" stroke-width="1"/><text x="374" y="90" class="t" text-anchor="start">180 m (echo 1)</text><text x="374" y="180" class="t" text-anchor="start">495 m between</text><text x="374" y="198" class="t sm mu" text-anchor="start">shoal and bed</text><text x="374" y="246" class="t" text-anchor="start">675 m (echo 2)</text><text x="190" y="76" class="t sm ac" text-anchor="start">echo 1 from the shoal: 0.24 s</text>
+</svg>

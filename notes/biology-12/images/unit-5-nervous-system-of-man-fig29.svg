@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -17.4 582.4 324.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 5.19: Cross-section view of the brain. Grey matter forms the outer cerebral cortex; white matter lies inside.">
+<title>Figure 5.19: Cross-section view of the brain. Grey matter forms the outer cerebral cortex; white matter lies inside.</title>
+<desc>Cross section of the brain showing the outer cerebral cortex as grey matter and the inner cerebral medulla as white matter</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u05-b519-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b12u05-b519-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="b12u05-b519-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><ellipse cx="190" cy="140" rx="112" ry="122" class="muf"/><ellipse cx="190" cy="140" rx="92" ry="102" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M190,20 L190,262" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="289.6" y1="149.6" x2="300.0" y2="162.7" class="mu" stroke-width="1"/><line x1="280.6" y1="186.5" x2="286.3" y2="202.3" class="mu" stroke-width="1"/><line x1="260.7" y1="217.8" x2="260.9" y2="234.4" class="mu" stroke-width="1"/><line x1="232.3" y1="239.7" x2="227.0" y2="255.2" class="mu" stroke-width="1"/><line x1="198.7" y1="249.6" x2="188.6" y2="262.0" class="mu" stroke-width="1"/><line x1="164.1" y1="246.3" x2="150.4" y2="254.1" class="mu" stroke-width="1"/><line x1="132.6" y1="230.1" x2="116.9" y2="232.5" class="mu" stroke-width="1"/><line x1="108.1" y1="203.1" x2="92.3" y2="199.6" class="mu" stroke-width="1"/><line x1="93.4" y1="168.5" x2="79.5" y2="159.7" class="mu" stroke-width="1"/><line x1="90.4" y1="130.4" x2="80.0" y2="117.3" class="mu" stroke-width="1"/><line x1="99.4" y1="93.5" x2="93.7" y2="77.7" class="mu" stroke-width="1"/><line x1="119.3" y1="62.2" x2="119.1" y2="45.6" class="mu" stroke-width="1"/><line x1="147.7" y1="40.3" x2="153.0" y2="24.8" class="mu" stroke-width="1"/><line x1="181.3" y1="30.4" x2="191.4" y2="18.0" class="mu" stroke-width="1"/><line x1="215.9" y1="33.7" x2="229.6" y2="25.9" class="mu" stroke-width="1"/><line x1="247.4" y1="49.9" x2="263.1" y2="47.5" class="mu" stroke-width="1"/><line x1="271.9" y1="76.9" x2="287.7" y2="80.4" class="mu" stroke-width="1"/><line x1="286.6" y1="111.5" x2="300.5" y2="120.3" class="mu" stroke-width="1"/><path d="M130,120 C160,100 220,100 250,120" class="mu" fill="none" stroke-width="1"/><path d="M138,170 C170,200 210,200 242,170" class="mu" fill="none" stroke-width="1"/><line x1="290" y1="70" x2="330" y2="50" class="mu" stroke-width="1"/><text x="336" y="48" class="t" text-anchor="start">Cerebral cortex</text><text x="336" y="64" class="t sm mu" text-anchor="start">(grey matter)</text><line x1="230" y1="130" x2="330" y2="120" class="mu" stroke-width="1"/><text x="336" y="118" class="t" text-anchor="start">Cerebral medulla</text><text x="336" y="134" class="t sm mu" text-anchor="start">(white matter)</text><line x1="190" y1="230" x2="330" y2="206" class="mu" stroke-width="1"/><text x="336" y="210" class="t" text-anchor="start">Longitudinal fissure</text>
+</svg>

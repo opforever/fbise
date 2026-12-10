@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -18 582.4 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Chemiosmosis: protons pumped into the intermembrane space flow back through the F0 channel, and F1 uses the flow to make ATP from ADP and Pi.">
+<title>Chemiosmosis: protons pumped into the intermembrane space flow back through the F0 channel, and F1 uses the flow to make ATP from ADP and Pi.</title>
+<desc>Diagram of the inner mitochondrial membrane: high proton concentration in the intermembrane space, the F0 channel through the membrane, and the F1 head in the matrix that makes ATP from ADP and Pi.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u04pp-26b13-lq16-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="260" y="22" class="t sm" text-anchor="middle">Intermembrane space: high H⁺</text><rect x="20" y="104" width="480" height="40" class="soft"/><text x="30" y="162" class="t sm" text-anchor="start">Inner mitochondrial membrane</text><text x="260" y="286" class="t sm" text-anchor="middle">Matrix: low H⁺</text><rect x="40" y="40" width="170" height="40" rx="6" fill="none" stroke="currentColor" stroke-width="1.5" class=""/><text x="125.0" y="57.0" class="t" text-anchor="middle">Electron transport</text><text x="125.0" y="73.0" class="t sm" text-anchor="middle">chain pumps H⁺</text><line x1="125" y1="80" x2="125" y2="102" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04pp-26b13-lq16-arr)"/><rect x="238" y="96" width="40" height="110" fill="none" stroke="currentColor" stroke-width="2.5" class="ac"/><text x="296" y="150" class="t" text-anchor="start">F₀ channel</text><text x="296" y="166" class="t sm" text-anchor="start">H⁺ flows through</text><line x1="258" y1="62" x2="258" y2="94" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04pp-26b13-lq16-arr)" class="ac"/><text x="268" y="80" class="t ac" text-anchor="start">H⁺</text><circle cx="258" cy="236" r="28" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="258" y="240" class="t" text-anchor="middle">F₁</text><line x1="138" y1="236" x2="224" y2="236" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04pp-26b13-lq16-arr)"/><text x="60" y="232" class="t" text-anchor="start">ADP + Pi</text><line x1="292" y1="236" x2="340" y2="236" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04pp-26b13-lq16-arr)"/><text x="350" y="240" class="t" text-anchor="start">ATP</text><text x="296" y="262" class="t sm" text-anchor="start">catalytic head</text>
+</svg>

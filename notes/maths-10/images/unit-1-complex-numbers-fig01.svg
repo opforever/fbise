@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -20.4 604.8 380.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Every complex number a + bi is either imaginary ( b  = 0 ) or real ( b = 0 ). The imaginary numbers split into mixed numbers and pure imaginary numbers; the real numbers split into irrational and rational numbers.">
+<title>Every complex number a + bi is either imaginary ( b  = 0 ) or real ( b = 0 ). The imaginary numbers split into mixed numbers and pure imaginary numbers; the real numbers split into irrational and rational numbers.</title>
+<desc>Tree diagram. Complex number a+bi splits into imaginary number (b not zero) and real number (b zero). Imaginary splits into mixed (a and b not zero) and pure imaginary (a zero). Real splits into irrational and rational.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<rect x="170" y="12" width="200" height="54" rx="8" fill="none" class="ac" stroke-width="1.5"/>
+<text x="270" y="35" class="t" text-anchor="middle">Complex number</text>
+<text x="270" y="55" class="t sm" text-anchor="middle">a + bi, for example 7, 2 + 7i, −11i</text>
+<path d="M270,66 V88 M142,88 H398 M142,88 V112 M398,88 V112" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="42" y="112" width="200" height="62" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="142" y="134" class="t" text-anchor="middle">Imaginary number</text>
+<text x="142" y="152" class="t sm" text-anchor="middle">a + bi, b ≠ 0</text>
+<text x="142" y="167" class="t sm" text-anchor="middle">7 + 3i, 2i, −½i</text>
+<rect x="298" y="112" width="200" height="62" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="398" y="134" class="t" text-anchor="middle">Real number</text>
+<text x="398" y="152" class="t sm" text-anchor="middle">a + bi, b = 0</text>
+<text x="398" y="167" class="t sm" text-anchor="middle">4, √7, −11, 6</text>
+<path d="M142,174 V198 M78,198 H206 M78,198 V224 M206,198 V224 M398,174 V198 M334,198 H462 M334,198 V224 M462,198 V224" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="19" y="224" width="118" height="92" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="78" y="246" class="t" text-anchor="middle">Mixed</text>
+<text x="78" y="264" class="t sm" text-anchor="middle">a ≠ 0, b ≠ 0</text>
+<text x="78" y="282" class="t sm" text-anchor="middle">2 + 3i</text>
+<text x="78" y="298" class="t sm" text-anchor="middle">5 − 7i</text>
+<rect x="147" y="224" width="118" height="92" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="206" y="246" class="t" text-anchor="middle">Pure imaginary</text>
+<text x="206" y="264" class="t sm" text-anchor="middle">a = 0, b ≠ 0</text>
+<text x="206" y="282" class="t sm" text-anchor="middle">−7i, ⅓i</text>
+<text x="206" y="298" class="t sm" text-anchor="middle">19i</text>
+<rect x="275" y="224" width="118" height="92" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="334" y="246" class="t" text-anchor="middle">Irrational</text>
+<text x="334" y="270" class="t sm" text-anchor="middle">√2, √7</text>
+<rect x="403" y="224" width="118" height="92" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="462" y="246" class="t" text-anchor="middle">Rational</text>
+<text x="462" y="270" class="t sm" text-anchor="middle">⅔, 7, −19, 2.5</text>
+
+</svg>

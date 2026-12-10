@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -10.5 582.4 196" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four emf sources in series. The total emf is the sum of the four emfs.">
+<title>Four emf sources in series. The total emf is the sum of the four emfs.</title>
+<desc>Four cells joined end to end, positive to negative, in one row.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M30 80 H60" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M60 62 V98" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M70 70 V90" fill="none" stroke="currentColor" stroke-width="2.5"/><text class="t" x="56" y="130">ε1</text><path d="M70 80 H160" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M160 62 V98" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M170 70 V90" fill="none" stroke="currentColor" stroke-width="2.5"/><text class="t" x="156" y="130">ε2</text><path d="M170 80 H260" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M260 62 V98" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M270 70 V90" fill="none" stroke="currentColor" stroke-width="2.5"/><text class="t" x="256" y="130">ε3</text><path d="M270 80 H360" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M360 62 V98" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M370 70 V90" fill="none" stroke="currentColor" stroke-width="2.5"/><text class="t" x="356" y="130">ε4</text><path d="M370 80 H490" fill="none" stroke="currentColor" stroke-width="1.5"/><text class="t" x="20" y="72">+</text><text class="t" x="496" y="72">−</text><text class="t sm" x="260" y="162" text-anchor="middle">Four sources in series: positive of each to negative of the next</text>
+</svg>

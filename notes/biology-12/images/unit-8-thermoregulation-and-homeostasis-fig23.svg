@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15.6 537.6 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Positive feedback in blood clotting: each step increases the next, until the clot seals the break.">
+<title>Positive feedback in blood clotting: each step increases the next, until the clot seals the break.</title>
+<desc>Cycle of blood clotting. A broken vessel wall starts the cycle. Platelets adhere and release chemicals, which attract more platelets; the two positive arcs form a loop that grows the clot. When the clot seals the break, the cycle ends.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u08-long-q6-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="20" y="10" width="180" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="110" y="37" class="t" text-anchor="middle">1 Blood vessel wall breaks</text><line x1="110" y1="54" x2="110" y2="108" stroke="currentColor" stroke-width="1.5" fill="none" marker-end="url(#b12u08-long-q6-arr)"/><rect x="20" y="108" width="180" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="110" y="128" class="t" text-anchor="middle">2 Platelets adhere</text><text x="110" y="146" class="t sm" text-anchor="middle">and release chemicals</text><rect x="280" y="108" width="180" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="370" y="128" class="t" text-anchor="middle">3 Chemicals attract</text><text x="370" y="146" class="t sm" text-anchor="middle">more platelets</text><line x1="370" y1="158" x2="370" y2="196" stroke="currentColor" stroke-width="1.5" fill="none" marker-end="url(#b12u08-long-q6-arr)"/><rect x="280" y="196" width="180" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="370" y="216" class="t" text-anchor="middle">4 Clot seals the break</text><text x="370" y="234" class="t sm" text-anchor="middle">feedback cycle ends</text><path d="M200,118 Q240,64 280,118" class="ac" stroke-width="2.5" fill="none" marker-end="url(#b12u08-long-q6-arr)"/><path d="M280,150 Q240,204 200,150" class="ac" stroke-width="2.5" fill="none" marker-end="url(#b12u08-long-q6-arr)"/><text x="240" y="126" class="t" text-anchor="middle">positive</text><text x="240" y="143" class="t sm" text-anchor="middle">feedback</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15 604.8 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Orbital variations: eccentricity of the orbit, obliquity (tilt) of the axis and precession (wobble) of the axis.">
+<title>Orbital variations: eccentricity of the orbit, obliquity (tilt) of the axis and precession (wobble) of the axis.</title>
+<desc>An elliptical orbit with the Sun at one focus and the Earth at the far end, the Earth&#x27;s axis tilted from the vertical with a dotted circle above it showing the wobble, and labels for precession, obliquity and eccentricity with their periods.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<ellipse cx="175" cy="110" rx="140" ry="84" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="63" cy="110" r="15" class="muf"/><text x="63" y="144" class="t sm" text-anchor="middle">Sun</text><line x1="315" y1="66" x2="315" y2="154" class="mu" stroke-width="1" stroke-dasharray="3 3"/><circle cx="315" cy="110" r="11" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="298.3" y1="148.5" x2="331.7" y2="71.5" class="ac" stroke-width="1.5"/><ellipse cx="315" cy="69.5" rx="18.7" ry="5" fill="none" class="mu" stroke-width="1" stroke-dasharray="3 2"/><path d="M315,80 A30,30 0 0,1 327,82.5" stroke="currentColor" fill="none" stroke-width="1"/><text x="372" y="56" class="t sm">precession (axis wobble):</text><text x="372" y="70" class="t sm">about 21,000 years</text><text x="372" y="104" class="t sm">obliquity (axis tilt):</text><text x="372" y="118" class="t sm">22.1° to 24.5°,</text><text x="372" y="132" class="t sm">about 41,000 years</text><text x="315" y="172" class="t sm" text-anchor="middle">Earth</text><text x="175" y="214" class="t sm" text-anchor="middle">eccentricity: the orbit changes from nearly circular to more</text><text x="175" y="228" class="t sm" text-anchor="middle">elliptical, over about 100,000 and 400,000 years</text><text x="175" y="244" class="t sm mu" text-anchor="middle">(shape of the orbit exaggerated; the Sun is at one focus)</text>
+</svg>

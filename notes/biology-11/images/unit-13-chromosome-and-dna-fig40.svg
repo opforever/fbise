@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -17.52 582.4 327.04" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure: the replication fork, leading and lagging strands and Okazaki fragments.">
+<title>Figure: the replication fork, leading and lagging strands and Okazaki fragments.</title>
+<desc>A replication fork with the continuous leading strand, the lagging strand made of Okazaki fragments each with an RNA primer, helicase at the fork and the direction of fork movement.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u13-q7-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><path d="M20,104 L170,104" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M20,116 L170,116" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M170,104 L200,76 L500,76" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M170,116 L200,146 L500,146" fill="none" stroke="currentColor" stroke-width="2.5"/><line x1="200" y1="62" x2="490" y2="62" class="ac" stroke-width="1.5" marker-end="url(#b11u13-q7-arr)"/><text x="200" y="48" class="t" text-anchor="start">Leading strand, made continuously</text><line x1="198" y1="162" x2="250" y2="162" stroke="currentColor" stroke-width="1.5"/><rect x="246" y="156" width="8" height="12" rx="0" class="ac" fill="none" stroke-width="1.5"/><line x1="282" y1="162" x2="350" y2="162" stroke="currentColor" stroke-width="1.5"/><rect x="346" y="156" width="8" height="12" rx="0" class="ac" fill="none" stroke-width="1.5"/><line x1="384" y1="162" x2="462" y2="162" stroke="currentColor" stroke-width="1.5"/><rect x="458" y="156" width="8" height="12" rx="0" class="ac" fill="none" stroke-width="1.5"/><text x="300" y="196" class="t" text-anchor="middle">Okazaki fragments (lagging strand)</text><line x1="316" y1="170" x2="316" y2="186" class="mu" stroke-width="1"/><text x="462" y="184" class="t sm" text-anchor="middle">RNA primer</text><text x="24" y="84" class="t" text-anchor="start">Helicase</text><line x1="92" y1="88" x2="160" y2="100" class="mu" stroke-width="1"/><text x="24" y="140" class="t" text-anchor="start">Parental DNA</text><text x="200" y="24" class="t sm" text-anchor="start">Direction of replication fork movement</text><line x1="200" y1="34" x2="360" y2="34" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u13-q7-arr)"/><text x="20" y="280" class="t sm" text-anchor="start">DNA ligase joins the fragments after DNA polymerase I replaces the primers.</text>
+</svg>

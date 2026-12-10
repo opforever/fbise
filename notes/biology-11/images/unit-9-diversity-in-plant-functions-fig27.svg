@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -16.44 604.8 306.88" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 9.16: (a) A plant showing strong apical dominance, (b) a plant showing weak apical dominance (drawn as diagrams of the book&#x27;s photographs).">
+<title>Figure 9.16: (a) A plant showing strong apical dominance, (b) a plant showing weak apical dominance (drawn as diagrams of the book&#x27;s photographs).</title>
+<desc>Two plants: a tall one with a strong central stem and only short side branches, and a short bushy one with many long side branches.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u09-ad-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b11u09-ad-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><path d="M130,236 L130,40" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M130,80 L108,70" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M130,88 L152,78" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M130,110 L108,100" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M130,118 L152,108" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M130,140 L108,130" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M130,148 L152,138" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M130,170 L108,160" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M130,178 L152,168" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M130,200 L108,190" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M130,208 L152,198" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="130" cy="36" r="5" class="acf" stroke="currentColor" stroke-width="1"/><line x1="135" y1="36" x2="162" y2="36" class="mu" stroke-width="1"/><text x="168" y="40" class="t" text-anchor="start">Apical bud</text><text x="130" y="262" class="t" text-anchor="middle">(a) Strong apical dominance</text><path d="M390,236 L390,140" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M390,150 L330,124" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M390,150 L450,124" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M390,166 L320,140" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M390,166 L460,140" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M390,182 L314,156" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M390,182 L466,156" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M390,198 L310,172" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M390,198 L470,172" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M390,214 L306,188" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M390,214 L474,188" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="390" cy="136" r="5" class="acf" stroke="currentColor" stroke-width="1"/><line x1="393" y1="132" x2="412" y2="102" class="mu" stroke-width="1"/><text x="418" y="106" class="t" text-anchor="start">Apical bud</text><text x="390" y="262" class="t" text-anchor="middle">(b) Weak apical dominance</text><line x1="260" y1="30" x2="260" y2="250" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+</svg>

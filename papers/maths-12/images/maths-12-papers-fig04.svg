@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -14.4 537.6 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Take the centre at the origin and the diameter along the x -axis.">
+<title>Take the centre at the origin and the diameter along the x -axis.</title>
+<desc>Semicircle with diameter AB on the x-axis, centre O at the origin and a point P on the arc joined to A and B with a right angle at P</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<path d="M 90,200 A 150,150 0 0 1 390,200 Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="90" y1="200" x2="390" y2="200" stroke="currentColor" stroke-width="1.5"/>
+<line x1="90" y1="200" x2="330" y2="80" class="ac" stroke-width="1.5"/>
+<line x1="390" y1="200" x2="330" y2="80" class="ac" stroke-width="1.5"/>
+<line x1="240" y1="200" x2="330" y2="80" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M 319.3,85.4 L 324.6,96.1 L 335.4,90.7" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="90" cy="200" r="3.5" class="ink"/><circle cx="390" cy="200" r="3.5" class="ink"/><circle cx="240" cy="200" r="3.5" class="ink"/><circle cx="330" cy="80" r="4" class="acf"/>
+<text x="46" y="222" class="t">A(−r, 0)</text>
+<text x="370" y="222" class="t">B(r, 0)</text>
+<text x="226" y="222" class="t">O(0, 0)</text>
+<text x="338" y="72" class="t">P(x₁, y₁)</text>
+<text x="272" y="150" class="t mu">r</text>
+
+</svg>

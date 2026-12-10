@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-26.4 -11.4 492.8 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A binary search tree (BST) built by inserting 50, 30, 70, 20, 40, 60, 80. Every left subtree holds smaller keys and every right subtree holds larger keys.">
+<title>A binary search tree (BST) built by inserting 50, 30, 70, 20, 40, 60, 80. Every left subtree holds smaller keys and every right subtree holds larger keys.</title>
+<desc>BST with root 50; left child 30 (children 20, 40); right child 70 (children 60, 80).</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="204.5" y1="47.0" x2="145.5" y2="89.0" stroke="currentColor" stroke-width="1.5"/><line x1="235.5" y1="47.0" x2="294.5" y2="89.0" stroke="currentColor" stroke-width="1.5"/><line x1="118.3" y1="115.0" x2="91.7" y2="149.0" stroke="currentColor" stroke-width="1.5"/><line x1="141.7" y1="115.0" x2="168.3" y2="149.0" stroke="currentColor" stroke-width="1.5"/><line x1="298.3" y1="115.0" x2="271.7" y2="149.0" stroke="currentColor" stroke-width="1.5"/><line x1="321.7" y1="115.0" x2="348.3" y2="149.0" stroke="currentColor" stroke-width="1.5"/><circle cx="220" cy="36" r="19" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="220" y="41" class="t" text-anchor="middle">50</text><circle cx="130" cy="100" r="19" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="130" y="105" class="t" text-anchor="middle">30</text><circle cx="310" cy="100" r="19" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="310" y="105" class="t" text-anchor="middle">70</text><circle cx="80" cy="164" r="19" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="80" y="169" class="t" text-anchor="middle">20</text><circle cx="180" cy="164" r="19" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="180" y="169" class="t" text-anchor="middle">40</text><circle cx="260" cy="164" r="19" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="169" class="t" text-anchor="middle">60</text><circle cx="360" cy="164" r="19" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="360" y="169" class="t" text-anchor="middle">80</text><text x="40" y="40" class="t sm mu" text-anchor="start">smaller: go left</text><text x="300" y="40" class="t sm mu" text-anchor="start">larger: go right</text>
+</svg>

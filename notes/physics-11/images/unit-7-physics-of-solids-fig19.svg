@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -18 537.6 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.13: Young&#x27;s modulus for a metallic wire.">
+<title>Figure 7.13: Young&#x27;s modulus for a metallic wire.</title>
+<desc>Apparatus: a fixed support bar with two wires hanging from it. The test wire on the right carries a vernier scale and a load hanger at its lower end. The reference wire on the left carries a fixed scale. The length L of the test wire is marked.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u07-long-q8-dim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="mu"/></marker></defs><rect x="120" y="30" width="240" height="16" class="soft" stroke="currentColor" stroke-width="1"/><line x1="200" y1="46" x2="200" y2="250" stroke="currentColor" stroke-width="1.5"/><line x1="300" y1="46" x2="300" y2="236" class="ac" stroke-width="2.5"/><rect x="182" y="150" width="14" height="60" class="soft" stroke="currentColor" stroke-width="1"/><rect x="306" y="160" width="16" height="44" class="soft" stroke="currentColor" stroke-width="1"/><rect x="284" y="236" width="32" height="24" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="270" y1="46" x2="270" y2="236" class="mu" stroke-width="1" marker-start="url(#p11u07-long-q8-dim)" marker-end="url(#p11u07-long-q8-dim)"/><text class="t" x="258" y="144" text-anchor="end">L</text><line x1="152" y1="96" x2="196" y2="96" class="mu" stroke-width="1"/><text class="t" x="148" y="100" text-anchor="end">Reference wire</text><line x1="152" y1="182" x2="182" y2="182" class="mu" stroke-width="1"/><text class="t" x="148" y="186" text-anchor="end">Fixed scale</text><line x1="304" y1="92" x2="336" y2="92" class="mu" stroke-width="1"/><text class="t" x="340" y="96" text-anchor="start">Test wire</text><line x1="322" y1="182" x2="340" y2="182" class="mu" stroke-width="1"/><text class="t" x="344" y="186" text-anchor="start">Vernier scale</text><line x1="318" y1="248" x2="340" y2="248" class="mu" stroke-width="1"/><text class="t" x="344" y="252" text-anchor="start">Load m</text><text class="t" x="372" y="42" text-anchor="start">Fixed support</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -12 537.6 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3.27: going round \hat i\to\hat j\to\hat k\to\hat i (positive sense), the cross product of any two in order is the third, e.g. \hat j\times\hat k=\hat i .">
+<title>Figure 3.27: going round \hat i\to\hat j\to\hat k\to\hat i (positive sense), the cross product of any two in order is the third, e.g. \hat j\times\hat k=\hat i .</title>
+<desc>Three unit vectors i, j, k on a circle with arrows showing the cyclic order i to j to k to i.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="m11u03-cyc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><circle cx="240" cy="100" r="62" fill="none" class="mu" stroke="currentColor" stroke-width="1"/><path d="M256.0,40.1 A62,62 0 0 1 299.9,116.0" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u03-cyc)"/><path d="M283.8,143.8 A62,62 0 0 1 196.2,143.8" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u03-cyc)"/><path d="M180.1,116.0 A62,62 0 0 1 224.0,40.1" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u03-cyc)"/><text x="240" y="28" class="t" text-anchor="middle" font-style="italic">i</text><text x="305.6935750346352" y="137.0" class="t" text-anchor="start" font-style="italic">j</text><text x="174.3064249653648" y="137.0" class="t" text-anchor="end" font-style="italic">k</text>
+</svg>

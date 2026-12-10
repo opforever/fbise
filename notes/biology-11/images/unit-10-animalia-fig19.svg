@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15 604.8 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.18: Main features of the chordates, as shown in a generalized embryo (accent marks the four features): dorsal hollow nerve cord above the notochord, pharyngeal pouches (gill slits) at the front, and a post-anal tail beyond the anus.">
+<title>Figure 10.18: Main features of the chordates, as shown in a generalized embryo (accent marks the four features): dorsal hollow nerve cord above the notochord, pharyngeal pouches (gill slits) at the front, and a post-anal tail beyond the anus.</title>
+<desc>A side view of a generalized chordate embryo. A dorsal hollow nerve cord runs along the top, with a notochord below it and the gut beneath that. Pharyngeal pouches are at the head end and a post-anal tail extends beyond the anus.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M40,118 Q40,64 110,60 L330,72 Q410,78 500,114 Q410,142 340,140 L110,176 Q40,174 40,118 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M70,90 L330,94 Q410,98 470,108" fill="none" class="ac" stroke-width="2.5"/><path d="M70,100 L330,102 Q410,104 466,110" fill="none" class="ac" stroke-width="1"/><path d="M70,120 L330,116 Q410,114 470,114" fill="none" class="ac" stroke-width="2.5"/><path d="M80,140 L330,130" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="74" y1="132" x2="82" y2="154" class="ac" stroke-width="1.5"/><line x1="88" y1="132" x2="96" y2="154" class="ac" stroke-width="1.5"/><line x1="102" y1="132" x2="110" y2="154" class="ac" stroke-width="1.5"/><line x1="116" y1="132" x2="124" y2="154" class="ac" stroke-width="1.5"/><line x1="330" y1="130" x2="330" y2="170" class="mu" stroke-width="1"/><text x="330" y="182" class="t sm" text-anchor="middle">Anus</text><line x1="220" y1="92" x2="220" y2="44" class="mu" stroke-width="1"/><text x="220" y="36" class="t sm ac" text-anchor="middle">Dorsal hollow nerve cord</text><line x1="150" y1="120" x2="150" y2="200" class="mu" stroke-width="1"/><text x="150" y="212" class="t sm ac" text-anchor="middle">Notochord</text><line x1="95" y1="144" x2="86" y2="226" class="mu" stroke-width="1"/><text x="86" y="238" class="t sm ac" text-anchor="start">Pharyngeal pouches (gill slits)</text><line x1="420" y1="118" x2="440" y2="170" class="mu" stroke-width="1"/><text x="440" y="182" class="t sm ac" text-anchor="start">Post-anal tail</text><text x="30" y="118" class="t sm mu" text-anchor="end">head</text><text x="250" y="152" class="t sm mu" text-anchor="middle">gut</text>
+</svg>

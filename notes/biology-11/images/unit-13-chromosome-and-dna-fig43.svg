@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -17.52 582.4 327.04" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure: the stages of translation, with the main events in each.">
+<title>Figure: the stages of translation, with the main events in each.</title>
+<desc>Four stages of translation: activation of amino acids, initiation, elongation with the three steps at the A, P and E sites, and termination at a stop codon.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u13-q10-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="10" y="10" width="130" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="75" y="43" class="t" text-anchor="middle">Activation</text><text x="156" y="26" class="t sm" text-anchor="start">Each free amino acid is joined to its own tRNA</text><text x="156" y="41" class="t sm" text-anchor="start">by aminoacyl-tRNA synthetase, using ATP</text><line x1="75" y1="66" x2="75" y2="80" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u13-q10-arr)"/><rect x="10" y="82" width="130" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="75" y="115" class="t" text-anchor="middle">Initiation</text><text x="156" y="98" class="t sm" text-anchor="start">Small subunit binds mRNA; initiator tRNA (fMet)</text><text x="156" y="113" class="t sm" text-anchor="start">sits at the P site on the AUG start codon;</text><text x="156" y="128" class="t sm" text-anchor="start">the large subunit then joins to form the complex.</text><line x1="75" y1="138" x2="75" y2="152" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u13-q10-arr)"/><rect x="10" y="154" width="130" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="75" y="187" class="t" text-anchor="middle">Elongation</text><text x="156" y="170" class="t sm" text-anchor="start">Codon at the A site pairs with an incoming</text><text x="156" y="185" class="t sm" text-anchor="start">aminoacyl-tRNA; peptidyl transferase forms the</text><text x="156" y="200" class="t sm" text-anchor="start">peptide bond; ribosome shifts; empty tRNA exits at E</text><line x1="75" y1="210" x2="75" y2="224" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u13-q10-arr)"/><rect x="10" y="226" width="130" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="75" y="259" class="t" text-anchor="middle">Termination</text><text x="156" y="242" class="t sm" text-anchor="start">Stop codon (UAA, UAG or UGA) reaches the A site;</text><text x="156" y="257" class="t sm" text-anchor="start">release factors bind; the polypeptide is freed</text><text x="156" y="272" class="t sm" text-anchor="start">and the ribosomal subunits separate.</text>
+</svg>

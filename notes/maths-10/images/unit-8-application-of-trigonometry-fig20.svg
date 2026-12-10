@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -16.2 582.4 302.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 8.10: The four situations. Equal tick marks show equal sides; arcs show the given angles.">
+<title>Figure 8.10: The four situations. Equal tick marks show equal sides; arcs show the given angles.</title>
+<desc>Four triangles marked to show: two sides with the included angle, three sides, two angles and a side, and two sides with an angle opposite one of them.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M20,100 L90,15 L235,100 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="58.9" y1="60.7" x2="51.1" y2="54.3" stroke="currentColor" class="mu" stroke-width="1.5"/><line x1="157.8" y1="60.5" x2="162.9" y2="51.9" stroke="currentColor" class="mu" stroke-width="1.5"/><line x1="162.1" y1="63.1" x2="167.2" y2="54.5" stroke="currentColor" class="mu" stroke-width="1.5"/><path d="M79.8,27.4 A16,16 0 0 0 103.8,23.1" fill="none" stroke="currentColor" class="ac" stroke-width="1.5"/><text x="130" y="122" class="t" text-anchor="middle">1. Two sides and the included angle</text><path d="M280,100 L350,15 L495,100 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="318.9" y1="60.7" x2="311.1" y2="54.3" stroke="currentColor" class="mu" stroke-width="1.5"/><line x1="417.8" y1="60.5" x2="422.9" y2="51.9" stroke="currentColor" class="mu" stroke-width="1.5"/><line x1="422.1" y1="63.1" x2="427.2" y2="54.5" stroke="currentColor" class="mu" stroke-width="1.5"/><line x1="392.5" y1="95.0" x2="392.5" y2="105.0" stroke="currentColor" class="mu" stroke-width="1.5"/><line x1="387.5" y1="95.0" x2="387.5" y2="105.0" stroke="currentColor" class="mu" stroke-width="1.5"/><line x1="382.5" y1="95.0" x2="382.5" y2="105.0" stroke="currentColor" class="mu" stroke-width="1.5"/><text x="390" y="122" class="t" text-anchor="middle">2. Three sides</text><path d="M20,240 L90,155 L235,240 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="127.5" y1="235.0" x2="127.5" y2="245.0" stroke="currentColor" class="mu" stroke-width="1.5"/><path d="M36.0,240.0 A16,16 0 0 0 30.2,227.6" fill="none" stroke="currentColor" class="ac" stroke-width="1.5"/><path d="M221.2,231.9 A16,16 0 0 0 219.0,240.0" fill="none" stroke="currentColor" class="ac" stroke-width="1.5"/><text x="130" y="262" class="t" text-anchor="middle">3. Two angles and a side</text><path d="M280,240 L350,155 L495,240 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="318.9" y1="200.7" x2="311.1" y2="194.3" stroke="currentColor" class="mu" stroke-width="1.5"/><line x1="390.0" y1="235.0" x2="390.0" y2="245.0" stroke="currentColor" class="mu" stroke-width="1.5"/><line x1="385.0" y1="235.0" x2="385.0" y2="245.0" stroke="currentColor" class="mu" stroke-width="1.5"/><path d="M339.8,167.4 A16,16 0 0 0 363.8,163.1" fill="none" stroke="currentColor" class="ac" stroke-width="1.5"/><text x="390" y="262" class="t" text-anchor="middle">4. Two sides and an angle opposite one</text>
+</svg>

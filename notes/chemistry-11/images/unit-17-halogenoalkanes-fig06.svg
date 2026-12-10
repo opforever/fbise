@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -9 582.4 168" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="1-Bromopropane. The α carbon carries the halogen; the hydrogens on the β carbon (accent) are the ones removed in elimination.">
+<title>1-Bromopropane. The α carbon carries the halogen; the hydrogens on the β carbon (accent) are the ones removed in elimination.</title>
+<desc>The chain CH3, CH2, CH2, Br with the middle CH2 labelled beta carbon and the CH2 next to bromine labelled alpha carbon.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<text class="t" x="100" y="104" text-anchor="middle">CH₃</text>
+<text class="t ac" x="220" y="104" text-anchor="middle">CH₂</text>
+<text class="t" x="340" y="104" text-anchor="middle">CH₂</text>
+<text class="t" x="430" y="104" text-anchor="middle">Br</text>
+<path d="M122 100 H198 M242 100 H318 M362 100 H416" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text class="t sm mu" x="220" y="60" text-anchor="middle">β carbon</text>
+<text class="t sm mu" x="340" y="60" text-anchor="middle">α carbon</text>
+<line x1="220" y1="66" x2="220" y2="88" class="mu" stroke-width="1"/><line x1="340" y1="66" x2="340" y2="88" class="mu" stroke-width="1"/>
+<text class="t sm ac" x="220" y="132" text-anchor="middle">β-hydrogens</text>
+
+</svg>

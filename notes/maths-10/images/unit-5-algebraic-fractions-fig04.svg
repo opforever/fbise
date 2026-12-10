@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -11.4 582.4 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 5.4: the rectangle of the worked example. The unknown side is the width.">
+<title>Figure 5.4: the rectangle of the worked example. The unknown side is the width.</title>
+<desc>A rectangle with its length written above it as (x plus 3) over (x minus 1), its area written inside as (x squared minus 9) over (x squared minus 1), and the width marked as unknown at the right.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<rect x="40" y="46" width="330" height="110" class="soft"/>
+<text x="205" y="30" class="t" text-anchor="middle">length = (x + 3) / (x − 1)</text>
+<text x="205" y="105" class="t" text-anchor="middle">area = (x² − 9) / (x² − 1)</text>
+<text x="384" y="106" class="t ac">width = ?</text>
+<line x1="40" y1="38" x2="370" y2="38" stroke="currentColor" stroke-width="1" class="mu"/>
+
+</svg>

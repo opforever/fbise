@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -23.88 604.8 445.76" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Blood supply of a nephron, in the order the blood flows (the glomerular capillaries, where filtration occurs, are highlighted).">
+<title>Blood supply of a nephron, in the order the blood flows (the glomerular capillaries, where filtration occurs, are highlighted).</title>
+<desc>Flow chart of seven boxes joined by downward arrows: renal artery, afferent arteriole, glomerular capillaries, efferent arteriole, peritubular capillaries, renal vein, inferior vena cava, each with a short note.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u04-bf-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b12u04-bf-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="16" y="14" width="236" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="28" y="36" class="t" text-anchor="start">Renal artery</text><text x="272" y="35.0" class="t sm" text-anchor="start">Branches enter the cortex</text><line x1="134" y1="48" x2="134" y2="68" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u04-bf-k)"/><rect x="16" y="70" width="236" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="28" y="92" class="t" text-anchor="start">Afferent arteriole</text><text x="272" y="91.0" class="t sm" text-anchor="start">Supplies the glomerular capillaries</text><line x1="134" y1="104" x2="134" y2="124" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u04-bf-k)"/><rect x="16" y="126" width="236" height="34" rx="8" class="ac" fill="none" stroke-width="1.5"/><text x="28" y="148" class="t ac" text-anchor="start">Glomerular capillaries</text><text x="272" y="140.0" class="t sm" text-anchor="start">High pressure: water and small solutes</text><text x="272" y="154.0" class="t sm" text-anchor="start">filter into Bowman’s capsule</text><line x1="134" y1="160" x2="134" y2="180" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u04-bf-k)"/><rect x="16" y="182" width="236" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="28" y="204" class="t" text-anchor="start">Efferent arteriole</text><text x="272" y="196.0" class="t sm" text-anchor="start">Half the diameter of the afferent</text><text x="272" y="210.0" class="t sm" text-anchor="start">arteriole</text><line x1="134" y1="216" x2="134" y2="236" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u04-bf-k)"/><rect x="16" y="238" width="236" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="28" y="260" class="t" text-anchor="start">Peritubular capillaries</text><text x="272" y="245.0" class="t sm" text-anchor="start">Around the tubules; the vasa recta, a</text><text x="272" y="259.0" class="t sm" text-anchor="start">specialised part, run into the medulla</text><text x="272" y="273.0" class="t sm" text-anchor="start">with the loops of Henle</text><line x1="134" y1="272" x2="134" y2="292" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u04-bf-k)"/><rect x="16" y="294" width="236" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="28" y="316" class="t" text-anchor="start">Renal vein</text><text x="272" y="315.0" class="t sm" text-anchor="start">Carries the blood out of the kidney</text><line x1="134" y1="328" x2="134" y2="348" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u04-bf-k)"/><rect x="16" y="350" width="236" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="28" y="372" class="t" text-anchor="start">Inferior vena cava</text><text x="272" y="371.0" class="t sm" text-anchor="start">Returns the blood towards the heart</text>
+</svg>

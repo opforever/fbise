@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -15.36 627.2 286.72" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 1.29: Chromosome. Sister chromatids are joined at the centromere; kinetochores lie on opposite sides of it.">
+<title>Figure 1.29: Chromosome. Sister chromatids are joined at the centromere; kinetochores lie on opposite sides of it.</title>
+<desc>Two chromosomes: one single chromosome with a constriction (centromere), and an X-shaped replicated chromosome with two sister chromatids joined at the centromere and a kinetochore on each side.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M61,39 A9,9 0 0 1 79,39 L79,113.0 L74,125.0 L79,137.0 L79,211 A9,9 0 0 1 61,211 L61,137.0 L66,125.0 L61,113.0 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="70" y1="125" x2="150" y2="70" class="mu" stroke-width="1"/><text x="156" y="74" class="t">Centromere</text><text x="70" y="246" class="t sm" text-anchor="middle">Before replication</text><g transform="rotate(-7 322 125)"><path d="M313,39 A9,9 0 0 1 331,39 L331,113.0 L326,125.0 L331,137.0 L331,211 A9,9 0 0 1 313,211 L313,137.0 L318,125.0 L313,113.0 Z" class="soft" stroke="currentColor" stroke-width="1.5"/></g><g transform="rotate(7 338 125)"><path d="M329,39 A9,9 0 0 1 347,39 L347,113.0 L342,125.0 L347,137.0 L347,211 A9,9 0 0 1 329,211 L329,137.0 L334,125.0 L329,113.0 Z" class="soft" stroke="currentColor" stroke-width="1.5"/></g><ellipse cx="316" cy="125" rx="4" ry="8" class="acf"/><ellipse cx="344" cy="125" rx="4" ry="8" class="acf"/><line x1="347" y1="121" x2="410" y2="112" class="mu" stroke-width="1"/><text x="416" y="116" class="t">Kinetochore</text><line x1="334" y1="58" x2="410" y2="40" class="mu" stroke-width="1"/><text x="416" y="44" class="t">Sister chromatids</text><line x1="326" y1="139" x2="240" y2="168" class="mu" stroke-width="1"/><text x="234" y="172" class="t" text-anchor="end">Centromere</text><text x="330" y="246" class="t sm" text-anchor="middle">After replication</text>
+</svg>

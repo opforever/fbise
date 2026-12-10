@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.12 582.4 282.24" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3.12: Effects of smoking on lungs. The healthy lungs are clear; the affected lungs are darker and damaged.">
+<title>Figure 3.12: Effects of smoking on lungs. The healthy lungs are clear; the affected lungs are darker and damaged.</title>
+<desc>Two pairs of lungs side by side. The healthy pair is plain and the affected pair is shaded darker and dotted to show damage.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="124" y="8" width="12" height="66" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M124,74 L100,106 L106,112 L130,88 L154,112 L160,106 L136,74" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M118,84 C84,80 56,106 54,150 C52,190 70,210 96,206 C112,204 118,190 118,170 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M142,84 C176,80 204,106 206,150 C208,190 190,210 164,206 C148,204 142,190 142,170 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="384" y="8" width="12" height="66" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M384,74 L360,106 L366,112 L390,88 L414,112 L420,106 L396,74" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M378,84 C344,80 316,106 314,150 C312,190 330,210 356,206 C372,204 378,190 378,170 Z" class="muf" stroke="currentColor" stroke-width="1.5"/><path d="M402,84 C436,80 464,106 466,150 C468,190 450,210 424,206 C408,204 402,190 402,170 Z" class="muf" stroke="currentColor" stroke-width="1.5"/><circle cx="335" cy="130" r="3" class="ink"/><circle cx="350" cy="160" r="3" class="ink"/><circle cx="330" cy="175" r="3" class="ink"/><circle cx="345" cy="190" r="3" class="ink"/><circle cx="366" cy="140" r="3" class="ink"/><circle cx="440" cy="140" r="3" class="ink"/><circle cx="430" cy="170" r="3" class="ink"/><circle cx="448" cy="182" r="3" class="ink"/><circle cx="412" cy="190" r="3" class="ink"/><text x="130" y="236" class="t" text-anchor="middle">Healthy lungs</text><text x="390" y="236" class="t" text-anchor="middle">Affected lungs</text>
+</svg>

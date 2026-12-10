@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -17.4 582.4 324.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 1.2: Human salivary glands (the three pairs).">
+<title>Figure 1.2: Human salivary glands (the three pairs).</title>
+<desc>Side view of a head showing the parotid, submandibular and sublingual salivary glands</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M215,25 C170,25 140,60 140,100 L128,128 Q118,140 130,146 L140,148 L140,160 Q132,168 140,174 L140,182 Q134,194 142,204 L160,212 L200,220 L205,270 L300,270 L305,150 C320,60 290,25 215,25 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="288" cy="112" rx="7" ry="16" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M140,168 Q170,176 200,172" stroke="currentColor" fill="none" stroke-width="1"/><ellipse cx="166" cy="186" rx="28" ry="9" fill="none" stroke="currentColor" stroke-width="1"/><ellipse cx="262" cy="150" rx="13" ry="22" class="acf" stroke="none" transform="rotate(-15 262 150)"/><ellipse cx="224" cy="206" rx="20" ry="9" class="acf" stroke="none" transform="rotate(8 224 206)"/><ellipse cx="168" cy="200" rx="14" ry="6" class="acf" stroke="none"/><line x1="272" y1="138" x2="340" y2="128" class="mu" stroke-width="1"/><text x="346" y="132" class="t">Parotid gland</text><line x1="244" y1="208" x2="340" y2="210" class="mu" stroke-width="1"/><text x="346" y="214" class="t">Submandibular gland</text><line x1="154" y1="200" x2="110" y2="206" class="mu" stroke-width="1"/><text x="104" y="210" class="t" text-anchor="end">Sublingual gland</text><line x1="138" y1="186" x2="110" y2="186" class="mu" stroke-width="1"/><text x="104" y="190" class="t" text-anchor="end">Tongue</text><line x1="295" y1="100" x2="340" y2="60" class="mu" stroke-width="1"/><text x="346" y="64" class="t">Ear</text>
+</svg>

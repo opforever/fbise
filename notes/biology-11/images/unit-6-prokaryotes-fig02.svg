@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -17.52 604.8 327.04" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 6.1: Cyanobacteria ( Anabaena and Nostoc ). The thick-walled heterocysts (coloured) are the cells that fix nitrogen.">
+<title>Figure 6.1: Cyanobacteria ( Anabaena and Nostoc ). The thick-walled heterocysts (coloured) are the cells that fix nitrogen.</title>
+<desc>Two drawings of cyanobacteria. Anabaena is a straight chain of cells with a thick-walled heterocyst and a large spore among vegetative cells. Nostoc is a curved chain of round cells inside a mucilage sheath with heterocysts.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="30" y="48" width="22" height="28" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="52" y="48" width="22" height="28" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="74" y="45" width="24" height="34" rx="6" class="soft ac" stroke-width="2.5"/><rect x="98" y="48" width="22" height="28" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="120" y="48" width="22" height="28" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="142" y="48" width="22" height="28" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="164" y="48" width="22" height="28" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="186" y="48" width="22" height="28" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="208" y="42" width="38" height="40" rx="18" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="246" y="48" width="22" height="28" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="268" y="48" width="22" height="28" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="290" y="48" width="22" height="28" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="86" y1="45" x2="100" y2="22" class="mu" stroke-width="1"/><text x="106" y="26" class="t ac">Heterocyst</text><line x1="227" y1="42" x2="241" y2="22" class="mu" stroke-width="1"/><text x="247" y="26" class="t">Spore (akinete)</text><line x1="153" y1="76" x2="167" y2="104" class="mu" stroke-width="1"/><text x="173" y="108" class="t">Vegetative cell</text><text x="30" y="128" class="t">Anabaena</text><path d="M337.9,165.2 A109,109 0 0,1 122.1,165.2 L155.7,160.4 A75,75 0 0,0 304.3,160.4 Z" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="318.4" cy="175.4" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="310.1" cy="195.2" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="297.4" cy="212.6" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="281.0" cy="226.6" r="12" class="soft ac" stroke-width="2.5"/><circle cx="261.7" cy="236.4" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="240.8" cy="241.4" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="219.2" cy="241.4" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="198.3" cy="236.4" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="179.0" cy="226.6" r="12" class="soft ac" stroke-width="2.5"/><circle cx="162.6" cy="212.6" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="149.9" cy="195.2" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="141.6" cy="175.4" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="327.43607602632534" y1="175.3586367351639" x2="400" y2="171.3586367351639" class="mu" stroke-width="1"/><text x="406" y="175.3586367351639" class="t">Vegetative cell</text><line x1="292.96064587568213" y1="224.59642662639897" x2="400" y2="228.59642662639897" class="mu" stroke-width="1"/><text x="406" y="232.59642662639897" class="t ac">Heterocyst</text><line x1="230" y1="259" x2="230" y2="274" class="mu" stroke-width="1"/><text x="230" y="289" class="t" text-anchor="middle">Mucilage sheath</text><text x="30" y="236" class="t">Nostoc</text>
+</svg>

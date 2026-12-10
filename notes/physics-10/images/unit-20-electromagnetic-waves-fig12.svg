@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -10.2 582.4 190.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 20.7: The visible light spectrum. Red light has the longest wavelength (about 700\,\mathrm{nm} ) and violet the shortest (about 400\,\mathrm{nm} ).">
+<title>Figure 20.7: The visible light spectrum. Red light has the longest wavelength (about 700\,\mathrm{nm} ) and violet the shortest (about 400\,\mathrm{nm} ).</title>
+<desc>A scale of wavelength from 800 nm at the left to 300 nm at the right with the colour names infrared, red, orange, yellow, green, blue, violet and ultraviolet placed along it</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="40" y1="110" x2="480" y2="110" stroke="currentColor" stroke-width="1.5"/><line x1="40" y1="110" x2="40" y2="118" stroke="currentColor" stroke-width="1.5"/><text x="40" y="134" class="t sm" text-anchor="middle">800</text><line x1="128" y1="110" x2="128" y2="118" stroke="currentColor" stroke-width="1.5"/><text x="128" y="134" class="t sm" text-anchor="middle">700</text><line x1="216" y1="110" x2="216" y2="118" stroke="currentColor" stroke-width="1.5"/><text x="216" y="134" class="t sm" text-anchor="middle">600</text><line x1="304" y1="110" x2="304" y2="118" stroke="currentColor" stroke-width="1.5"/><text x="304" y="134" class="t sm" text-anchor="middle">500</text><line x1="392" y1="110" x2="392" y2="118" stroke="currentColor" stroke-width="1.5"/><text x="392" y="134" class="t sm" text-anchor="middle">400</text><line x1="480" y1="110" x2="480" y2="118" stroke="currentColor" stroke-width="1.5"/><text x="480" y="134" class="t sm" text-anchor="middle">300</text><text x="480" y="154" class="t sm" text-anchor="end">wavelength λ (nm)</text><rect x="84" y="84" width="308" height="26" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="198.4" y1="84" x2="198.4" y2="110" class="mu" stroke-width="1"/><line x1="224.8" y1="84" x2="224.8" y2="110" class="mu" stroke-width="1"/><line x1="242.4" y1="84" x2="242.4" y2="110" class="mu" stroke-width="1"/><line x1="308.4" y1="84" x2="308.4" y2="110" class="mu" stroke-width="1"/><line x1="348" y1="84" x2="348" y2="110" class="mu" stroke-width="1"/><text x="78" y="102" class="t sm" text-anchor="end">infrared</text><text x="398" y="102" class="t sm" text-anchor="start">ultraviolet</text><line x1="141.2" y1="60" x2="141.2" y2="84" class="mu" stroke-width="1"/><text x="141.2" y="56" class="t" text-anchor="middle">red</text><line x1="211.6" y1="36" x2="211.6" y2="84" class="mu" stroke-width="1"/><text x="211.6" y="32" class="t" text-anchor="middle">orange</text><line x1="233.6" y1="60" x2="233.6" y2="84" class="mu" stroke-width="1"/><text x="233.6" y="56" class="t" text-anchor="middle">yellow</text><line x1="277.6" y1="36" x2="277.6" y2="84" class="mu" stroke-width="1"/><text x="277.6" y="32" class="t" text-anchor="middle">green</text><line x1="330.4" y1="60" x2="330.4" y2="84" class="mu" stroke-width="1"/><text x="330.4" y="56" class="t" text-anchor="middle">blue</text><line x1="370" y1="36" x2="370" y2="84" class="mu" stroke-width="1"/><text x="370" y="32" class="t" text-anchor="middle">violet</text>
+</svg>

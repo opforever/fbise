@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -13.8 627.2 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Own diagram: pepsinogen is activated to pepsin when HCl removes the polypeptide fragment that blocks the active site.">
+<title>Own diagram: pepsinogen is activated to pepsin when HCl removes the polypeptide fragment that blocks the active site.</title>
+<desc>Pepsinogen with a fragment plugging its active site, an arrow labelled HCl, and pepsin with an open active site after the fragment has been removed.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u03-as-m4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><g transform="translate(10,80)"><path d="M0,22 Q0,0 24,0 L40,0 L60,28 L80,0 L96,0 Q120,0 120,22 L120,68 Q120,90 96,90 L24,90 Q0,90 0,68 Z" class="soft" stroke="currentColor" stroke-width="1.5"/></g><g transform="translate(10,80)"><path d="M42,-2 L60,24 L78,-2 Z" class="ac" fill="none" stroke-width="1.5"/></g><text x="70" y="200" class="t" text-anchor="middle">Pepsinogen</text><text x="70" y="218" class="t sm" text-anchor="middle">(inactive)</text><text x="70" y="48" class="t sm" text-anchor="middle">Extra fragment</text><path d="M70,54 L70,72" class="mu" fill="none" stroke-width="1"/><path d="M156,125 L256,125" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u03-as-m4)"/><text x="206" y="112" class="t" text-anchor="middle">HCl</text><text x="206" y="145" class="t sm" text-anchor="middle">removes the fragment</text><g transform="translate(300,80)"><path d="M0,22 Q0,0 24,0 L40,0 L60,28 L80,0 L96,0 Q120,0 120,22 L120,68 Q120,90 96,90 L24,90 Q0,90 0,68 Z" class="soft" stroke="currentColor" stroke-width="1.5"/></g><path d="M440,40 L458,66 L476,40 Z" class="ac" fill="none" stroke-width="1.5"/><text x="486" y="52" class="t sm" text-anchor="start">Fragment</text><text x="486" y="66" class="t sm" text-anchor="start">removed</text><text x="360" y="200" class="t" text-anchor="middle">Pepsin</text><text x="360" y="218" class="t sm" text-anchor="middle">(active)</text>
+</svg>

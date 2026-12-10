@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -17.88 604.8 333.76" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dates in the development of Darwin&#x27;s theory, as given in the book. The 1858 and 1859 events are in the accent. The date 1859 for the Origin of Species is the book&#x27;s &quot;November of 1859&quot;; the Descent of Man date follows from &quot;twelve years later&quot;.">
+<title>Dates in the development of Darwin&#x27;s theory, as given in the book. The 1858 and 1859 events are in the accent. The date 1859 for the Origin of Species is the book&#x27;s &quot;November of 1859&quot;; the Descent of Man date follows from &quot;twelve years later&quot;.</title>
+<desc>Vertical timeline: 1831 Darwin joins the Beagle; 1836 returns to England; late 1830s formulating the theory; 1842 35-page sketch; 1844 230-page essay; 1858 Wallace&#x27;s essay and joint paper; 1859 Origin of Species; twelve years later Descent of Man.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u14-dev-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><line x1="130" y1="6" x2="130" y2="284" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u14-dev-arr)"/><text x="114" y="28" class="t mu" text-anchor="end">1831</text><circle cx="130" cy="24" r="4.5" class="ink"/><text x="146" y="28" class="t">Joins HMS Beagle as naturalist, aged 22</text><text x="114" y="62" class="t mu" text-anchor="end">1836</text><circle cx="130" cy="58" r="4.5" class="ink"/><text x="146" y="62" class="t">Returns to England; soon reads Malthus</text><text x="114" y="96" class="t mu" text-anchor="end">Late 1830s</text><circle cx="130" cy="92" r="4.5" class="ink"/><text x="146" y="96" class="t">Begins formulating natural selection</text><text x="114" y="130" class="t mu" text-anchor="end">1842</text><circle cx="130" cy="126" r="4.5" class="ink"/><text x="146" y="130" class="t">Writes a 35-page sketch for himself</text><text x="114" y="164" class="t mu" text-anchor="end">1844</text><circle cx="130" cy="160" r="4.5" class="ink"/><text x="146" y="164" class="t">Enlarges it to an essay of 230 pages</text><text x="114" y="198" class="t mu" text-anchor="end">1858</text><circle cx="130" cy="194" r="4.5" class="acf"/><text x="146" y="198" class="t ac">Wallace essay; joint paper read on 1 July</text><text x="114" y="232" class="t mu" text-anchor="end">1859</text><circle cx="130" cy="228" r="4.5" class="acf"/><text x="146" y="232" class="t ac">The Origin of Species published in November</text><text x="114" y="266" class="t mu" text-anchor="end">Twelve years later</text><circle cx="130" cy="262" r="4.5" class="ink"/><text x="146" y="266" class="t">The Descent of Man published</text>
+</svg>

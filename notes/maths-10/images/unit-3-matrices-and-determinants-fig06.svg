@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -10.2 604.8 190.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3.7: for x+2y=6 , 4x-2y=4 . D_x keeps the column of y from A and takes the column of constants from B (coloured). D_y keeps the column of x and takes the constants in place of the column of y (coloured).">
+<title>Figure 3.7: for x+2y=6 , 4x-2y=4 . D_x keeps the column of y from A and takes the column of constants from B (coloured). D_y keeps the column of x and takes the constants in place of the column of y (coloured).</title>
+<desc>Three determinants side by side. D has rows 1, 2 and 4, minus 2. Dx has first column replaced by 6 and 4, so rows 6, 2 and 4, minus 2. Dy has second column replaced by 6 and 4, so rows 1, 6 and 4, 4.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="70" y="24" class="t" text-anchor="middle">D</text><line x1="36" y1="28" x2="36" y2="84" stroke="currentColor" stroke-width="1.5"/><line x1="104" y1="28" x2="104" y2="84" stroke="currentColor" stroke-width="1.5"/><text x="53" y="54" class="t" text-anchor="middle">1</text><text x="87" y="54" class="t" text-anchor="middle">2</text><text x="53" y="78" class="t" text-anchor="middle">4</text><text x="87" y="78" class="t" text-anchor="middle">−2</text><text x="270" y="24" class="t" text-anchor="middle">D<tspan dy="4" class="sm">x</tspan></text><line x1="236" y1="28" x2="236" y2="84" stroke="currentColor" stroke-width="1.5"/><line x1="304" y1="28" x2="304" y2="84" stroke="currentColor" stroke-width="1.5"/><text x="253" y="54" class="t ac" text-anchor="middle">6</text><text x="287" y="54" class="t" text-anchor="middle">2</text><text x="253" y="78" class="t ac" text-anchor="middle">4</text><text x="287" y="78" class="t" text-anchor="middle">−2</text><text x="470" y="24" class="t" text-anchor="middle">D<tspan dy="4" class="sm">y</tspan></text><line x1="436" y1="28" x2="436" y2="84" stroke="currentColor" stroke-width="1.5"/><line x1="504" y1="28" x2="504" y2="84" stroke="currentColor" stroke-width="1.5"/><text x="453" y="54" class="t" text-anchor="middle">1</text><text x="487" y="54" class="t ac" text-anchor="middle">6</text><text x="453" y="78" class="t" text-anchor="middle">4</text><text x="487" y="78" class="t ac" text-anchor="middle">4</text><text x="70" y="116" class="t sm mu" text-anchor="middle">coefficients</text><text x="70" y="130" class="t sm mu" text-anchor="middle">of x and y</text><text x="270" y="116" class="t sm mu" text-anchor="middle">column of x replaced</text><text x="270" y="130" class="t sm mu" text-anchor="middle">by the constants 6, 4</text><text x="470" y="116" class="t sm mu" text-anchor="middle">column of y replaced</text><text x="470" y="130" class="t sm mu" text-anchor="middle">by the constants 6, 4</text>
+</svg>

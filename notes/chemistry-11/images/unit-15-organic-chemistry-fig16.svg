@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -13.2 627.2 246.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 15.17: Homolytic fission (each atom takes one electron of the bond pair) and heterolytic fission (the atom B takes both electrons).">
+<title>Figure 15.17: Homolytic fission (each atom takes one electron of the bond pair) and heterolytic fission (the atom B takes both electrons).</title>
+<desc>Two rows. Top: a bond A to B breaks with one curved arrow from the bond to each atom, giving A radical and B radical. Bottom: a bond A to B breaks with a single curved arrow towards B, giving A plus and B minus.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u15-fis-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="16" y="20" class="t" text-anchor="start">Homolytic fission</text><text x="100" y="76" class="t" text-anchor="middle">A</text><line x1="112" y1="72" x2="148" y2="72" stroke="currentColor" stroke-width="1.5" /><text x="160" y="76" class="t" text-anchor="middle">B</text><path d="M126,66 Q112,38 100,60" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u15-fis-m)"/><path d="M134,66 Q148,38 160,60" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u15-fis-m)"/><line x1="210" y1="72" x2="262" y2="72" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u15-fis-m)"/><text x="330" y="76" class="t" text-anchor="middle">A•   +   •B</text><text x="330" y="98" class="t sm mu" text-anchor="middle">two free radicals</text><text x="16" y="128" class="t" text-anchor="start">Heterolytic fission</text><text x="100" y="184" class="t" text-anchor="middle">A</text><line x1="112" y1="180" x2="148" y2="180" stroke="currentColor" stroke-width="1.5" /><text x="160" y="184" class="t" text-anchor="middle">B</text><path d="M130,174 Q150,142 162,168" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u15-fis-m)"/><line x1="210" y1="180" x2="262" y2="180" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u15-fis-m)"/><text x="340" y="184" class="t" text-anchor="middle">A⁺   +   :B⁻</text><text x="340" y="206" class="t sm mu" text-anchor="middle">a cation and an anion</text>
+</svg>

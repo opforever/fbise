@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15 537.6 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 4.2: angular position. The angle θ between the position vector r of the object A and the fixed reference line (the + x axis).">
+<title>Figure 4.2: angular position. The angle θ between the position vector r of the object A and the fixed reference line (the + x axis).</title>
+<desc>Circle with centre O, a reference line along the x axis and a position vector r to the point A at angle theta</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u04-pos-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><circle cx="190" cy="130" r="100" fill="none" class="mu" stroke-width="1" stroke-dasharray="3 4"/><line x1="60" y1="130" x2="330" y2="130" class="mu" stroke-width="1" stroke-dasharray="5 4"/><line x1="190" y1="250" x2="190" y2="10" class="mu" stroke-width="1" stroke-dasharray="5 4"/><text x="334" y="134" class="t">x</text><text x="196" y="6" class="t">y</text><text x="294" y="150" class="t mu">reference line</text><line x1="190" y1="130" x2="268.8" y2="68.4" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u04-pos-a)"/><circle cx="268.8" cy="68.4" r="5" class="ink"/><text x="276.8" y="62.400000000000006" class="t">A</text><text x="213.4" y="91.2" class="t" font-style="italic">r</text><path d="M224.0,130.0 A34,34 0 0 0 216.8,109.1" fill="none" class="ac" stroke-width="2.5"/><text x="228" y="120" class="t ac" font-style="italic">θ</text><circle cx="190" cy="130" r="3" class="ink"/><text x="174" y="146" class="t">O</text>
+</svg>

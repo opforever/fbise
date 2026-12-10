@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -16.08 560 300.16" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interconversion of the two forms of phytochrome: red light makes P_{FR} , far-red light makes P_R , and P_{FR} slowly reverts in darkness.">
+<title>Interconversion of the two forms of phytochrome: red light makes P_{FR} , far-red light makes P_R , and P_{FR} slowly reverts in darkness.</title>
+<desc>Two circles labelled Pr and Pfr. A red-light arrow points from Pr to Pfr, a far-red arrow points back, and a curved arrow below shows slow conversion from Pfr to Pr in darkness. A box below lists the responses triggered by Pfr.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u09-l23-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><circle cx="120" cy="100" r="40" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="120" y="106" class="t" text-anchor="middle">Pr</text><circle cx="380" cy="100" r="40" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="380" y="106" class="t" text-anchor="middle">Pfr</text><line x1="164" y1="88" x2="336" y2="88" class="ac" stroke-width="2.5" marker-end="url(#b11u09-l23-arr)"/><text x="250" y="76" class="t sm" text-anchor="middle">red light (660 nm)</text><line x1="336" y1="114" x2="164" y2="114" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u09-l23-arr)"/><text x="250" y="134" class="t sm" text-anchor="middle">far-red light (730 nm)</text><path d="M380,142 Q380,190 250,190 Q120,190 120,142" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u09-l23-arr)"/><text x="250" y="206" class="t sm" text-anchor="middle">slow conversion in darkness</text><rect x="40" y="222" width="420" height="30" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="250" y="241" class="t sm" text-anchor="middle">Pfr triggers flowering, germination, stomatal opening</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -12.72 627.2 237.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="(a) Low contrast: two soft tissues give almost the same grey. (b) High contrast: a strongly absorbing structure stands out clearly from its surroundings.">
+<title>(a) Low contrast: two soft tissues give almost the same grey. (b) High contrast: a strongly absorbing structure stands out clearly from its surroundings.</title>
+<desc>Two panels: a grey ellipse on a slightly different grey background, and a white ellipse on a dark background</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="30" y="22" class="t" font-weight="550">(a)</text><rect x="30" y="30" width="200" height="130" class="muf"/><ellipse cx="130" cy="95" rx="55" ry="35" class="soft"/><ellipse cx="130" cy="95" rx="55" ry="35" class="soft"/><text x="30" y="184" class="t">low contrast: similar greys</text><text x="30" y="202" class="t">(soft tissue next to soft tissue)</text><text x="300" y="22" class="t" font-weight="550">(b)</text><path d="M300,30 h200 v130 h-200 z M345,95 a55,35 0 1,0 110,0 a55,35 0 1,0 -110,0 z" fill-rule="evenodd" class="ink"/><text x="300" y="184" class="t">high contrast: bone on tissue,</text><text x="300" y="202" class="t">or an organ filled with contrast medium</text>
+</svg>

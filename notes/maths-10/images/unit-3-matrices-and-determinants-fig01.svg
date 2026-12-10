@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -11.4 537.6 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3.1: a model matrix. The name is a capital letter, the numbers sit inside square brackets, rows R 1 , R 2 run across and columns C 1 , C 2 , C 3 run down.">
+<title>Figure 3.1: a model matrix. The name is a capital letter, the numbers sit inside square brackets, rows R 1 , R 2 run across and columns C 1 , C 2 , C 3 run down.</title>
+<desc>The matrix Q with two rows 95 93 96 and 97 90 94 in square brackets, labelled R1 and R2 on the right and C1, C2, C3 under the three columns.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="14" y="84" class="t sm mu">matrix name</text><text x="140" y="86" class="t" text-anchor="end">Q =</text><path d="M157,50 H150 V122 H157" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M323,50 H330 V122 H323" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="190" y="84" class="t" text-anchor="middle">95</text><text x="240" y="84" class="t" text-anchor="middle">93</text><text x="290" y="84" class="t" text-anchor="middle">96</text><text x="190" y="116" class="t" text-anchor="middle">97</text><text x="240" y="116" class="t" text-anchor="middle">90</text><text x="290" y="116" class="t" text-anchor="middle">94</text><text x="344" y="84" class="t ac">R₁</text><text x="344" y="116" class="t ac">R₂</text><text x="190" y="146" class="t ac" text-anchor="middle">C₁</text><text x="240" y="146" class="t ac" text-anchor="middle">C₂</text><text x="290" y="146" class="t ac" text-anchor="middle">C₃</text><line x1="86" y1="80" x2="112" y2="80" stroke="currentColor" stroke-width="1" class="mu"/><text x="344" y="40" class="t sm mu">rows run across</text><text x="240" y="170" class="t sm mu" text-anchor="middle">columns run down</text><text x="14" y="122" class="t sm mu">square</text><text x="14" y="136" class="t sm mu">brackets</text><line x1="64" y1="130" x2="148" y2="130" stroke="currentColor" stroke-width="1" class="mu"/>
+</svg>

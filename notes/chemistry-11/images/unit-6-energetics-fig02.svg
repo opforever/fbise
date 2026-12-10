@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -19.8 604.8 369.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Energy changes for \ce{2H2 + O2 -&gt; 2H2O} : breaking bonds costs 1365.6\,\mathrm{kJ} , forming bonds returns 1840\,\mathrm{kJ} . The accent arrow is the net \Delta H .">
+<title>Energy changes for \ce{2H2 + O2 -&gt; 2H2O} : breaking bonds costs 1365.6\,\mathrm{kJ} , forming bonds returns 1840\,\mathrm{kJ} . The accent arrow is the net \Delta H .</title>
+<desc>An energy diagram. The reactants 2H2 plus O2 are at the zero level. An arrow up of 1365.6 kJ for the bonds broken leads to the level of free hydrogen and oxygen atoms. An arrow down of 1840 kJ for the bonds formed leads to a level 474.4 kJ below the reactants, where the two water molecules are. An accent arrow marks the net change.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u06-bond-i" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="c11u06-bond-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="30" y1="225" x2="170" y2="225" stroke="currentColor" stroke-width="2.5"/><line x1="170" y1="47" x2="370" y2="47" stroke="currentColor" stroke-width="2.5"/><line x1="30" y1="287" x2="520" y2="287" stroke="currentColor" stroke-width="2.5"/><text x="100" y="217" class="t" text-anchor="middle">2H₂(g) + O₂(g)</text><text x="270" y="39" class="t" text-anchor="middle">4H(g) + 2O(g)  (free atoms)</text><text x="445" y="307" class="t" text-anchor="middle">2H₂O</text><line x1="170" y1="225" x2="170" y2="50" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u06-bond-i)"/><text x="178" y="138" class="t">bonds broken</text><text x="178" y="154" class="t">+1365.6 kJ</text><line x1="370" y1="47" x2="370" y2="284" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u06-bond-i)"/><text x="378" y="160" class="t">bonds formed</text><text x="378" y="176" class="t">−1840 kJ</text><line x1="70" y1="225" x2="70" y2="284" class="ac" stroke-width="1.5" marker-end="url(#c11u06-bond-a)"/><text x="78" y="262" class="t ac">ΔH = −474.4 kJ</text>
+</svg>

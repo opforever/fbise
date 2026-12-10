@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -10.2 537.6 190.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Trees at P and Q with heights h_1 and h_2 ; U is Urooba. The heights are exaggerated in the sketch. Figures are sketches and not drawn to scale.">
+<title>Trees at P and Q with heights h_1 and h_2 ; U is Urooba. The heights are exaggerated in the sketch. Figures are sketches and not drawn to scale.</title>
+<desc>Two trees 100 m apart with Urooba midway and angles of elevation 13 and 18 degrees</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="26.0" y1="144.0" x2="454.0" y2="144.0" stroke="currentColor" stroke-width="1.5"/><line x1="26.0" y1="144.0" x2="26.0" y2="66.1" stroke="currentColor" stroke-width="1.5"/><line x1="454.0" y1="144.0" x2="454.0" y2="34.4" stroke="currentColor" stroke-width="1.5"/><line x1="240.0" y1="144.0" x2="26.0" y2="66.1" stroke="currentColor" stroke-width="1" class="mu"/><line x1="240.0" y1="144.0" x2="454.0" y2="34.4" stroke="currentColor" stroke-width="1" class="mu"/><circle cx="240.0" cy="144.0" r="2.5" fill="currentColor"/><text class="t" x="240.0" y="160.0" text-anchor="middle">U</text><text class="t" x="20.0" y="160.0" text-anchor="end">P</text><text class="t" x="460.0" y="160.0" text-anchor="start">Q</text><text class="t ac" x="18.0" y="109.1" text-anchor="end">h₁</text><text class="t ac" x="462.0" y="93.2" text-anchor="start">h₂</text><text class="t" x="133.0" y="160.0" text-anchor="middle">50 m</text><text class="t" x="347.0" y="160.0" text-anchor="middle">50 m</text><path d="M196.0,144.0 A44,44 0 0 1 198.7,129.0" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="180.9" y="137.6" text-anchor="middle">13°</text><path d="M284.0,144.0 A44,44 0 0 0 279.2,123.9" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="298.3" y="133.9" text-anchor="middle">18°</text>
+</svg>

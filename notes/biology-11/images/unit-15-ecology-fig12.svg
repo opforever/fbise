@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -18.6 582.4 347.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 15.6: Water cycle. Solar energy evaporates water; gravity returns it as precipitation.">
+<title>Figure 15.6: Water cycle. Solar energy evaporates water; gravity returns it as precipitation.</title>
+<desc>The water cycle: evaporation from the ocean rises to form clouds by condensation, precipitation falls on land, some runs off to the sea, some percolates down to the water table, and plants return water by transpiration.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u15-water-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="10" y="206" width="250" height="84" rx="0" class="soft"/><text x="135" y="246" class="t sm" text-anchor="middle">Ocean: over 97% of the water</text><rect x="262" y="206" width="248" height="84" rx="0" class="soft"/><line x1="262" y1="258" x2="510" y2="258" class="mu" stroke-width="1" stroke-dasharray="4 4"/><text x="500" y="274" class="t sm mu" text-anchor="end">water table</text><ellipse cx="46" cy="40" rx="12" ry="12" class="" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="46.0" y1="25.0" x2="46.0" y2="18.0" class="mu" stroke-width="1"/><line x1="46.0" y1="55.0" x2="46.0" y2="62.0" class="mu" stroke-width="1"/><line x1="31.0" y1="40.0" x2="24.0" y2="40.0" class="mu" stroke-width="1"/><line x1="61.0" y1="40.0" x2="68.0" y2="40.0" class="mu" stroke-width="1"/><line x1="56.5" y1="50.5" x2="61.400000000000006" y2="55.400000000000006" class="mu" stroke-width="1"/><line x1="35.5" y1="50.5" x2="30.599999999999998" y2="55.400000000000006" class="mu" stroke-width="1"/><line x1="56.5" y1="29.5" x2="61.400000000000006" y2="24.599999999999998" class="mu" stroke-width="1"/><line x1="35.5" y1="29.5" x2="30.599999999999998" y2="24.599999999999998" class="mu" stroke-width="1"/><text x="46" y="76" class="t sm" text-anchor="middle">Sun</text><line x1="80" y1="200" x2="80" y2="150" class="ac" stroke-width="1.5" marker-end="url(#b11u15-water-ac)"/><line x1="130" y1="200" x2="130" y2="150" class="ac" stroke-width="1.5" marker-end="url(#b11u15-water-ac)"/><line x1="180" y1="200" x2="180" y2="150" class="ac" stroke-width="1.5" marker-end="url(#b11u15-water-ac)"/><text x="130" y="138" class="t sm" text-anchor="middle">Evaporation</text><path d="M190,146 Q215,100 262,80" class="ac" stroke-width="1.5" fill="none" marker-end="url(#b11u15-water-ac)"/><ellipse cx="290" cy="60" rx="34" ry="20" class="soft" stroke-width="1.5"/><ellipse cx="325" cy="50" rx="36" ry="24" class="soft" stroke-width="1.5"/><ellipse cx="362" cy="62" rx="32" ry="18" class="soft" stroke-width="1.5"/><text x="325" y="24" class="t sm" text-anchor="middle">Condensation</text><line x1="300" y1="88" x2="294" y2="128" class="ac" stroke-width="1.5" stroke-dasharray="4 4"/><line x1="325" y1="88" x2="319" y2="128" class="ac" stroke-width="1.5" stroke-dasharray="4 4"/><line x1="350" y1="88" x2="344" y2="128" class="ac" stroke-width="1.5" stroke-dasharray="4 4"/><text x="290" y="146" class="t sm" text-anchor="start">Precipitation</text><rect x="456" y="150" width="10" height="56" rx="0" class="soft"/><ellipse cx="461" cy="128" rx="34" ry="28" class="soft" stroke-width="1.5"/><line x1="461" y1="94" x2="461" y2="66" class="ac" stroke-width="1.5" marker-end="url(#b11u15-water-ac)"/><text x="500" y="54" class="t sm" text-anchor="end">Transpiration</text><line x1="296" y1="200" x2="222" y2="200" class="ac" stroke-width="1.5" marker-end="url(#b11u15-water-ac)"/><text x="260" y="192" class="t sm" text-anchor="middle">Run-off</text><line x1="340" y1="212" x2="340" y2="250" class="ac" stroke-width="1.5" marker-end="url(#b11u15-water-ac)"/><text x="348" y="236" class="t sm" text-anchor="start">Percolation</text>
+</svg>

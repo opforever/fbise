@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15 604.8 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The two phases of the Pacific pattern, with the direction of the warm water.">
+<title>The two phases of the Pacific pattern, with the direction of the warm water.</title>
+<desc>Two panels of the Pacific Ocean. In La Niña, arrows point west and the warm water sits near Southeast Asia. In El Niño, arrows point east and the warm water sits near South America.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u13-long-q3-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs><text x="140" y="22" text-anchor="middle" class="t">La Niña (cold phase)</text><rect x="20" y="60" width="240" height="120" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="80" cy="120" rx="50" ry="22" class="acf"/><text x="80" y="160" text-anchor="middle" class="t sm">warm water</text><text x="205" y="125" text-anchor="middle" class="t sm mu">cooler water</text><text x="80" y="205" text-anchor="middle" class="t sm">Southeast Asia</text><text x="205" y="205" text-anchor="middle" class="t sm">South America</text><line x1="220" y1="44" x2="60" y2="44" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u13-long-q3-arr)"/><text x="400" y="22" text-anchor="middle" class="t">El Niño (warm phase)</text><rect x="280" y="60" width="240" height="120" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="440" cy="120" rx="50" ry="22" class="acf"/><text x="440" y="160" text-anchor="middle" class="t sm">warm water</text><text x="335" y="125" text-anchor="middle" class="t sm mu">cooler water</text><text x="340" y="205" text-anchor="middle" class="t sm">Southeast Asia</text><text x="465" y="205" text-anchor="middle" class="t sm">South America</text><line x1="260" y1="44" x2="420" y2="44" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u13-long-q3-arr)"/><text x="270" y="240" text-anchor="middle" class="t sm mu">Arrows show the direction the warm surface water moves.</text>
+</svg>

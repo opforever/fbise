@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12.72 582.4 237.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Electron diffraction. A beam of electrons from an electron gun passes through a very thin graphite film. The electrons that reach the fluorescent screen form a pattern of bright concentric rings.">
+<title>Electron diffraction. A beam of electrons from an electron gun passes through a very thin graphite film. The electrons that reach the fluorescent screen form a pattern of bright concentric rings.</title>
+<desc>An electron gun fires a beam through a thin graphite film; diffracted beams spread to a fluorescent screen where concentric rings appear</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u21-ed-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="20" y="88" width="68" height="34" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="54" y="144" class="t sm" text-anchor="middle">electron gun</text><text x="54" y="158" class="t sm mu" text-anchor="middle">(p.d. V)</text><line x1="88" y1="105" x2="228" y2="105" stroke="currentColor" stroke-width="1.5" marker-end="url(#u21-ed-arr)"/><text x="158" y="96" class="t sm" text-anchor="middle">electron beam</text><rect x="234" y="55" width="6" height="100" class="ink"/><text x="237" y="44" class="t sm" text-anchor="middle">thin graphite film</text><line x1="240" y1="105" x2="400" y2="69" class="mu" stroke-width="1" stroke-dasharray="5 3"/><line x1="240" y1="105" x2="400" y2="141" class="mu" stroke-width="1" stroke-dasharray="5 3"/><line x1="240" y1="105" x2="400" y2="35" class="mu" stroke-width="1" stroke-dasharray="5 3"/><line x1="240" y1="105" x2="400" y2="175" class="mu" stroke-width="1" stroke-dasharray="5 3"/><line x1="240" y1="105" x2="400" y2="105" stroke="currentColor" stroke-width="1.5"/><line x1="400" y1="22" x2="400" y2="188" stroke="currentColor" stroke-width="2.5"/><text x="400" y="204" class="t sm" text-anchor="middle">fluorescent screen</text><circle cx="470" cy="105" r="13" fill="none" class="ac" stroke-width="2.5"/><circle cx="470" cy="105" r="26" fill="none" class="ac" stroke-width="2.5"/><circle cx="470" cy="105" r="39" fill="none" class="ac" stroke-width="2.5"/><circle cx="470" cy="105" r="3" class="acf"/><text x="470" y="58" class="t sm" text-anchor="middle">front view</text><text x="470" y="164" class="t sm" text-anchor="middle">diffraction rings</text>
+</svg>

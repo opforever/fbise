@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -20.04 604.8 374.08" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fig 2.1 A simple galvanic (Daniell) cell. Electrons flow through the wire from zinc to copper; ions move through the salt bridge.">
+<title>Fig 2.1 A simple galvanic (Daniell) cell. Electrons flow through the wire from zinc to copper; ions move through the salt bridge.</title>
+<desc>Two beakers joined by a salt bridge. Left: zinc rod in zinc sulphate solution, labelled anode, negative. Right: copper rod in copper sulphate solution, labelled cathode, positive. A wire through a voltmeter joins the rods and electrons flow from zinc to copper.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="s-galv-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="42" y="180" width="166" height="118" class="soft"/><path d="M40,150 L40,300 L210,300 L210,150" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="332" y="180" width="166" height="118" class="soft"/><path d="M330,150 L330,300 L500,300 L500,150" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M150,250 L150,112 L390,112 L390,250 L372,250 L372,130 L168,130 L168,250 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="270" y="104" class="t" text-anchor="middle">Salt bridge (KCl or KNO₃ in agar gel)</text><text x="222" y="148" class="t sm">← Cl⁻</text><text x="284" y="148" class="t sm">K⁺ →</text><rect x="92" y="95" width="18" height="165" class="muf"/><rect x="418" y="95" width="18" height="165" class="muf"/><path d="M101,95 L101,40 L252,40 M288,40 L427,40 L427,95" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="270" cy="40" r="18" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270" y="45" class="t" text-anchor="middle">V</text><line x1="140" y1="28" x2="215" y2="28" class="ac" stroke-width="1.5" marker-end="url(#s-galv-arr)"/><line x1="325" y1="28" x2="400" y2="28" class="ac" stroke-width="1.5" marker-end="url(#s-galv-arr)"/><text x="178" y="20" class="t ac" text-anchor="middle">e⁻ flow</text><text x="362" y="20" class="t ac" text-anchor="middle">e⁻ flow</text><text x="109" y="64" class="t">Zn anode (−)</text><text x="419" y="64" class="t" text-anchor="end">Cu cathode (+)</text><text x="50" y="222" class="t">Zn²⁺</text><text x="50" y="250" class="t">SO₄²⁻</text><text x="456" y="222" class="t">Cu²⁺</text><text x="456" y="250" class="t">SO₄²⁻</text><text x="125" y="290" class="t mu" text-anchor="middle">ZnSO₄(aq), 1 M</text><text x="415" y="290" class="t mu" text-anchor="middle">CuSO₄(aq), 1 M</text><text x="125" y="322" class="t" text-anchor="middle">Zn → Zn²⁺ + 2e⁻ (oxidation)</text><text x="415" y="322" class="t" text-anchor="middle">Cu²⁺ + 2e⁻ → Cu (reduction)</text>
+</svg>

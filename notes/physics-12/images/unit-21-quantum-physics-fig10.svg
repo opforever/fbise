@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -11.76 582.4 219.52" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Set-up for obtaining a spectrum. Light from the gas passes through a slit and a lens; the prism (or diffraction grating) separates the wavelengths into separate lines on the detector.">
+<title>Set-up for obtaining a spectrum. Light from the gas passes through a slit and a lens; the prism (or diffraction grating) separates the wavelengths into separate lines on the detector.</title>
+<desc>A gas discharge tube, a slit, a lens, a prism and a detector screen with several separate spectral lines</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="24" y="52" width="22" height="98" rx="10" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="35" y="170" class="t sm" text-anchor="middle">gas in</text><text x="35" y="184" class="t sm" text-anchor="middle">tube</text><line x1="46" y1="100" x2="97" y2="100" stroke="currentColor" stroke-width="1.5"/><line x1="100" y1="58" x2="100" y2="95" stroke="currentColor" stroke-width="4"/><line x1="100" y1="105" x2="100" y2="142" stroke="currentColor" stroke-width="4"/><text x="100" y="48" class="t sm" text-anchor="middle">slit</text><ellipse cx="140" cy="100" rx="7" ry="36" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="140" y="52" class="t sm" text-anchor="middle">lens</text><line x1="103" y1="100" x2="133" y2="100" stroke="currentColor" stroke-width="1.5"/><line x1="147" y1="100" x2="214" y2="100" stroke="currentColor" stroke-width="1.5"/><polygon points="188,152 292,152 240,62" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="240" y="172" class="t sm" text-anchor="middle">prism (or grating)</text><line x1="214" y1="100" x2="262" y2="108" stroke="currentColor" stroke-width="1.5"/><line x1="262" y1="108" x2="468" y2="40" class="mu" stroke-width="1"/><line x1="462" y1="40" x2="474" y2="40" class="ac" stroke-width="3"/><line x1="262" y1="108" x2="468" y2="78" class="mu" stroke-width="1"/><line x1="462" y1="78" x2="474" y2="78" class="ac" stroke-width="3"/><line x1="262" y1="108" x2="468" y2="118" class="mu" stroke-width="1"/><line x1="462" y1="118" x2="474" y2="118" class="ac" stroke-width="3"/><line x1="262" y1="108" x2="468" y2="152" class="mu" stroke-width="1"/><line x1="462" y1="152" x2="474" y2="152" class="ac" stroke-width="3"/><line x1="478" y1="26" x2="478" y2="170" stroke="currentColor" stroke-width="2.5"/><text x="478" y="188" class="t sm" text-anchor="middle">detector</text>
+</svg>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.4 582.4 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.29: the cyclic quadrilateral PQRS with centre O , \angle POQ=100^\circ and \angle QRS=120^\circ .">
+<title>Figure 10.29: the cyclic quadrilateral PQRS with centre O , \angle POQ=100^\circ and \angle QRS=120^\circ .</title>
+<desc>A circle with centre O and a quadrilateral PQRS inscribed in it with P on the left, Q at the bottom, R on the right and S at the top right. The radii OP and OQ and the chord SQ are drawn lightly. The angle POQ is marked 100 degrees and the angle QRS is marked 120 degrees.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<circle cx="260" cy="125" r="90" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<polygon points="171.4,140.6 290.8,209.6 349.7,132.8 317.9,56.1" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="260" y1="125" x2="171.4" y2="140.6" class="mu" stroke-width="1"/>
+<line x1="260" y1="125" x2="290.8" y2="209.6" class="mu" stroke-width="1"/>
+<line x1="317.9" y1="56.1" x2="290.8" y2="209.6" class="mu" stroke-width="1"/>
+<path d="M240.3,128.5 A20,20 0 0 0 266.8,143.8" fill="none" class="ac" stroke-width="1"/>
+<text x="242.5" y="159.3" class="t sm" text-anchor="end">100°</text>
+<path d="M341.2,112.5 A22,22 0 0 0 336.3,150.3" fill="none" class="ac" stroke-width="1"/>
+<text x="308" y="131.4" class="t sm" text-anchor="end">120°</text>
+<circle cx="260" cy="125" r="3" class="ink"/>
+<circle cx="171.4" cy="140.6" r="3" class="ink"/>
+<circle cx="290.8" cy="209.6" r="3" class="ink"/>
+<circle cx="349.7" cy="132.8" r="3" class="ink"/>
+<circle cx="317.9" cy="56.1" r="3" class="ink"/>
+<text x="160.5" y="147" class="t" text-anchor="end">P</text>
+<text x="295.2" y="226.3" class="t" text-anchor="start">Q</text>
+<text x="360.6" y="138.3" class="t" text-anchor="start">R</text>
+<text x="324.9" y="52.1" class="t" text-anchor="start">S</text>
+<text x="257.9" y="117.7" class="t" text-anchor="middle">O</text>
+
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -12 627.2 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 13.1: Volcanic eruption in 2018 near Antigua, Guatemala, Central America. Dust, ash and sulfur dioxide cool the surface for a short time, while the CO X 2 released adds to the greenhouse effect over time.">
+<title>Figure 13.1: Volcanic eruption in 2018 near Antigua, Guatemala, Central America. Dust, ash and sulfur dioxide cool the surface for a short time, while the CO X 2 released adds to the greenhouse effect over time.</title>
+<desc>A volcano with a plume above it. An arrow from the Sun stops at the plume, labelled as blocked sunlight causing temporary cooling. A label notes that carbon dioxide released adds to the greenhouse effect over time.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u13-vo-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><circle cx="52" cy="34" r="12" class="muf"/><line x1="69.0" y1="34.0" x2="75.0" y2="34.0" class="mu" stroke-width="1"/><line x1="64.0208152801713" y1="46.020815280171306" x2="68.2634559672906" y2="50.2634559672906" class="mu" stroke-width="1"/><line x1="52.0" y1="51.0" x2="52.0" y2="57.0" class="mu" stroke-width="1"/><line x1="39.979184719828694" y1="46.020815280171306" x2="35.7365440327094" y2="50.2634559672906" class="mu" stroke-width="1"/><line x1="35.0" y1="34.0" x2="29.0" y2="34.0" class="mu" stroke-width="1"/><line x1="39.97918471982869" y1="21.979184719828694" x2="35.7365440327094" y2="17.736544032709407" class="mu" stroke-width="1"/><line x1="52.0" y1="17.0" x2="51.99999999999999" y2="11.0" class="mu" stroke-width="1"/><line x1="64.0208152801713" y1="21.979184719828687" x2="68.26345596729058" y2="17.736544032709403" class="mu" stroke-width="1"/><text x="52" y="66" class="t sm" text-anchor="middle">Sun</text><path d="M150,190 L228,112 L252,112 L330,190 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="240" cy="90" rx="52" ry="24" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="72" y1="44" x2="188" y2="84" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u13-vo-a)"/><line x1="294" y1="86" x2="330" y2="86" class="mu" stroke-width="1"/><text x="336" y="82" class="t" text-anchor="start">ash, dust and sulfur dioxide</text><text x="336" y="98" class="t sm" text-anchor="start">block sunlight: temporary cooling</text><line x1="252" y1="114" x2="330" y2="134" class="mu" stroke-width="1"/><text x="336" y="134" class="t ac" text-anchor="start">CO₂ released:</text><text x="336" y="150" class="t sm" text-anchor="start">adds to the greenhouse effect over time</text>
+</svg>

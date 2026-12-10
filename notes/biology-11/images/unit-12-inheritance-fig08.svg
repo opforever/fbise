@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 12.4: Blood transfusion model.">
+<title>Figure 12.4: Blood transfusion model.</title>
+<desc>Four circles O, A, B and AB. Arrows go from O to A, from O to B and from O to AB, and from A and from B to AB.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u12-trans-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><circle cx="260" cy="40" r="22" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="260" y="45" class="t" text-anchor="middle">O</text><circle cx="130" cy="125" r="22" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="130" y="130" class="t" text-anchor="middle">A</text><circle cx="390" cy="125" r="22" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="390" y="130" class="t" text-anchor="middle">B</text><circle cx="260" cy="210" r="22" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="260" y="215" class="t" text-anchor="middle">AB</text><line x1="245" y1="58" x2="145" y2="108" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u12-trans-ink)"/><line x1="275" y1="58" x2="375" y2="108" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u12-trans-ink)"/><line x1="260" y1="64" x2="260" y2="184" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u12-trans-ink)"/><line x1="145" y1="142" x2="240" y2="194" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u12-trans-ink)"/><line x1="375" y1="142" x2="280" y2="194" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u12-trans-ink)"/><text x="292" y="36" class="t">universal donor (O negative)</text><text x="292" y="230" class="t">universal recipient (AB positive)</text><text x="12" y="20" class="t sm mu">arrow: blood can be given from</text><text x="12" y="36" class="t sm mu">the donor to the recipient</text>
+</svg>

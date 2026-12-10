@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -14.1 604.8 263.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The cosmic distance ladder.">
+<title>The cosmic distance ladder.</title>
+<desc>Four rising steps: parallax, Cepheid variables, Type Ia supernovae and Hubble&#x27;s law</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="u23-lq2-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<rect x="15" y="145" width="125" height="40" class="soft"/>
+<text x="23" y="163" class="t sm ac">Parallax</text>
+<text x="23" y="177" class="t sm">nearby stars</text>
+<rect x="143" y="105" width="125" height="80" class="soft"/>
+<text x="151" y="123" class="t sm ac">Cepheid variables</text>
+<text x="151" y="137" class="t sm">nearby galaxies</text>
+<text x="151" y="151" class="t sm mu">(up to about 10⁸ ly)</text>
+<rect x="271" y="65" width="125" height="120" class="soft"/>
+<text x="279" y="83" class="t sm ac">Type Ia supernovae</text>
+<text x="279" y="97" class="t sm">distant galaxies</text>
+<text x="279" y="111" class="t sm mu">(billions of ly)</text>
+<rect x="399" y="25" width="125" height="160" class="soft"/>
+<text x="407" y="43" class="t sm ac">Hubble's law</text>
+<text x="407" y="57" class="t sm">(red shift)</text>
+<text x="407" y="71" class="t sm mu">farthest galaxies</text>
+<line x1="15" y1="205" x2="527" y2="205" stroke="currentColor" stroke-width="1" marker-end="url(#u23-lq2-arr)"/>
+<text x="270" y="226" class="t sm" text-anchor="middle">distance increases; each method is calibrated by the one before it</text>
+
+</svg>

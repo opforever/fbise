@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -21 604.8 392" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 14.12: Continental drift in the last 225 million years. One land mass breaks up and the pieces move apart, so that species on separated land masses evolve separately. Schematic outlines, not accurate maps.">
+<title>Figure 14.12: Continental drift in the last 225 million years. One land mass breaks up and the pieces move apart, so that species on separated land masses evolve separately. Schematic outlines, not accurate maps.</title>
+<desc>Four panels in time order: 225 million years ago one large land mass; 150 million years ago two land masses; 65 million years ago six separate land masses; nowadays the separate continents.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u14-drift-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><g transform="translate(10,10)"><rect x="0" y="0" width="240" height="130" rx="8" fill="none" class="mu" stroke-width="1"/><polygon points="50,35 120,22 190,30 210,60 180,100 120,118 70,98 45,65" class="soft" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></g><text x="130" y="162" class="t" text-anchor="middle">225 million years ago</text><g transform="translate(290,10)"><rect x="0" y="0" width="240" height="130" rx="8" fill="none" class="mu" stroke-width="1"/><polygon points="45,22 160,22 175,48 100,56 50,48" class="soft" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><polygon points="60,68 180,66 190,108 120,120 70,100" class="soft" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></g><text x="410" y="162" class="t" text-anchor="middle">150 million years ago</text><g transform="translate(10,190)"><rect x="0" y="0" width="240" height="130" rx="8" fill="none" class="mu" stroke-width="1"/><polygon points="40,25 90,22 100,48 55,55" class="soft" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><polygon points="110,22 200,25 205,50 125,52" class="soft" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><polygon points="55,70 85,72 82,110 65,118" class="soft" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><polygon points="100,66 140,64 145,100 115,108" class="soft" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><polygon points="160,80 172,84 166,96" class="soft" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><polygon points="175,100 215,102 210,118 170,116" class="soft" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></g><text x="130" y="342" class="t" text-anchor="middle">65 million years ago</text><g transform="translate(290,190)"><rect x="0" y="0" width="240" height="130" rx="8" fill="none" class="mu" stroke-width="1"/><polygon points="30,25 80,20 95,45 70,65 45,60" class="soft" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><polygon points="62,72 85,75 80,105 66,120 60,95" class="soft" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><polygon points="110,20 205,22 215,55 170,60 130,50" class="soft" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><polygon points="112,62 150,58 158,90 140,112 122,92" class="soft" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><polygon points="185,85 215,85 212,105 188,104" class="soft" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></g><text x="410" y="342" class="t" text-anchor="middle">nowadays</text><line x1="254" y1="76" x2="284" y2="76" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u14-drift-arr)"/><line x1="254" y1="256" x2="284" y2="256" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u14-drift-arr)"/>
+</svg>

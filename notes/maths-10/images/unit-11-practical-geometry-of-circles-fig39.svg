@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-23.556 -17.208 439.712 321.216" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The dotted circle on OA as diameter cuts the given circle at the points of contact B and C .">
+<title>The dotted circle on OA as diameter cuts the given circle at the points of contact B and C .</title>
+<desc>A circle of radius 3 cm with centre O, an outside point A at 5.8 cm, the dotted circle on OA as diameter and the two tangents AB and AC.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="143.4" cy="143.4" r="113.4" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="253" cy="143.4" r="109.6" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="143.4" y1="143.4" x2="362.6" y2="143.4" stroke="currentColor" stroke-width="1.5"/><line x1="202.1" y1="46.3" x2="362.6" y2="143.4" class="ac" stroke-width="2.5"/><line x1="202.1" y1="240.5" x2="362.6" y2="143.4" class="ac" stroke-width="2.5"/><line x1="143.4" y1="143.4" x2="202.1" y2="46.3" stroke="currentColor" stroke-width="1"/><line x1="143.4" y1="143.4" x2="202.1" y2="240.5" stroke="currentColor" stroke-width="1"/><polyline points="198.4,52.3 204.4,56 208,50" fill="none" stroke="currentColor" stroke-width="1"/><polyline points="198.4,234.5 204.4,230.8 208,236.8" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="143.4" cy="143.4" r="3" class="ink"/><text x="132.4" y="147.9" class="t" text-anchor="end">O</text><circle cx="362.6" cy="143.4" r="3" class="ink"/><text x="373.6" y="147.9" class="t" text-anchor="start">A</text><circle cx="253" cy="143.4" r="3" class="ink"/><text x="257.1" y="159.2" class="t" text-anchor="middle">M</text><circle cx="202.1" cy="46.3" r="3" class="ink"/><text x="200.1" y="40" class="t" text-anchor="middle">B</text><circle cx="202.1" cy="240.5" r="3" class="ink"/><text x="200" y="256.8" class="t" text-anchor="middle">C</text><text x="198.2" y="137.9" class="t sm mu" text-anchor="middle">5.8 cm</text>
+</svg>

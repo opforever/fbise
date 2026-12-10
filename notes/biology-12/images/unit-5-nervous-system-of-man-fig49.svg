@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -16.32 604.8 304.64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 5.16: Organisation of the human nervous system (simplified)">
+<title>Figure 5.16: Organisation of the human nervous system (simplified)</title>
+<desc>Tree diagram: the nervous system divides into the central nervous system (brain and spinal cord) and the peripheral nervous system (sensory and motor neurons, with somatic and autonomic divisions).</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="190" y="12" width="140" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="34" class="t" text-anchor="middle">Nervous system</text><line x1="260" y1="46" x2="260" y2="70" stroke="currentColor" stroke-width="1.5" /><line x1="130" y1="70" x2="390" y2="70" stroke="currentColor" stroke-width="1.5" /><line x1="130" y1="70" x2="130" y2="80" stroke="currentColor" stroke-width="1.5" /><line x1="390" y1="70" x2="390" y2="80" stroke="currentColor" stroke-width="1.5" /><rect x="45" y="80" width="170" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="130" y="102" class="t" text-anchor="middle">Central nervous system</text><rect x="305" y="80" width="170" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="390" y="102" class="t" text-anchor="middle">Peripheral nervous system</text><line x1="130" y1="114" x2="130" y2="134" stroke="currentColor" stroke-width="1.5" /><line x1="70" y1="134" x2="195" y2="134" stroke="currentColor" stroke-width="1.5" /><line x1="70" y1="134" x2="70" y2="150" stroke="currentColor" stroke-width="1.5" /><line x1="195" y1="134" x2="195" y2="150" stroke="currentColor" stroke-width="1.5" /><rect x="12" y="150" width="116" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="70" y="174" class="t" text-anchor="middle">Brain</text><text x="70" y="192" class="t sm" text-anchor="middle">controls responses</text><rect x="140" y="150" width="116" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="198" y="174" class="t" text-anchor="middle">Spinal cord</text><text x="198" y="192" class="t sm" text-anchor="middle">reflexes, conduction</text><line x1="390" y1="114" x2="390" y2="134" stroke="currentColor" stroke-width="1.5" /><line x1="330" y1="134" x2="450" y2="134" stroke="currentColor" stroke-width="1.5" /><line x1="330" y1="134" x2="330" y2="150" stroke="currentColor" stroke-width="1.5" /><line x1="450" y1="134" x2="450" y2="150" stroke="currentColor" stroke-width="1.5" /><rect x="275" y="150" width="110" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="330" y="174" class="t" text-anchor="middle">Sensory neurons</text><text x="330" y="192" class="t sm" text-anchor="middle">receptors to CNS</text><rect x="395" y="150" width="110" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="450" y="174" class="t" text-anchor="middle">Motor neurons</text><text x="450" y="192" class="t sm" text-anchor="middle">CNS to effectors</text><line x1="450" y1="206" x2="450" y2="216" stroke="currentColor" stroke-width="1.5" /><rect x="385" y="216" width="120" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="445" y="236" class="t" text-anchor="middle">Somatic and</text><text x="445" y="252" class="t" text-anchor="middle">autonomic</text>
+</svg>

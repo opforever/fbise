@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -17.4 582.4 324.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The direct common tangents EG and FH (accent) are parallel to AB and 3\,\text{cm} from it.">
+<title>The direct common tangents EG and FH (accent) are parallel to AB and 3\,\text{cm} from it.</title>
+<desc>Two equal circles of radius 3 cm with centres 6 cm apart, joined by two parallel direct common tangents EG and FH.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="145" cy="145" r="115" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="375" cy="145" r="115" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="145" y1="145" x2="375" y2="145" stroke="currentColor" stroke-width="1.5"/><line x1="99" y1="30" x2="421" y2="30" class="ac" stroke-width="2.5"/><line x1="99" y1="260" x2="421" y2="260" class="ac" stroke-width="2.5"/><line x1="145" y1="30" x2="145" y2="260" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="375" y1="30" x2="375" y2="260" class="mu" stroke-width="1" stroke-dasharray="4 3"/><polyline points="152,145 152,138 145,138" fill="none" stroke="currentColor" stroke-width="1"/><polyline points="368,145 368,138 375,138" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="145" cy="30" r="3" class="ink"/><text x="137.2" y="26.7" class="t" text-anchor="end">E</text><circle cx="145" cy="260" r="3" class="ink"/><text x="136.5" y="273" class="t" text-anchor="end">F</text><circle cx="375" cy="30" r="3" class="ink"/><text x="382.8" y="26.7" class="t" text-anchor="start">G</text><circle cx="375" cy="260" r="3" class="ink"/><text x="383.5" y="273" class="t" text-anchor="start">H</text><circle cx="145" cy="145" r="3" class="ink"/><circle cx="375" cy="145" r="3" class="ink"/><text x="137.2" y="157.3" class="t" text-anchor="end">A</text><text x="382.8" y="157.3" class="t" text-anchor="start">B</text>
+</svg>

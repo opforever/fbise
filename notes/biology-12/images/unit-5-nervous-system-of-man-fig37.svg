@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -19.8 582.4 369.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 5.26: A taste bud on the tongue. Chemicals from food enter through the taste pore and stimulate the taste cells (accent).">
+<title>Figure 5.26: A taste bud on the tongue. Chemicals from food enter through the taste pore and stimulate the taste cells (accent).</title>
+<desc>Flask-shaped taste bud with a taste pore at the surface, taste hairs projecting from taste cells, and a taste nerve leaving the base</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u05-tb526-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b12u05-tb526-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="b12u05-tb526-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><path d="M30,100 L150,100 L150,86 L330,86 L330,100 L450,100" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M200,86 C186,130 184,190 224,222 L296,222 C336,190 334,130 320,86 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="250" y="80" width="20" height="10" rx="0" class="soft"/><ellipse cx="222" cy="150" rx="8" ry="44" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="222" cy="160" r="3.5" class="acf"/><line x1="222" y1="106" x2="214.5" y2="76" stroke="currentColor" stroke-width="1"/><ellipse cx="246" cy="150" rx="8" ry="44" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="246" cy="160" r="3.5" class="acf"/><line x1="246" y1="106" x2="243.5" y2="76" stroke="currentColor" stroke-width="1"/><ellipse cx="274" cy="150" rx="8" ry="44" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="274" cy="160" r="3.5" class="acf"/><line x1="274" y1="106" x2="276.5" y2="76" stroke="currentColor" stroke-width="1"/><ellipse cx="298" cy="150" rx="8" ry="44" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="298" cy="160" r="3.5" class="acf"/><line x1="298" y1="106" x2="305.5" y2="76" stroke="currentColor" stroke-width="1"/><path d="M206,120 C200,160 204,196 232,214" class="mu" fill="none" stroke-width="1"/><path d="M314,120 C320,160 316,196 288,214" class="mu" fill="none" stroke-width="1"/><circle cx="210" cy="40" r="3.5" class="ink"/><circle cx="250" cy="28" r="3.5" class="ink"/><circle cx="292" cy="44" r="3.5" class="ink"/><circle cx="330" cy="32" r="3.5" class="ink"/><line x1="250" y1="34" x2="250" y2="64" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u05-tb526-a)"/><path d="M246,222 L246,290 L330,310" class="ac" fill="none" stroke-width="1.5"/><path d="M274,222 L274,290 L330,310" class="ac" fill="none" stroke-width="1.5"/><text x="350" y="40" class="t" text-anchor="start">Food chemicals</text><line x1="298" y1="42" x2="344" y2="38" class="mu" stroke-width="1"/><text x="350" y="82" class="t" text-anchor="start">Taste pore</text><line x1="272" y1="84" x2="344" y2="80" class="mu" stroke-width="1"/><text x="20" y="60" class="t" text-anchor="start">Taste hairs</text><line x1="238" y1="80" x2="96" y2="62" class="mu" stroke-width="1"/><text x="350" y="150" class="t" text-anchor="start">Taste cell</text><line x1="306" y1="150" x2="344" y2="150" class="mu" stroke-width="1"/><text x="20" y="150" class="t" text-anchor="start">Taste bud</text><line x1="188" y1="150" x2="92" y2="150" class="mu" stroke-width="1"/><text x="350" y="312" class="t" text-anchor="start">Taste nerve to brain</text>
+</svg>

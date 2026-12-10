@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -8.52 582.4 159.04" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ionisation of HCl in water: HCl (acid) and Cl X − (conjugate base) are one pair, H X 2 O (base) and H X 3 O X + (conjugate acid) are the other.">
+<title>Ionisation of HCl in water: HCl (acid) and Cl X − (conjugate base) are one pair, H X 2 O (base) and H X 3 O X + (conjugate acid) are the other.</title>
+<desc>The equation HCl plus H2O in equilibrium with Cl minus plus H3O plus. Brackets join HCl with Cl minus as conjugate pair 1 and H2O with H3O plus as conjugate pair 2.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u09-conj-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="50" y="72" class="t" text-anchor="middle">HCl</text><text x="100" y="72" class="t" text-anchor="middle">+</text><text x="150" y="72" class="t" text-anchor="middle">H₂O</text><text x="255" y="72" class="t" text-anchor="middle">⇌</text><text x="350" y="72" class="t" text-anchor="middle">Cl⁻</text><text x="400" y="72" class="t" text-anchor="middle">+</text><text x="455" y="72" class="t" text-anchor="middle">H₃O⁺</text><text x="50" y="90" class="t sm mu" text-anchor="middle">acid</text><text x="150" y="90" class="t sm mu" text-anchor="middle">base</text><text x="350" y="90" class="t sm mu" text-anchor="middle">conjugate base</text><text x="455" y="90" class="t sm mu" text-anchor="middle">conjugate acid</text><path d="M50,98 L50,110 L350,110 L350,98" fill="none" class="ac" stroke-width="1.5" marker-end="url(#c11u09-conj-arr)"/><text x="200" y="130" class="t ac" text-anchor="middle">conjugate pair 1</text><path d="M150,54 L150,38 L455,38 L455,54" fill="none" class="ac" stroke-width="1.5" marker-end="url(#c11u09-conj-arr)"/><text x="302" y="28" class="t ac" text-anchor="middle">conjugate pair 2</text>
+</svg>

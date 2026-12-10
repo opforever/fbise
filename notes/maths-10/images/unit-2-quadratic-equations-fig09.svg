@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -17.4 582.4 324.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A stamp 4 cm by 5 cm on paper with a uniform border of width x on every side.">
+<title>A stamp 4 cm by 5 cm on paper with a uniform border of width x on every side.</title>
+<desc>A rectangle for the stamp inside a larger rectangular sheet. The border between them has the same width x on all four sides. The sheet is 4 plus 2x wide and 5 plus 2x long.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path class="soft" fill-rule="evenodd" d="M150 36H350V256H150Z M210 96H290V196H210Z"/><rect x="210" y="96" width="80" height="100" fill="none" stroke="currentColor" stroke-width="1.5"/><text class="t" x="250" y="142" text-anchor="middle">stamp</text><text class="t sm mu" x="250" y="160" text-anchor="middle">4 cm by 5 cm</text><text class="t ac" x="250" y="71" text-anchor="middle">x</text><text class="t ac" x="250" y="231" text-anchor="middle">x</text><text class="t ac" x="180" y="151" text-anchor="middle">x</text><text class="t ac" x="320" y="151" text-anchor="middle">x</text><text class="t" x="250" y="26" text-anchor="middle">4 + 2x</text><text class="t" x="362" y="151">5 + 2x</text>
+</svg>

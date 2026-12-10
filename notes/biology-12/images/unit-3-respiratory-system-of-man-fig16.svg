@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -15.6 627.2 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3.8: Haemoglobin. Four globin chains (two α and two β), each carrying a haem group with an iron ion (accent).">
+<title>Figure 3.8: Haemoglobin. Four globin chains (two α and two β), each carrying a haem group with an iron ion (accent).</title>
+<desc>Four circles arranged two by two, labelled alpha and beta chains, each with a small coloured rectangle for the haem group containing Fe2+.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="200" cy="90" r="46" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="190" y="84" width="20" height="14" class="acf"/><text x="170" y="66" class="t">α</text><circle cx="300" cy="80" r="46" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="290" y="74" width="20" height="14" class="acf"/><text x="270" y="56" class="t">β</text><circle cx="200" cy="190" r="46" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="190" y="184" width="20" height="14" class="acf"/><text x="170" y="166" class="t">β</text><circle cx="300" cy="180" r="46" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="290" y="174" width="20" height="14" class="acf"/><text x="270" y="156" class="t">α</text><circle cx="168" cy="72" r="2" class="ink"/><line x1="168" y1="72" x2="130" y2="72" class="mu" stroke-width="1"/><text x="124" y="76" class="t" text-anchor="end">α chain</text><circle cx="334" cy="60" r="2" class="ink"/><line x1="334" y1="60" x2="390" y2="46" class="mu" stroke-width="1"/><text x="396" y="50" class="t">β chain</text><circle cx="310" cy="186" r="2" class="ink"/><line x1="310" y1="186" x2="390" y2="180" class="mu" stroke-width="1"/><text x="396" y="184" class="t">Haem group (contains Fe²⁺)</text>
+</svg>

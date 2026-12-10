@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12.84 582.4 239.68" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3.7 (a): Explosion of a bomb into two fragments A and B. Before the explosion the momentum is zero, so after it m_1v_1+m_2v_2=0 .">
+<title>Figure 3.7 (a): Explosion of a bomb into two fragments A and B. Before the explosion the momentum is zero, so after it m_1v_1+m_2v_2=0 .</title>
+<desc>A bomb at rest before the explosion and two fragments A and B moving apart in opposite directions with velocities v1 and v2 after it</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u03-f37a-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u03-f37a-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><text x="20" y="28" class="t">Before explosion</text><circle cx="260" cy="50" r="22" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="260" y="55" class="t" text-anchor="middle">M</text><text x="300" y="55" class="t mu">v = 0</text><text x="20" y="118" class="t">After explosion</text><circle cx="190" cy="160" r="15" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="190" y="164" class="t" text-anchor="middle">A</text><text x="190" y="190" class="t" text-anchor="middle">m₁</text><circle cx="340" cy="160" r="20" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="340" y="164" class="t" text-anchor="middle">B</text><text x="340" y="196" class="t" text-anchor="middle">m₂</text><line x1="170" y1="160" x2="90" y2="160" class="ac" stroke-width="2.5" marker-end="url(#p11u03-f37a-a)"/><text x="130" y="148" class="t ac" text-anchor="middle">v₁</text><line x1="364" y1="160" x2="450" y2="160" class="ac" stroke-width="2.5" marker-end="url(#p11u03-f37a-a)"/><text x="408" y="148" class="t ac" text-anchor="middle">v₂</text>
+</svg>

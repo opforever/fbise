@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15.6 537.6 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rhombus ACBD : AB is a diagonal and CD (accent) is the other diagonal. Figures are sketches and not drawn to scale.">
+<title>Rhombus ACBD : AB is a diagonal and CD (accent) is the other diagonal. Figures are sketches and not drawn to scale.</title>
+<desc>Rhombus ACBD with diagonal AB of 15 km and angle BAD of 70 degrees</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polygon points="207.2,130.0 240.0,40.0 272.8,130.0 240.0,220.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><line x1="207.2" y1="130.0" x2="272.8" y2="130.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" class="mu"/><line x1="240.0" y1="40.0" x2="240.0" y2="220.0" stroke="currentColor" stroke-width="2.5" class="ac"/><text class="t" x="199.2" y="134.0" text-anchor="end">A</text><text class="t" x="280.8" y="134.0" text-anchor="start">B</text><text class="t" x="240.0" y="32.0" text-anchor="middle">C (satellite)</text><text class="t" x="240.0" y="238.0" text-anchor="middle">D (house)</text><text class="t" x="230.0" y="124.0" text-anchor="end">15 km</text><path d="M241.2,130.0 A34,34 0 0 1 218.9,161.9" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="249.8" y="163.8" text-anchor="middle">70°</text><text class="t ac" x="215.6" y="81.0" text-anchor="end">x</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -18 604.8 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A generalized arthropod: a segmented body (head, thorax, abdomen) covered by a chitinous exoskeleton, with jointed appendages. Figure 10.14 in the book shows a prawn, Cyclops , a butterfly and a spider.">
+<title>A generalized arthropod: a segmented body (head, thorax, abdomen) covered by a chitinous exoskeleton, with jointed appendages. Figure 10.14 in the book shows a prawn, Cyclops , a butterfly and a spider.</title>
+<desc>Top view of a jointed-legged animal with a head, a thorax carrying three pairs of jointed legs and a segmented abdomen, all covered by chitin exoskeleton.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<g transform="translate(24,0)"><ellipse cx="240" cy="215" rx="30" ry="70" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="240" cy="140" rx="26" ry="32" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="240" cy="92" rx="22" ry="22" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="214.01923788646684" y1="180" x2="265.98076211353316" y2="180" stroke="currentColor" stroke-width="1"/><line x1="210.69686929033426" y1="200" x2="269.3031307096657" y2="200" stroke="currentColor" stroke-width="1"/><line x1="210.076628477638" y1="220" x2="269.923371522362" y2="220" stroke="currentColor" stroke-width="1"/><line x1="211.97850679152424" y1="240" x2="268.02149320847576" y2="240" stroke="currentColor" stroke-width="1"/><circle cx="232" cy="88" r="2.5" class="ink"/><circle cx="248" cy="88" r="2.5" class="ink"/><path d="M232,72 Q210,48 190,40" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M248,72 Q270,48 290,40" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="214,126 170,116 130,146 106,186" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="170" cy="116" r="2" class="ink"/><circle cx="130" cy="146" r="2" class="ink"/><polyline points="266,126 310,116 350,146 374,186" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="310" cy="116" r="2" class="ink"/><circle cx="350" cy="146" r="2" class="ink"/><polyline points="214,142 170,132 130,162 106,202" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="170" cy="132" r="2" class="ink"/><circle cx="130" cy="162" r="2" class="ink"/><polyline points="266,142 310,132 350,162 374,202" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="310" cy="132" r="2" class="ink"/><circle cx="350" cy="162" r="2" class="ink"/><polyline points="214,156 170,146 130,176 106,216" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="170" cy="146" r="2" class="ink"/><circle cx="130" cy="176" r="2" class="ink"/><polyline points="266,156 310,146 350,176 374,216" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="310" cy="146" r="2" class="ink"/><circle cx="350" cy="176" r="2" class="ink"/><line x1="260" y1="92" x2="376" y2="66" class="mu" stroke-width="1"/><text x="382" y="70" class="t sm" text-anchor="start">Head</text><line x1="264" y1="142" x2="376" y2="150" class="mu" stroke-width="1"/><text x="382" y="154" class="t sm" text-anchor="start">Thorax</text><line x1="266" y1="230" x2="376" y2="232" class="mu" stroke-width="1"/><text x="382" y="236" class="t sm" text-anchor="start">Abdomen</text><line x1="150" y1="130" x2="64" y2="120" class="mu" stroke-width="1"/><text x="58" y="124" class="t sm" text-anchor="end">Jointed</text><text x="58" y="137" class="t sm" text-anchor="end">appendage</text><line x1="211" y1="230" x2="64" y2="232" class="mu" stroke-width="1"/><text x="58" y="236" class="t sm" text-anchor="end">Chitin</text><text x="58" y="249" class="t sm" text-anchor="end">exoskeleton</text></g>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-20.76 -20.76 387.52 387.52" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A traced circle: the right bisectors of the chords AB and BC meet at the centre O .">
+<title>A traced circle: the right bisectors of the chords AB and BC meet at the centre O .</title>
+<desc>A traced circle with three points A, B and C and the right bisectors of AB and BC meeting at the centre O.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="173" cy="173" r="143" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="112.6,43.4 307.4,124.1 148.2,313.8" fill="none" stroke="currentColor" stroke-width="1"/><line x1="210" y1="83.7" x2="173" y2="173" class="mu" stroke-width="1" stroke-dasharray="4 3"/><polyline points="215.5,86 217.8,80.5 212.3,78.2" fill="none" stroke="currentColor" stroke-width="1"/><line x1="227.8" y1="219" x2="173" y2="173" class="mu" stroke-width="1" stroke-dasharray="4 3"/><polyline points="223.9,223.6 228.5,227.4 232.4,222.8" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="112.6" cy="43.4" r="3" class="ink"/><text x="107.9" y="37.9" class="t" text-anchor="end">A</text><circle cx="307.4" cy="124.1" r="3" class="ink"/><text x="317.7" y="124.8" class="t" text-anchor="start">B</text><circle cx="148.2" cy="313.8" r="3" class="ink"/><text x="146.3" y="329.2" class="t" text-anchor="middle">C</text><circle cx="173" cy="173" r="3" class="acf"/><text x="183.4" y="183.5" class="t ac" text-anchor="start">O</text>
+</svg>

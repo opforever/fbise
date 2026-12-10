@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -10.56 604.8 197.12" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 13.14: Structure of prokaryotic RNA polymerase. The core enzyme has two α, a β and a β′ subunit; with the σ (sigma) factor it is the holoenzyme.">
+<title>Figure 13.14: Structure of prokaryotic RNA polymerase. The core enzyme has two α, a β and a β′ subunit; with the σ (sigma) factor it is the holoenzyme.</title>
+<desc>Five circles: two alpha subunits, a beta subunit and a beta prime subunit grouped as the core enzyme, and a separate sigma factor; core plus sigma is the holoenzyme.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="70" cy="56" r="28" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="70" y="62" class="t" text-anchor="middle">α</text><circle cx="140" cy="56" r="28" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="140" y="62" class="t" text-anchor="middle">α</text><circle cx="210" cy="56" r="28" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="210" y="62" class="t" text-anchor="middle">β</text><circle cx="280" cy="56" r="28" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="280" y="62" class="t" text-anchor="middle">β′</text><circle cx="390" cy="56" r="28" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="390" y="62" class="t" text-anchor="middle">σ</text><path d="M42,100 L42,108 L308,108 L308,100" fill="none" class="mu" stroke-width="1"/><text x="175" y="126" class="t" text-anchor="middle">core enzyme (2 α + β + β′)</text><path d="M42,138 L42,146 L418,146 L418,138" fill="none" class="mu" stroke-width="1"/><text x="230" y="164" class="t" text-anchor="middle">holoenzyme = core enzyme + sigma factor</text><text x="390" y="22" class="t" text-anchor="middle">sigma factor</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.8 582.4 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 1.23: Peroxisome. A single membrane encloses the enzyme-rich matrix and a crystalline core.">
+<title>Figure 1.23: Peroxisome. A single membrane encloses the enzyme-rich matrix and a crystalline core.</title>
+<desc>A peroxisome drawn as a round vesicle with a single membrane, a matrix containing enzymes and a dark crystalline core in the middle.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="160" cy="115" r="84" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="160" cy="115" r="78" fill="none" stroke="currentColor" stroke-width="1"/><path d="M126,97 L152,75 L190,85 L202,121 L176,153 L134,145 L116,119 Z" class="muf" stroke="currentColor" stroke-width="1.5"/><circle cx="98" cy="85" r="2.5" class="ink"/><circle cx="220" cy="71" r="2.5" class="ink"/><circle cx="104" cy="151" r="2.5" class="ink"/><circle cx="218" cy="155" r="2.5" class="ink"/><circle cx="148" cy="51" r="2.5" class="ink"/><circle cx="168" cy="177" r="2.5" class="ink"/><line x1="220" y1="55" x2="300" y2="40" class="mu" stroke-width="1"/><text x="306" y="37" class="t">Single membrane</text><text x="306" y="51" class="t">(lipid bilayer)</text><line x1="180" y1="105" x2="300" y2="100" class="mu" stroke-width="1"/><text x="306" y="104" class="t">Crystalline core</text><line x1="98" y1="155" x2="300" y2="170" class="mu" stroke-width="1"/><text x="306" y="167" class="t">Matrix with oxidative</text><text x="306" y="181" class="t">enzymes</text>
+</svg>

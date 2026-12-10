@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -14.28 627.2 266.56" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="(a) Competitive inhibition. (b) Non-competitive inhibition.">
+<title>(a) Competitive inhibition. (b) Non-competitive inhibition.</title>
+<desc>Two enzymes: an inhibitor in the active site, and an inhibitor bound at a separate site distorting the active site.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M40,120 Q40,100 60,100 L80,100 L100,130 L120,100 L140,100 Q160,100 160,120 L160,170 Q160,190 140,190 L60,190 Q40,190 40,170 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M80,80 L120,80 L120,100 L100,130 L80,100 Z" class="acf"/><path d="M190,28 L230,28 L230,48 L210,78 L190,48 Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/><text x="172.0" y="54.0" class="t ac" text-anchor="middle">×</text><text x="210.0" y="16.0" class="t sm" text-anchor="middle">substrate cannot enter</text><text x="20.0" y="62.0" class="t sm" text-anchor="start">inhibitor (similar shape)</text><text x="20.0" y="76.0" class="t sm" text-anchor="start">sits in the active site</text><text x="100.0" y="214.0" class="t" text-anchor="middle">(a) competitive</text><text x="100.0" y="230.0" class="t sm mu" text-anchor="middle">blocks the active site</text><path d="M320,120 Q320,100 340,100 L360,100 L384,118 L400,100 L420,100 Q440,100 440,120 L440,150 L428,150 L428,170 L440,170 L440,170 Q440,190 420,190 L340,190 Q320,190 320,170 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="424.0" y="150.0" width="24.0" height="20.0" rx="3" class="acf"/><path d="M360,30 L400,30 L400,50 L380,80 L360,50 Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/><text x="454.0" y="164.0" class="t sm" text-anchor="start">inhibitor at another</text><text x="454.0" y="178.0" class="t sm" text-anchor="start">(allosteric) site</text><text x="460.0" y="110.0" class="t sm" text-anchor="start">active site</text><text x="460.0" y="124.0" class="t sm" text-anchor="start">changes shape</text><line x1="456.0" y1="116.0" x2="400.0" y2="108.0" stroke-width="1" class="mu"/><text x="380.0" y="214.0" class="t" text-anchor="middle">(b) non-competitive</text><text x="380.0" y="230.0" class="t sm mu" text-anchor="middle">changes the enzyme's shape</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.68 582.4 255.36" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Induced fit model (Fig 15.3). The active site changes shape to fit the substrate.">
+<title>Induced fit model (Fig 15.3). The active site changes shape to fit the substrate.</title>
+<desc>Three stages: an enzyme with a wide rounded active site and a round substrate above; the active site closed around the substrate; the enzyme back in its original shape with products leaving.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="if-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><path d="M10,116 Q10,96 30,96 L40,96 C44,136 96,136 100,96 L110,96 Q130,96 130,116 L130,166 Q130,186 110,186 L30,186 Q10,186 10,166 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="70" cy="52" r="17" class="acf"/><text x="98.0" y="40.0" class="t sm" text-anchor="start">substrate</text><text x="70.0" y="204.0" class="t" text-anchor="middle">enzyme: active site</text><text x="70.0" y="220.0" class="t sm mu" text-anchor="middle">not an exact fit</text><line x1="140.0" y1="140.0" x2="190.0" y2="140.0" stroke-width="1.5" stroke="currentColor" marker-end="url(#if-arr)"/><path d="M200,116 Q200,96 220,96 L238,86 C230,141 290,141 282,86 L300,96 Q320,96 320,116 L320,166 Q320,186 300,186 L220,186 Q200,186 200,166 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="260" cy="108" r="17" class="acf"/><text x="260.0" y="204.0" class="t" text-anchor="middle">active site moulds</text><text x="260.0" y="220.0" class="t sm mu" text-anchor="middle">around the substrate</text><line x1="330.0" y1="140.0" x2="380.0" y2="140.0" stroke-width="1.5" stroke="currentColor" marker-end="url(#if-arr)"/><path d="M390,116 Q390,96 410,96 L420,96 C424,136 476,136 480,96 L490,96 Q510,96 510,116 L510,166 Q510,186 490,186 L410,186 Q390,186 390,166 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M412,62 A13,13 0 0 1 438,62 Z" class="acf"/><path d="M462,48 A13,13 0 0 0 488,48 Z" class="acf"/><text x="450.0" y="22.0" class="t sm" text-anchor="middle">products</text><text x="450.0" y="204.0" class="t" text-anchor="middle">enzyme returns</text><text x="450.0" y="220.0" class="t sm mu" text-anchor="middle">to its old shape</text>
+</svg>

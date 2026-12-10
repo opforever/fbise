@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.4 582.4 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The angle of depression is measured from the horizontal at the top, down to the line of sight. It equals the angle of elevation of the top as seen from the car.">
+<title>The angle of depression is measured from the horizontal at the top, down to the line of sight. It equals the angle of elevation of the top as seen from the car.</title>
+<desc>Tower of 40 m, car at distance d on the ground, angle of depression 30 degrees at the top, 30 degrees at the car.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="120" y1="200" x2="440" y2="200" stroke="currentColor" class="mu" stroke-width="1"/><line x1="150" y1="200" x2="150" y2="50" stroke="currentColor" stroke-width="2.5"/><line x1="150" y1="50" x2="410" y2="200" stroke="currentColor" class="ac" stroke-width="1.5"/><line x1="150" y1="50" x2="440" y2="50" stroke="currentColor" class="mu" stroke-width="1" stroke-dasharray="4 3"/><path d="M160,200 L160,190 L150,190" fill="none" stroke="currentColor" class="mu" stroke-width="1"/><path d="M193.3,75.0 A50,50 0 0 0 200.0,50.0" fill="none" stroke="currentColor" class="ac" stroke-width="1.5"/><text x="210" y="76" class="t ac" text-anchor="start">30°</text><text x="362" y="192" class="t sm" text-anchor="end">30°</text><text x="140" y="129" class="t" text-anchor="end">40 m</text><text x="280" y="222" class="t" text-anchor="middle">d</text><text x="150" y="40" class="t" text-anchor="middle">top</text><text x="410" y="218" class="t" text-anchor="middle">car</text>
+</svg>

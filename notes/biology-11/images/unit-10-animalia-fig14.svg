@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -18.36 604.8 342.72" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A mollusc (snail) with a mantle covering the visceral mass, an external shell, a muscular foot and a head with tentacles. Figure 10.12 in the book shows photographs of a snail and a freshwater mussel.">
+<title>A mollusc (snail) with a mantle covering the visceral mass, an external shell, a muscular foot and a head with tentacles. Figure 10.12 in the book shows photographs of a snail and a freshwater mussel.</title>
+<desc>Side view of a snail: a coiled shell on top covering the visceral mass, the mantle edge below the shell, a muscular foot along the bottom, a head with two tentacles at the front and a mouth cavity with a radula.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<g transform="translate(40,0)"><rect x="70" y="214" width="270" height="30" rx="14" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="352" cy="200" rx="26" ry="20" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="352" y1="182" x2="366" y2="148" stroke="currentColor" stroke-width="1.5"/><line x1="340" y1="184" x2="342" y2="148" stroke="currentColor" stroke-width="1.5"/><circle cx="366" cy="146" r="3" class="ink"/><circle cx="342" cy="146" r="3" class="ink"/><ellipse cx="190" cy="146" rx="96" ry="66" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M190,146 m-8,0 a8,8 0 1,1 16,0 a20,20 0 1,1 -40,0 a34,34 0 1,1 68,0 a50,50 0 1,1 -100,0" fill="none" stroke="currentColor" stroke-width="1"/><path d="M96,200 Q190,222 284,200" fill="none" stroke="currentColor" stroke-width="2.5"/><text x="190" y="58" class="t sm" text-anchor="middle">Shell (dorsal)</text><line x1="190" y1="64" x2="190" y2="82" class="mu" stroke-width="1"/><line x1="130" y1="160" x2="60" y2="84" class="mu" stroke-width="1"/><text x="54" y="88" class="t sm" text-anchor="end">Visceral mass</text><line x1="120" y1="207" x2="60" y2="250" class="mu" stroke-width="1"/><text x="54" y="254" class="t sm" text-anchor="end">Mantle</text><line x1="200" y1="244" x2="200" y2="276" class="mu" stroke-width="1"/><text x="200" y="290" class="t sm" text-anchor="middle">Muscular foot (ventral)</text><line x1="356" y1="206" x2="404" y2="226" class="mu" stroke-width="1"/><text x="410" y="230" class="t sm" text-anchor="start">Mouth cavity</text><text x="410" y="243" class="t sm" text-anchor="start">with radula</text><line x1="352" y1="190" x2="404" y2="176" class="mu" stroke-width="1"/><text x="410" y="180" class="t sm" text-anchor="start">Head</text><line x1="366" y1="150" x2="404" y2="128" class="mu" stroke-width="1"/><text x="410" y="132" class="t sm" text-anchor="start">Tentacles</text></g>
+</svg>

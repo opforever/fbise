@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -14.4 627.2 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A septate hypha is divided by cross-walls (septa); a nonseptate (coenocytic) hypha is one long cell with many nuclei. Drawn to show the difference described in the book.">
+<title>A septate hypha is divided by cross-walls (septa); a nonseptate (coenocytic) hypha is one long cell with many nuclei. Drawn to show the difference described in the book.</title>
+<desc>Two tubes: a hypha divided by cross-walls each with a nucleus and a pore, and an undivided hypha with many nuclei.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u07-hyphae-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="230" y="22" class="t" font-weight="550" text-anchor="middle">Septate hypha</text><text x="230" y="140" class="t" font-weight="550" text-anchor="middle">Aseptate (coenocytic) hypha</text><rect x="40" y="34" width="380" height="44" rx="22" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="135" y1="34" x2="135" y2="78" stroke="currentColor" stroke-width="1.5"/><line x1="135" y1="52" x2="135" y2="60" class="mu" stroke-width="1.5"/><line x1="230" y1="34" x2="230" y2="78" stroke="currentColor" stroke-width="1.5"/><line x1="230" y1="52" x2="230" y2="60" class="mu" stroke-width="1.5"/><line x1="325" y1="34" x2="325" y2="78" stroke="currentColor" stroke-width="1.5"/><line x1="325" y1="52" x2="325" y2="60" class="mu" stroke-width="1.5"/><circle cx="88" cy="56" r="5" class="ink"/><circle cx="182" cy="56" r="5" class="ink"/><circle cx="278" cy="56" r="5" class="ink"/><circle cx="372" cy="56" r="5" class="ink"/><rect x="40" y="152" width="380" height="44" rx="22" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="80" cy="174" r="5" class="ink"/><circle cx="150" cy="174" r="5" class="ink"/><circle cx="225" cy="174" r="5" class="ink"/><circle cx="300" cy="174" r="5" class="ink"/><circle cx="375" cy="174" r="5" class="ink"/><line x1="135" y1="80" x2="135" y2="92" class="mu" stroke-width="1"/><text x="135" y="106" class="t" text-anchor="middle">Septum with pore</text><line x1="278" y1="64" x2="278" y2="92" class="mu" stroke-width="1"/><text x="278" y="106" class="t" text-anchor="middle">Nucleus</text><line x1="225" y1="180" x2="225" y2="208" class="mu" stroke-width="1"/><text x="225" y="222" class="t" text-anchor="middle">Many nuclei, no septa</text><text x="436" y="56" class="t sm" text-anchor="start">Penicillium</text><text x="436" y="174" class="t sm" text-anchor="start">Rhizopus</text>
+</svg>

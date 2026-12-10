@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.8 -23.28 537.6 434.56" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Part of the electrochemical series. Oxidized forms near the top (high E^\circ ) are the strongest oxidizing agents; reduced forms near the bottom (low E^\circ ) are the strongest reducing agents.">
+<title>Part of the electrochemical series. Oxidized forms near the top (high E^\circ ) are the strongest oxidizing agents; reduced forms near the bottom (low E^\circ ) are the strongest reducing agents.</title>
+<desc>A vertical scale of standard reduction potentials from plus 2.87 volts for fluorine at the top to minus 3.05 volts for lithium at the bottom, with hydrogen at zero. An arrow on the left points up, labelled oxidized form stronger oxidizing agent; an arrow on the right points down, labelled reduced form stronger reducing agent.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="s-series-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="230" y1="29.5" x2="230" y2="376.0" stroke="currentColor" stroke-width="1.5"/><text x="230" y="20" class="t mu" text-anchor="middle">E° / V</text><line x1="224" y1="42.2" x2="236" y2="42.2" stroke="currentColor" stroke-width="1.5"/><text x="218" y="46.2" class="t" text-anchor="end">+2.87</text><text x="244" y="46.2" class="t">F₂ / F⁻</text><line x1="224" y1="125.2" x2="236" y2="125.2" stroke="currentColor" stroke-width="1.5"/><text x="218" y="129.2" class="t" text-anchor="end">+1.36</text><text x="244" y="129.2" class="t">Cl₂ / Cl⁻</text><line x1="224" y1="156.0" x2="236" y2="156.0" stroke="currentColor" stroke-width="1.5"/><text x="218" y="160.0" class="t" text-anchor="end">+0.80</text><text x="244" y="160.0" class="t">Ag⁺ / Ag</text><line x1="224" y1="181.3" x2="236" y2="181.3" stroke="currentColor" stroke-width="1.5"/><text x="218" y="185.3" class="t" text-anchor="end">+0.34</text><text x="244" y="185.3" class="t">Cu²⁺ / Cu</text><line x1="224" y1="200.0" x2="236" y2="200.0" stroke="currentColor" stroke-width="1.5"/><text x="218" y="204.0" class="t" text-anchor="end">0.00</text><text x="244" y="204.0" class="t">H⁺ / H₂ (SHE)</text><line x1="224" y1="224.2" x2="236" y2="224.2" stroke="currentColor" stroke-width="1.5"/><text x="218" y="228.2" class="t" text-anchor="end">−0.44</text><text x="244" y="228.2" class="t">Fe²⁺ / Fe</text><line x1="224" y1="241.8" x2="236" y2="241.8" stroke="currentColor" stroke-width="1.5"/><text x="218" y="245.8" class="t" text-anchor="end">−0.76</text><text x="244" y="245.8" class="t">Zn²⁺ / Zn</text><line x1="224" y1="291.9" x2="236" y2="291.9" stroke="currentColor" stroke-width="1.5"/><text x="218" y="295.9" class="t" text-anchor="end">−1.67</text><text x="244" y="295.9" class="t">Al³⁺ / Al</text><line x1="224" y1="330.9" x2="236" y2="330.9" stroke="currentColor" stroke-width="1.5"/><text x="218" y="334.9" class="t" text-anchor="end">−2.38</text><text x="244" y="334.9" class="t">Mg²⁺ / Mg</text><line x1="224" y1="367.8" x2="236" y2="367.8" stroke="currentColor" stroke-width="1.5"/><text x="218" y="371.8" class="t" text-anchor="end">−3.05</text><text x="244" y="371.8" class="t">Li⁺ / Li</text><line x1="80" y1="360" x2="80" y2="44" class="ac" stroke-width="1.5" marker-end="url(#s-series-arr)"/><text x="64" y="202" class="t" text-anchor="middle" transform="rotate(-90 64 202)">oxidized form: stronger oxidizing agent upward</text><line x1="400" y1="44" x2="400" y2="360" class="ac" stroke-width="1.5" marker-end="url(#s-series-arr)"/><text x="418" y="202" class="t" text-anchor="middle" transform="rotate(90 418 202)">reduced form: stronger reducing agent downward</text>
+</svg>

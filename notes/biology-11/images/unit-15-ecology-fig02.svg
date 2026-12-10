@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -13.56 604.8 253.12" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Components of an ecosystem.">
+<title>Components of an ecosystem.</title>
+<desc>Tree diagram: the ecosystem divides into abiotic components (light, air, water, soil, basic elements and compounds) and biotic components (producers, consumers, decomposers).</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs></defs><rect x="200" y="10" width="140" height="34" rx="8" class="ac" fill="none" stroke-width="2.5"/><text x="270" y="32" class="t ac" text-anchor="middle">Ecosystem</text><line x1="270" y1="44" x2="270" y2="60" stroke="currentColor" stroke-width="1.5"/><line x1="140" y1="60" x2="399" y2="60" stroke="currentColor" stroke-width="1.5"/><line x1="140" y1="60" x2="140" y2="76" stroke="currentColor" stroke-width="1.5"/><line x1="399" y1="60" x2="399" y2="76" stroke="currentColor" stroke-width="1.5"/><rect x="40" y="76" width="200" height="34" rx="8" class="" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="140" y="98" class="t" text-anchor="middle">Abiotic components</text><rect x="309" y="76" width="180" height="34" rx="8" class="" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="399" y="98" class="t" text-anchor="middle">Biotic components</text><text x="52" y="130" class="t sm" text-anchor="start">light</text><text x="52" y="148" class="t sm" text-anchor="start">air</text><text x="52" y="166" class="t sm" text-anchor="start">water</text><text x="52" y="184" class="t sm" text-anchor="start">soil</text><text x="52" y="202" class="t sm" text-anchor="start">basic elements and compounds</text><line x1="399" y1="110" x2="399" y2="126" stroke="currentColor" stroke-width="1.5"/><line x1="307" y1="126" x2="491" y2="126" stroke="currentColor" stroke-width="1.5"/><line x1="307" y1="126" x2="307" y2="138" stroke="currentColor" stroke-width="1.5"/><line x1="399" y1="126" x2="399" y2="138" stroke="currentColor" stroke-width="1.5"/><line x1="491" y1="126" x2="491" y2="138" stroke="currentColor" stroke-width="1.5"/><rect x="265" y="138" width="84" height="30" rx="4" class="" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="307" y="158" class="t sm" text-anchor="middle">Producers</text><rect x="357" y="138" width="84" height="30" rx="4" class="" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="399" y="158" class="t sm" text-anchor="middle">Consumers</text><rect x="449" y="138" width="84" height="30" rx="4" class="" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="491" y="158" class="t sm" text-anchor="middle">Decomposers</text><text x="307" y="186" class="t sm mu" text-anchor="middle">plants, algae,</text><text x="307" y="200" class="t sm mu" text-anchor="middle">photosynthetic</text><text x="307" y="214" class="t sm mu" text-anchor="middle">bacteria</text><text x="399" y="186" class="t sm mu" text-anchor="middle">animals, fungi,</text><text x="399" y="200" class="t sm mu" text-anchor="middle">protozoans, many</text><text x="399" y="214" class="t sm mu" text-anchor="middle">bacteria</text><text x="491" y="186" class="t sm mu" text-anchor="middle">bacteria</text><text x="491" y="200" class="t sm mu" text-anchor="middle">and fungi</text>
+</svg>

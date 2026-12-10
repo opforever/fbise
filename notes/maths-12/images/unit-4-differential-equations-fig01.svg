@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.4 582.4 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The modelling cycle. The assumption here is that air resistance can be ignored; the prediction is compared with reality and the model improved if needed.">
+<title>The modelling cycle. The assumption here is that air resistance can be ignored; the prediction is compared with reality and the model improved if needed.</title>
+<desc>Four boxes in a cycle: real-world problem, mathematical model, solve the DE, interpret and predict, with an arrow back to the problem</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="u4-model-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="u4-model-arr-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs>
+<rect x="15" y="20" width="205" height="62" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="27" y="45" class="t">1. Real-world problem</text>
+<text x="27" y="67" class="t mu">a ball falls from rest</text>
+<rect x="300" y="20" width="205" height="62" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="312" y="45" class="t">2. Mathematical model</text>
+<text x="312" y="67" class="t mu">a DE: m dv/dt = mg</text>
+<rect x="300" y="160" width="205" height="62" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="312" y="185" class="t">3. Solve the DE</text>
+<text x="312" y="207" class="t mu">v = gt, using v(0) = 0</text>
+<rect x="15" y="160" width="205" height="62" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="27" y="185" class="t">4. Interpret and predict</text>
+<text x="27" y="207" class="t mu">after 1 s, v = 9.8 m/s</text>
+<line x1="222" y1="51" x2="296" y2="51" stroke="currentColor" stroke-width="1.5" marker-end="url(#u4-model-arr)"/>
+<text x="229" y="42" class="t sm">assume</text>
+<line x1="402" y1="84" x2="402" y2="156" stroke="currentColor" stroke-width="1.5" marker-end="url(#u4-model-arr)"/>
+<text x="410" y="124" class="t sm">integrate</text>
+<line x1="298" y1="191" x2="224" y2="191" stroke="currentColor" stroke-width="1.5" marker-end="url(#u4-model-arr)"/>
+<text x="238" y="182" class="t sm">answer</text>
+<line x1="117" y1="158" x2="117" y2="86" class="ac" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#u4-model-arr-ac)"/>
+<text x="125" y="124" class="t sm">compare with reality</text>
+
+</svg>

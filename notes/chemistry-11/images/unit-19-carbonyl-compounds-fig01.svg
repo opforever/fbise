@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -18 604.8 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Distillation (a) removes the aldehyde from the hot mixture as soon as it forms; reflux (b) returns the vapour to the flask so that the oxidation goes on to the carboxylic acid.">
+<title>Distillation (a) removes the aldehyde from the hot mixture as soon as it forms; reflux (b) returns the vapour to the flask so that the oxidation goes on to the carboxylic acid.</title>
+<desc>Two laboratory set-ups. (a) A flask is heated and joined to a slanting condenser leading to a receiver, so the product distils out. (b) A flask is heated with a vertical condenser fitted on top, with water in and water out, so vapours return to the flask.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u19-dist-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="20" y="24" class="t" font-weight="550" text-anchor="start">(a) Distillation</text><circle cx="70" cy="150" r="30" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="62" y1="122" x2="62" y2="92" stroke="currentColor" stroke-width="1.5"/><line x1="78" y1="122" x2="78" y2="92" stroke="currentColor" stroke-width="1.5"/><line x1="62" y1="92" x2="78" y2="92" stroke="currentColor" stroke-width="1.5"/><polygon points="78.5,112.3 226.5,174.3 233.5,157.7 85.5,95.7" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="82" y1="104" x2="82" y2="104" stroke="currentColor" stroke-width="1.5"/><text x="150" y="100" class="t sm mu" text-anchor="middle">condenser</text><polygon points="236.0,166.0 266.0,166.0 284.0,230.0 218.0,230.0" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="251" y="248" class="t sm mu" text-anchor="middle">receiver</text><path d="M232,176 L240,200" fill="none" class="ac" stroke-width="1.5" marker-end="url(#c11u19-dist-arr)"/><text x="290" y="196" class="t ac" text-anchor="start">aldehyde</text><text x="290" y="212" class="t sm mu" text-anchor="start">distils over</text><text x="70" y="206" class="t sm mu" text-anchor="middle">alcohol + oxidant</text><path d="M70,276 L70,256" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u19-dist-arr)"/><text x="70" y="292" class="t sm mu" text-anchor="middle">heat</text><text x="330" y="24" class="t" font-weight="550" text-anchor="start">(b) Reflux</text><circle cx="400" cy="190" r="30" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="392" y1="162" x2="392" y2="120" stroke="currentColor" stroke-width="1.5"/><line x1="408" y1="162" x2="408" y2="120" stroke="currentColor" stroke-width="1.5"/><rect x="388" y="40" width="24" height="80" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M400,50 L400,108" fill="none" class="ac" stroke-width="1.5" marker-end="url(#c11u19-dist-arr)"/><line x1="412" y1="52" x2="440" y2="52" class="mu" stroke-width="1"/><text x="446" y="56" class="t sm mu" text-anchor="start">water out</text><line x1="412" y1="108" x2="440" y2="108" class="mu" stroke-width="1"/><text x="446" y="112" class="t sm mu" text-anchor="start">water in</text><text x="400" y="246" class="t sm mu" text-anchor="middle">alcohol + oxidant</text><path d="M400,276 L400,256" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u19-dist-arr)"/><text x="400" y="292" class="t sm mu" text-anchor="middle">heat</text>
+</svg>

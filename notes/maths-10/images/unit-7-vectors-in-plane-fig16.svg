@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.2 582.4 246.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The 60\,\mathrm N pull (accent) splits into a horizontal part along the ground and a vertical part.">
+<title>The 60\,\mathrm N pull (accent) splits into a horizontal part along the ground and a vertical part.</title>
+<desc>A right triangle with the rope force of 60 newtons at 35 degrees above the horizontal, a horizontal component 49.15 newtons and a vertical component 34.41 newtons.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="m10u07-w4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="m10u07-w42" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs>
+<line x1="60" y1="180" x2="350" y2="180" class="mu" stroke-width="1.5" marker-end="url(#m10u07-w42)"/><line x1="350" y1="180" x2="350" y2="90" class="mu" stroke-width="1.5" marker-end="url(#m10u07-w42)"/><line x1="60" y1="180" x2="346" y2="94" class="ac" stroke-width="2.5" marker-end="url(#m10u07-w4)"/><path d="M318,180 L318,168 L330,168" fill="none" stroke="currentColor" stroke-width="1"/><path d="M110,180 A50,50 0 0 0 103,158" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="60" cy="180" r="3.5" class="ink"/><text x="40" y="200" class="t" text-anchor="start">sled</text><text x="126" y="176" class="t sm" text-anchor="start">35°</text><text x="180" y="120" class="t ac" text-anchor="end">60 N</text><text x="205" y="200" class="t sm mu" text-anchor="middle">49.15 N</text><text x="362" y="140" class="t sm mu" text-anchor="start">34.41 N</text>
+
+</svg>

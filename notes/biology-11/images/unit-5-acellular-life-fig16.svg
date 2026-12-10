@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.16 -11.76 600.32 219.52" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The three stages of an HIV infection, in order.">
+<title>The three stages of an HIV infection, in order.</title>
+<desc>Three boxes joined by arrows: asymptomatic carrier, AIDS related complex, full blown AIDS, each with its main symptoms.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u05-sym-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="8" y="22" width="156" height="158" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="86" y="44" class="t sm" text-anchor="middle">Stage 1</text><text x="86" y="62" class="t" text-anchor="middle" font-weight="550">Asymptomatic carrier</text><text x="86" y="80" class="t sm" text-anchor="middle">fever, chills, aches,</text><text x="86" y="96" class="t sm" text-anchor="middle">swollen lymph glands,</text><text x="86" y="112" class="t sm" text-anchor="middle">itchy rash (then gone)</text><text x="86" y="128" class="t sm" text-anchor="middle">no symptoms for nine</text><text x="86" y="144" class="t sm" text-anchor="middle">months or longer</text><text x="86" y="160" class="t sm" text-anchor="middle">highly infectious</text><line x1="164" y1="100" x2="188" y2="100" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u05-sym-arr)"/><rect x="190" y="22" width="156" height="158" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="268" y="44" class="t sm" text-anchor="middle">Stage 2</text><text x="268" y="62" class="t" text-anchor="middle" font-weight="550">AIDS related</text><text x="268" y="78" class="t" text-anchor="middle" font-weight="550">complex (ARC)</text><text x="268" y="96" class="t sm" text-anchor="middle">swollen lymph glands</text><text x="268" y="112" class="t sm" text-anchor="middle">that persist for months</text><text x="268" y="128" class="t sm" text-anchor="middle">night sweats, cough, flu</text><text x="268" y="144" class="t sm" text-anchor="middle">persistent diarrhoea</text><text x="268" y="160" class="t sm" text-anchor="middle">memory loss, depression</text><line x1="346" y1="100" x2="370" y2="100" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u05-sym-arr)"/><rect x="372" y="22" width="156" height="158" rx="8" fill="none" class="ac" stroke-width="2.5"/><text x="450" y="44" class="t sm" text-anchor="middle">Stage 3</text><text x="450" y="62" class="t" text-anchor="middle" font-weight="550">Full blown AIDS</text><text x="450" y="80" class="t sm" text-anchor="middle">final stage</text><text x="450" y="96" class="t sm" text-anchor="middle">severe weight loss</text><text x="450" y="112" class="t sm" text-anchor="middle">and weakness</text><text x="450" y="128" class="t sm" text-anchor="middle">persistent diarrhoea</text><text x="450" y="144" class="t sm" text-anchor="middle">opportunistic infections</text>
+</svg>

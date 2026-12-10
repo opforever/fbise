@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -9.6 627.2 179.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Scaling and expanding based on MVP success (Fig 8.13).">
+<title>Scaling and expanding based on MVP success (Fig 8.13).</title>
+<desc>Nine numbered tiles: scalability planning, feature expansion, user acquisition, localization, monetization, performance optimization, user support, market expansion, data-driven scaling.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="12" y="12" width="100" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="62" y="33" class="t mu" text-anchor="middle">01</text><text x="62" y="51" class="t sm" text-anchor="middle">Scalability</text><text x="62" y="64" class="t sm" text-anchor="middle">planning</text><rect x="121" y="12" width="100" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="171" y="33" class="t mu" text-anchor="middle">02</text><text x="171" y="51" class="t sm" text-anchor="middle">Feature</text><text x="171" y="64" class="t sm" text-anchor="middle">expansion</text><rect x="230" y="12" width="100" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="280" y="33" class="t mu" text-anchor="middle">03</text><text x="280" y="51" class="t sm" text-anchor="middle">User</text><text x="280" y="64" class="t sm" text-anchor="middle">acquisition</text><rect x="339" y="12" width="100" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="389" y="33" class="t mu" text-anchor="middle">04</text><text x="389" y="56" class="t sm" text-anchor="middle">Localization</text><rect x="448" y="12" width="100" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="498" y="33" class="t mu" text-anchor="middle">05</text><text x="498" y="56" class="t sm" text-anchor="middle">Monetization</text><rect x="66" y="84" width="100" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="116" y="105" class="t mu" text-anchor="middle">06</text><text x="116" y="123" class="t sm" text-anchor="middle">Performance</text><text x="116" y="136" class="t sm" text-anchor="middle">optimization</text><rect x="175" y="84" width="100" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="225" y="105" class="t mu" text-anchor="middle">07</text><text x="225" y="123" class="t sm" text-anchor="middle">User</text><text x="225" y="136" class="t sm" text-anchor="middle">support</text><rect x="284" y="84" width="100" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="334" y="105" class="t mu" text-anchor="middle">08</text><text x="334" y="123" class="t sm" text-anchor="middle">Market</text><text x="334" y="136" class="t sm" text-anchor="middle">expansion</text><rect x="393" y="84" width="100" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="443" y="105" class="t mu" text-anchor="middle">09</text><text x="443" y="123" class="t sm" text-anchor="middle">Data-driven</text><text x="443" y="136" class="t sm" text-anchor="middle">scaling</text>
+</svg>

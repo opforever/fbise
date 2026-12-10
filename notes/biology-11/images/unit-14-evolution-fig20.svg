@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -11.4 604.8 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 14.14: Analogous wings. The bat wing, butterfly wing and bird wing have the same function but different internal structure and different origin. Simplified drawings.">
+<title>Figure 14.14: Analogous wings. The bat wing, butterfly wing and bird wing have the same function but different internal structure and different origin. Simplified drawings.</title>
+<desc>Three wings: a bat wing with a membrane stretched over finger bones, a butterfly wing with veins, and a bird wing made of feathers.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="95" y="22" class="t" text-anchor="middle">Bat wing</text><text x="275" y="22" class="t" text-anchor="middle">Butterfly wing</text><text x="455" y="22" class="t" text-anchor="middle">Bird wing</text><polygon points="62,76 150,52 168,92 142,126 100,118" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="12" y1="52" x2="62" y2="76" stroke="currentColor" stroke-width="2.5"/><line x1="62" y1="76" x2="150" y2="52" class="mu" stroke-width="1"/><line x1="62" y1="76" x2="168" y2="92" class="mu" stroke-width="1"/><line x1="62" y1="76" x2="142" y2="126" class="mu" stroke-width="1"/><line x1="62" y1="76" x2="100" y2="118" class="mu" stroke-width="1"/><path d="M200,126 Q210,50 290,42 Q350,60 330,112 Q290,150 200,126 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="200" y1="122" x2="290" y2="46" class="mu" stroke-width="1"/><line x1="200" y1="122" x2="326" y2="74" class="mu" stroke-width="1"/><line x1="200" y1="122" x2="322" y2="108" class="mu" stroke-width="1"/><line x1="200" y1="122" x2="280" y2="136" class="mu" stroke-width="1"/><g transform="rotate(-40 390 120)"><ellipse cx="450" cy="120" rx="52" ry="7" class="soft" stroke="currentColor" stroke-width="1.5"/></g><g transform="rotate(-24 390 120)"><ellipse cx="450" cy="120" rx="52" ry="7" class="soft" stroke="currentColor" stroke-width="1.5"/></g><g transform="rotate(-8 390 120)"><ellipse cx="450" cy="120" rx="52" ry="7" class="soft" stroke="currentColor" stroke-width="1.5"/></g><g transform="rotate(8 390 120)"><ellipse cx="450" cy="120" rx="52" ry="7" class="soft" stroke="currentColor" stroke-width="1.5"/></g><g transform="rotate(24 390 120)"><ellipse cx="450" cy="120" rx="52" ry="7" class="soft" stroke="currentColor" stroke-width="1.5"/></g><g transform="rotate(40 390 120)"><ellipse cx="450" cy="120" rx="52" ry="7" class="soft" stroke="currentColor" stroke-width="1.5"/></g><line x1="372" y1="120" x2="400" y2="120" stroke="currentColor" stroke-width="2.5"/>
+</svg>

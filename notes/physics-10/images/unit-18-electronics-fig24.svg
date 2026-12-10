@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -9.6 627.2 179.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Analogue-to-digital and digital-to-analogue conversion: the ADC turns a continuous signal from a sensor into digital data, and the DAC turns digital data back into a continuous signal.">
+<title>Analogue-to-digital and digital-to-analogue conversion: the ADC turns a continuous signal from a sensor into digital data, and the DAC turns digital data back into a continuous signal.</title>
+<desc>A sensor feeds an analogue signal to an ADC; the digital signal goes to a digital circuit; a DAC changes a digital signal back to analogue.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u18-adc-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="10" y="44" width="92" height="52" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="56" y="66" class="t" text-anchor="middle">Sensor</text><text x="56" y="82" class="t" text-anchor="middle">(transducer)</text><rect x="158" y="44" width="92" height="52" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="204" y="74" class="t" text-anchor="middle">ADC</text><rect x="306" y="44" width="92" height="52" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="352" y="66" class="t" text-anchor="middle">Digital</text><text x="352" y="82" class="t" text-anchor="middle">circuit</text><rect x="454" y="44" width="92" height="52" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="500" y="74" class="t" text-anchor="middle">DAC</text><line x1="104" y1="70" x2="156" y2="70" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u18-adc-ink)"/><line x1="252" y1="70" x2="304" y2="70" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u18-adc-ink)"/><line x1="400" y1="70" x2="452" y2="70" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u18-adc-ink)"/><text x="130" y="60" class="t sm mu" text-anchor="middle">analogue</text><text x="278" y="60" class="t sm mu" text-anchor="middle">digital</text><text x="426" y="60" class="t sm mu" text-anchor="middle">digital</text><text x="204" y="120" class="t sm" text-anchor="middle">continuous to discrete</text><text x="500" y="120" class="t sm" text-anchor="middle">discrete to continuous</text>
+</svg>

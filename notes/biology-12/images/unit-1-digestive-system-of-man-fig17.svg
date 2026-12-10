@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -19.8 627.2 369.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 1.12: Structure of a villus.">
+<title>Figure 1.12: Structure of a villus.</title>
+<desc>A single villus with simple columnar epithelium, lacteal, capillary network, arteriole, venule and lymph vessel, and an enlarged view of microvilli</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M215,290 V88 A44,44 0 0 1 303,88 V290" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M224,290 V90 A35,35 0 0 1 294,90 V290" stroke="currentColor" fill="none" stroke-width="1"/><path d="M251,290 V76 A8,8 0 0 1 267,76 V290" class="ac" fill="none" stroke-width="1.5"/><path d="M233,290 C229,230 245,210 235,150 C229,110 237,90 245,80" stroke="currentColor" fill="none" stroke-width="1"/><path d="M285,290 C289,230 273,210 283,150 C289,110 281,90 273,80" stroke="currentColor" fill="none" stroke-width="1"/><path d="M237,120 C249,126 269,114 281,120" stroke="currentColor" fill="none" stroke-width="1"/><path d="M233,180 C249,186 269,174 285,180" stroke="currentColor" fill="none" stroke-width="1"/><path d="M233,240 C249,246 269,234 285,240" stroke="currentColor" fill="none" stroke-width="1"/><path d="M165,290 H353 V320 H165 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M165,305 H353" class="mu" fill="none" stroke-width="1"/><rect x="380" y="6" width="150" height="98" rx="0" class="soft" stroke="currentColor" stroke-width="0"/><line x1="390" y1="36" x2="390" y2="104" stroke="currentColor" stroke-width="1"/><line x1="425" y1="36" x2="425" y2="104" stroke="currentColor" stroke-width="1"/><line x1="460" y1="36" x2="460" y2="104" stroke="currentColor" stroke-width="1"/><line x1="495" y1="36" x2="495" y2="104" stroke="currentColor" stroke-width="1"/><line x1="388" y1="22" x2="388" y2="36" class="mu" stroke-width="1"/><line x1="398" y1="22" x2="398" y2="36" class="mu" stroke-width="1"/><line x1="408" y1="22" x2="408" y2="36" class="mu" stroke-width="1"/><line x1="418" y1="22" x2="418" y2="36" class="mu" stroke-width="1"/><line x1="428" y1="22" x2="428" y2="36" class="mu" stroke-width="1"/><line x1="438" y1="22" x2="438" y2="36" class="mu" stroke-width="1"/><line x1="448" y1="22" x2="448" y2="36" class="mu" stroke-width="1"/><line x1="458" y1="22" x2="458" y2="36" class="mu" stroke-width="1"/><line x1="468" y1="22" x2="468" y2="36" class="mu" stroke-width="1"/><line x1="478" y1="22" x2="478" y2="36" class="mu" stroke-width="1"/><line x1="488" y1="22" x2="488" y2="36" class="mu" stroke-width="1"/><line x1="498" y1="22" x2="498" y2="36" class="mu" stroke-width="1"/><line x1="508" y1="22" x2="508" y2="36" class="mu" stroke-width="1"/><line x1="518" y1="22" x2="518" y2="36" class="mu" stroke-width="1"/><line x1="380" y1="36" x2="530" y2="36" stroke="currentColor" stroke-width="1.5"/><text x="455" y="124" class="t sm mu" text-anchor="middle">Microvilli of epithelial cell surface</text><line x1="303" y1="110" x2="378" y2="66" class="mu" stroke-width="1" stroke-dasharray="3 3"/><line x1="225" y1="70" x2="205" y2="70" class="mu" stroke-width="1"/><text x="199" y="74" class="t" text-anchor="end">Simple columnar epithelium</text><line x1="215" y1="150" x2="205" y2="150" class="mu" stroke-width="1"/><text x="199" y="154" class="t" text-anchor="end">Villus</text><line x1="267" y1="150" x2="343" y2="150" class="mu" stroke-width="1"/><text x="349" y="154" class="t">Lacteal</text><line x1="285" y1="200" x2="343" y2="200" class="mu" stroke-width="1"/><text x="349" y="204" class="t">Capillary network</text><line x1="185" y1="297" x2="159" y2="297" class="mu" stroke-width="1"/><text x="153" y="301" class="t" text-anchor="end">Arteriole</text><line x1="185" y1="314" x2="159" y2="315" class="mu" stroke-width="1"/><text x="153" y="319" class="t" text-anchor="end">Venule</text><line x1="353" y1="298" x2="361" y2="298" class="mu" stroke-width="1"/><text x="367" y="302" class="t">Lymph vessel</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -12.6 560 235.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The three stages of the Contact process, each a single reaction, from sulphur to sulphuric acid.">
+<title>The three stages of the Contact process, each a single reaction, from sulphur to sulphuric acid.</title>
+<desc>Flow diagram of the Contact process: sulphur burns to sulphur dioxide, which is oxidised over vanadium(V) oxide to sulphur trioxide, which is absorbed to form sulphuric acid.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="lq5-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="30" y="8" width="150" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="105" y="30" class="t" text-anchor="middle">S</text><line x1="105" y1="42" x2="105" y2="60" stroke="currentColor" stroke-width="1.5" marker-end="url(#lq5-arr)"/><text x="190" y="55" class="t sm">Burn in air</text><rect x="30" y="60" width="150" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="105" y="82" class="t" text-anchor="middle">SO₂</text><line x1="105" y1="94" x2="105" y2="112" stroke="currentColor" stroke-width="1.5" marker-end="url(#lq5-arr)"/><text x="190" y="107" class="t sm">Over V₂O₅ catalyst, 450–500 °C, 2–3 atm</text><rect x="30" y="112" width="150" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="105" y="134" class="t" text-anchor="middle">SO₃</text><line x1="105" y1="146" x2="105" y2="164" stroke="currentColor" stroke-width="1.5" marker-end="url(#lq5-arr)"/><text x="190" y="159" class="t sm">Absorb in conc. H₂SO₄ (oleum), then dilute</text><rect x="30" y="164" width="150" height="34" rx="8" fill="none" class="ac" stroke="currentColor" stroke-width="2.5"/><text x="105" y="186" class="t" text-anchor="middle">H₂SO₄</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.72 582.4 293.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Emphysema compared with healthy alveoli. The alveolar walls break down, the air spaces become larger and fewer, and air is trapped.">
+<title>Emphysema compared with healthy alveoli. The alveolar walls break down, the air spaces become larger and fewer, and air is trapped.</title>
+<desc>Healthy alveoli with intact walls compared with emphysema alveoli where walls have broken down into larger air spaces</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="130" cy="110" r="15" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="96" cy="94" r="15" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="164" cy="94" r="15" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="96" cy="126" r="15" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="164" cy="126" r="15" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="130" cy="78" r="15" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="130" cy="142" r="15" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="352" cy="110" r="30" fill="none" class="ac" stroke-width="2.5" stroke-dasharray="6 5"/><circle cx="428" cy="110" r="30" fill="none" class="ac" stroke-width="2.5" stroke-dasharray="6 5"/><circle cx="390" cy="160" r="30" fill="none" class="ac" stroke-width="2.5" stroke-dasharray="6 5"/><text x="130" y="212" class="t" text-anchor="middle">Healthy alveoli</text><text x="130" y="230" class="t sm" text-anchor="middle">intact walls</text><text x="390" y="212" class="t" text-anchor="middle">Emphysema</text><text x="390" y="230" class="t sm" text-anchor="middle">walls break down, air spaces enlarge</text><text x="390" y="246" class="t sm" text-anchor="middle">trapped air, less gas exchange</text>
+</svg>

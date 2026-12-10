@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -11.4 537.6 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Arif at A on the cliff, the boat at B, foot of the cliff F. Figures are sketches and not drawn to scale.">
+<title>Arif at A on the cliff, the boat at B, foot of the cliff F. Figures are sketches and not drawn to scale.</title>
+<desc>Right triangle from a cliff top with 42 degree angle of depression</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polygon points="167.9,36.0 167.9,154.0 299.0,154.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><polyline points="167.9,145.0 176.9,145.0 176.9,154.0" fill="none" stroke="currentColor" stroke-width="1"/><text class="t" x="159.9" y="30.0" text-anchor="end">A</text><text class="t" x="159.9" y="168.0" text-anchor="end">F</text><text class="t" x="307.0" y="168.0" text-anchor="start">B</text><text class="t" x="133.9" y="99.0" text-anchor="middle">105 m</text><text class="t ac" x="233.4" y="174.0" text-anchor="middle">x</text><text class="t ac" x="250.4" y="87.0" text-anchor="middle">c</text><line x1="167.9" y1="36.0" x2="314.7" y2="36.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" class="mu"/><path d="M201.9,36.0 A34,34 0 0 1 193.2,58.8" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="216.5" y="58.6" text-anchor="middle">42°</text>
+</svg>

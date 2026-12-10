@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -13.32 537.6 248.64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two waves X and Y: the arrows show the direction of energy transfer and the direction of vibration.">
+<title>Two waves X and Y: the arrows show the direction of energy transfer and the direction of vibration.</title>
+<desc>Two rows; in wave X a vertical double arrow crosses a horizontal energy arrow, and in wave Y a horizontal double arrow lies parallel to the energy arrow</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u12-types-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p10u12-types-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="20.0" y="76.0" class="t">Wave X</text><text x="20.0" y="186.0" class="t">Wave Y</text><line x1="110.0" y1="70.0" x2="300.0" y2="70.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u12-types-k)"/><text x="310.0" y="74.0" class="t sm mu">energy</text><line x1="205.0" y1="26.0" x2="205.0" y2="114.0" class="ac" stroke-width="1.5" marker-end="url(#p10u12-types-a)" marker-start="url(#p10u12-types-a)"/><text x="216.0" y="36.0" class="t sm ac">vibration</text><line x1="110.0" y1="190.0" x2="300.0" y2="190.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u12-types-k)"/><text x="310.0" y="194.0" class="t sm mu">energy</text><line x1="150.0" y1="158.0" x2="260.0" y2="158.0" class="ac" stroke-width="1.5" marker-end="url(#p10u12-types-a)" marker-start="url(#p10u12-types-a)"/><text x="270.0" y="162.0" class="t sm ac">vibration</text>
+</svg>

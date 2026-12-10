@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -15 627.2 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="How otitis media develops. A malfunctioning eustachian tube stops fluid draining from the middle ear, and the trapped fluid lets microbes grow.">
+<title>How otitis media develops. A malfunctioning eustachian tube stops fluid draining from the middle ear, and the trapped fluid lets microbes grow.</title>
+<desc>Flow chart. Two causes, a cold or allergy causing swelling and a malformed eustachian tube, lead to a eustachian tube that does not work properly. Fluid cannot drain from the middle ear, builds up behind the eardrum, bacteria and viruses grow in it, and acute otitis media results.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u03-fn-otitis-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="10" y="20" width="170" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="95.0" y="39.0" class="t sm" text-anchor="middle">Cold or allergy: swelling</text><text x="95.0" y="52.0" class="t sm" text-anchor="middle">of nose, throat and</text><text x="95.0" y="65.0" class="t sm" text-anchor="middle">eustachian tube lining</text><rect x="10" y="92" width="170" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="95.0" y="117.5" class="t sm" text-anchor="middle">Malformation of the</text><text x="95.0" y="130.5" class="t sm" text-anchor="middle">eustachian tube</text><rect x="220" y="56" width="140" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="290.0" y="72.5" class="t" text-anchor="middle">Eustachian tube</text><text x="290.0" y="88.5" class="t" text-anchor="middle">does not work</text><text x="290.0" y="104.5" class="t" text-anchor="middle">properly</text><path d="M180,48 L200,48 L200,72 L218,72" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#b12u03-fn-otitis-a)"/><path d="M180,120 L200,120 L200,96 L218,96" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#b12u03-fn-otitis-a)"/><rect x="400" y="56" width="150" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="475.0" y="80.5" class="t" text-anchor="middle">Fluid cannot drain</text><text x="475.0" y="96.5" class="t" text-anchor="middle">from the middle ear</text><line x1="360" y1="84" x2="398" y2="84" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u03-fn-otitis-a)"/><rect x="400" y="172" width="150" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="475.0" y="196.5" class="t" text-anchor="middle">Fluid builds up</text><text x="475.0" y="212.5" class="t" text-anchor="middle">behind the eardrum</text><line x1="475" y1="112" x2="475" y2="170" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u03-fn-otitis-a)"/><rect x="220" y="172" width="140" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="290.0" y="196.5" class="t" text-anchor="middle">Bacteria and viruses</text><text x="290.0" y="212.5" class="t" text-anchor="middle">grow in the fluid</text><line x1="398" y1="200" x2="362" y2="200" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u03-fn-otitis-a)"/><rect x="10" y="172" width="170" height="56" rx="8" fill="none" class="ac" stroke-width="1.5"/><text x="95.0" y="196.5" class="t" text-anchor="middle">Acute otitis media</text><text x="95.0" y="212.5" class="t" text-anchor="middle">(middle ear infection)</text><line x1="218" y1="200" x2="182" y2="200" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u03-fn-otitis-a)"/>
+</svg>

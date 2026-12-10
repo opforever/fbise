@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.8 -16.56 593.6 309.12" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Classification of animals on the two bases: ability to thermoregulate and source of body heat.">
+<title>Classification of animals on the two bases: ability to thermoregulate and source of body heat.</title>
+<desc>Tree diagram: animals are divided by ability to thermoregulate (poikilotherms, homeotherms) and by source of body heat (ectotherms, endotherms), with examples of each group.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="190" y="10" width="150" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="265" y="32" class="t" text-anchor="middle">Animals</text><rect x="42" y="78" width="180" height="32" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="132" y="99" class="t" text-anchor="middle">Ability to thermoregulate</text><rect x="308" y="78" width="180" height="32" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="398" y="99" class="t" text-anchor="middle">Source of body heat</text><path d="M265,44 V60 H132 V78" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M265,60 H398 V78" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M132,110 V124 H66 V140" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M132,124 H198 V140" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M398,110 V124 H332 V140" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M398,124 H464 V140" stroke="currentColor" stroke-width="1.5" fill="none"/><rect x="5" y="140" width="122" height="126" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="66" y="160" class="t" text-anchor="middle">Poikilotherms</text><text x="66" y="180" class="t sm" text-anchor="middle">Body temperature</text><text x="66" y="195" class="t sm" text-anchor="middle">varies with the</text><text x="66" y="210" class="t sm" text-anchor="middle">surroundings</text><text x="66" y="225" class="t sm" text-anchor="middle">Non-vertebrates,</text><text x="66" y="240" class="t sm" text-anchor="middle">fishes, amphibians,</text><text x="66" y="255" class="t sm" text-anchor="middle">reptiles</text><rect x="137" y="140" width="122" height="126" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="198" y="160" class="t" text-anchor="middle">Homeotherms</text><text x="198" y="180" class="t sm" text-anchor="middle">Body temperature</text><text x="198" y="195" class="t sm" text-anchor="middle">kept fairly constant</text><text x="198" y="210" class="t sm" text-anchor="middle">by physiology</text><text x="198" y="225" class="t sm" text-anchor="middle">Birds and mammals</text><rect x="271" y="140" width="122" height="126" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="332" y="160" class="t" text-anchor="middle">Ectotherms</text><text x="332" y="180" class="t sm" text-anchor="middle">Heat mainly from</text><text x="332" y="195" class="t sm" text-anchor="middle">the environment</text><text x="332" y="210" class="t sm" text-anchor="middle">Most invertebrates,</text><text x="332" y="225" class="t sm" text-anchor="middle">fishes, amphibians,</text><text x="332" y="240" class="t sm" text-anchor="middle">reptiles</text><rect x="403" y="140" width="122" height="126" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="464" y="160" class="t" text-anchor="middle">Endotherms</text><text x="464" y="180" class="t sm" text-anchor="middle">Heat from metabolism</text><text x="464" y="195" class="t sm" text-anchor="middle">raised by hormones</text><text x="464" y="210" class="t sm" text-anchor="middle">Birds and mammals</text>
+</svg>

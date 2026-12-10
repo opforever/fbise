@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -23.28 582.4 434.56" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DB and DC are the tangents at B and C , where \angle AOC=45^\circ . They meet at D with \angle BDC=45^\circ .">
+<title>DB and DC are the tangents at B and C , where \angle AOC=45^\circ . They meet at D with \angle BDC=45^\circ .</title>
+<desc>A circle with centre O and a horizontal diameter AB, with A on the left and B on the right. The radius OC goes up to the left and makes an angle of 45 degrees with OA. The tangent at B is vertical and the tangent at C is slanted, drawn in the accent colour. They meet at the point D above and to the right. Right angle marks sit at B and C, and the angle at D between the tangents is marked 45 degrees.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="m10u11-ppDC-ac" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs>
+<circle cx="260" cy="256.1" r="87.9" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="172.1" y1="256.1" x2="347.9" y2="256.1" stroke="currentColor" stroke-width="1.5"/>
+<line x1="260" y1="256.1" x2="197.9" y2="194" class="mu" stroke-width="1"/>
+<line x1="347.9" y1="44" x2="347.9" y2="282.5" class="ac" stroke-width="2.5" marker-end="url(#m10u11-ppDC-ac)"/>
+<line x1="347.9" y1="44" x2="179.2" y2="212.6" class="ac" stroke-width="2.5" marker-end="url(#m10u11-ppDC-ac)"/>
+<polyline points="339.9,256.1 339.9,248.1 347.9,248.1" fill="none" stroke="currentColor" stroke-width="1"/>
+<polyline points="203.5,199.7 209.2,194 203.5,188.3" fill="none" stroke="currentColor" stroke-width="1"/>
+<path d="M231.9 256.1 A28.1 28.1 0 0 1 240.1 236.2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<path d="M347.9 74 A30 30 0 0 1 326.7 65.2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="217.8" y="238.6" class="t sm" text-anchor="middle">45°</text>
+<text x="330.3" y="90.5" class="t sm" text-anchor="end">45°</text>
+<circle cx="260" cy="256.1" r="3" class="ink"/>
+<text x="262.7" y="269.1" class="t" text-anchor="middle">O</text>
+<circle cx="172.1" cy="256.1" r="3" class="ink"/>
+<text x="163.1" y="260.1" class="t" text-anchor="end">A</text>
+<circle cx="347.9" cy="256.1" r="3" class="acf"/>
+<text x="356.9" y="256.5" class="t" text-anchor="start">B</text>
+<circle cx="197.9" cy="194" r="3" class="acf"/>
+<text x="190.7" y="190.8" class="t" text-anchor="end">C</text>
+<circle cx="347.9" cy="44" r="3" class="ink"/>
+<text x="356" y="43.5" class="t" text-anchor="start">D</text>
+
+</svg>

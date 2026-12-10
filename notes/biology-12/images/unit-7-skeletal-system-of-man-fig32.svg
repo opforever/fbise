@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -22.2 582.4 414.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.1: Structure of a long bone (longitudinal section)">
+<title>Figure 7.1: Structure of a long bone (longitudinal section)</title>
+<desc>Long bone drawn in section with labels for epiphysis, diaphysis, periosteum, compact bone, spongy bone, red and yellow marrow and endosteum.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M185 30 H335 Q360 30 360 60 V92 Q360 100 350 102 L322 108 V258 L350 266 Q360 268 360 276 V320 Q360 350 335 350 H185 Q160 350 160 320 V276 Q160 268 170 266 L198 258 V108 L170 102 Q160 100 160 92 V60 Q160 30 185 30 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="214" y="112" width="92" height="142" class="muf" stroke="currentColor" stroke-width="1"/><rect x="180" y="50" width="160" height="44" rx="12" fill="none" class="mu" stroke-width="1"/><path d="M192 58 L199 86" class="mu" stroke-width="1" fill="none"/><path d="M204 58 L211 86" class="mu" stroke-width="1" fill="none"/><path d="M216 58 L223 86" class="mu" stroke-width="1" fill="none"/><path d="M228 58 L235 86" class="mu" stroke-width="1" fill="none"/><path d="M240 58 L247 86" class="mu" stroke-width="1" fill="none"/><path d="M252 58 L259 86" class="mu" stroke-width="1" fill="none"/><path d="M264 58 L271 86" class="mu" stroke-width="1" fill="none"/><path d="M276 58 L283 86" class="mu" stroke-width="1" fill="none"/><path d="M288 58 L295 86" class="mu" stroke-width="1" fill="none"/><path d="M300 58 L307 86" class="mu" stroke-width="1" fill="none"/><path d="M312 58 L319 86" class="mu" stroke-width="1" fill="none"/><path d="M324 58 L331 86" class="mu" stroke-width="1" fill="none"/><rect x="180" y="270" width="160" height="44" rx="12" fill="none" class="mu" stroke-width="1"/><path d="M192 278 L199 306" class="mu" stroke-width="1" fill="none"/><path d="M204 278 L211 306" class="mu" stroke-width="1" fill="none"/><path d="M216 278 L223 306" class="mu" stroke-width="1" fill="none"/><path d="M228 278 L235 306" class="mu" stroke-width="1" fill="none"/><path d="M240 278 L247 306" class="mu" stroke-width="1" fill="none"/><path d="M252 278 L259 306" class="mu" stroke-width="1" fill="none"/><path d="M264 278 L271 306" class="mu" stroke-width="1" fill="none"/><path d="M276 278 L283 306" class="mu" stroke-width="1" fill="none"/><path d="M288 278 L295 306" class="mu" stroke-width="1" fill="none"/><path d="M300 278 L307 306" class="mu" stroke-width="1" fill="none"/><path d="M312 278 L319 306" class="mu" stroke-width="1" fill="none"/><path d="M324 278 L331 306" class="mu" stroke-width="1" fill="none"/><line x1="112" y1="46" x2="166" y2="46" class="mu" stroke-width="1"/><text x="20" y="50" class="t" text-anchor="start">Epiphysis</text><line x1="106" y1="82" x2="184" y2="82" class="mu" stroke-width="1"/><text x="20" y="86" class="t" text-anchor="start">Spongy bone</text><line x1="106" y1="170" x2="198" y2="170" class="mu" stroke-width="1"/><text x="20" y="174" class="t" text-anchor="start">Diaphysis</text><line x1="112" y1="312" x2="166" y2="312" class="mu" stroke-width="1"/><text x="20" y="316" class="t" text-anchor="start">Epiphysis</text><line x1="386" y1="46" x2="357" y2="46" class="mu" stroke-width="1"/><text x="392" y="50" class="t" text-anchor="start">Periosteum</text><line x1="386" y1="72" x2="330" y2="72" class="mu" stroke-width="1"/><text x="392" y="76" class="t" text-anchor="start">Red bone marrow</text><line x1="386" y1="118" x2="306" y2="118" class="mu" stroke-width="1"/><text x="392" y="122" class="t" text-anchor="start">Endosteum</text><line x1="386" y1="168" x2="320" y2="168" class="mu" stroke-width="1"/><text x="392" y="172" class="t" text-anchor="start">Compact bone</text><line x1="386" y1="218" x2="300" y2="218" class="mu" stroke-width="1"/><text x="392" y="222" class="t" text-anchor="start">Yellow bone marrow</text>
+</svg>

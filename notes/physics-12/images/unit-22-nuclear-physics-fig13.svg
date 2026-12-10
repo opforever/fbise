@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -15.72 627.2 293.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 22.19 (redrawn): gas centrifuge.">
+<title>Figure 22.19 (redrawn): gas centrifuge.</title>
+<desc>A spinning rotor with heavier U-238 hexafluoride molecules near the wall and lighter U-235 hexafluoride near the axis, driven by a motor.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u22-gc-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="190" y="44" width="140" height="172" rx="12" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="260" y1="30" x2="260" y2="230" class="mu" stroke-width="1" stroke-dasharray="5 4"/><path d="M226,38 A40,9 0 1,0 294,38" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#u22-gc-a)"/><text x="300" y="28" class="t sm">spins very fast</text><circle cx="310" cy="136" r="5" class="ink"/><circle cx="208" cy="145" r="5" class="ink"/><circle cx="316" cy="69" r="5" class="ink"/><circle cx="214" cy="177" r="5" class="ink"/><circle cx="310" cy="93" r="5" class="ink"/><circle cx="198" cy="126" r="5" class="ink"/><circle cx="319" cy="127" r="5" class="ink"/><circle cx="204" cy="81" r="5" class="ink"/><circle cx="316" cy="182" r="5" class="ink"/><circle cx="206" cy="164" r="5" class="ink"/><circle cx="203" cy="189" r="5" class="ink"/><circle cx="312" cy="172" r="5" class="ink"/><circle cx="275" cy="77" r="4.5" class="soft ac" stroke-width="1.5"/><circle cx="245" cy="93" r="4.5" class="soft ac" stroke-width="1.5"/><circle cx="279" cy="122" r="4.5" class="soft ac" stroke-width="1.5"/><circle cx="265" cy="104" r="4.5" class="soft ac" stroke-width="1.5"/><circle cx="260" cy="115" r="4.5" class="soft ac" stroke-width="1.5"/><circle cx="254" cy="141" r="4.5" class="soft ac" stroke-width="1.5"/><circle cx="263" cy="183" r="4.5" class="soft ac" stroke-width="1.5"/><circle cx="267" cy="187" r="4.5" class="soft ac" stroke-width="1.5"/><circle cx="274" cy="195" r="4.5" class="soft ac" stroke-width="1.5"/><rect x="232" y="216" width="56" height="20" rx="3" class="muf"/><text x="260" y="252" class="t sm" text-anchor="middle">motor</text><line x1="336" y1="80" x2="370" y2="80" class="mu" stroke-width="1"/><text x="374" y="76" class="t sm">heavier ²³⁸UF₆ is thrown</text><text x="374" y="90" class="t sm">towards the wall</text><line x1="266" y1="146" x2="368" y2="146" class="mu" stroke-width="1"/><text x="374" y="150" class="t sm">lighter ²³⁵UF₆ stays</text><text x="374" y="164" class="t sm">near the axis</text><text x="20" y="80" class="t sm">enriched gas is taken</text><text x="20" y="94" class="t sm">out near the axis</text><text x="20" y="150" class="t sm">depleted gas is taken</text><text x="20" y="164" class="t sm">out near the wall</text><line x1="150" y1="88" x2="252" y2="104" class="mu" stroke-width="1"/><line x1="150" y1="158" x2="200" y2="170" class="mu" stroke-width="1"/>
+</svg>

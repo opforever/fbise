@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12.84 582.4 239.68" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mini lab: a prism splits white light into its component colours. Red is bent least and violet most.">
+<title>Mini lab: a prism splits white light into its component colours. Red is bent least and violet most.</title>
+<desc>White light enters a triangular glass prism from the left and leaves as a fan of six rays, red at the top to violet at the bottom</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u20-pr-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><path d="M250 50 L190 170 L310 170 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="24" y1="130" x2="214" y2="119" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u20-pr-a)"/><line x1="214" y1="119" x2="285" y2="121" stroke="currentColor" stroke-width="1.5"/><text x="24" y="116" class="t" text-anchor="start">white light</text><line x1="285" y1="121" x2="456" y2="150" class="ac" stroke-width="1.5"/><text x="464" y="154" class="t sm" text-anchor="start">red</text><line x1="285" y1="121" x2="456" y2="163" class="ac" stroke-width="1.5"/><text x="464" y="167" class="t sm" text-anchor="start">orange</text><line x1="285" y1="121" x2="456" y2="176" class="ac" stroke-width="1.5"/><text x="464" y="180" class="t sm" text-anchor="start">yellow</text><line x1="285" y1="121" x2="456" y2="189" class="ac" stroke-width="1.5"/><text x="464" y="193" class="t sm" text-anchor="start">green</text><line x1="285" y1="121" x2="456" y2="202" class="ac" stroke-width="1.5"/><text x="464" y="206" class="t sm" text-anchor="start">blue</text><line x1="285" y1="121" x2="456" y2="215" class="ac" stroke-width="1.5"/><text x="464" y="219" class="t sm" text-anchor="start">violet</text><text x="250" y="196" class="t sm" text-anchor="middle">glass prism</text>
+</svg>

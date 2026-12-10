@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-58.8 -13.92 537.6 259.84" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Each element of A goes to a different element of B, and every element of B is reached.">
+<title>Each element of A goes to a different element of B, and every element of B is reached.</title>
+<desc>Arrow diagram: 0 to p, 1 to q, 2 to r, 3 to s.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="ex11q3-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="ex11q3-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<ellipse cx="130" cy="140" rx="40" ry="78" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<ellipse cx="290" cy="140" rx="40" ry="78" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="72" y="70" class="t" text-anchor="end">A</text>
+<text x="348" y="70" class="t">B</text>
+<path d="M136,54 Q210,6 284,54" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#ex11q3-b)"/>
+<text x="210" y="24" class="t" text-anchor="middle" font-style="italic">f</text>
+<text x="130" y="97" class="t" text-anchor="middle">0</text>
+<text x="130" y="129" class="t" text-anchor="middle">1</text>
+<text x="130" y="161" class="t" text-anchor="middle">2</text>
+<text x="130" y="193" class="t" text-anchor="middle">3</text>
+<text x="290" y="97" class="t" text-anchor="middle">p</text>
+<text x="290" y="129" class="t" text-anchor="middle">q</text>
+<text x="290" y="161" class="t" text-anchor="middle">r</text>
+<text x="290" y="193" class="t" text-anchor="middle">s</text>
+<line x1="146" y1="92" x2="274" y2="92" class="ac" stroke-width="1.5" marker-end="url(#ex11q3-a)"/>
+<line x1="146" y1="124" x2="274" y2="124" class="ac" stroke-width="1.5" marker-end="url(#ex11q3-a)"/>
+<line x1="146" y1="156" x2="274" y2="156" class="ac" stroke-width="1.5" marker-end="url(#ex11q3-a)"/>
+<line x1="146" y1="188" x2="274" y2="188" class="ac" stroke-width="1.5" marker-end="url(#ex11q3-a)"/>
+
+</svg>

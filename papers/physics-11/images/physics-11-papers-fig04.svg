@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 6.10: A simple atomizer. Squeezing the bulb sends fast air across the top of the vertical tube; the lower pressure there pushes liquid up the tube and the air stream breaks it into drops.">
+<title>Figure 6.10: A simple atomizer. Squeezing the bulb sends fast air across the top of the vertical tube; the lower pressure there pushes liquid up the tube and the air stream breaks it into drops.</title>
+<desc>A rubber bulb connected to a horizontal tube with a nozzle. A vertical tube dips into a beaker of liquid and its top opens into the horizontal tube. Air flows fast through the horizontal tube, liquid rises in the vertical tube and leaves as a spray.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u06-pp-26-B-q2-vii-or-atom-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u06-pp-26-B-q2-vii-or-atom-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><circle cx="80" cy="70" r="36" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="80" y="134" class="t" text-anchor="middle">Rubber bulb</text><line x1="112" y1="62" x2="294" y2="62" stroke="currentColor" stroke-width="1.5"/><line x1="306" y1="62" x2="420" y2="62" stroke="currentColor" stroke-width="1.5"/><line x1="112" y1="78" x2="294" y2="78" stroke="currentColor" stroke-width="1.5"/><line x1="306" y1="78" x2="420" y2="78" stroke="currentColor" stroke-width="1.5"/><line x1="420" y1="62" x2="440" y2="68" stroke="currentColor" stroke-width="1.5"/><line x1="420" y1="78" x2="440" y2="72" stroke="currentColor" stroke-width="1.5"/><line x1="294" y1="78" x2="294" y2="205" stroke="currentColor" stroke-width="1.5"/><line x1="306" y1="78" x2="306" y2="205" stroke="currentColor" stroke-width="1.5"/><rect x="220" y="170" width="170" height="64" class="soft"/><path d="M220,150 L220,234 L390,234 L390,150" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="220" y1="170" x2="390" y2="170" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="294" y1="78" x2="294" y2="205" stroke="currentColor" stroke-width="1.5"/><line x1="306" y1="78" x2="306" y2="205" stroke="currentColor" stroke-width="1.5"/><line x1="130" y1="70" x2="270" y2="70" class="ac" stroke-width="1.5" marker-end="url(#p11u06-pp-26-B-q2-vii-or-atom-a)"/><text x="200" y="40" class="t" text-anchor="middle">Fast air: low pressure here</text><line x1="300" y1="168" x2="300" y2="96" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u06-pp-26-B-q2-vii-or-atom-k)"/><text x="318" y="128" class="t">Liquid rises</text><text x="320" y="224" class="t">Liquid</text><line x1="448" y1="70" x2="500" y2="70" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u06-pp-26-B-q2-vii-or-atom-k)"/><text x="500" y="100" class="t" text-anchor="end">Fine spray</text>
+</svg>

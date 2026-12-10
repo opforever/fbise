@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -17.52 582.4 327.04" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Chlorophyll-a: the Mg-porphyrin head absorbs light and the hydrophobic tails anchor the molecule in the thylakoid membrane.">
+<title>Chlorophyll-a: the Mg-porphyrin head absorbs light and the hydrophobic tails anchor the molecule in the thylakoid membrane.</title>
+<desc>Labelled schematic of chlorophyll-a: a porphyrin ring with a central Mg atom and four nitrogen atoms, a ring II methyl group, a phytol tail and a methyl ester tail.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="120" y="52" width="150" height="150" rx="10" class="soft"/><text x="150" y="88" class="t" text-anchor="middle">N</text><text x="240" y="88" class="t" text-anchor="middle">N</text><text x="150" y="170" class="t" text-anchor="middle">N</text><text x="240" y="170" class="t" text-anchor="middle">N</text><circle cx="195" cy="127" r="18" fill="none" stroke="currentColor" stroke-width="1" class="mu"/><text x="195" y="132" class="t ac" text-anchor="middle">Mg</text><text x="195" y="44" class="t" text-anchor="middle">Porphyrin ring (head)</text><line x1="270" y1="96" x2="310" y2="96" stroke="currentColor" stroke-width="1" class="mu"/><text x="316" y="100" class="t" text-anchor="start">Ring II: CH₃ in chl a,</text><text x="316" y="117" class="t" text-anchor="start">CHO in chl b</text><line x1="270" y1="170" x2="310" y2="170" stroke="currentColor" stroke-width="1" class="mu"/><text x="316" y="174" class="t" text-anchor="start">Light-absorbing head</text><text x="316" y="191" class="t sm" text-anchor="start">(hydrophilic)</text><path d="M195,202 L195,212 L205,220 L185,228 L205,236 L185,244 L195,252 L195,262" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="205" y1="236" x2="300" y2="236" stroke="currentColor" stroke-width="1" class="mu"/><text x="306" y="240" class="t" text-anchor="start">Phytol tail (hydrophobic)</text><path d="M150,202 L150,262" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="140" y="258" class="t sm" text-anchor="end">anchors in</text><text x="140" y="280" class="t sm" text-anchor="end">Methyl ester tail</text>
+</svg>

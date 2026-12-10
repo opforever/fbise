@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -19.56 604.8 365.12" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.19: Movement at the knee joint. Extension: the quadriceps muscles contract and the hamstrings relax. Flexion: the hamstring muscles contract and the quadriceps relax.">
+<title>Figure 7.19: Movement at the knee joint. Extension: the quadriceps muscles contract and the hamstrings relax. Flexion: the hamstring muscles contract and the quadriceps relax.</title>
+<desc>Two side views of the leg, one extended with the quadriceps in front contracted and one flexed with the hamstrings at the back contracted</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="72.6" y="80" width="120.8" height="20" rx="10" class="soft" stroke="currentColor" stroke-width="1.5" transform="rotate(83.3 133 90)"/><rect x="82.4" y="215.5" width="123.3" height="16" rx="8" class="soft" stroke="currentColor" stroke-width="1.5" transform="rotate(86.3 144 223.5)"/><ellipse cx="166" cy="92" rx="17" ry="50" class="soft ac" stroke="currentColor" stroke-width="2.5" transform="rotate(4 166 92)"/><ellipse cx="112" cy="96" rx="13" ry="55" class="soft" stroke="currentColor" stroke-width="1.5" transform="rotate(-4 112 96)"/><ellipse cx="152" cy="160" rx="7" ry="10" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="166" y1="140" x2="154" y2="170" stroke="currentColor" stroke-width="1.5"/><line x1="112" y1="146" x2="132" y2="172" stroke="currentColor" stroke-width="1.5"/><rect x="342.6" y="80" width="120.8" height="20" rx="10" class="soft" stroke="currentColor" stroke-width="1.5" transform="rotate(83.3 403 90)"/><rect x="311.3" y="197" width="117.5" height="16" rx="8" class="soft" stroke="currentColor" stroke-width="1.5" transform="rotate(132.9 370 205)"/><ellipse cx="436" cy="92" rx="14" ry="52" class="soft" stroke="currentColor" stroke-width="1.5" transform="rotate(4 436 92)"/><ellipse cx="382" cy="96" rx="17" ry="50" class="soft ac" stroke="currentColor" stroke-width="2.5" transform="rotate(-4 382 96)"/><ellipse cx="422" cy="160" rx="7" ry="10" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="436" y1="140" x2="424" y2="170" stroke="currentColor" stroke-width="1.5"/><line x1="382" y1="146" x2="402" y2="172" stroke="currentColor" stroke-width="1.5"/><text x="80" y="64" class="t" text-anchor="end">Hamstrings</text><text x="80" y="80" class="t sm mu" text-anchor="end">(relaxed)</text><line x1="84" y1="70" x2="112" y2="86" class="mu" stroke-width="1"/><line x1="166" y1="80" x2="200" y2="70" class="mu" stroke-width="1"/><text x="206" y="74" class="t">Quadriceps</text><text x="206" y="86" class="t sm mu">(contract)</text><text x="350" y="64" class="t" text-anchor="end">Hamstrings</text><text x="350" y="80" class="t sm mu" text-anchor="end">(contract)</text><line x1="354" y1="70" x2="382" y2="86" class="mu" stroke-width="1"/><line x1="436" y1="80" x2="462" y2="70" class="mu" stroke-width="1"/><text x="468" y="74" class="t">Quadriceps</text><text x="468" y="86" class="t sm mu">(relaxed)</text><text x="140" y="310" class="t" text-anchor="middle" font-weight="550">Extension</text><text x="410" y="310" class="t" text-anchor="middle" font-weight="550">Flexion</text>
+</svg>

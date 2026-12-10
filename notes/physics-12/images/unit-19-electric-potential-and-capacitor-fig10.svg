@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.8 582.4 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fig. 19.4: Series combination of three capacitors between A and B. Every capacitor carries the same charge Q ; the battery voltage is shared.">
+<title>Fig. 19.4: Series combination of three capacitors between A and B. Every capacitor carries the same charge Q ; the battery voltage is shared.</title>
+<desc>Three capacitors C1, C2 and C3 joined one after another between points A and B, connected to a battery V. Each capacitor has plus Q on its left plate and minus Q on its right plate, and potential differences V1, V2 and V3.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u19-ser-d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><polyline points="40,70 145,70" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="155,70 255,70" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="265,70 365,70" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="375,70 480,70" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="145" y1="57" x2="145" y2="83" stroke="currentColor" stroke-width="2.5"/><line x1="155" y1="57" x2="155" y2="83" stroke="currentColor" stroke-width="2.5"/><text x="150" y="30" class="t" text-anchor="middle">C<tspan font-size="11" dy="4">1</tspan></text><text x="142" y="50" class="t sm" text-anchor="end">+Q</text><text x="158" y="50" class="t sm">−Q</text><line x1="105" y1="105" x2="195" y2="105" stroke="currentColor" stroke-width="1" marker-start="url(#u19-ser-d)" marker-end="url(#u19-ser-d)"/><text x="150.0" y="122" class="t" text-anchor="middle">V<tspan font-size="11" dy="4">1</tspan></text><line x1="255" y1="57" x2="255" y2="83" stroke="currentColor" stroke-width="2.5"/><line x1="265" y1="57" x2="265" y2="83" stroke="currentColor" stroke-width="2.5"/><text x="260" y="30" class="t" text-anchor="middle">C<tspan font-size="11" dy="4">2</tspan></text><text x="252" y="50" class="t sm" text-anchor="end">+Q</text><text x="268" y="50" class="t sm">−Q</text><line x1="215" y1="105" x2="305" y2="105" stroke="currentColor" stroke-width="1" marker-start="url(#u19-ser-d)" marker-end="url(#u19-ser-d)"/><text x="260.0" y="122" class="t" text-anchor="middle">V<tspan font-size="11" dy="4">2</tspan></text><line x1="365" y1="57" x2="365" y2="83" stroke="currentColor" stroke-width="2.5"/><line x1="375" y1="57" x2="375" y2="83" stroke="currentColor" stroke-width="2.5"/><text x="370" y="30" class="t" text-anchor="middle">C<tspan font-size="11" dy="4">3</tspan></text><text x="362" y="50" class="t sm" text-anchor="end">+Q</text><text x="378" y="50" class="t sm">−Q</text><line x1="325" y1="105" x2="415" y2="105" stroke="currentColor" stroke-width="1" marker-start="url(#u19-ser-d)" marker-end="url(#u19-ser-d)"/><text x="370.0" y="122" class="t" text-anchor="middle">V<tspan font-size="11" dy="4">3</tspan></text><circle cx="40" cy="70" r="3.5" class="ink"/><circle cx="480" cy="70" r="3.5" class="ink"/><text x="40" y="58" class="t" text-anchor="middle">A</text><text x="480" y="58" class="t" text-anchor="middle">B</text><polyline points="40,70 40,190 255,190" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="265,190 480,190 480,70" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="255" y1="176" x2="255" y2="204" stroke="currentColor" stroke-width="1.5"/><line x1="265" y1="183" x2="265" y2="197" stroke="currentColor" stroke-width="3.2"/><text x="245" y="176" class="t sm" text-anchor="middle">+</text><text x="276" y="176" class="t sm" text-anchor="middle">−</text><text x="260" y="220" class="t" text-anchor="middle">battery V</text>
+</svg>

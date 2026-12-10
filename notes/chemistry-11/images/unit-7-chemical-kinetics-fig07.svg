@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -13.56 627.2 253.12" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The catalysed path (accent) has a lower peak. Reactants and products are at the same levels in both paths, so \Delta H is the same.">
+<title>The catalysed path (accent) has a lower peak. Reactants and products are at the same levels in both paths, so \Delta H is the same.</title>
+<desc>Energy profile with two curves from the same reactant level to the same lower product level. The uncatalysed curve peaks 120 kilojoules above the reactants. The catalysed curve peaks 70 kilojoules above the reactants. The products are 45 kilojoules below the reactants.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u07-xcat-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="c11u07-xcat-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><path d="M40,204 L40,14" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u07-xcat-a)"/><path d="M40,204 L544,204" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u07-xcat-a)"/><text x="50" y="24" class="t" text-anchor="start">Energy</text><text x="540" y="222" class="t" text-anchor="end">Reaction path</text><path d="M60,120 L110,120 C150,120 160,36 190,36 C220,36 235,151 270,151 L310,151" fill="none" stroke="currentColor" stroke-width="1.5"/><path class="ac" d="M110,120 C150,120 160,71 190,71 C220,71 235,151 270,151" fill="none" stroke="currentColor" stroke-width="2.5"/><path class="mu" d="M120,120 L430,120" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3"/><path class="mu" d="M190,36 L340,36" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3"/><path class="mu" d="M190,71 L388,71" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3"/><path class="mu" d="M310,151 L430,151" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3"/><path d="M340,120 L340,38" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u07-xcat-a)" marker-start="url(#c11u07-xcat-a)"/><path class="ac" d="M388,120 L388,73" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u07-xcat-b)" marker-start="url(#c11u07-xcat-b)"/><path d="M430,122 L430,149" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u07-xcat-a)" marker-start="url(#c11u07-xcat-a)"/><text x="340" y="28" class="t" text-anchor="middle">Ea = 120 kJ</text><text x="396" y="63" class="t ac" text-anchor="middle">Ea = 70 kJ</text><text x="438" y="139" class="t" text-anchor="start">ΔH = −45 kJ</text><text x="50" y="108" class="t" text-anchor="start">Reactants</text><text x="320" y="170" class="t" text-anchor="start">Products</text><text x="190" y="26" class="t" text-anchor="middle">no catalyst</text><text x="228" y="62" class="t ac" text-anchor="start">with catalyst</text>
+</svg>

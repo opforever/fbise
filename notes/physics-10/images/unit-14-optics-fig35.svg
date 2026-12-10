@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.2 582.4 246.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 14.30: Focusing sound with an acoustic lens. Sound spreading from the source (object plane) is refracted by the lens and brought to a focus on the image plane, where the energy is concentrated in a small region.">
+<title>Figure 14.30: Focusing sound with an acoustic lens. Sound spreading from the source (object plane) is refracted by the lens and brought to a focus on the image plane, where the energy is concentrated in a small region.</title>
+<desc>A loudspeaker on the left sends sound waves to a lens-shaped acoustic lens. The lens bends the sound so that it converges to a point on the image plane on the right.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="30" y="90" width="26" height="36" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="56,98 84,78 84,138 56,118" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="60" y="164" class="t sm" text-anchor="middle">loudspeaker</text><text x="60" y="180" class="t sm mu" text-anchor="middle">(object plane)</text><path d="M110.1 124.9 A22 22 0 0 0 110.1 91.1" class="mu" fill="none" stroke-width="1.5"/><path d="M132.1 124.9 A22 22 0 0 0 132.1 91.1" class="mu" fill="none" stroke-width="1.5"/><path d="M240 38 Q274 108 240 178 Q206 108 240 38 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="240" y="24" class="t" text-anchor="middle">spherical acoustic lens</text><line x1="240" y1="63" x2="400" y2="108" class="ac" stroke-width="1.5"/><line x1="130" y1="76.5" x2="240" y2="63" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="108" x2="400" y2="108" class="ac" stroke-width="1.5"/><line x1="130" y1="108" x2="240" y2="108" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="153" x2="400" y2="108" class="ac" stroke-width="1.5"/><line x1="130" y1="139.5" x2="240" y2="153" stroke="currentColor" stroke-width="1.5"/><line x1="400" y1="48" x2="400" y2="168" stroke="currentColor" stroke-width="2.5"/><circle cx="400" cy="108" r="4" class="acf" stroke="none"/><text x="400" y="192" class="t sm" text-anchor="middle">focus on the image plane:</text><text x="400" y="208" class="t sm ac" text-anchor="middle">high sound energy density</text>
+</svg>

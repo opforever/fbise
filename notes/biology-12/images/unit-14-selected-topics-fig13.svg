@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -19.8 537.6 369.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Biological warfare as a process: an agent is delivered, infects people, and the damage spreads through society.">
+<title>Biological warfare as a process: an agent is delivered, infects people, and the damage spreads through society.</title>
+<desc>Four stages of biological warfare in order: harmful agent, delivery to the target, infection of a population, and damage to society.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u14-long-q1-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="60" y="16" width="360" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="2.5" class="ac"/><text x="240.0" y="38.0" class="t" text-anchor="middle">Harmful agent</text><text x="240.0" y="56.0" class="t sm" text-anchor="middle">bacteria, viruses, fungi or toxins</text><rect x="60" y="98" width="360" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="240.0" y="120.0" class="t" text-anchor="middle">Delivery to the target</text><text x="240.0" y="138.0" class="t sm" text-anchor="middle">aerosol, food or water, vector or contact</text><rect x="60" y="180" width="360" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="240.0" y="202.0" class="t" text-anchor="middle">Infection of a population</text><text x="240.0" y="220.0" class="t sm" text-anchor="middle">people fall ill, and some die</text><rect x="60" y="262" width="360" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="240.0" y="284.0" class="t" text-anchor="middle">Damage to society</text><text x="240.0" y="302.0" class="t sm" text-anchor="middle">health, economy, politics and trust</text><line x1="240.0" y1="70" x2="240.0" y2="96" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-long-q1-arr)"/><line x1="240.0" y1="152" x2="240.0" y2="178" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-long-q1-arr)"/><line x1="240.0" y1="234" x2="240.0" y2="260" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-long-q1-arr)"/>
+</svg>

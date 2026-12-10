@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -19.92 582.4 371.84" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 13.4: Minkowski space. The observer sits at the origin. The vertical axis is time; the future and past light cones lie above and below the flat &#x27;hypersurface of the present&#x27;, which stands for all of space at the present instant.">
+<title>Figure 13.4: Minkowski space. The observer sits at the origin. The vertical axis is time; the future and past light cones lie above and below the flat &#x27;hypersurface of the present&#x27;, which stands for all of space at the present instant.</title>
+<desc>A double cone with the observer at its apex on a horizontal plane, a vertical time axis, a horizontal space axis, the future light cone above, the past light cone below and the hypersurface of the present as the plane</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u13-mink-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u13-mink-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><ellipse cx="260" cy="170" rx="200" ry="36" class="soft"/><ellipse cx="260" cy="50" rx="90" ry="20" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="260" cy="290" rx="90" ry="20" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="260" y1="170" x2="170" y2="50" stroke="currentColor" stroke-width="1.5"/><line x1="260" y1="170" x2="350" y2="50" stroke="currentColor" stroke-width="1.5"/><line x1="260" y1="170" x2="170" y2="290" stroke="currentColor" stroke-width="1.5"/><line x1="260" y1="170" x2="350" y2="290" stroke="currentColor" stroke-width="1.5"/><line x1="260" y1="318" x2="260" y2="14" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u13-mink-a)"/><text x="272" y="22" class="t" text-anchor="start">time</text><line x1="60" y1="170" x2="466" y2="170" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u13-mink-a)"/><text x="476" y="174" class="t" text-anchor="start">space</text><circle cx="260" cy="170" r="5" class="acf"/><text x="244" y="160" class="t ac" text-anchor="end">observer</text><text x="366" y="62" class="t" text-anchor="start">future light cone</text><text x="366" y="290" class="t" text-anchor="start">past light cone</text><line x1="90" y1="194" x2="90" y2="226" class="mu" stroke-width="1"/><text x="20" y="242" class="t" text-anchor="start">hypersurface of the present</text>
+</svg>

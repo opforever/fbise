@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -13.44 604.8 250.88" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Coral bleaching (see also Figure 13.10, bleaching recorded in coral reefs of the National Marine Sanctuary of American Samoa between 2014 and 2015). A rise in ocean temperature makes the coral expel its algae.">
+<title>Coral bleaching (see also Figure 13.10, bleaching recorded in coral reefs of the National Marine Sanctuary of American Samoa between 2014 and 2015). A rise in ocean temperature makes the coral expel its algae.</title>
+<desc>A healthy coral with small dots inside it labelled zooxanthellae. An arrow labelled ocean temperature rises leads to a pale coral with the dots expelled to the right.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u13-cb-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="30" y="70" width="70" height="100" rx="8" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="46" cy="88" r="4.5" class="acf"/><circle cx="70" cy="84" r="4.5" class="acf"/><circle cx="86" cy="100" r="4.5" class="acf"/><circle cx="52" cy="112" r="4.5" class="acf"/><circle cx="78" cy="126" r="4.5" class="acf"/><circle cx="46" cy="140" r="4.5" class="acf"/><circle cx="66" cy="150" r="4.5" class="acf"/><circle cx="88" cy="148" r="4.5" class="acf"/><line x1="70" y1="84" x2="100" y2="50" class="mu" stroke-width="1"/><text x="104" y="50" class="t ac" text-anchor="start">zooxanthellae</text><text x="65" y="196" class="t" text-anchor="middle">healthy coral</text><text x="65" y="212" class="t sm mu" text-anchor="middle">(coloured by the algae)</text><line x1="130" y1="120" x2="255" y2="120" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u13-cb-a)"/><text x="192" y="108" class="t sm" text-anchor="middle">ocean</text><text x="192" y="148" class="t sm" text-anchor="middle">temperature rises</text><rect x="290" y="70" width="70" height="100" rx="8" stroke="currentColor" fill="none" stroke-width="1.5"/><circle cx="410" cy="72" r="4.5" class="acf"/><line x1="364" y1="90" x2="402" y2="72" class="ac" stroke-width="1"/><circle cx="430" cy="108" r="4.5" class="acf"/><line x1="364" y1="112" x2="422" y2="108" class="ac" stroke-width="1"/><circle cx="408" cy="140" r="4.5" class="acf"/><line x1="364" y1="134" x2="400" y2="140" class="ac" stroke-width="1"/><text x="446" y="76" class="t sm ac" text-anchor="start">algae</text><text x="446" y="90" class="t sm ac" text-anchor="start">expelled</text><text x="325" y="196" class="t" text-anchor="middle">bleached coral</text><text x="325" y="212" class="t sm mu" text-anchor="middle">(white skeleton)</text>
+</svg>

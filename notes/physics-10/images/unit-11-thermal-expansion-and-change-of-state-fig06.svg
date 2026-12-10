@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -11.04 537.6 206.08" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.6: Volumetric thermal expansion of a solid cube. The cube of volume V 0 at temperature T 0 becomes a larger cube of volume V = V 0 + Δ V at the higher temperature T .">
+<title>Figure 11.6: Volumetric thermal expansion of a solid cube. The cube of volume V 0 at temperature T 0 becomes a larger cube of volume V = V 0 + Δ V at the higher temperature T .</title>
+<desc>A small cube at temperature T0 with volume V0 and a larger cube after heating with volume V0 plus delta V</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u11-vol-i" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><path d="M40,80 L64,56 L124,56 L100,80 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M100,80 L124,56 L124,116 L100,140 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="40" y="80" width="60" height="60" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M262,70 L292,40 L368,40 L338,70 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M338,70 L368,40 L368,116 L338,146 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="262" y="70" width="76" height="76" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="150" y1="108" x2="230" y2="108" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u11-vol-i)"/><text x="190" y="98" class="t" text-anchor="middle">heating</text><text x="82" y="166" class="t" text-anchor="middle">V₀ at T₀</text><text x="318" y="170" class="t ac" text-anchor="middle">V = V₀ + ΔV at T</text>
+</svg>

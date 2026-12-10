@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -17.4 582.4 324.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The factors that change the climate, grouped as natural and anthropogenic (human-caused). Each is explained in the sections that follow.">
+<title>The factors that change the climate, grouped as natural and anthropogenic (human-caused). Each is explained in the sections that follow.</title>
+<desc>A tree. Causes of climate change divide into natural factors, listing volcanic activity, solar variability, Milankovitch cycles, ocean currents and natural greenhouse gas emissions, and anthropogenic factors, listing seven human activities.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u13-s02-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="150" y="12" width="220" height="36" rx="8" stroke="currentColor" fill="none" stroke-width="1.5"/><text x="260" y="34" class="t" text-anchor="middle">Causes of climate change</text><line x1="260" y1="48" x2="260" y2="74" stroke="currentColor" stroke-width="1.5"/><line x1="132" y1="74" x2="388" y2="74" stroke="currentColor" stroke-width="1.5"/><line x1="132" y1="74" x2="132" y2="96" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u13-s02-a)"/><rect x="12" y="96" width="240" height="182" rx="8" stroke="currentColor" fill="none" stroke-width="1.5"/><text x="26" y="118" class="t" text-anchor="start">Natural factors</text><text x="26" y="140" class="t sm" text-anchor="start">over thousands and millions of years</text><text x="26" y="156" class="t sm" text-anchor="start"></text><text x="26" y="172" class="t sm" text-anchor="start">Volcanic activity</text><text x="26" y="188" class="t sm" text-anchor="start">Solar variability</text><text x="26" y="204" class="t sm" text-anchor="start">Milankovitch cycles</text><text x="26" y="220" class="t sm" text-anchor="start">Ocean currents</text><text x="26" y="236" class="t sm" text-anchor="start">Natural greenhouse gas emissions</text><line x1="388" y1="74" x2="388" y2="96" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u13-s02-a)"/><rect x="268" y="96" width="240" height="182" rx="8" class="ac" fill="none" stroke-width="1.5"/><text x="282" y="118" class="t" text-anchor="start">Anthropogenic factors</text><text x="282" y="140" class="t sm" text-anchor="start">rapid, since the Industrial Revolution</text><text x="282" y="156" class="t sm" text-anchor="start"></text><text x="282" y="172" class="t sm" text-anchor="start">Deforestation and urbanization</text><text x="282" y="188" class="t sm" text-anchor="start">Burning of fossil fuels</text><text x="282" y="204" class="t sm" text-anchor="start">Industrial processes and agriculture</text><text x="282" y="220" class="t sm" text-anchor="start">Land use changes</text><text x="282" y="236" class="t sm" text-anchor="start">Waste management</text><text x="282" y="252" class="t sm" text-anchor="start">Transportation</text><text x="282" y="268" class="t sm" text-anchor="start">Aerosols and chemicals</text>
+</svg>

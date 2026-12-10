@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-34.8 -19.8 649.6 369.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 1.25: Mitochondrion structure. The enlarged circle shows an F0F1-ATPase particle on a crista.">
+<title>Figure 1.25: Mitochondrion structure. The enlarged circle shows an F0F1-ATPase particle on a crista.</title>
+<desc>Section through a mitochondrion: outer membrane, intermembrane space, inner membrane folded into cristae, matrix with DNA and ribosomes, and an enlarged F0F1-ATPase particle with its F1 and F0 portions.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<ellipse cx="250" cy="150" rx="162" ry="76" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M100,150 C100,100 140,86 160,86 L190,86 L190,134 Q199,144 208,134 L208,86 L250,86 L250,134 Q259,144 268,134 L268,86 L310,86 L310,134 Q319,144 328,134 L328,86 L350,86 C380,86 400,110 400,150 C400,190 380,214 350,214 L342,214 L342,166 Q333,156 324,166 L324,214 L298,214 L298,166 Q289,156 280,166 L280,214 L238,214 L238,166 Q229,156 220,166 L220,214 L160,214 C140,214 100,200 100,150 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M120,140 q10,-12 16,0 q8,14 -6,16 q-14,-2 -10,-16" fill="none" stroke="currentColor" stroke-width="1"/><path d="M365,170 q10,-12 16,0 q8,14 -6,16 q-14,-2 -10,-16" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="338" cy="150" r="1.8" class="ink"/><circle cx="346" cy="160" r="1.8" class="ink"/><circle cx="330" cy="164" r="1.8" class="ink"/><circle cx="360" cy="140" r="1.8" class="ink"/><circle cx="140" cy="175" r="1.8" class="ink"/><circle cx="150" cy="125" r="1.8" class="ink"/><line x1="268" y1="96" x2="274" y2="96" stroke="currentColor" stroke-width="1"/><circle cx="277" cy="96" r="3" class="ink"/><line x1="268" y1="108" x2="274" y2="108" stroke="currentColor" stroke-width="1"/><circle cx="277" cy="108" r="3" class="ink"/><line x1="268" y1="120" x2="274" y2="120" stroke="currentColor" stroke-width="1"/><circle cx="277" cy="120" r="3" class="ink"/><circle cx="100" cy="282" r="30" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="104" cy="273" r="10" class="ink"/><rect x="97" y="283" width="14" height="14" class="ink"/><line x1="280" y1="124" x2="124" y2="262" class="mu" stroke-width="1"/><line x1="172" y1="87" x2="118" y2="44" class="mu" stroke-width="1"/><text x="112" y="48" class="t" text-anchor="end">Inner membrane</text><line x1="228" y1="80" x2="228" y2="34" class="mu" stroke-width="1"/><text x="228" y="38" class="t" text-anchor="middle">Intermembrane space</text><line x1="338" y1="82" x2="408" y2="44" class="mu" stroke-width="1"/><text x="414" y="48" class="t">Outer membrane</text><line x1="292" y1="118" x2="420" y2="108" class="mu" stroke-width="1"/><text x="426" y="112" class="t">Matrix</text><line x1="121" y1="150" x2="90" y2="160" class="mu" stroke-width="1"/><text x="84" y="164" class="t" text-anchor="end">DNA</text><line x1="346" y1="165" x2="420" y2="172" class="mu" stroke-width="1"/><text x="426" y="176" class="t">Ribosomes</text><line x1="289" y1="195" x2="420" y2="214" class="mu" stroke-width="1"/><text x="426" y="218" class="t">Cristae</text><line x1="114" y1="270" x2="150" y2="260" class="mu" stroke-width="1"/><text x="156" y="264" class="t">F1 portion</text><line x1="111" y1="291" x2="150" y2="296" class="mu" stroke-width="1"/><text x="156" y="300" class="t">F0 portion</text><text x="100" y="244" class="t" text-anchor="middle">F0F1-ATPase</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15.12 604.8 282.24" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure: life cycle of a plasmodial slime mold ( Physarum )">
+<title>Figure: life cycle of a plasmodial slime mold ( Physarum )</title>
+<desc>Cycle of a slime mold: plasmodium, sporangia, meiosis, spores, germination, fusion and a new plasmodium.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u07-long4-slime" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="currentColor" stroke="none"/></marker></defs><rect x="7" y="30" width="112" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="63.0" y="50.5" class="t" text-anchor="middle">Plasmodium</text><text x="63.0" y="66.5" class="t" text-anchor="middle">(2n)</text><rect x="145" y="30" width="112" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="201.0" y="50.5" class="t" text-anchor="middle">Many</text><text x="201.0" y="66.5" class="t" text-anchor="middle">sporangia form</text><rect x="283" y="30" width="112" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="339.0" y="50.5" class="t" text-anchor="middle">Meiosis in a</text><text x="339.0" y="66.5" class="t" text-anchor="middle">sporangium</text><rect x="421" y="30" width="112" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="477.0" y="50.5" class="t" text-anchor="middle">Spores</text><text x="477.0" y="66.5" class="t" text-anchor="middle">released (n)</text><rect x="7" y="170" width="112" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="63.0" y="190.5" class="t" text-anchor="middle">Young</text><text x="63.0" y="206.5" class="t" text-anchor="middle">plasmodium (2n)</text><rect x="145" y="170" width="112" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="201.0" y="190.5" class="t" text-anchor="middle">Zygote</text><text x="201.0" y="206.5" class="t" text-anchor="middle">(2n) by fusion</text><rect x="283" y="170" width="112" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="339.0" y="190.5" class="t" text-anchor="middle">Flagellated or</text><text x="339.0" y="206.5" class="t" text-anchor="middle">amoeboid (n)</text><rect x="421" y="170" width="112" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="477.0" y="190.5" class="t" text-anchor="middle">Spores</text><text x="477.0" y="206.5" class="t" text-anchor="middle">germinate (n)</text><line x1="121" y1="54" x2="143" y2="54" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u07-long4-slime)"/><line x1="259" y1="54" x2="281" y2="54" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u07-long4-slime)"/><line x1="397" y1="54" x2="419" y2="54" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u07-long4-slime)"/><line x1="477" y1="80" x2="477" y2="168" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u07-long4-slime)"/><line x1="419" y1="194" x2="397" y2="194" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u07-long4-slime)"/><line x1="281" y1="194" x2="259" y2="194" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u07-long4-slime)"/><line x1="143" y1="194" x2="121" y2="194" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u07-long4-slime)"/><line x1="63" y1="168" x2="63" y2="81" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u07-long4-slime)"/>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -9 582.4 168" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The course of ecological succession: species that arrive early are replaced by later species until a relatively stable climax community forms.">
+<title>The course of ecological succession: species that arrive early are replaced by later species until a relatively stable climax community forms.</title>
+<desc>Four boxes in a row joined by arrows: new or disturbed habitat, pioneers, seral communities, climax community, with a time arrow below.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u15-succ-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="10" y="30" width="110" height="50" rx="8" class="" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="65" y="52" class="t sm" text-anchor="middle">New or disturbed</text><text x="65" y="68" class="t sm" text-anchor="middle">habitat</text><line x1="122" y1="55" x2="138" y2="55" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u15-succ-a)"/><rect x="140" y="30" width="110" height="50" rx="8" class="" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="195" y="52" class="t sm" text-anchor="middle">Pioneers</text><text x="195" y="68" class="t sm" text-anchor="middle">arrive first</text><line x1="252" y1="55" x2="268" y2="55" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u15-succ-a)"/><rect x="270" y="30" width="110" height="50" rx="8" class="" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="325" y="52" class="t sm" text-anchor="middle">Seral communities</text><text x="325" y="68" class="t sm" text-anchor="middle">replace each other</text><line x1="382" y1="55" x2="398" y2="55" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u15-succ-a)"/><rect x="400" y="30" width="110" height="50" rx="8" class="ac" fill="none" stroke-width="2.5"/><text x="455" y="52" class="t sm" text-anchor="middle">Climax community</text><text x="455" y="68" class="t sm" text-anchor="middle">relatively stable</text><line x1="10" y1="112" x2="510" y2="112" class="mu" stroke-width="1.5" marker-end="url(#b11u15-succ-a)"/><text x="260" y="134" class="t sm mu" text-anchor="middle">time</text>
+</svg>

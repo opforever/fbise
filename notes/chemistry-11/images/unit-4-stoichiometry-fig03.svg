@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -7.8 582.4 145.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two H2 react with one O2. Hydrogen runs out first, so it limits the water formed, and the second O2 is left over in excess (the same ratio as 1 mol H2 with 1 mol O2).">
+<title>Two H2 react with one O2. Hydrogen runs out first, so it limits the water formed, and the second O2 is left over in excess (the same ratio as 1 mol H2 with 1 mol O2).</title>
+<desc>Before: two H2 boxes and two O2 boxes. An arrow leads to After: two H2O boxes and one O2 box, labelled water formed and O2 left over (excess).</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="m11u04-limiting-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="12" y="24" class="t" font-weight="550">before</text><text x="214" y="24" class="t" font-weight="550">after</text><rect x="12" y="40" width="48" height="30" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="36" y="60" class="t" text-anchor="middle">H₂</text><rect x="66" y="40" width="48" height="30" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="90" y="60" class="t" text-anchor="middle">H₂</text><rect x="12" y="82" width="48" height="30" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="36" y="102" class="t" text-anchor="middle">O₂</text><rect x="66" y="82" width="48" height="30" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="90" y="102" class="t" text-anchor="middle">O₂</text><path d="M134,76 L192,76" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u04-limiting-arr)"/><rect x="214" y="40" width="48" height="30" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="238" y="60" class="t" text-anchor="middle">H₂O</text><rect x="268" y="40" width="48" height="30" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="292" y="60" class="t" text-anchor="middle">H₂O</text><rect x="214" y="82" width="48" height="30" rx="4" fill="none" class="ac" stroke-width="1.5"/><text x="238" y="102" class="t ac" text-anchor="middle">O₂</text><text x="328" y="60" class="t">water formed</text><path d="M266,97 L322,97" fill="none" class="mu" stroke-width="1"/><text x="328" y="101" class="t ac">O₂ left over (excess)</text>
+</svg>

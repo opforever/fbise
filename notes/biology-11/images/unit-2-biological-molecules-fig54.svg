@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -19.8 560 369.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Phosphatidylcholine (lecithin): a polar head of choline, phosphate and glycerol, and two non-polar fatty acid tails. The second tail has a cis double bond, which gives the kink.">
+<title>Phosphatidylcholine (lecithin): a polar head of choline, phosphate and glycerol, and two non-polar fatty acid tails. The second tail has a cis double bond, which gives the kink.</title>
+<desc>Phospholipid drawn as three stacked boxes for choline, phosphate and glycerol at the top (the polar head, accent outline). Below them two tails: a straight fatty acid labelled 1 and a bent one labelled 2 that goes down to the right.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="190" y="20" width="120" height="32" rx="8" fill="none" stroke="currentColor" stroke-width="1.5" class="ac"/><text x="250" y="41" class="t" text-anchor="middle">Choline</text><rect x="190" y="62" width="120" height="32" rx="8" fill="none" stroke="currentColor" stroke-width="1.5" class="ac"/><text x="250" y="83" class="t" text-anchor="middle">Phosphate</text><rect x="190" y="104" width="120" height="32" rx="8" fill="none" stroke="currentColor" stroke-width="1.5" class="ac"/><text x="250" y="125" class="t" text-anchor="middle">Glycerol</text><text x="20" y="66" class="t sm mu">Polar (hydrophilic) head</text><line x1="170" y1="70" x2="190" y2="70" stroke="currentColor" stroke-width="1.5" class="mu"/><rect x="226" y="136" width="18" height="150" rx="9" fill="none" stroke="currentColor" stroke-width="1.5" class="soft"/><g transform="translate(262,136) rotate(-35)"><rect x="-9" y="0" width="18" height="150" rx="9" fill="none" stroke="currentColor" stroke-width="1.5" class="soft"/></g><text x="235" y="302" class="t sm" text-anchor="middle">Fatty acid 1</text><text x="362" y="268" class="t sm">Fatty acid 2</text><text x="20" y="226" class="t sm mu">Non-polar (hydrophobic)</text><text x="20" y="240" class="t sm mu">fatty acid tails</text><line x1="120" y1="232" x2="226" y2="232" stroke="currentColor" stroke-width="1.5" class="mu"/><text x="20" y="322" class="t sm">Phosphatidylcholine (lecithin): amphipathic, with a polar head and two non-polar tails.</text>
+</svg>

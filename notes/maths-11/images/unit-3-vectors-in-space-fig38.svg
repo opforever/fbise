@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -13.8 537.6 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="E and F are the midpoints of the diagonals AC and BD ; P and R are the midpoints of the opposite sides AB and CD . EPFR is the required quadrilateral.">
+<title>E and F are the midpoints of the diagonals AC and BD ; P and R are the midpoints of the opposite sides AB and CD . EPFR is the required quadrilateral.</title>
+<desc>Quadrilateral ABCD with its diagonals dashed and the quadrilateral EPFR joining the midpoints of the diagonals and of two opposite sides.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="m11u03-e31q12" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<polygon points="60.0,190.0 360.0,205.0 400.0,50.0 170.0,70.0" stroke="currentColor" fill="none" stroke-width="1.5"/>
+<line x1="60.0" y1="190.0" x2="400.0" y2="50.0" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="360.0" y1="205.0" x2="170.0" y2="70.0" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="230.0,120.0 210.0,197.5 265.0,137.5 285.0,60.0" class="ac" fill="none" stroke-width="1.5"/>
+<text x="52.0" y="204.0" class="t" text-anchor="end">A</text>
+<text x="368.0" y="221.0" class="t" text-anchor="start">B</text>
+<text x="410.0" y="54.0" class="t" text-anchor="start">C</text>
+<text x="162.0" y="64.0" class="t" text-anchor="end">D</text>
+<text x="210.0" y="217.5" class="t" text-anchor="middle">P</text>
+<text x="285.0" y="50.0" class="t" text-anchor="middle">R</text>
+<text x="220.0" y="112.0" class="t" text-anchor="end">E</text>
+<text x="275.0" y="155.5" class="t" text-anchor="start">F</text>
+<circle cx="230.0" cy="120.0" r="3" class="acf"/>
+<circle cx="265.0" cy="137.5" r="3" class="acf"/>
+<circle cx="210.0" cy="197.5" r="3" class="acf"/>
+<circle cx="285.0" cy="60.0" r="3" class="acf"/>
+
+</svg>

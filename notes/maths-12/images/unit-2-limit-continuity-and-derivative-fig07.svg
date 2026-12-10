@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15 537.6 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Length, width and diagonal form a right triangle.">
+<title>Length, width and diagonal form a right triangle.</title>
+<desc>Rectangle with length x = 8 in, width y = 6 in and diagonal D.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<rect x="100" y="30" width="240" height="180" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="100" y1="210" x2="340" y2="30" class="ac" stroke-width="1.5"/>
+<text x="172" y="234" class="t">x (length) = 8 in</text>
+<text x="350" y="125" class="t">y (width)</text>
+<text x="350" y="143" class="t">= 6 in</text>
+<text x="200" y="108" class="t ac">D</text>
+
+</svg>

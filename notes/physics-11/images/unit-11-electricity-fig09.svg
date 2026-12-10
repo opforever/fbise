@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -12 560 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.5 (a): An LDR. A track of cadmium sulphide, shown here as a serpentine pattern, joins the two leads. On the right is the circuit symbol.">
+<title>Figure 11.5 (a): An LDR. A track of cadmium sulphide, shown here as a serpentine pattern, joins the two leads. On the right is the circuit symbol.</title>
+<desc>A round LDR case with a serpentine cadmium sulphide track and two leads, light arrows pointing at it from the upper left, and the circuit symbol: a rectangle inside a circle with two arrows.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u11-f115a-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><circle cx="130" cy="100" r="60" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="95,70 165,70 165,85 95,85 95,100 165,100 165,115 95,115 95,130 165,130" class="ac" fill="none" stroke-width="1.5"/><line x1="110" y1="156" x2="110" y2="196" stroke="currentColor" stroke-width="1.5"/><line x1="150" y1="156" x2="150" y2="196" stroke="currentColor" stroke-width="1.5"/><line x1="30" y1="45" x2="75" y2="80" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u11-f115a-ink)"/><line x1="55" y1="28" x2="95" y2="60" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u11-f115a-ink)"/><text x="22" y="22" class="t" text-anchor="start">light</text><line x1="168" y1="100" x2="226" y2="100" class="mu" stroke-width="1"/><text x="232" y="104" class="t ac" text-anchor="start">cadmium sulphide track</text><polyline points="430,55 430,82" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="430" cy="100" r="30" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="422" y="82" width="16" height="36" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="430,118 430,145" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="365" y1="55" x2="400" y2="78" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u11-f115a-ink)"/><line x1="380" y1="40" x2="412" y2="64" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u11-f115a-ink)"/><text x="430" y="172" class="t" text-anchor="middle">circuit symbol</text>
+</svg>

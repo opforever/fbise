@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -11.4 582.4 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four emf sources in parallel. With four equal emfs \varepsilon the combined emf is \varepsilon .">
+<title>Four emf sources in parallel. With four equal emfs \varepsilon the combined emf is \varepsilon .</title>
+<desc>Four cells side by side, each with its positive plate on the upper wire and negative plate on the lower wire.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M50 40 H470" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M50 140 H470" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M100 40 V80" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M82 80 H118" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M91 90 H109" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M100 90 V140" fill="none" stroke="currentColor" stroke-width="1.5"/><text class="t sm" x="122" y="78">+</text><text class="t" x="94" y="166">ε1</text><path d="M200 40 V80" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M182 80 H218" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M191 90 H209" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M200 90 V140" fill="none" stroke="currentColor" stroke-width="1.5"/><text class="t sm" x="222" y="78">+</text><text class="t" x="194" y="166">ε2</text><path d="M300 40 V80" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M282 80 H318" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M291 90 H309" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M300 90 V140" fill="none" stroke="currentColor" stroke-width="1.5"/><text class="t sm" x="322" y="78">+</text><text class="t" x="294" y="166">ε3</text><path d="M400 40 V80" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M382 80 H418" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M391 90 H409" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M400 90 V140" fill="none" stroke="currentColor" stroke-width="1.5"/><text class="t sm" x="422" y="78">+</text><text class="t" x="394" y="166">ε4</text><text class="t sm" x="260" y="186" text-anchor="middle">Four sources in parallel: all positives on one wire, all negatives on the other</text>
+</svg>

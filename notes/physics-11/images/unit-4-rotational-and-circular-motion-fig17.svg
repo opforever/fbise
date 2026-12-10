@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12.6 582.4 235.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The same two masses give different moments of inertia for different axes: I=1.0\,\mathrm{kg\,m^{2}} about the centre and 2.0\,\mathrm{kg\,m^{2}} about one end mass.">
+<title>The same two masses give different moments of inertia for different axes: I=1.0\,\mathrm{kg\,m^{2}} about the centre and 2.0\,\mathrm{kg\,m^{2}} about one end mass.</title>
+<desc>Two panels showing a dumbbell with the axis through its centre and through one mass, with distances marked.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u04-xi-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u04-xi-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p11u04-xi-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><text x="20" y="26" class="t">(a) axis through the centre</text><line x1="60" y1="80" x2="160" y2="80" stroke="currentColor" stroke-width="1.5"/><circle cx="60" cy="80" r="20" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="60" y="85" class="t" text-anchor="middle">2 kg</text><circle cx="160" cy="80" r="20" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="160" y="85" class="t" text-anchor="middle">2 kg</text><line x1="110" y1="38" x2="110" y2="150" class="ac" stroke-width="2.5" stroke-dasharray="3 4"/><text x="118" y="48" class="t ac">axis</text><line x1="110" y1="128" x2="60" y2="128" class="mu" stroke-width="1" marker-end="url(#p11u04-xi-m)"/><text x="85" y="146" class="t mu" text-anchor="middle">0.5 m</text><line x1="110" y1="128" x2="160" y2="128" class="mu" stroke-width="1" marker-end="url(#p11u04-xi-m)"/><text x="135" y="146" class="t mu" text-anchor="middle">0.5 m</text><text x="110" y="190" class="t" text-anchor="middle">I = 1.0 kg m²</text><text x="270" y="26" class="t">(b) axis through one mass</text><line x1="330" y1="80" x2="430" y2="80" stroke="currentColor" stroke-width="1.5"/><circle cx="330" cy="80" r="20" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="330" y="85" class="t" text-anchor="middle">2 kg</text><circle cx="430" cy="80" r="20" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="430" y="85" class="t" text-anchor="middle">2 kg</text><line x1="330" y1="38" x2="330" y2="60" class="ac" stroke-width="2.5" stroke-dasharray="3 4"/><line x1="330" y1="100" x2="330" y2="150" class="ac" stroke-width="2.5" stroke-dasharray="3 4"/><text x="338" y="48" class="t ac">axis</text><line x1="330" y1="128" x2="430" y2="128" class="mu" stroke-width="1" marker-end="url(#p11u04-xi-m)"/><text x="380" y="146" class="t mu" text-anchor="middle">1.0 m</text><text x="380" y="190" class="t" text-anchor="middle">I = 2.0 kg m²</text>
+</svg>

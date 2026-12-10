@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -8.4 627.2 156.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Budding in a yeast: a small outgrowth (bud) forms on the parent cell, enlarges, and separates to become a new yeast cell.">
+<title>Budding in a yeast: a small outgrowth (bud) forms on the parent cell, enlarges, and separates to become a new yeast cell.</title>
+<desc>Three stages of yeast budding: a small bud on the parent cell, a larger bud, and the separated daughter cell.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u07-yeast-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><ellipse cx="80" cy="70" rx="30" ry="24" class="soft " stroke="currentColor" stroke-width="1.5"/><circle cx="76" cy="70" r="4" class="ink"/><ellipse cx="240" cy="70" rx="30" ry="24" class="soft " stroke="currentColor" stroke-width="1.5"/><circle cx="236" cy="70" r="4" class="ink"/><ellipse cx="276" cy="60" rx="12" ry="10" class="soft " stroke="currentColor" stroke-width="1.5"/><ellipse cx="400" cy="70" rx="30" ry="24" class="soft " stroke="currentColor" stroke-width="1.5"/><circle cx="396" cy="70" r="4" class="ink"/><ellipse cx="452" cy="66" rx="18" ry="14" class="soft " stroke="currentColor" stroke-width="1.5"/><circle cx="452" cy="66" r="3" class="ink"/><path d="M120,70 L170,70" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u07-yeast-a)"/><path d="M300,70 L350,70" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u07-yeast-a)"/><text x="80" y="118" class="t sm" text-anchor="middle">1 Small bud grows out</text><text x="240" y="118" class="t sm" text-anchor="middle">2 Bud enlarges</text><text x="425" y="118" class="t sm" text-anchor="middle">3 Bud separates</text><text x="80" y="28" class="t" text-anchor="middle">Parent cell</text><text x="285" y="28" class="t ac" text-anchor="middle">Bud</text><line x1="282" y1="32" x2="278" y2="50" class="mu" stroke-width="1"/>
+</svg>

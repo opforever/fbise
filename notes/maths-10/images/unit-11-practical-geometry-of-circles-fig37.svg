@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-27.552 -18.162 514.304 339.024" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The tangent XT (accent) has length XT=XD , which is fixed by the semicircle on XZ .">
+<title>The tangent XT (accent) has length XT=XD , which is fixed by the semicircle on XZ .</title>
+<desc>An arc with an outside point X, a secant XYZ, the semicircle on XZ, the perpendicular YD, and the tangent XT to the arc.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M429.2,240.2 A135,135 0 0 0 181.9,272.7" fill="none" stroke="currentColor" stroke-width="2.5"/><line x1="33.3" y1="249.2" x2="358.5" y2="180.8" stroke="currentColor" stroke-width="1.5"/><line x1="33.3" y1="249.2" x2="274.1" y2="178.2" class="ac" stroke-width="2.5"/><line x1="274.1" y1="178.2" x2="231" y2="190.9" class="ac" stroke-width="2.5"/><path d="M358.5,180.8 A166.1,166.1 0 0 0 33.3,249.2" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="219" y1="210.1" x2="185.1" y2="49.2" class="mu" stroke-width="1" stroke-dasharray="4 3"/><polyline points="224.8,208.9 223.6,203 217.7,204.3" fill="none" stroke="currentColor" stroke-width="1"/><path d="M281.7,212.4 A251.1,251.1 0 0 0 155.8,30" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 3"/><circle cx="195.9" cy="215" r="3" class="ink"/><circle cx="33.3" cy="249.2" r="3" class="ink"/><text x="23" y="257.4" class="t" text-anchor="end">X</text><circle cx="219" cy="210.1" r="3" class="ink"/><text x="225" y="225" class="t" text-anchor="start">Y</text><circle cx="358.5" cy="180.8" r="3" class="ink"/><text x="358.5" y="197.3" class="t" text-anchor="middle">Z</text><circle cx="195.9" cy="215" r="3" class="ink"/><text x="191.8" y="230.8" class="t" text-anchor="middle">M</text><circle cx="185.1" cy="49.2" r="3" class="ink"/><text x="183.2" y="42.9" class="t" text-anchor="middle">D</text><circle cx="274.1" cy="178.2" r="3" class="ink"/><text x="267.3" y="172.8" class="t" text-anchor="end">T</text>
+</svg>

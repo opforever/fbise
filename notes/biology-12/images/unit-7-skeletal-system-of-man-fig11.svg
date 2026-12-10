@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15 604.8 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.9: Cartilaginous joint of the pubic symphysis, where the two halves of the pelvic girdle are joined by a pad of cartilage.">
+<title>Figure 7.9: Cartilaginous joint of the pubic symphysis, where the two halves of the pelvic girdle are joined by a pad of cartilage.</title>
+<desc>Front view of the pelvis with the sacrum, the two hip bones and the pubic symphysis labelled at the front centre</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M210,52 Q130,34 110,66 Q106,120 150,166 L186,200 L222,202 L208,168 L204,112 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="168" cy="150" rx="16" ry="24" stroke="currentColor" stroke-width="1.5" fill="none"/><ellipse cx="160" cy="70" rx="8" ry="10" stroke="currentColor" stroke-width="1" fill="none"/><path d="M250,52 Q330,34 350,66 Q354,120 310,166 L274,200 L238,202 L252,168 L256,112 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="292" cy="150" rx="16" ry="24" stroke="currentColor" stroke-width="1.5" fill="none"/><ellipse cx="300" cy="70" rx="8" ry="10" stroke="currentColor" stroke-width="1" fill="none"/><path d="M200,38 L260,38 L250,110 L210,110 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="206" y1="58" x2="254" y2="58" class="mu" stroke-width="1"/><line x1="209" y1="78" x2="251" y2="78" class="mu" stroke-width="1"/><line x1="212" y1="98" x2="248" y2="98" class="mu" stroke-width="1"/><rect x="220" y="198" width="20" height="16" rx="3" class="muf" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="206" x2="380" y2="226" class="mu" stroke-width="1"/><text x="386" y="230" class="t">Pubic symphysis</text><line x1="260" y1="60" x2="380" y2="56" class="mu" stroke-width="1"/><text x="386" y="60" class="t">Sacrum</text><line x1="330" y1="100" x2="380" y2="106" class="mu" stroke-width="1"/><text x="386" y="110" class="t">Hip bone</text>
+</svg>

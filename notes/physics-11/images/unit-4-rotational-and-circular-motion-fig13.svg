@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15 537.6 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 4.10(c): top view of a ball swung in a horizontal circle. The tension T in the string pulls the ball towards the centre and acts as the centripetal force F_c .">
+<title>Figure 4.10(c): top view of a ball swung in a horizontal circle. The tension T in the string pulls the ball towards the centre and acts as the centripetal force F_c .</title>
+<desc>Top view of a ball on a string moving in a circle, the tension in the string directed to the centre</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u04-ten-c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p11u04-ten-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><circle cx="190" cy="125" r="90" fill="none" class="mu" stroke-width="1" stroke-dasharray="3 4"/><line x1="190" y1="125" x2="267.9" y2="80.0" stroke="currentColor" stroke-width="1.5"/><line x1="267.9" y1="80.0" x2="228.9" y2="102.5" class="ac" stroke-width="1.5" marker-end="url(#p11u04-ten-c)"/><circle cx="267.9" cy="80.0" r="8" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="281.9" y="72.0" class="t">ball (mass m)</text><circle cx="190" cy="125" r="3" class="ink"/><text x="176" y="141" class="t">O</text><text x="238.9" y="120.5" class="t" font-style="italic">r</text><text x="221.9" y="68.0" class="t ac" text-anchor="end" font-style="italic">T = F<tspan dy="3" font-size="11">c</tspan></text><line x1="267.9" y1="80.0" x2="292.9" y2="123.3" class="mu" stroke-width="1" marker-end="url(#p11u04-ten-m)"/><text x="300.9" y="133.3" class="t mu" font-style="italic">v</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -11.76 604.8 219.52" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The three subclasses of mammals: monotremes lay eggs, marsupials rear immature young in a pouch, and placental mammals develop their young inside the mother with a placenta.">
+<title>The three subclasses of mammals: monotremes lay eggs, marsupials rear immature young in a pouch, and placental mammals develop their young inside the mother with a placenta.</title>
+<desc>Three panels. Prototheria: an egg. Metatheria: a mother with a pouch holding a young one. Eutheria: a mother with a young one inside connected to a placenta.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="90" y="16" class="t" text-anchor="middle">Prototheria</text><ellipse cx="90" cy="90" rx="34" ry="44" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="90" y="94" class="t sm" text-anchor="middle">egg</text><text x="90" y="166" class="t sm" text-anchor="middle">monotremes lay eggs</text><text x="90" y="180" class="t sm mu" text-anchor="middle">(Australia)</text><text x="270" y="16" class="t" text-anchor="middle">Metatheria</text><ellipse cx="270" cy="90" rx="60" ry="40" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M244,96 Q270,140 296,96" fill="none" stroke="currentColor" stroke-width="2.5"/><ellipse cx="270" cy="108" rx="10" ry="8" class="soft" stroke="currentColor" stroke-width="1"/><line x1="284" y1="116" x2="320" y2="150" class="mu" stroke-width="1"/><text x="324" y="150" class="t sm" text-anchor="start">Pouch</text><text x="270" y="166" class="t sm" text-anchor="middle">young reared in the pouch</text><text x="270" y="180" class="t sm mu" text-anchor="middle">(Australia and America)</text><text x="450" y="16" class="t" text-anchor="middle">Eutheria</text><ellipse cx="450" cy="90" rx="60" ry="44" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="440" cy="92" rx="22" ry="16" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M494,76 Q504,92 494,108 L486,106 Q494,92 486,78 Z" class="muf" stroke="currentColor" stroke-width="1.5"/><line x1="462" y1="92" x2="488" y2="92" stroke="currentColor" stroke-width="1"/><line x1="494" y1="76" x2="512" y2="44" class="mu" stroke-width="1"/><text x="514" y="40" class="t sm" text-anchor="middle">Placenta</text><text x="450" y="166" class="t sm" text-anchor="middle">young develop inside</text><text x="450" y="180" class="t sm" text-anchor="middle">the mother</text>
+</svg>

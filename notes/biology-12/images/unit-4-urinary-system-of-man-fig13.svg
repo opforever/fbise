@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -23.76 604.8 443.52" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sites of urinary tract infection: the kidneys (pyelonephritis), the bladder (cystitis) and the urethra (urethritis). The ureters are rarely infected.">
+<title>Sites of urinary tract infection: the kidneys (pyelonephritis), the bladder (cystitis) and the urethra (urethritis). The ureters are rarely infected.</title>
+<desc>Front view of the urinary system with the kidneys, bladder and urethra marked in the accent colour and labelled with the infection that affects each; the ureters are labelled as rarely infected.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="248" y="24" width="12" height="238" rx="5" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="272" y="24" width="12" height="238" rx="5" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M 336,108 C 372,84 424,100 428,156 C 432,208 400,244 360,236 C 340,232 346,214 350,202 C 356,184 354,168 346,154 C 338,140 330,122 336,108 Z" class="soft ac" stroke-width="1.5"/><g transform="translate(532,0) scale(-1,1)"><path d="M 336,108 C 372,84 424,100 428,156 C 432,208 400,244 360,236 C 340,232 346,214 350,202 C 356,184 354,168 346,154 C 338,140 330,122 336,108 Z" class="soft ac" stroke-width="1.5"/></g><line x1="284" y1="150" x2="348" y2="150" stroke="currentColor" stroke-width="2.5"/><line x1="184" y1="150" x2="248" y2="150" stroke="currentColor" stroke-width="2.5"/><path d="M 352,205 C 350,240 300,252 292,292" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M 180,205 C 182,240 232,252 240,292" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M 236,296 C 250,288 282,288 296,296 C 304,326 286,346 266,346 C 246,346 228,326 236,296 Z" class="soft ac" stroke-width="1.5"/><rect x="262" y="346" width="8" height="28" class="soft ac" stroke-width="1.5"/><text x="446" y="150" class="t" text-anchor="start">Kidney</text><text x="446" y="166" class="t sm" text-anchor="start">pyelonephritis</text><line x1="432" y1="156" x2="440" y2="156" class="mu" stroke-width="1"/><text x="314" y="320" class="t" text-anchor="start">Bladder</text><text x="314" y="336" class="t sm" text-anchor="start">cystitis</text><line x1="298" y1="320" x2="308" y2="320" class="mu" stroke-width="1"/><text x="286" y="364" class="t" text-anchor="start">Urethra</text><text x="286" y="380" class="t sm" text-anchor="start">urethritis</text><line x1="274" y1="364" x2="280" y2="364" class="mu" stroke-width="1"/><text x="150" y="266" class="t" text-anchor="end">Ureter</text><text x="150" y="282" class="t sm" text-anchor="end">rarely infected</text><line x1="156" y1="262" x2="222" y2="262" class="mu" stroke-width="1"/>
+</svg>

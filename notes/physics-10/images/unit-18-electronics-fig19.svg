@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -11.4 582.4 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 18.13 (b): Optocoupler, a light-emitting diode coupled with a photo-TRIAC (the solid state relay itself is shown in the book as a photograph in Figure 18.13 (a)).">
+<title>Figure 18.13 (b): Optocoupler, a light-emitting diode coupled with a photo-TRIAC (the solid state relay itself is shown in the book as a photograph in Figure 18.13 (a)).</title>
+<desc>An LED on the input side sends light across a gap to a photo-TRIAC on the output side; the two sides are not connected by wire.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u18-f1813-acf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><text x="20" y="24" class="t" font-weight="550">input side</text><text x="330" y="24" class="t" font-weight="550">output side</text><line x1="30" y1="100" x2="76" y2="100" stroke="currentColor" stroke-width="1.5"/><path d="M88,91 L112,100 L88,109 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="112" y1="91" x2="112" y2="109" stroke="currentColor" stroke-width="1.5"/><line x1="96" y1="86" x2="106" y2="74" class="ac" stroke-width="1.5" marker-end="url(#p10u18-f1813-acf)"/><line x1="106" y1="86" x2="116" y2="74" class="ac" stroke-width="1.5" marker-end="url(#p10u18-f1813-acf)"/><line x1="112" y1="100" x2="150" y2="100" stroke="currentColor" stroke-width="1.5"/><circle cx="30" cy="100" r="3" class="ink"/><circle cx="150" cy="100" r="3" class="ink"/><text x="90" y="150" class="t sm mu" text-anchor="middle">light-emitting diode</text><line x1="176" y1="100" x2="296" y2="100" class="ac" stroke-width="1.5" marker-end="url(#p10u18-f1813-acf)"/><text x="236" y="92" class="t ac" text-anchor="middle">light</text><circle cx="340" cy="100" r="3" class="ink"/><line x1="340" y1="100" x2="364" y2="100" stroke="currentColor" stroke-width="1.5"/><polyline points="364,100 364,76 450,76 450,100" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="364,100 364,124 450,124 450,100" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M396,68 L418,76 L396,84 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="418" y1="68" x2="418" y2="84" stroke="currentColor" stroke-width="1.5"/><path d="M418,116 L396,124 L418,132 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="396" y1="116" x2="396" y2="132" stroke="currentColor" stroke-width="1.5"/><line x1="450" y1="100" x2="474" y2="100" stroke="currentColor" stroke-width="1.5"/><circle cx="474" cy="100" r="3" class="ink"/><text x="407" y="160" class="t sm mu" text-anchor="middle">photo-TRIAC</text>
+</svg>

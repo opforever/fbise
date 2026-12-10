@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.5 582.4 252" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 8.1: Right-angled triangle ABC with the acute angle θ at A: perpendicular a , base b and hypotenuse c .">
+<title>Figure 8.1: Right-angled triangle ABC with the acute angle θ at A: perpendicular a , base b and hypotenuse c .</title>
+<desc>Right triangle ABC with the right angle at C, angle theta at A, side a opposite theta, side b along the ground and hypotenuse c.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M150,175 L380,175 L150,45 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M162,175 L162,163 L150,163" fill="none" stroke="currentColor" class="mu" stroke-width="1"/><path d="M340,175 A40,40 0 0 1 345.2,155.3" fill="none" class="ac" stroke="currentColor" stroke-width="1.5"/><text x="328" y="167" class="t ac" text-anchor="middle">θ</text><text x="140" y="191" class="t" text-anchor="end">C</text><text x="390" y="191" class="t" text-anchor="start">A</text><text x="150" y="35" class="t" text-anchor="middle">B</text><text x="138" y="114" class="t" text-anchor="end">a</text><text x="265" y="197" class="t" text-anchor="middle">b</text><text x="279" y="102" class="t" text-anchor="start">c</text><text x="138" y="130" class="t sm mu" text-anchor="end">perpendicular</text><text x="265" y="213" class="t sm mu" text-anchor="middle">base</text><text x="295" y="120" class="t sm mu" text-anchor="start">hypotenuse</text>
+</svg>

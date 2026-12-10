@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -20.64 604.8 385.28" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The four observations of Darwin lead, in order, to natural selection. The last observation (in the accent) is what is also called survival of the fittest.">
+<title>The four observations of Darwin lead, in order, to natural selection. The last observation (in the accent) is what is also called survival of the fittest.</title>
+<desc>Five boxes joined by arrows: over production, variations, struggle for existence, survival of the fittest, and finally natural selection with favourable alleles increasing and new species evolving.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u14-ns-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="40" y="10" width="460" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270" y="31" class="t" text-anchor="middle">Over production</text><text x="270" y="48" class="t sm mu" text-anchor="middle">more offspring than will survive to maturity</text><line x1="270" y1="58" x2="270" y2="78" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u14-ns-arr)"/><rect x="40" y="78" width="460" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270" y="99" class="t" text-anchor="middle">Variations</text><text x="270" y="116" class="t sm mu" text-anchor="middle">individuals differ in their traits</text><line x1="270" y1="126" x2="270" y2="146" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u14-ns-arr)"/><rect x="40" y="146" width="460" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270" y="167" class="t" text-anchor="middle">Struggle for existence</text><text x="270" y="184" class="t sm mu" text-anchor="middle">competition for limited resources, predators, disease</text><line x1="270" y1="194" x2="270" y2="214" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u14-ns-arr)"/><rect x="40" y="214" width="460" height="48" rx="8" fill="none" stroke-width="1.5" class="ac"/><text x="270" y="235" class="t" text-anchor="middle">Survival of the fittest</text><text x="270" y="252" class="t sm mu" text-anchor="middle">best-suited reproduce most and pass on heritable traits</text><line x1="270" y1="262" x2="270" y2="282" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u14-ns-arr)"/><rect x="40" y="282" width="460" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270" y="303" class="t" text-anchor="middle">Natural selection</text><text x="270" y="320" class="t sm mu" text-anchor="middle">favourable alleles increase, unfavourable alleles decrease; new species may evolve</text>
+</svg>

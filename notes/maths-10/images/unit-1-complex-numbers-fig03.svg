@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -17.4 560 324.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="z_1-z_2 is the diagonal of the parallelogram formed by z_1 and -z_2 . The vector -z_2 has the same length as z_2 but points the opposite way.">
+<title>z_1-z_2 is the diagonal of the parallelogram formed by z_1 and -z_2 . The vector -z_2 has the same length as z_2 but points the opposite way.</title>
+<desc>Arrows from O for z1, z2 and minus z2. The diagonal of the parallelogram on z1 and minus z2 is z1 minus z2.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="m10u01-sub-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker>
+<marker id="m10u01-sub-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs>
+<path d="M20,160 H480" fill="none" class="mu" stroke-width="1"/>
+<path d="M200,280 V12" fill="none" class="mu" stroke-width="1"/>
+<text x="480" y="178" class="t sm mu" text-anchor="end">Real axis</text>
+<text x="208" y="24" class="t sm mu">Imaginary axis</text>
+<path d="M140,90 L290,30 M350,100 L290,30" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="200" y1="160" x2="348" y2="101" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u01-sub-a)"/>
+<line x1="200" y1="160" x2="262" y2="228" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u01-sub-a)"/>
+<line x1="200" y1="160" x2="142" y2="91" class="mu" stroke-width="1.5" marker-end="url(#m10u01-sub-a)"/>
+<line x1="200" y1="160" x2="289" y2="32" class="ac" stroke-width="2.5" marker-end="url(#m10u01-sub-b)"/>
+<circle cx="350" cy="100" r="3" class="ink"/><circle cx="260" cy="230" r="3" class="ink"/><circle cx="140" cy="90" r="3" class="ink"/><circle cx="290" cy="30" r="3" class="acf"/>
+<text x="358" y="98" class="t">z₁</text>
+<text x="268" y="246" class="t">z₂</text>
+<text x="130" y="90" class="t" text-anchor="end">−z₂</text>
+<text x="298" y="28" class="t ac">z₁ − z₂</text>
+<text x="188" y="176" class="t" text-anchor="end">O</text>
+
+</svg>

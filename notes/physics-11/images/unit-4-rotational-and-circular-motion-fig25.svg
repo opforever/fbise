@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -16.2 537.6 302.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Each small mass m_i at distance r_i from the axis O adds m_ir_i^{2} to the moment of inertia.">
+<title>Each small mass m_i at distance r_i from the axis O adds m_ir_i^{2} to the moment of inertia.</title>
+<desc>A disc viewed from above, with a fixed axis at its centre O and four small masses at different distances from the axis, each joined to O by a dashed line.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u04-long-q2-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><circle cx="240.0" cy="130.0" r="110" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="240.0" cy="130.0" r="3.5" class="ink"/><text x="248.0" y="146.0" class="t" font-style="italic">O</text><line x1="240.0" y1="130.0" x2="312.4" y2="103.7" class="mu" stroke-width="1" stroke-dasharray="3 3"/><line x1="240.0" y1="130.0" x2="230.4" y2="75.8" class="mu" stroke-width="1" stroke-dasharray="3 3"/><line x1="240.0" y1="130.0" x2="147.0" y2="163.9" class="mu" stroke-width="1" stroke-dasharray="3 3"/><line x1="240.0" y1="130.0" x2="273.0" y2="187.2" class="mu" stroke-width="1" stroke-dasharray="3 3"/><circle cx="312.4" cy="103.7" r="4" class="ink"/><text x="333.0" y="100.1" class="t" text-anchor="middle" font-style="italic">m<tspan dy="3" font-size="11">1</tspan></text><text x="280.6" y="133.0" class="t mu" text-anchor="middle" font-style="italic">r<tspan dy="3" font-size="11">1</tspan></text><circle cx="230.4" cy="75.8" r="4" class="ink"/><text x="226.6" y="58.2" class="t" text-anchor="middle" font-style="italic">m<tspan dy="3" font-size="11">2</tspan></text><text x="248.0" y="104.7" class="t mu" text-anchor="middle" font-style="italic">r<tspan dy="3" font-size="11">2</tspan></text><circle cx="147.0" cy="163.9" r="4" class="ink"/><text x="126.3" y="175.4" class="t" text-anchor="middle" font-style="italic">m<tspan dy="3" font-size="11">3</tspan></text><text x="189.0" y="138.7" class="t mu" text-anchor="middle" font-style="italic">r<tspan dy="3" font-size="11">3</tspan></text><circle cx="273.0" cy="187.2" r="4" class="ink"/><text x="284.0" y="210.2" class="t" text-anchor="middle" font-style="italic">m<tspan dy="3" font-size="11">4</tspan></text><text x="245.2" y="169.1" class="t mu" text-anchor="middle" font-style="italic">r<tspan dy="3" font-size="11">4</tspan></text>
+</svg>

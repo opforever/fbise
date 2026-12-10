@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -12 604.8 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bimetallic strip. When cool it is straight (left). When hot the brass layer, which expands more, is on the outside and the strip bends towards the iron side (right). The dashed line marks the straight strip when cool.">
+<title>Bimetallic strip. When cool it is straight (left). When hot the brass layer, which expands more, is on the outside and the strip bends towards the iron side (right). The dashed line marks the straight strip when cool.</title>
+<desc>Two drawings of a bimetallic strip. The left strip is straight when cool. The right strip is arched when hot, with brass on the outer side and iron on the inner side.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="50" y="60" width="140" height="8" class="soft" stroke="currentColor" stroke-width="1"/><rect x="50" y="68" width="140" height="8" class="muf" stroke="currentColor" stroke-width="1"/><text class="t" x="200" y="67">brass</text><text class="t" x="200" y="84">iron</text><text class="t" x="120" y="120" text-anchor="middle">cool</text><line x1="300" y1="64" x2="460" y2="64" class="mu" stroke-dasharray="4 3" stroke-width="1"/><path d="M300,64 Q380,14 460,64" fill="none" stroke="currentColor" stroke-width="4"/><path d="M300,72 Q380,22 460,72" fill="none" class="mu" stroke-width="4"/><text class="t" x="470" y="58">brass</text><text class="t" x="470" y="80">iron</text><text class="t" x="380" y="120" text-anchor="middle">hot</text>
+</svg>

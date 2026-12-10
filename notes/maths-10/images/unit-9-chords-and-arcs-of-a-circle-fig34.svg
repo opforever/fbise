@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -16.2 537.6 302.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The diagonals EG and FH meet at O . The circle (accent) through all four vertices has centre O .">
+<title>The diagonals EG and FH meet at O . The circle (accent) through all four vertices has centre O .</title>
+<desc>Rectangle EFGH, 6 cm by 4 cm, with its diagonals meeting at O and the circle through E, F, G and H.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="240" cy="135" r="108.2" fill="none" stroke="currentColor" stroke-width="2.5" class="ac"/><polygon points="150,195 330,195 330,75 150,75" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="150" y1="195" x2="330" y2="75" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="330" y1="195" x2="150" y2="75" class="mu" stroke-width="1" stroke-dasharray="4 3"/><circle cx="240" cy="135" r="3" class="ink"/><text x="250" y="151" class="t" text-anchor="start">O</text><text x="142" y="209" class="t" text-anchor="end">E</text><text x="338" y="209" class="t" text-anchor="start">F</text><text x="338" y="71" class="t" text-anchor="start">G</text><text x="142" y="71" class="t" text-anchor="end">H</text><text x="240" y="211" class="t sm mu" text-anchor="middle">6 cm</text><text x="324" y="139" class="t sm mu" text-anchor="end">4 cm</text>
+</svg>

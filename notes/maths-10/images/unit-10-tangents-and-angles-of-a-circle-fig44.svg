@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -18 537.6 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two circles with centres A and B touching externally at C. The common tangent at C is perpendicular to AB. D is on this tangent, with AD equal to 5 cm, CD equal to 4 cm and BD equal to 4.5 cm.">
+<title>Two circles with centres A and B touching externally at C. The common tangent at C is perpendicular to AB. D is on this tangent, with AD equal to 5 cm, CD equal to 4 cm and BD equal to 4.5 cm.</title>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="176.6" cy="177.7" r="92.3" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="332.3" cy="177.7" r="63.4" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="268.9" y1="226.9" x2="268.9" y2="30" stroke="currentColor" stroke-width="1.5"/><line x1="176.6" y1="177.7" x2="332.3" y2="177.7" stroke="currentColor" stroke-width="1.5"/><line x1="176.6" y1="177.7" x2="268.9" y2="54.6" stroke="currentColor" stroke-width="1.5"/><line x1="332.3" y1="177.7" x2="268.9" y2="54.6" stroke="currentColor" stroke-width="1.5"/><polyline points="268.9,168.7 277.9,168.7 277.9,177.7" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="176.6" cy="177.7" r="3" class="ink"/><circle cx="332.3" cy="177.7" r="3" class="ink"/><circle cx="268.9" cy="177.7" r="3" class="ink"/><circle cx="268.9" cy="54.6" r="3" class="ink"/><text x="168.1" y="190.7" class="t" text-anchor="end">A</text><text x="340.8" y="190.7" class="t" text-anchor="start">B</text><text x="260.4" y="190.7" class="t" text-anchor="end">C</text><text x="274.4" y="49.6" class="t" text-anchor="start">D</text><text x="213.1" y="113.5" class="t" text-anchor="end">5 cm</text><text x="260.9" y="151.4" class="t" text-anchor="end">4 cm</text><text x="315.7" y="112.9" class="t" text-anchor="start">4.5 cm</text>
+</svg>

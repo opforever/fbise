@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15.6 537.6 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="z=-2-2\sqrt3\,i lies in the third quadrant. The acute angle \alpha=\pi/3 is measured from the negative x -axis, but the principal argument \theta=-2\pi/3 is measured clockwise from the positive x -axis.">
+<title>z=-2-2\sqrt3\,i lies in the third quadrant. The acute angle \alpha=\pi/3 is measured from the negative x -axis, but the principal argument \theta=-2\pi/3 is measured clockwise from the positive x -axis.</title>
+<desc>The point minus 2 minus 2 root 3 i in the third quadrant joined to the origin, with the acute angle alpha to the negative x axis and the clockwise angle theta from the positive x axis.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<line x1="40" y1="125" x2="440" y2="125" stroke="currentColor" stroke-width="1.5"/>
+<line x1="240" y1="15" x2="240" y2="245" stroke="currentColor" stroke-width="1.5"/>
+<line x1="240" y1="125" x2="184" y2="222" class="ac" stroke-width="2.5"/>
+<circle cx="184" cy="222" r="3.5" class="acf"/>
+<path d="M210,125 A30,30 0 0 0 225,151" class="mu" fill="none" stroke-width="1"/>
+<path d="M260,125 A20,20 0 0 1 230,142" class="ac" fill="none" stroke-width="1.5"/>
+<text x="436" y="116" class="t sm mu" text-anchor="end">x</text>
+<text x="248" y="26" class="t sm mu">y</text>
+<text x="206" y="148" class="t mu" text-anchor="end">α</text>
+<text x="272" y="150" class="t ac">θ</text>
+<text x="200" y="182" class="t" text-anchor="end">r = 4</text>
+<text x="174" y="238" class="t" text-anchor="end">z = −2 − 2√3 i</text>
+
+</svg>

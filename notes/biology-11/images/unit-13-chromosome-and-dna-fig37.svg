@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -15.96 560 297.92" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure: the Hershey and Chase experiment with the two batches.">
+<title>Figure: the Hershey and Chase experiment with the two batches.</title>
+<desc>Two batches of labelled phage infect bacteria. In batch 1 the 35S label stays in the liquid; in batch 2 the 32P label is found in the bacterial pellet.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u13-q4-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="10" y="40" width="140" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="80" y="66" class="t" text-anchor="middle">Phage with 35S</text><text x="80" y="85" class="t sm" text-anchor="middle">labelled protein coat</text><rect x="180" y="40" width="140" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="250" y="66" class="t" text-anchor="middle">Infects bacterium;</text><text x="250" y="85" class="t sm" text-anchor="middle">blender strips the coat</text><rect x="350" y="40" width="140" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="420" y="66" class="t" text-anchor="middle">35S in supernatant</text><text x="420" y="85" class="t sm" text-anchor="middle">(liquid): protein stays out</text><line x1="150" y1="70" x2="178" y2="70" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u13-q4-arr)"/><line x1="320" y1="70" x2="348" y2="70" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u13-q4-arr)"/><rect x="10" y="160" width="140" height="60" rx="8" class="ac" fill="none" stroke-width="1.5"/><text x="80" y="186" class="t" text-anchor="middle">Phage with 32P</text><text x="80" y="205" class="t sm" text-anchor="middle">labelled DNA</text><rect x="180" y="160" width="140" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="250" y="186" class="t" text-anchor="middle">Infects bacterium;</text><text x="250" y="205" class="t sm" text-anchor="middle">blender strips the coat</text><rect x="350" y="160" width="140" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="420" y="186" class="t" text-anchor="middle">32P in pellet</text><text x="420" y="205" class="t sm" text-anchor="middle">(bacteria): DNA entered</text><line x1="150" y1="190" x2="178" y2="190" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u13-q4-arr)"/><line x1="320" y1="190" x2="348" y2="190" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u13-q4-arr)"/><text x="250" y="252" class="t" text-anchor="middle">Only the labelled DNA enters the bacterium and directs new phage production</text>
+</svg>

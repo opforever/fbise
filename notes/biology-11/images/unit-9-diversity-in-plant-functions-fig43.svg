@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -15 560 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pressure-flow mechanism: sucrose is loaded at the source leaf and unloaded at the sink root, and water moves in and out by osmosis.">
+<title>Pressure-flow mechanism: sucrose is loaded at the source leaf and unloaded at the sink root, and water moves in and out by osmosis.</title>
+<desc>Horizontal sieve tube joining a source leaf on the left to a sink root on the right. An accent arrow shows sugar flowing from source to sink, with high hydrostatic pressure at the source and low at the sink, and water entering at the source and leaving at the sink from the xylem below.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u09-l9-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="20" y="60" width="100" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="70" y="84" class="t" text-anchor="middle">source (leaf)</text><text x="70" y="104" class="t sm" text-anchor="middle">high pressure</text><rect x="140" y="75" width="220" height="30" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="250" y="95" class="t" text-anchor="middle">sieve tube</text><rect x="380" y="60" width="100" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="430" y="84" class="t" text-anchor="middle">sink (root)</text><text x="430" y="104" class="t sm" text-anchor="middle">low pressure</text><line x1="124" y1="90" x2="136" y2="90" class="ac" stroke-width="2.5" marker-end="url(#b11u09-l9-arr)"/><text x="250" y="58" class="t sm" text-anchor="middle">sucrose flows from source to sink</text><text x="70" y="44" class="t sm" text-anchor="middle">active loading (ATP)</text><text x="430" y="44" class="t sm" text-anchor="middle">active unloading</text><line x1="70" y1="190" x2="70" y2="122" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u09-l9-arr)"/><text x="78" y="160" class="t sm">water in</text><line x1="430" y1="122" x2="430" y2="190" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u09-l9-arr)"/><text x="438" y="160" class="t sm">water out</text><rect x="20" y="190" width="460" height="22" rx="6" fill="none" class="mu" stroke-width="1.5"/><text x="250" y="230" class="t sm" text-anchor="middle">xylem (water supply)</text>
+</svg>

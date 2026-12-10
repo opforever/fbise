@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -18 582.4 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.24: Thermos (vacuum) flask. The silvered inner wall is coloured. The vacuum between the double walls stops conduction and convection, the silvering reflects radiation, and the plastic stopper and the support limit the rest.">
+<title>Figure 10.24: Thermos (vacuum) flask. The silvered inner wall is coloured. The vacuum between the double walls stops conduction and convection, the silvering reflects radiation, and the plastic stopper and the support limit the rest.</title>
+<desc>A flask drawn in cross-section with an outer wall and an inner wall with a vacuum between them. The inner wall is silvered. A cap and stopper sit at the top and an insulated support at the bottom. Hot liquid fills the inside.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="153" y="100" width="94" height="146" class="soft" stroke-width="0"/><rect x="140" y="56" width="120" height="210" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="152" y="68" width="96" height="178" fill="none" class="ac" stroke-width="2.5"/><rect x="158" y="22" width="84" height="14" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="166" y="36" width="68" height="20" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="170" y="266" width="60" height="10" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="96" y="176" class="t" text-anchor="end">hot liquid</text><line x1="100" y1="172" x2="180" y2="172" class="mu" stroke-width="1"/><text x="96" y="128" class="t" text-anchor="end">vacuum</text><line x1="100" y1="124" x2="145" y2="124" class="mu" stroke-width="1"/><text x="290" y="32" class="t">cap</text><line x1="244" y1="29" x2="284" y2="29" class="mu" stroke-width="1"/><text x="290" y="52" class="t">lid or stopper</text><line x1="236" y1="48" x2="284" y2="48" class="mu" stroke-width="1"/><text x="290" y="112" class="t ac">inner glass wall, silvered</text><line x1="248" y1="108" x2="284" y2="108" class="mu" stroke-width="1"/><text x="290" y="164" class="t">outer wall</text><line x1="260" y1="160" x2="284" y2="160" class="mu" stroke-width="1"/><text x="290" y="216" class="t">vacuum between the walls</text><line x1="254" y1="212" x2="284" y2="212" class="mu" stroke-width="1"/><text x="290" y="276" class="t">insulated support</text><line x1="232" y1="271" x2="284" y2="271" class="mu" stroke-width="1"/>
+</svg>

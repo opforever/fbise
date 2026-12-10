@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -18.36 582.4 342.72" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fields at P from two equal positive charges. E_1 and E_2 have equal size and point away from their charges. Their horizontal parts cancel and the vertical parts add to the resultant E (accent).">
+<title>Fields at P from two equal positive charges. E_1 and E_2 have equal size and point away from their charges. Their horizontal parts cancel and the vertical parts add to the resultant E (accent).</title>
+<desc>Two positive charges at the bottom left and right and a point P above the middle; from P arrows E1 and E2 point up and outwards along the lines away from the charges, and a longer vertical accent arrow E points straight up</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u10-bs-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u10-bs-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="140" y1="270" x2="260" y2="110" class="mu" stroke-width="1" stroke-dasharray="3 3"/><line x1="380" y1="270" x2="260" y2="110" class="mu" stroke-width="1" stroke-dasharray="3 3"/><line x1="260" y1="110" x2="260" y2="270" class="mu" stroke-width="1" stroke-dasharray="3 3"/><line x1="260" y1="110" x2="260" y2="46" class="ac" stroke-width="1.5" marker-end="url(#p11u10-bs-a)"/><line x1="260" y1="110" x2="284" y2="78" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u10-bs-k)"/><line x1="260" y1="110" x2="236" y2="78" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u10-bs-k)"/><circle cx="140" cy="270" r="12" stroke="currentColor" fill="none" stroke-width="1.5"/><text x="140" y="274.5" class="t" text-anchor="middle">+</text><circle cx="380" cy="270" r="12" stroke="currentColor" fill="none" stroke-width="1.5"/><text x="380" y="274.5" class="t" text-anchor="middle">+</text><circle cx="260" cy="110" r="3" class="ink"/><text x="268" y="116" class="t">P</text><text x="292" y="76" class="t">E<tspan font-size="11" dy="3">1</tspan></text><text x="228" y="76" class="t" text-anchor="end">E<tspan font-size="11" dy="3">2</tspan></text><text x="268" y="50" class="t ac">E</text><text x="254" y="206" class="t" text-anchor="end">0.40 m</text><text x="348" y="200" class="t">r = 0.50 m</text><line x1="140" y1="296" x2="260" y2="296" stroke="currentColor" stroke-width="1" marker-end="url(#p11u10-bs-k)" marker-start="url(#p11u10-bs-k)"/><line x1="260" y1="296" x2="380" y2="296" stroke="currentColor" stroke-width="1" marker-end="url(#p11u10-bs-k)" marker-start="url(#p11u10-bs-k)"/><text x="200" y="290" class="t" text-anchor="middle">0.30 m</text><text x="320" y="290" class="t" text-anchor="middle">0.30 m</text>
+</svg>

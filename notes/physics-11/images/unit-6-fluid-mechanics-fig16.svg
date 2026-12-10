@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -18.6 582.4 347.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 6.17: Pressure-temperature graph for helium. Below about 2.17\,\mathrm{K} (and below roughly 2.5\,\mathrm{MPa} to 3\,\mathrm{MPa} ) liquid helium is in the superfluid state.">
+<title>Figure 6.17: Pressure-temperature graph for helium. Below about 2.17\,\mathrm{K} (and below roughly 2.5\,\mathrm{MPa} to 3\,\mathrm{MPa} ) liquid helium is in the superfluid state.</title>
+<desc>A pressure against temperature graph for helium with temperature from 0 to 6 kelvin and pressure from 0 to 4 megapascal. A solid region is at the top left at high pressure. The superfluid region lies below it at low temperature, up to about 2 kelvin. To its right is the normal liquid, and a gas region lies along the bottom right.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M70,30.0 L205.3,30.0 C198.7,53.0 192.1,76.0 187.5,87.5 C175.6,113.4 162.4,116.2 70,116.2 Z" class="soft"/><line x1="70" y1="30.0" x2="70" y2="260" stroke="currentColor" stroke-width="1.5"/><line x1="70" y1="260" x2="505.6" y2="260" stroke="currentColor" stroke-width="1.5"/><line x1="505.6" y1="30.0" x2="505.6" y2="260" class="mu" stroke-width="1"/><line x1="70" y1="30.0" x2="505.6" y2="30.0" class="mu" stroke-width="1"/><line x1="70" y1="260" x2="70" y2="265" stroke="currentColor" stroke-width="1"/><text x="70" y="280" class="t sm" text-anchor="middle">0</text><line x1="136" y1="260" x2="136" y2="265" stroke="currentColor" stroke-width="1"/><text x="136" y="280" class="t sm" text-anchor="middle">1</text><line x1="202" y1="260" x2="202" y2="265" stroke="currentColor" stroke-width="1"/><text x="202" y="280" class="t sm" text-anchor="middle">2</text><line x1="268" y1="260" x2="268" y2="265" stroke="currentColor" stroke-width="1"/><text x="268" y="280" class="t sm" text-anchor="middle">3</text><line x1="334" y1="260" x2="334" y2="265" stroke="currentColor" stroke-width="1"/><text x="334" y="280" class="t sm" text-anchor="middle">4</text><line x1="400" y1="260" x2="400" y2="265" stroke="currentColor" stroke-width="1"/><text x="400" y="280" class="t sm" text-anchor="middle">5</text><line x1="466" y1="260" x2="466" y2="265" stroke="currentColor" stroke-width="1"/><text x="466" y="280" class="t sm" text-anchor="middle">6</text><line x1="65" y1="260.0" x2="70" y2="260.0" stroke="currentColor" stroke-width="1"/><text x="61" y="264.0" class="t sm" text-anchor="end">0</text><line x1="65" y1="202.5" x2="70" y2="202.5" stroke="currentColor" stroke-width="1"/><text x="61" y="206.5" class="t sm" text-anchor="end">1</text><line x1="65" y1="145.0" x2="70" y2="145.0" stroke="currentColor" stroke-width="1"/><text x="61" y="149.0" class="t sm" text-anchor="end">2</text><line x1="65" y1="87.5" x2="70" y2="87.5" stroke="currentColor" stroke-width="1"/><text x="61" y="91.5" class="t sm" text-anchor="end">3</text><line x1="65" y1="30.0" x2="70" y2="30.0" stroke="currentColor" stroke-width="1"/><text x="61" y="34.0" class="t sm" text-anchor="end">4</text><text x="287.8" y="300" class="t" text-anchor="middle">Temperature (K)</text><text x="70" y="18" class="t">Pressure (MPa)</text><path d="M70,116.2 C162.4,116.2 175.6,113.4 187.5,87.5 C192.1,76.0 198.7,53.0 205.3,30.0" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M187.5,87.5 C198.7,145.0 208.6,202.5 213.2,260.0" fill="none" class="ac" stroke-width="2.5"/><path d="M215.2,258.9 C301.0,258.9 367.0,256.6 413.2,248.5" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="119.5" y="70.2" class="t" text-anchor="middle">Solid</text><text x="126.1" y="191.0" class="t ac" text-anchor="middle">Superfluid</text><text x="334.0" y="93.2" class="t" text-anchor="middle">Normal liquid</text><text x="459.4" y="219.8" class="t" text-anchor="middle">Gas</text>
+</svg>

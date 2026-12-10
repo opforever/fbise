@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.1 582.4 263.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.31: the cyclic quadrilateral PQRS with the side QR produced to T . The exterior angle is e=\angle SRT .">
+<title>Figure 10.31: the cyclic quadrilateral PQRS with the side QR produced to T . The exterior angle is e=\angle SRT .</title>
+<desc>A circle with a quadrilateral PQRS inscribed in it, P at the top, Q at the upper left, R at the lower left and S at the lower right. The side QR is extended beyond R to a point T. The exterior angle between RS and RT is marked e.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<circle cx="260" cy="115" r="85" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<polygon points="260,30 180.1,85.9 205.4,180.1 333.6,157.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="205.4" y1="180.1" x2="219.6" y2="233.2" stroke="currentColor" stroke-width="1.5"/>
+<path d="M210.5,199.4 A20,20 0 0 0 225.1,176.6" fill="none" class="ac" stroke-width="1"/>
+<text x="233.2" y="201.8" class="t ac" text-anchor="start">e</text>
+<circle cx="260" cy="30" r="3" class="ink"/>
+<circle cx="180.1" cy="85.9" r="3" class="ink"/>
+<circle cx="205.4" cy="180.1" r="3" class="ink"/>
+<circle cx="333.6" cy="157.5" r="3" class="ink"/>
+<circle cx="219.6" cy="233.2" r="3" class="ink"/>
+<text x="260" y="22.5" class="t" text-anchor="middle">P</text>
+<text x="169.8" y="86.7" class="t" text-anchor="end">Q</text>
+<text x="197.6" y="193.8" class="t" text-anchor="end">R</text>
+<text x="343.1" y="167.5" class="t" text-anchor="start">S</text>
+<text x="212.5" y="246.2" class="t" text-anchor="end">T</text>
+
+</svg>

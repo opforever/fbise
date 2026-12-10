@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.4 582.4 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.19: left, C , D , E in the major segment (the centre is inside it). Right, C , D , E in the minor segment. In each circle the three angles at C , D , E are equal.">
+<title>Figure 10.19: left, C , D , E in the major segment (the centre is inside it). Right, C , D , E in the minor segment. In each circle the three angles at C , D , E are equal.</title>
+<desc>Two circles. In the left circle a chord AB lies below the centre O and three points C, D, E on the upper arc are joined to A and B. In the right circle a chord AB lies above the centre and three points C, D, E on the small upper arc are joined to A and B.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<circle cx="130" cy="125" r="85" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="50.1" y1="154.1" x2="209.9" y2="154.1" stroke="currentColor" stroke-width="1.5"/>
+<line x1="50.1" y1="154.1" x2="81.2" y2="55.4" stroke="currentColor" stroke-width="1.5"/>
+<line x1="209.9" y1="154.1" x2="81.2" y2="55.4" stroke="currentColor" stroke-width="1.5"/>
+<line x1="50.1" y1="154.1" x2="130" y2="40" stroke="currentColor" stroke-width="1.5"/>
+<line x1="209.9" y1="154.1" x2="130" y2="40" stroke="currentColor" stroke-width="1.5"/>
+<line x1="50.1" y1="154.1" x2="178.8" y2="55.4" stroke="currentColor" stroke-width="1.5"/>
+<line x1="209.9" y1="154.1" x2="178.8" y2="55.4" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="390" cy="115" r="80" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="311.7" y1="98.4" x2="468.3" y2="98.4" stroke="currentColor" stroke-width="1.5"/>
+<line x1="311.7" y1="98.4" x2="338.6" y2="53.7" stroke="currentColor" stroke-width="1.5"/>
+<line x1="468.3" y1="98.4" x2="338.6" y2="53.7" stroke="currentColor" stroke-width="1.5"/>
+<line x1="311.7" y1="98.4" x2="390" y2="35" stroke="currentColor" stroke-width="1.5"/>
+<line x1="468.3" y1="98.4" x2="390" y2="35" stroke="currentColor" stroke-width="1.5"/>
+<line x1="311.7" y1="98.4" x2="441.4" y2="53.7" stroke="currentColor" stroke-width="1.5"/>
+<line x1="468.3" y1="98.4" x2="441.4" y2="53.7" stroke="currentColor" stroke-width="1.5"/>
+<path d="M119.7,54.7 A18,18 0 0 0 140.3,54.7" fill="none" class="ac" stroke-width="1"/>
+<text x="130" y="75" class="t ac" text-anchor="middle">x</text>
+<path d="M376,46.3 A18,18 0 0 0 404,46.3" fill="none" class="ac" stroke-width="1"/>
+<text x="390" y="70" class="t ac" text-anchor="middle">x</text>
+<circle cx="130" cy="125" r="3" class="ink"/>
+<circle cx="50.1" cy="154.1" r="3" class="ink"/>
+<circle cx="209.9" cy="154.1" r="3" class="ink"/>
+<circle cx="390" cy="115" r="3" class="ink"/>
+<circle cx="311.7" cy="98.4" r="3" class="ink"/>
+<circle cx="468.3" cy="98.4" r="3" class="ink"/>
+<circle cx="81.2" cy="55.4" r="3" class="ink"/>
+<circle cx="130" cy="40" r="3" class="ink"/>
+<circle cx="178.8" cy="55.4" r="3" class="ink"/>
+<circle cx="338.6" cy="53.7" r="3" class="ink"/>
+<circle cx="390" cy="35" r="3" class="ink"/>
+<circle cx="441.4" cy="53.7" r="3" class="ink"/>
+<text x="39.8" y="162.3" class="t" text-anchor="end">A</text>
+<text x="220.2" y="162.3" class="t" text-anchor="start">B</text>
+<text x="301" y="100.6" class="t" text-anchor="end">A</text>
+<text x="479" y="100.6" class="t" text-anchor="start">B</text>
+<text x="74.9" y="50.9" class="t" text-anchor="end">C</text>
+<text x="130" y="33.5" class="t" text-anchor="middle">D</text>
+<text x="185.1" y="50.9" class="t" text-anchor="start">E</text>
+<text x="331.5" y="49.8" class="t" text-anchor="end">C</text>
+<text x="390" y="28.5" class="t" text-anchor="middle">D</text>
+<text x="448.5" y="49.8" class="t" text-anchor="start">E</text>
+<text x="130" y="142.5" class="t" text-anchor="middle">O</text>
+<text x="390" y="132.5" class="t" text-anchor="middle">O</text>
+
+</svg>

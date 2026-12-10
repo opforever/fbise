@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -10.32 537.6 192.64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 21.11: Conversion of 99 Tc to 99 Ru by beta decay: 43 99 Tc → 44 99 Ru + − 1 0 β . One neutron has become a proton: the nucleon number stays 99, the proton number rises from 43 to 44.">
+<title>Figure 21.11: Conversion of 99 Tc to 99 Ru by beta decay: 43 99 Tc → 44 99 Ru + − 1 0 β . One neutron has become a proton: the nucleon number stays 99, the proton number rises from 43 to 44.</title>
+<desc>A technetium-99 nucleus with 43 protons and 56 neutrons turning into a ruthenium-99 nucleus with 44 protons and 55 neutrons plus a beta particle</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u21-bd-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><circle cx="80.0" cy="100.0" r="40" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="80.0" y="98.0" class="t" text-anchor="middle">Tc-99</text><text x="80.0" y="116.0" class="t sm" text-anchor="middle">43 p, 56 n</text><line x1="128.0" y1="100.0" x2="190.0" y2="100.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u21-bd-k)"/><circle cx="260.0" cy="100.0" r="38" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="260.0" y="98.0" class="t" text-anchor="middle">Ru-99</text><text x="260.0" y="116.0" class="t sm" text-anchor="middle">44 p, 55 n</text><text x="338.0" y="106.0" class="t" text-anchor="middle">+</text><circle cx="400.0" cy="100.0" r="14" class="acf" stroke="currentColor" stroke-width="1.5"/><text x="400.0" y="136.0" class="t ac" text-anchor="middle">beta particle</text><text x="400.0" y="154.0" class="t sm" text-anchor="middle">(a fast electron)</text><text x="80.0" y="160.0" class="t sm mu" text-anchor="middle">parent</text><text x="260.0" y="160.0" class="t sm mu" text-anchor="middle">daughter</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12.96 582.4 241.92" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Weather is the day-to-day ups and downs; climate is the long-term pattern (the average) of those ups and downs.">
+<title>Weather is the day-to-day ups and downs; climate is the long-term pattern (the average) of those ups and downs.</title>
+<desc>A zigzag line shows temperature changing from day to day. A dashed accent line through its middle shows the average, which is the climate. A short bracket marks a few days as weather and a long bracket marks decades to centuries as climate.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u13-wc-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="40" y="24" class="t sm mu" text-anchor="start">temperature</text><polyline points="40,78 70,52 95,92 125,48 150,88 180,56 210,94 240,50 270,86 300,58 330,92 360,50 390,84 420,60 455,90 488,66" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="40" y1="70" x2="490" y2="70" class="ac" stroke-width="1.5" stroke-dasharray="4 3"/><line x1="40" y1="118" x2="490" y2="118" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u13-wc-a)"/><text x="490" y="136" class="t sm mu" text-anchor="end">time</text><path d="M110,126 L110,132 L150,132 L150,126" stroke="currentColor" fill="none" stroke-width="1"/><text x="130" y="150" class="t" text-anchor="middle">weather</text><text x="130" y="164" class="t sm mu" text-anchor="middle">a few days</text><path d="M40,182 L40,188 L490,188 L490,182" class="ac" fill="none" stroke-width="1.5"/><text x="265" y="206" class="t ac" text-anchor="middle">climate: the overall pattern over decades to centuries</text><text x="262" y="100" class="t" text-anchor="start"></text>
+</svg>

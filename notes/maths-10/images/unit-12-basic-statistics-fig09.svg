@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -11.4 604.8 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 12.3: Box and whisker plots of the volume of a gas and its temperature. Both boxes and both whiskers sit further to the right for the second variable: the plots move in the same direction.">
+<title>Figure 12.3: Box and whisker plots of the volume of a gas and its temperature. Both boxes and both whiskers sit further to the right for the second variable: the plots move in the same direction.</title>
+<desc>Two horizontal box plots one above the other. Volume has min 30, Q1 40, median 50, Q3 60 and a longer upper whisker. Temperature has min 40, Q1 50, median 60, Q3 70 and max 90.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="90" y="40" class="t" text-anchor="end">Volume</text><line x1="120.0" y1="36" x2="175.0" y2="36" stroke="currentColor" stroke-width="1.5"/><line x1="285.0" y1="36" x2="340.0" y2="36" stroke="currentColor" stroke-width="1.5"/><line x1="120.0" y1="27" x2="120.0" y2="45" stroke="currentColor" stroke-width="1.5"/><line x1="340.0" y1="27" x2="340.0" y2="45" stroke="currentColor" stroke-width="1.5"/><rect x="175.0" y="20" width="110.0" height="32" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="230.0" y1="20" x2="230.0" y2="52" stroke="currentColor" stroke-width="2.5"/><text x="120.0" y="70" class="t sm" text-anchor="middle">30</text><text x="175.0" y="70" class="t sm" text-anchor="middle">40</text><text x="230.0" y="70" class="t sm" text-anchor="middle">50</text><text x="285.0" y="70" class="t sm" text-anchor="middle">60</text><text x="340.0" y="70" class="t sm" text-anchor="middle">max</text><text x="90" y="130" class="t" text-anchor="end">Temperature</text><line x1="120.0" y1="126" x2="175.0" y2="126" stroke="currentColor" stroke-width="1.5"/><line x1="285.0" y1="126" x2="395.0" y2="126" stroke="currentColor" stroke-width="1.5"/><line x1="120.0" y1="117" x2="120.0" y2="135" stroke="currentColor" stroke-width="1.5"/><line x1="395.0" y1="117" x2="395.0" y2="135" stroke="currentColor" stroke-width="1.5"/><rect x="175.0" y="110" width="110.0" height="32" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="230.0" y1="110" x2="230.0" y2="142" stroke="currentColor" stroke-width="2.5"/><text x="120.0" y="160" class="t sm" text-anchor="middle">40</text><text x="175.0" y="160" class="t sm" text-anchor="middle">50</text><text x="230.0" y="160" class="t sm" text-anchor="middle">60</text><text x="285.0" y="160" class="t sm" text-anchor="middle">70</text><text x="395.0" y="160" class="t sm" text-anchor="middle">90</text>
+</svg>

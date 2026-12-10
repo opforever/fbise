@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -16.2 537.6 302.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Feynman diagram of two approaching protons repelling each other by exchanging a photon (the carrier of the electromagnetic force).">
+<title>Feynman diagram of two approaching protons repelling each other by exchanging a photon (the carrier of the electromagnetic force).</title>
+<desc>A Feynman diagram with space horizontal and time vertical: two protons approach, exchange a wavy photon line, and move apart.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u14-pp-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><line x1="40" y1="232" x2="40" y2="20" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u14-pp-k)"/><text x="52" y="16" class="t" text-anchor="start">time</text><line x1="40" y1="232" x2="450" y2="232" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u14-pp-k)"/><text x="450" y="250" class="t" text-anchor="end">space</text><line x1="100" y1="215" x2="190" y2="140" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u14-pp-k)"/><line x1="190" y1="140" x2="100" y2="55" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u14-pp-k)"/><line x1="390" y1="215" x2="300" y2="140" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u14-pp-k)"/><line x1="300" y1="140" x2="390" y2="55" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u14-pp-k)"/><polyline points="190,140 192,140.7 194,141.7 196,141.1 198,138.5 200,135.8 202,136 204,140 206,144.7 208,145.8 210,142.6 212,137.4 214,134.2 216,135.3 218,140 220,144.7 222,145.8 224,142.6 226,137.4 228,134.2 230,135.3 232,140 234,144.7 236,145.8 238,142.6 240,137.4 242,134.2 244,135.3 246,140 248,144.7 250,145.8 252,142.6 254,137.4 256,134.2 258,135.3 260,140 262,144.7 264,145.8 266,142.6 268,137.4 270,134.2 272,135.3 274,140 276,144.7 278,145.8 280,142.6 282,137.4 284,134.2 286,135.3 288,140 290,143.4 292,143.3 294,141.1 296,139.3 298,139.2 300,140" class="ac" stroke-width="1.5" fill="none"/><text x="245" y="120" class="t ac" text-anchor="middle">photon</text><text x="86" y="218" class="t" text-anchor="end">p</text><text x="402" y="218" class="t" text-anchor="start">p</text><text x="86" y="52" class="t" text-anchor="end">p</text><text x="402" y="52" class="t" text-anchor="start">p</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-34.8 -12.24 649.6 228.48" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 1.36: Crossing over.">
+<title>Figure 1.36: Crossing over.</title>
+<desc>Three stages of crossing over: a pair of homologous chromosomes, the chromosomes moving closer so that synapsis occurs, and the chromatids breaking and exchanging segments.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="31" y1="20" x2="31" y2="112" stroke="currentColor" stroke-width="2.5"/><line x1="39" y1="20" x2="39" y2="112" stroke="currentColor" stroke-width="2.5"/><circle cx="35" cy="96" r="5" class="soft" stroke="currentColor" stroke-width="1"/><line x1="151" y1="20" x2="151" y2="112" class="ac" stroke-width="2.5"/><line x1="159" y1="20" x2="159" y2="112" class="ac" stroke-width="2.5"/><circle cx="155" cy="96" r="5" class="soft" stroke="currentColor" stroke-width="1"/><line x1="261" y1="20" x2="261" y2="112" stroke="currentColor" stroke-width="2.5"/><line x1="309" y1="20" x2="309" y2="112" class="ac" stroke-width="2.5"/><path d="M269,20 L269,44 C269,60 301,56 301,72 L301,112" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M301,20 L301,44 C301,60 269,56 269,72 L269,112" class="ac" fill="none" stroke-width="2.5"/><circle cx="265" cy="96" r="5" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="305" cy="96" r="5" class="soft" stroke="currentColor" stroke-width="1"/><line x1="451" y1="20" x2="451" y2="112" stroke="currentColor" stroke-width="2.5"/><line x1="499" y1="20" x2="499" y2="112" class="ac" stroke-width="2.5"/><line x1="459" y1="20" x2="459" y2="64" stroke="currentColor" stroke-width="2.5"/><line x1="459" y1="64" x2="459" y2="112" class="ac" stroke-width="2.5"/><line x1="491" y1="20" x2="491" y2="64" class="ac" stroke-width="2.5"/><line x1="491" y1="64" x2="491" y2="112" stroke="currentColor" stroke-width="2.5"/><circle cx="455" cy="96" r="5" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="495" cy="96" r="5" class="soft" stroke="currentColor" stroke-width="1"/><text x="95" y="142" class="t" text-anchor="middle">Homologous</text><text x="95" y="157" class="t" text-anchor="middle">chromosome pair</text><text x="285" y="142" class="t" text-anchor="middle">Chromosomes move closer;</text><text x="285" y="157" class="t" text-anchor="middle">synapsis occurs</text><text x="475" y="142" class="t" text-anchor="middle">Chromatids break and</text><text x="475" y="157" class="t" text-anchor="middle">exchange segments</text><line x1="300" y1="58" x2="322" y2="40" class="mu" stroke-width="1"/><text x="326" y="38" class="t">Chiasma</text><line x1="147" y1="96" x2="160" y2="176" class="mu" stroke-width="1"/><text x="160" y="192" class="t" text-anchor="middle">Centromere</text>
+</svg>

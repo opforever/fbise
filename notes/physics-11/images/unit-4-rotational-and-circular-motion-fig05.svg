@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -13.8 537.6 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Right-hand rule: with the fingers curling in the direction of rotation (anti-clockwise as seen from above), the thumb points along the axis, the direction of the angular displacement.">
+<title>Right-hand rule: with the fingers curling in the direction of rotation (anti-clockwise as seen from above), the thumb points along the axis, the direction of the angular displacement.</title>
+<desc>Circular arrow of anti-clockwise rotation about a vertical axis with the angular displacement vector pointing up along the axis</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u04-rhr-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u04-rhr-c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><ellipse cx="170" cy="150" rx="85" ry="26" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 3"/><path d="M255,150 A85,26 0 0 0 170,124" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u04-rhr-a)"/><line x1="170" y1="150" x2="170" y2="24" class="ac" stroke-width="1.5" marker-end="url(#p11u04-rhr-c)"/><text x="182" y="40" class="t ac">Δθ (direction of the vector)</text><circle cx="170" cy="150" r="3" class="ink"/><text x="280" y="156" class="t">direction of rotation</text><text x="20" y="214" class="t mu">anti-clockwise as seen from above</text>
+</svg>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -20.94 627.2 390.88" role="img" aria-label="Melting points of Group 2 metals" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The general trend is downward from Ca to Ba. Beryllium is far higher than the rest, and magnesium is lower than the trend because of its different crystal structure (book Fig 5.3).">
+<title>The general trend is downward from Ca to Ba. Beryllium is far higher than the rest, and magnesium is lower than the trend because of its different crystal structure (book Fig 5.3).</title>
+<desc>Melting points of Group 2 metals</desc>
+<style>
+.g-grid{stroke:#e4e4ea;stroke-width:1px}
+.g-axis{stroke:#444;stroke-width:1.2px}
+.g-tick{stroke:#444;stroke-width:1px}
+.g-arrowhead{fill:#444}
+.g-arrowhead-c1{fill:#2f6fdb}.g-arrowhead-c2{fill:#c0392b}
+.g-arrowhead-c3{fill:#2a9d8f}.g-arrowhead-c4{fill:#d68910}
+.g-curve,.g-seg,.g-guide{fill:none;stroke-width:2px;stroke-linecap:round;stroke-linejoin:round}
+.g-guide{stroke-width:1.3px}
+.g-dashed{stroke-dasharray:6 5}
+.g-dotted{stroke-dasharray:1.5 4.5}
+.g-area{fill:#2f6fdb;fill-opacity:.16;stroke:none}
+.g-poly{fill:#2f6fdb;fill-opacity:.16;stroke:#2f6fdb;stroke-width:1.5px}
+.g-poly.nofill{fill:none}
+.g-open{fill:#ffffff;stroke-width:1.8px}
+.g-closed{stroke-width:1.8px}
+.g-closed.c1{fill:#2f6fdb}.g-closed.c2{fill:#c0392b}
+.g-closed.c3{fill:#2a9d8f}.g-closed.c4{fill:#d68910}
+.c1{stroke:#2f6fdb}.c2{stroke:#c0392b}.c3{stroke:#2a9d8f}.c4{stroke:#d68910}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+rect:not([class]),circle:not([class]),path:not([class]),line:not([class]),
+polygon:not([class]),polyline:not([class]),ellipse:not([class]){fill:none;stroke:#444}
+</style>
+<defs><clipPath id="g69-clip"><rect x="69.8" y="32" width="456.2" height="282.844"/></clipPath><marker id="g69-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="g-arrowhead"/></marker><marker id="g69-arr1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="g-arrowhead-c1"/></marker><marker id="g69-arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="g-arrowhead-c2"/></marker><marker id="g69-arr3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="g-arrowhead-c3"/></marker><marker id="g69-arr4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="g-arrowhead-c4"/></marker></defs><line class="g-grid" x1="122.43846153846154" y1="32" x2="122.43846153846154" y2="314.844"/><line class="g-grid" x1="210.1692307692308" y1="32" x2="210.1692307692308" y2="314.844"/><line class="g-grid" x1="297.90000000000003" y1="32" x2="297.90000000000003" y2="314.844"/><line class="g-grid" x1="385.63076923076926" y1="32" x2="385.63076923076926" y2="314.844"/><line class="g-grid" x1="473.3615384615385" y1="32" x2="473.3615384615385" y2="314.844"/><line class="g-grid" x1="69.8" y1="314.844" x2="526" y2="314.844"/><line class="g-grid" x1="69.8" y1="258.27520000000004" x2="526" y2="258.27520000000004"/><line class="g-grid" x1="69.8" y1="201.7064" x2="526" y2="201.7064"/><line class="g-grid" x1="69.8" y1="145.13760000000002" x2="526" y2="145.13760000000002"/><line class="g-grid" x1="69.8" y1="88.56880000000001" x2="526" y2="88.56880000000001"/><line class="g-grid" x1="69.8" y1="32" x2="526" y2="32"/><line class="g-axis" x1="69.8" y1="314.844" x2="526" y2="314.844" marker-end="url(#g69-arr)"/><line class="g-axis" x1="69.8" y1="314.844" x2="69.8" y2="32" marker-end="url(#g69-arr)"/><line class="g-tick" x1="122.43846153846154" y1="311.844" x2="122.43846153846154" y2="317.844"/><line class="g-tick" x1="210.1692307692308" y1="311.844" x2="210.1692307692308" y2="317.844"/><line class="g-tick" x1="297.90000000000003" y1="311.844" x2="297.90000000000003" y2="317.844"/><line class="g-tick" x1="385.63076923076926" y1="311.844" x2="385.63076923076926" y2="317.844"/><line class="g-tick" x1="473.3615384615385" y1="311.844" x2="473.3615384615385" y2="317.844"/><line class="g-tick" x1="66.8" y1="314.844" x2="72.8" y2="314.844"/><line class="g-tick" x1="66.8" y1="258.27520000000004" x2="72.8" y2="258.27520000000004"/><line class="g-tick" x1="66.8" y1="201.7064" x2="72.8" y2="201.7064"/><line class="g-tick" x1="66.8" y1="145.13760000000002" x2="72.8" y2="145.13760000000002"/><line class="g-tick" x1="66.8" y1="88.56880000000001" x2="72.8" y2="88.56880000000001"/><line class="g-tick" x1="66.8" y1="32" x2="72.8" y2="32"/><g clip-path="url(#g69-clip)"><polygon class="g-poly" points="97.9,314.8 147.0,314.8 147.0,73.5 97.9,73.5"/><polygon class="g-poly" points="185.6,314.8 234.7,314.8 234.7,192.3 185.6,192.3"/><polygon class="g-poly" points="273.3,314.8 322.5,314.8 322.5,156.8 273.3,156.8"/><polygon class="g-poly" points="361.1,314.8 410.2,314.8 410.2,170.0 361.1,170.0"/><polygon class="g-poly" points="448.8,314.8 497.9,314.8 497.9,180.2 448.8,180.2"/></g>
+</svg>

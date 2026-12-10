@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -11.4 582.4 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bromine water test. With an alkane the shaded (brown) liquid is unchanged; with an alkene the colour is discharged at once and the liquid is colourless.">
+<title>Bromine water test. With an alkane the shaded (brown) liquid is unchanged; with an alkene the colour is discharged at once and the liquid is colourless.</title>
+<desc>Two test tubes. The left one with an alkane keeps a shaded liquid; the right one with an alkene has a colourless liquid.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<path d="M30 70 H90 V138 Q90 150 78 150 H42 Q30 150 30 138 Z" class="soft" stroke="none"/>
+<path d="M30 30 V138 Q30 150 42 150 H78 Q90 150 90 138 V30" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="30" y1="70" x2="90" y2="70" stroke="currentColor" stroke-width="1"/>
+<text class="t" x="106" y="92">alkane + bromine water</text>
+<text class="t sm mu" x="106" y="110">brown colour stays</text>
+<path d="M270 30 V138 Q270 150 282 150 H318 Q330 150 330 138 V30" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="270" y1="70" x2="330" y2="70" stroke="currentColor" stroke-width="1"/>
+<text class="t" x="346" y="92">alkene + bromine water</text>
+<text class="t sm ac" x="346" y="110">brown colour disappears</text>
+
+</svg>

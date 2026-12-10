@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -10.56 582.4 197.12" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hepatitis D: the viroid enters a human liver cell only when it is enclosed in a capsid that carries a binding protein taken from the hepatitis B virus.">
+<title>Hepatitis D: the viroid enters a human liver cell only when it is enclosed in a capsid that carries a binding protein taken from the hepatitis B virus.</title>
+<desc>A large circle labelled hepatitis B virus capsid with binding protein surrounding a small circle containing a coiled viroid, labelled hepatitis D viroid.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u05-hepd-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="110" y="22" class="t" text-anchor="middle" font-weight="550">Hepatitis D particle</text><circle cx="110" cy="100" r="52" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="162.0" cy="100.0" r="4" class="ink"/><circle cx="155.0" cy="74.0" r="4" class="ink"/><circle cx="136.0" cy="55.0" r="4" class="ink"/><circle cx="110.0" cy="48.0" r="4" class="ink"/><circle cx="84.0" cy="55.0" r="4" class="ink"/><circle cx="65.0" cy="74.0" r="4" class="ink"/><circle cx="58.0" cy="100.0" r="4" class="ink"/><circle cx="65.0" cy="126.0" r="4" class="ink"/><circle cx="84.0" cy="145.0" r="4" class="ink"/><circle cx="110.0" cy="152.0" r="4" class="ink"/><circle cx="136.0" cy="145.0" r="4" class="ink"/><circle cx="155.0" cy="126.0" r="4" class="ink"/><circle cx="110" cy="100" r="16" fill="none" class="ac" stroke-width="1.5"/><path d="M100 100 q2.5 -8 5 0 t5 0" fill="none" class="ac" stroke-width="1.5"/><line x1="146" y1="63" x2="226" y2="52" class="mu" stroke-width="1"/><text x="232" y="56" class="t sm" text-anchor="start">Capsid taken from the hepatitis B virus</text><line x1="166" y1="96" x2="226" y2="88" class="mu" stroke-width="1"/><text x="232" y="92" class="t sm" text-anchor="start">Binding protein (lets it enter a liver cell)</text><line x1="126" y1="100" x2="226" y2="124" class="mu" stroke-width="1"/><text x="232" y="128" class="t sm" text-anchor="start">Hepatitis D viroid (RNA)</text>
+</svg>

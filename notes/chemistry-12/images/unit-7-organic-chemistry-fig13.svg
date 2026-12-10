@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -14.04 627.2 262.08" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Why the body can tell enantiomers apart: a chiral receptor needs three matching contacts, and only one enantiomer can make all three.">
+<title>Why the body can tell enantiomers apart: a chiral receptor needs three matching contacts, and only one enantiomer can make all three.</title>
+<desc>A chiral receptor with circle, triangle and square sites; enantiomer I matches all three, its mirror image matches only one</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="30" y="176" width="220" height="30" rx="8" class="soft"/><text x="140.0" y="196.0" class="t sm" text-anchor="middle">chiral receptor site</text><circle cx="80" cy="160" r="11" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 3"/><polygon points="128,170 152,170 140,148" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 3"/><rect x="189" y="149" width="22" height="22" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="140.0" y1="88.0" x2="140.0" y2="46.0" stroke="currentColor" stroke-width="1.5"/><text x="140.0" y="40.0" class="t sm" text-anchor="middle">H</text><line x1="140.0" y1="88.0" x2="80.0" y2="124.0" stroke="currentColor" stroke-width="1.5"/><circle cx="80" cy="132" r="11" class="muf"/><line x1="140.0" y1="88.0" x2="140.0" y2="124.0" stroke="currentColor" stroke-width="1.5"/><polygon points="128,142 152,142 140,120" class="muf"/><line x1="140.0" y1="88.0" x2="200.0" y2="124.0" stroke="currentColor" stroke-width="1.5"/><rect x="189" y="121" width="22" height="22" class="muf"/><circle cx="140" cy="88" r="4" class="ink"/><text x="140.0" y="18.0" class="t" text-anchor="middle">enantiomer I: three contacts</text><text x="140.0" y="226.0" class="t sm ac" text-anchor="middle">fits: biologically active</text><rect x="310" y="176" width="220" height="30" rx="8" class="soft"/><text x="420.0" y="196.0" class="t sm" text-anchor="middle">chiral receptor site</text><circle cx="360" cy="160" r="11" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 3"/><polygon points="408,170 432,170 420,148" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 3"/><rect x="469" y="149" width="22" height="22" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="420.0" y1="88.0" x2="420.0" y2="46.0" stroke="currentColor" stroke-width="1.5"/><text x="420.0" y="40.0" class="t sm" text-anchor="middle">H</text><line x1="420.0" y1="88.0" x2="360.0" y2="124.0" stroke="currentColor" stroke-width="1.5"/><rect x="349" y="121" width="22" height="22" class="muf"/><line x1="420.0" y1="88.0" x2="420.0" y2="124.0" stroke="currentColor" stroke-width="1.5"/><polygon points="408,142 432,142 420,120" class="muf"/><line x1="420.0" y1="88.0" x2="480.0" y2="124.0" stroke="currentColor" stroke-width="1.5"/><circle cx="480" cy="132" r="11" class="muf"/><circle cx="420" cy="88" r="4" class="ink"/><text x="420.0" y="18.0" class="t" text-anchor="middle">enantiomer II (mirror image)</text><text x="420.0" y="226.0" class="t sm mu" text-anchor="middle">only one contact: little or no effect</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -14.4 604.8 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 12.14: Sex determination in animals (the X-Y system).">
+<title>Figure 12.14: Sex determination in animals (the X-Y system).</title>
+<desc>A female XX and a male XY. All eggs carry X; half the sperms carry X and half carry Y. Fertilization gives XX girls and XY boys in equal numbers.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u12-xy-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="135" y="20" class="t" text-anchor="middle">Female</text><text x="405" y="20" class="t" text-anchor="middle">Male</text><circle cx="135" cy="52" r="18" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="135" y="57" class="t" text-anchor="middle">XX</text><circle cx="405" cy="52" r="18" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="405" y="57" class="t" text-anchor="middle">XY</text><text x="270" y="56" class="t" text-anchor="middle">×</text><line x1="120" y1="72" x2="100" y2="100" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u12-xy-ink)"/><line x1="150" y1="72" x2="170" y2="100" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u12-xy-ink)"/><line x1="390" y1="72" x2="370" y2="100" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u12-xy-ink)"/><line x1="420" y1="72" x2="440" y2="100" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u12-xy-ink)"/><circle cx="100" cy="116" r="14" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="100" y="121" class="t" text-anchor="middle">X</text><circle cx="170" cy="116" r="14" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="170" y="121" class="t" text-anchor="middle">X</text><circle cx="370" cy="116" r="14" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="370" y="121" class="t" text-anchor="middle">X</text><circle cx="440" cy="116" r="14" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="440" y="121" class="t" text-anchor="middle">Y</text><text x="135" y="152" class="t sm" text-anchor="middle">all eggs carry X</text><text x="405" y="152" class="t sm" text-anchor="middle">half the sperms carry X,</text><text x="405" y="168" class="t sm" text-anchor="middle">half carry Y</text><text x="270" y="190" class="t" text-anchor="middle">fertilization: 1 XX (girl) : 1 XY (boy)</text><text x="270" y="214" class="t sm mu" text-anchor="middle">sex ratio 1 : 1</text>
+</svg>

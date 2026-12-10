@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -14.4 560 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Guard cells open (turgid) with K⁺ and water entering, and closed (flaccid) with the same ions and water leaving.">
+<title>Guard cells open (turgid) with K⁺ and water entering, and closed (flaccid) with the same ions and water leaving.</title>
+<desc>Two stomata: the left pair of guard cells bulges and leaves a pore, marked with K⁺ and water arrows entering. The right pair touches and closes the pore, with arrows showing K⁺ and water leaving.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u09-l8-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="60" y="60" width="140" height="110" rx="10" fill="none" class="mu" stroke-width="1"/><ellipse cx="108" cy="115" rx="14" ry="38" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="152" cy="115" rx="14" ry="38" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="300" y="60" width="140" height="110" rx="10" fill="none" class="mu" stroke-width="1"/><ellipse cx="358" cy="115" rx="14" ry="38" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="382" cy="115" rx="14" ry="38" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="60" y1="92" x2="90" y2="100" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u09-l8-arr)"/><text x="20" y="88" class="t sm">K⁺ in</text><line x1="60" y1="140" x2="90" y2="132" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u09-l8-arr)"/><text x="20" y="152" class="t sm">H₂O in</text><line x1="300" y1="92" x2="330" y2="100" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u09-l8-arr)"/><text x="262" y="88" class="t sm">K⁺ out</text><line x1="300" y1="140" x2="330" y2="132" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u09-l8-arr)"/><text x="262" y="152" class="t sm">H₂O out</text><text x="130" y="200" class="t" text-anchor="middle">(a) open: guard cells turgid</text><text x="370" y="200" class="t" text-anchor="middle">(b) closed: guard cells flaccid</text><text x="250" y="226" class="t sm mu" text-anchor="middle">Guard cells are shown in the material fill; the pore is the gap between them.</text>
+</svg>

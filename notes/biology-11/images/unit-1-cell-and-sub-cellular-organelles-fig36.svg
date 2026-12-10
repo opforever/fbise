@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -15 627.2 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The chromosome in the question (parts lettered A to D).">
+<title>The chromosome in the question (parts lettered A to D).</title>
+<desc>An X-shaped replicated chromosome with four letters pointing to parts: A the whole chromosome, B one chromatid, C the centromere, D a kinetochore.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<g transform="rotate(-7 322 125)"><path d="M313,39 A9,9 0 0 1 331,39 L331,113 L326,125 L331,137 L331,211 A9,9 0 0 1 313,211 L313,137 L318,125 L313,113 Z" class="soft" stroke="currentColor" stroke-width="1.5"/></g><g transform="rotate(7 338 125)"><path d="M329,39 A9,9 0 0 1 347,39 L347,113 L342,125 L347,137 L347,211 A9,9 0 0 1 329,211 L329,137 L334,125 L329,113 Z" class="soft" stroke="currentColor" stroke-width="1.5"/></g><ellipse cx="316" cy="125" rx="4" ry="8" class="acf"/><ellipse cx="344" cy="125" rx="4" ry="8" class="acf"/><line x1="318" y1="50" x2="100" y2="30" class="mu" stroke-width="1"/><text x="94" y="34" class="t" text-anchor="end">A</text><text x="430" y="40" class="t">B</text><line x1="348" y1="52" x2="424" y2="40" class="mu" stroke-width="1"/><text x="430" y="130" class="t">C</text><line x1="330" y1="125" x2="424" y2="128" class="mu" stroke-width="1"/><text x="110" y="130" class="t" text-anchor="end">D</text><line x1="312" y1="125" x2="116" y2="130" class="mu" stroke-width="1"/>
+</svg>

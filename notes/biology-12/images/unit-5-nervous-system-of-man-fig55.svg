@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15.12 604.8 282.24" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Division of the peripheral nervous system into somatic and autonomic parts">
+<title>Division of the peripheral nervous system into somatic and autonomic parts</title>
+<desc>Tree diagram: the peripheral nervous system divides into the somatic nervous system (voluntary, skin and skeletal muscles) and the autonomic nervous system (involuntary, organs and glands), which divides into sympathetic and parasympathetic parts.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="185" y="10" width="170" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270" y="32" class="t" text-anchor="middle">Peripheral nervous system</text><line x1="270" y1="44" x2="270" y2="62" stroke="currentColor" stroke-width="1.5" /><line x1="140" y1="62" x2="392" y2="62" stroke="currentColor" stroke-width="1.5" /><line x1="140" y1="62" x2="140" y2="80" stroke="currentColor" stroke-width="1.5" /><line x1="392" y1="62" x2="392" y2="80" stroke="currentColor" stroke-width="1.5" /><rect x="40" y="80" width="200" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="140" y="102" class="t" text-anchor="middle">Somatic nervous system</text><rect x="300" y="80" width="184" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="392" y="99" class="t" text-anchor="middle">Autonomic nervous system</text><text x="392" y="116" class="t sm" text-anchor="middle">involuntary: organs, glands</text><line x1="140" y1="114" x2="140" y2="150" stroke="currentColor" stroke-width="1.5" /><rect x="40" y="150" width="200" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="140" y="170" class="t" text-anchor="middle">Voluntary: skin and</text><text x="140" y="186" class="t sm" text-anchor="middle">skeletal muscles</text><line x1="392" y1="128" x2="392" y2="140" stroke="currentColor" stroke-width="1.5" /><line x1="324" y1="140" x2="460" y2="140" stroke="currentColor" stroke-width="1.5" /><line x1="324" y1="140" x2="324" y2="150" stroke="currentColor" stroke-width="1.5" /><line x1="460" y1="140" x2="460" y2="150" stroke="currentColor" stroke-width="1.5" /><rect x="262" y="150" width="124" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="324" y="174" class="t" text-anchor="middle">Sympathetic</text><text x="324" y="192" class="t sm" text-anchor="middle">fight or flight</text><rect x="398" y="150" width="124" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="460" y="174" class="t" text-anchor="middle">Parasympathetic</text><text x="460" y="192" class="t sm" text-anchor="middle">rest or digest</text><text x="270" y="240" class="t sm" text-anchor="middle">Both autonomic divisions work without conscious control.</text>
+</svg>

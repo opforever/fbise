@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -10.2 604.8 190.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The three kinds of plate movement, seen from above: plates move apart (diverge or spread), come together (converge) or slide past each other (transform faulting).">
+<title>The three kinds of plate movement, seen from above: plates move apart (diverge or spread), come together (converge) or slide past each other (transform faulting).</title>
+<desc>Three drawings of two plates with arrows. In the first the plates move apart, in the second they move towards each other, and in the third they slide past each other in opposite directions along a horizontal boundary.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u10-bnd-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="10" y="50" width="70" height="50" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="94" y="50" width="70" height="50" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="55" y1="38" x2="25" y2="38" class="ac" stroke-width="1.5" marker-end="url(#p10u10-bnd-a)"/><line x1="119" y1="38" x2="149" y2="38" class="ac" stroke-width="1.5" marker-end="url(#p10u10-bnd-a)"/><text x="87" y="152" class="t sm" text-anchor="middle">diverging (moving apart)</text><rect x="190" y="50" width="70" height="50" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="274" y="50" width="70" height="50" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="215" y1="38" x2="245" y2="38" class="ac" stroke-width="1.5" marker-end="url(#p10u10-bnd-a)"/><line x1="319" y1="38" x2="289" y2="38" class="ac" stroke-width="1.5" marker-end="url(#p10u10-bnd-a)"/><text x="267" y="152" class="t sm" text-anchor="middle">converging (coming together)</text><rect x="370" y="34" width="154" height="38" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="370" y="80" width="154" height="38" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="410" y1="26" x2="482" y2="26" class="ac" stroke-width="1.5" marker-end="url(#p10u10-bnd-a)"/><line x1="484" y1="128" x2="412" y2="128" class="ac" stroke-width="1.5" marker-end="url(#p10u10-bnd-a)"/><text x="447" y="152" class="t sm" text-anchor="middle">sliding past (transform faulting)</text>
+</svg>

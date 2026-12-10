@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -10.2 537.6 190.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cisplatin, Pt(NH₃)₂Cl₂: a neutral complex with a square planar shape. The two NH₃ groups are next to each other.">
+<title>Cisplatin, Pt(NH₃)₂Cl₂: a neutral complex with a square planar shape. The two NH₃ groups are next to each other.</title>
+<desc>Platinum at the centre of a square with two NH3 groups at the top corners and two chlorine atoms at the bottom corners, all joined to platinum by single bonds.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="240" y="18" class="t mu" text-anchor="middle">cisplatin, square planar</text><line x1="230.214" y1="88.055" x2="190.233" y2="59.6812" stroke="currentColor" stroke-width="1.5"/><line x1="249.786" y1="88.055" x2="289.767" y2="59.6812" stroke="currentColor" stroke-width="1.5"/><line x1="230.214" y1="101.945" x2="190.233" y2="130.319" stroke="currentColor" stroke-width="1.5"/><line x1="249.786" y1="101.945" x2="289.767" y2="130.319" stroke="currentColor" stroke-width="1.5"/><circle cx="240" cy="95" r="13" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="240" y="99.5" class="t" text-anchor="middle">Pt</text><circle cx="178" cy="51" r="17" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="178" y="55.5" class="t" text-anchor="middle">NH₃</text><circle cx="302" cy="51" r="17" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="302" y="55.5" class="t" text-anchor="middle">NH₃</text><circle cx="178" cy="139" r="15" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="178" y="143.5" class="t" text-anchor="middle">Cl</text><circle cx="302" cy="139" r="15" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="302" y="143.5" class="t" text-anchor="middle">Cl</text>
+</svg>

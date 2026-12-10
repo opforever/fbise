@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -12 604.8 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The three types of biological weapons named in the chapter, with the book&#x27;s example of each.">
+<title>The three types of biological weapons named in the chapter, with the book&#x27;s example of each.</title>
+<desc>A box, biological weapons, branching to three boxes: biotoxins, bioregulators and biovectors, each with a definition and an example.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u14-typ-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="190" y="10" width="160" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270.0" y="31.0" class="t" text-anchor="middle">Biological weapons</text><path d="M270,44 L270,62 L90,62 L90,80" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-typ-arr)"/><rect x="10" y="82" width="160" height="100" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="90.0" y="112.0" class="t" text-anchor="middle">Biotoxins</text><text x="90.0" y="128.0" class="t sm" text-anchor="middle">Toxic substances made</text><text x="90.0" y="144.0" class="t sm" text-anchor="middle">by living organisms</text><text x="90.0" y="160.0" class="t sm" text-anchor="middle">Example: botulinum toxin</text><path d="M270,44 L270,62 L270,62 L270,80" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-typ-arr)"/><rect x="190" y="82" width="160" height="100" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270.0" y="112.0" class="t" text-anchor="middle">Bioregulators</text><text x="270.0" y="128.0" class="t sm" text-anchor="middle">Chemicals that change</text><text x="270.0" y="144.0" class="t sm" text-anchor="middle">how the body works</text><text x="270.0" y="160.0" class="t sm" text-anchor="middle">Example: ricin</text><path d="M270,44 L270,62 L450,62 L450,80" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-typ-arr)"/><rect x="370" y="82" width="160" height="100" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="450.0" y="112.0" class="t" text-anchor="middle">Biovectors</text><text x="450.0" y="128.0" class="t sm" text-anchor="middle">Living organisms that</text><text x="450.0" y="144.0" class="t sm" text-anchor="middle">carry and spread disease</text><text x="450.0" y="160.0" class="t sm" text-anchor="middle">Example: infected fleas</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.6 582.4 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 14.4: Refraction of light at a boundary. Going into the denser medium (glass), the ray bends towards the normal, so \theta_r&lt;\theta_i . The angles are measured from the normal.">
+<title>Figure 14.4: Refraction of light at a boundary. Going into the denser medium (glass), the ray bends towards the normal, so \theta_r&lt;\theta_i . The angles are measured from the normal.</title>
+<desc>A ray in air meets a glass surface. The incident ray makes angle theta i with the normal; inside the glass the refracted ray bends towards the normal and makes the smaller angle theta r.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u14-rg-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="60" y="130" width="400" height="110" rx="0" class="soft" stroke="none"/><line x1="60" y1="130" x2="460" y2="130" class="mu" stroke-width="1"/><line x1="260" y1="26" x2="260" y2="240" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="160.4" y1="46.4" x2="260" y2="130" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u14-rg-ink)"/><line x1="260" y1="130" x2="326.4" y2="241.8" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u14-rg-ink)"/><path d="M260 80 A50 50 0 0 0 221.7 97.9" class="ac" fill="none" stroke-width="1.5"/><path d="M260 180 A50 50 0 0 0 285.5 173" class="ac" fill="none" stroke-width="1.5"/><text x="232.1" y="74.2" class="t ac" text-anchor="middle">θ<tspan dy="3" font-size="11">i</tspan><tspan dy="-3"></tspan></text><text x="279.5" y="197.6" class="t ac" text-anchor="middle">θ<tspan dy="3" font-size="11">r</tspan><tspan dy="-3"></tspan></text><text x="268" y="36" class="t mu" text-anchor="start">normal</text><text x="152.4" y="50.4" class="t" text-anchor="end">incident ray</text><text x="336.4" y="235.8" class="t" text-anchor="start">refracted ray</text><text x="70" y="120" class="t sm mu" text-anchor="start">medium 1 (air): n<tspan dy="3" font-size="11">1</tspan><tspan dy="-3"></tspan></text><text x="70" y="152" class="t sm mu" text-anchor="start">medium 2 (glass): n<tspan dy="3" font-size="11">2</tspan><tspan dy="-3"></tspan></text><text x="450" y="120" class="t sm mu" text-anchor="end">boundary</text>
+</svg>

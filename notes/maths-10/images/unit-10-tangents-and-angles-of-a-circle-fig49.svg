@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15.6 537.6 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Circle with centre O on the diameter AC. B and D are on opposite sides of AC. Angle BAC is 40 degrees and angle ACD is 60 degrees.">
+<title>Circle with centre O on the diameter AC. B and D are on opposite sides of AC. Angle BAC is 40 degrees and angle ACD is 60 degrees.</title>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="240" cy="130" r="100" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="140" y1="130" x2="340" y2="130" stroke="currentColor" stroke-width="1.5"/><line x1="140" y1="130" x2="257.4" y2="228.5" stroke="currentColor" stroke-width="1.5"/><line x1="257.4" y1="228.5" x2="340" y2="130" stroke="currentColor" stroke-width="1.5"/><line x1="140" y1="130" x2="290" y2="43.4" stroke="currentColor" stroke-width="1.5"/><line x1="290" y1="43.4" x2="340" y2="130" stroke="currentColor" stroke-width="1.5"/><circle cx="240" cy="130" r="3" class="ink"/><text x="240" y="123.5" class="t" text-anchor="middle">O</text><text x="128" y="134.5" class="t" text-anchor="end">A</text><text x="259.4" y="244.8" class="t" text-anchor="middle">B</text><text x="352" y="134.5" class="t" text-anchor="start">C</text><text x="296" y="37.5" class="t" text-anchor="start">D</text><path d="M184 130 A44 44 0 0 1 173.7 158.3" fill="none" stroke="currentColor" stroke-width="1"/><text x="195.4" y="154.7" class="t" text-anchor="middle">40°</text><path d="M310 130 A30 30 0 0 1 325 104" fill="none" stroke="currentColor" stroke-width="1"/><text x="299.3" y="111" class="t" text-anchor="middle">60°</text><path d="M242 215.6 A20 20 0 0 1 270.2 213.2" fill="none" stroke="currentColor" stroke-width="1.5" class="t ac"/><text x="254.4" y="199.1" class="t ac" text-anchor="middle">?</text><path d="M309.1 166.8 A48 48 0 0 1 292 130" fill="none" stroke="currentColor" stroke-width="1.5" class="t ac"/><text x="284.7" y="160.3" class="t ac" text-anchor="middle">?</text><path d="M162.5 117 A26 26 0 0 1 166 130" fill="none" stroke="currentColor" stroke-width="1.5" class="t ac"/><text x="177.7" y="124.4" class="t ac" text-anchor="middle">?</text>
+</svg>

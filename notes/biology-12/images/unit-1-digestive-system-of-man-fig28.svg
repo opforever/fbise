@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.64 582.4 273.28" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 1.5: The three phases of swallowing, summarised as a flow">
+<title>Figure 1.5: The three phases of swallowing, summarised as a flow</title>
+<desc>Three boxes, one for each phase of swallowing, joined by arrows. Oral phase: voluntary, bolus pushed to the back of the throat. Pharyngeal phase: reflex, soft palate lifts, epiglottis covers the larynx, upper esophageal sphincter opens. Esophageal phase: peristalsis moves the bolus down the esophagus and the lower esophageal sphincter opens.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u01-long-q1-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="10" y="20" width="150" height="196" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="85" y="44" class="t" text-anchor="middle">Phase 1: oral</text><text x="85" y="60" class="t sm mu" text-anchor="middle">voluntary</text><text x="85" y="84" class="t sm" text-anchor="middle">Lips close; food is</text><text x="85" y="100" class="t sm" text-anchor="middle">moistened with saliva</text><text x="85" y="116" class="t sm" text-anchor="middle">and formed into a bolus</text><text x="85" y="132" class="t sm" text-anchor="middle">Tongue pushes the bolus</text><text x="85" y="148" class="t sm" text-anchor="middle">to the back of the throat</text><rect x="185" y="20" width="150" height="196" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="44" class="t" text-anchor="middle">Phase 2: pharyngeal</text><text x="260" y="60" class="t sm mu" text-anchor="middle">involuntary reflex</text><text x="260" y="84" class="t sm" text-anchor="middle">Soft palate lifts,</text><text x="260" y="100" class="t sm" text-anchor="middle">closes the nose</text><text x="260" y="116" class="t sm" text-anchor="middle">Tongue blocks the mouth</text><text x="260" y="132" class="t sm" text-anchor="middle">Epiglottis covers the</text><text x="260" y="148" class="t sm" text-anchor="middle">larynx; vocal folds close</text><text x="260" y="164" class="t sm" text-anchor="middle">Upper esophageal</text><text x="260" y="180" class="t sm" text-anchor="middle">sphincter opens</text><rect x="360" y="20" width="150" height="196" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="435" y="44" class="t" text-anchor="middle">Phase 3: esophageal</text><text x="435" y="60" class="t sm mu" text-anchor="middle">involuntary</text><text x="435" y="84" class="t sm" text-anchor="middle">Peristalsis moves the</text><text x="435" y="100" class="t sm" text-anchor="middle">bolus down the</text><text x="435" y="116" class="t sm" text-anchor="middle">esophagus. Lower</text><text x="435" y="132" class="t sm" text-anchor="middle">esophageal sphincter</text><text x="435" y="148" class="t sm" text-anchor="middle">opens; food enters</text><text x="435" y="164" class="t sm" text-anchor="middle">the stomach</text><text x="435" y="180" class="t sm" text-anchor="middle">Larynx moves back</text><line x1="160" y1="110" x2="185" y2="110" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u01-long-q1-arr)"/><line x1="335" y1="110" x2="360" y2="110" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u01-long-q1-arr)"/><text x="260" y="234" class="t sm mu" text-anchor="middle">Only phase 1 is under voluntary control; phases 2 and 3 are reflexes.</text>
+</svg>

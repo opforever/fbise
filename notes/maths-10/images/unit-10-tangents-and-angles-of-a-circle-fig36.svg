@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15 537.6 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Circle with centre C, diameter DC extended to A, tangent AB of length 15 cm, angle DBC equal to 30 degrees, a equal to angle A and b equal to CA.">
+<title>Circle with centre C, diameter DC extended to A, tangent AB of length 15 cm, angle DBC equal to 30 degrees, a equal to angle A and b equal to CA.</title>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="192.5" cy="125" r="95" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="97.5" y1="125" x2="382.5" y2="125" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="42.7" x2="382.5" y2="125" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="42.7" x2="97.5" y2="125" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="42.7" x2="192.5" y2="125" stroke="currentColor" stroke-width="1.5"/><polyline points="235.5,50.5 243.3,55 247.8,47.2" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="192.5" cy="125" r="3" class="ink"/><circle cx="382.5" cy="125" r="3" class="ink"/><text x="87.5" y="129.5" class="t" text-anchor="end">D</text><text x="192.5" y="141.5" class="t" text-anchor="middle">C</text><text x="392.5" y="129.5" class="t" text-anchor="start">A</text><text x="240" y="36.2" class="t" text-anchor="middle">B</text><text x="316.8" y="78.8" class="t" text-anchor="start">15 cm</text><text x="344.5" y="141.5" class="t ac" text-anchor="middle">b</text><path d="M219.2 54.7 A24 24 0 0 0 228 63.5" fill="none" stroke="currentColor" stroke-width="1"/><text x="211" y="76.2" class="t" text-anchor="middle">30°</text><path d="M340.5 125 A42 42 0 0 1 346.1 104" fill="none" stroke="currentColor" stroke-width="1.5" class="t ac"/><text x="330.3" y="115.5" class="t ac" text-anchor="middle">a</text>
+</svg>

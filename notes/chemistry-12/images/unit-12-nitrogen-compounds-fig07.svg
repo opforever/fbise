@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -18 582.4 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diazotisation: ice-cold sodium nitrite solution is added slowly to phenylamine in dilute HCl, keeping the mixture at 0 to 5^\circ\mathrm{C} .">
+<title>Diazotisation: ice-cold sodium nitrite solution is added slowly to phenylamine in dilute HCl, keeping the mixture at 0 to 5^\circ\mathrm{C} .</title>
+<desc>Beaker in an ice bath with a thermometer, and a dropping funnel adding sodium nitrite solution</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<path d="M60,120 L60,270 L300,270 L300,120" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="62" y="150" width="236" height="118" class="soft"/>
+<rect x="73" y="163" width="14" height="14" rx="2" fill="none" class="mu" stroke-width="1"/>
+<rect x="89" y="198" width="14" height="14" rx="2" fill="none" class="mu" stroke-width="1"/>
+<rect x="71" y="233" width="14" height="14" rx="2" fill="none" class="mu" stroke-width="1"/>
+<rect x="263" y="165" width="14" height="14" rx="2" fill="none" class="mu" stroke-width="1"/>
+<rect x="277" y="203" width="14" height="14" rx="2" fill="none" class="mu" stroke-width="1"/>
+<rect x="259" y="239" width="14" height="14" rx="2" fill="none" class="mu" stroke-width="1"/>
+<rect x="103" y="248" width="14" height="14" rx="2" fill="none" class="mu" stroke-width="1"/>
+<rect x="243" y="251" width="14" height="14" rx="2" fill="none" class="mu" stroke-width="1"/>
+<path d="M120,110 L120,250 L240,250 L240,110" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="122" y="170" width="116" height="78" class="soft"/>
+<line x1="122" y1="170" x2="238" y2="170" class="mu" stroke-width="1"/>
+<rect x="206" y="40" width="10" height="190" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="211" cy="232" r="8" class="acf"/>
+<rect x="208.5" y="175" width="5" height="55" class="acf"/>
+<path d="M130,20 L180,20 L162,62 L162,80 L148,80 L148,62 Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<path d="M137,30 L173,30 L160,58 L150,58 Z" class="soft"/>
+<line x1="142" y1="84" x2="168" y2="84" stroke="currentColor" stroke-width="1.5"/>
+<line x1="155" y1="80" x2="155" y2="100" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="155" cy="112" r="3" class="ink"/>
+<circle cx="155" cy="140" r="3" class="ink"/>
+<line x1="185" y1="30" x2="316" y2="30" class="mu" stroke-width="1"/>
+<text x="322" y="34" class="t">NaNO₂(aq), ice-cold,</text>
+<text x="322" y="50" class="t sm mu">added drop by drop</text>
+<line x1="220" y1="100" x2="316" y2="100" class="mu" stroke-width="1"/>
+<text x="322" y="104" class="t">thermometer: keep 0–5 °C</text>
+<line x1="232" y1="192" x2="316" y2="192" class="mu" stroke-width="1"/>
+<text x="322" y="190" class="t">phenylamine in</text>
+<text x="322" y="206" class="t">dilute HCl(aq)</text>
+<line x1="280" y1="240" x2="316" y2="240" class="mu" stroke-width="1"/>
+<text x="322" y="244" class="t">ice + water bath</text>
+<text x="322" y="260" class="t sm mu">never above 10 °C</text>
+
+</svg>

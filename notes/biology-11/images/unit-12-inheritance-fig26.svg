@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -20.64 604.8 385.28" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 12.21: Amniocentesis.">
+<title>Figure 12.21: Amniocentesis.</title>
+<desc>Side view of a pregnant mother. A needle on a syringe passes through the abdominal wall and the uterus into the amniotic fluid, away from the baby. An ultrasound transducer on the abdomen guides the needle. Labelled: placenta, baby, amniotic fluid, uterus, cervix, vagina, pubic bone, mother&#x27;s spine.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M60,70 C160,48 310,48 410,70 L420,262 C410,300 350,314 300,314 L200,314 C150,314 80,300 70,262 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="250" cy="170" rx="100" ry="78" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="250" cy="172" rx="82" ry="60" class="soft" stroke="currentColor" stroke-width="1"/><path d="M176,118 C150,150 150,196 182,226 L196,214 C176,192 176,152 192,130 Z" class="muf" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="222" cy="172" r="14" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="258" cy="184" rx="30" ry="15" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="236" y1="178" x2="232" y2="196" stroke="currentColor" stroke-width="1.5"/><line x1="270" y1="196" x2="276" y2="210" stroke="currentColor" stroke-width="1.5"/><path d="M236,246 L236,272 M264,246 L264,272" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M236,272 C236,300 210,306 196,332 M264,272 C264,300 290,306 304,332" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="372" cy="284" rx="20" ry="14" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="84" y="248" width="12" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="102" y="248" width="12" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="120" y="248" width="12" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="138" y="248" width="12" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="156" y="248" width="12" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="120" y="28" width="44" height="26" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="142" y1="28" x2="142" y2="19" stroke="currentColor" stroke-width="1.5"/><line x1="357" y1="20" x2="303" y2="126" class="ac" stroke-width="1.5"/><line x1="361" y1="8" x2="351" y2="34" class="ac" stroke-width="2.5"/><text x="142" y="14" class="t" text-anchor="middle">Ultrasound transducer</text><text x="420" y="22" class="t">Amniotic fluid</text><text x="420" y="38" class="t">withdrawn</text><line x1="364" y1="24" x2="414" y2="24" class="mu" stroke-width="1"/><line x1="290" y1="150" x2="414" y2="150" class="mu" stroke-width="1"/><text x="420" y="154" class="t">Amniotic fluid</text><line x1="348" y1="196" x2="414" y2="196" class="mu" stroke-width="1"/><text x="420" y="200" class="t">Uterus</text><line x1="392" y1="284" x2="414" y2="284" class="mu" stroke-width="1"/><text x="420" y="288" class="t">Pubic bone</text><line x1="264" y1="258" x2="414" y2="258" class="mu" stroke-width="1"/><text x="420" y="262" class="t">Cervix</text><line x1="300" y1="322" x2="414" y2="322" class="mu" stroke-width="1"/><text x="420" y="326" class="t">Vagina</text><text x="76" y="140" class="t">Placenta</text><line x1="131" y1="136" x2="170" y2="150" class="mu" stroke-width="1"/><text x="76" y="205" class="t">Baby</text><line x1="108" y1="201" x2="206" y2="178" class="mu" stroke-width="1"/><text x="76" y="238" class="t sm">Mother's spine</text>
+</svg>

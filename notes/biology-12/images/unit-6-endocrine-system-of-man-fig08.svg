@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -18.36 627.2 342.72" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 6.2: Role of pituitary hormones. Each arrow is labelled with the hormone that goes to that target.">
+<title>Figure 6.2: Role of pituitary hormones. Each arrow is labelled with the hormone that goes to that target.</title>
+<desc>The pituitary gland in the centre with arrows to its targets: ACTH to the adrenal cortex, ADH to the kidney, GH to bone and muscle, MSH to the skin, TSH to the thyroid, FSH and LH to the testis and ovary, and oxytocin and prolactin to the breast.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u06-p62-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="230" y="126" width="100" height="44" rx="8" fill="none" class="ac" stroke-width="1.5"/><text x="280" y="153" class="t" text-anchor="middle">Pituitary gland</text><rect x="20" y="22" width="110" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="75.0" y="41.5" class="t" text-anchor="middle">Adrenal cortex</text><line x1="236" y1="126" x2="130" y2="52" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-p62-arr)"/><text x="150" y="94" class="t sm" text-anchor="middle">ACTH</text><rect x="430" y="22" width="100" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="480.0" y="41.5" class="t" text-anchor="middle">Kidney</text><line x1="324" y1="126" x2="430" y2="52" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-p62-arr)"/><text x="388" y="100" class="t sm" text-anchor="middle">ADH</text><rect x="20" y="118" width="110" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="75.0" y="137.5" class="t" text-anchor="middle">Bone and muscle</text><line x1="230" y1="142" x2="130" y2="134" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-p62-arr)"/><text x="172" y="126" class="t sm" text-anchor="middle">GH</text><rect x="20" y="212" width="110" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="75.0" y="231.5" class="t" text-anchor="middle">Skin</text><line x1="240" y1="170" x2="130" y2="224" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-p62-arr)"/><text x="198" y="222" class="t sm" text-anchor="middle">MSH</text><rect x="225" y="264" width="110" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="280.0" y="283.5" class="t" text-anchor="middle">Thyroid gland</text><line x1="280" y1="170" x2="280" y2="264" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-p62-arr)"/><text x="300" y="224" class="t sm" text-anchor="middle">TSH</text><rect x="410" y="224" width="130" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="475.0" y="243.5" class="t" text-anchor="middle">Testis and ovary</text><line x1="324" y1="170" x2="410" y2="236" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-p62-arr)"/><text x="398" y="200" class="t sm" text-anchor="middle">FSH, LH</text><rect x="450" y="118" width="100" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="500.0" y="137.5" class="t" text-anchor="middle">Breast</text><line x1="330" y1="142" x2="450" y2="133" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-p62-arr)"/><text x="390" y="126" class="t sm" text-anchor="middle">oxytocin, prolactin</text>
+</svg>

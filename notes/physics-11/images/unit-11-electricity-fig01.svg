@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -11.4 604.8 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.1 (a): Motion of electrons in the absence of an electric field. The electron wanders along a random zigzag path and has no net displacement along the wire.">
+<title>Figure 11.1 (a): Motion of electrons in the absence of an electric field. The electron wanders along a random zigzag path and has no net displacement along the wire.</title>
+<desc>A cylindrical piece of conductor with one electron following a random zigzag path between collisions, ending in an arrowhead.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u11-f111a-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="60" y="40" width="420" height="110" class="soft"/><line x1="60" y1="40" x2="480" y2="40" stroke="currentColor" stroke-width="1.5"/><line x1="60" y1="150" x2="480" y2="150" stroke="currentColor" stroke-width="1.5"/><ellipse cx="60" cy="95" rx="16" ry="55" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M480,40 A16,55 0 0 1 480,150" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="95,105 135,62 160,128 205,58 235,126 285,70 310,120 360,62 395,125 445,80" class="ac" fill="none" stroke-width="1.5" marker-end="url(#p11u11-f111a-ac)"/><text x="270" y="176" class="t ac" text-anchor="middle">random path of one free electron</text>
+</svg>

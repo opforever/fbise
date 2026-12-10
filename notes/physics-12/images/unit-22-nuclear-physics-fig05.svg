@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -12.72 627.2 237.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 22.6 (redrawn): gamma decay. The nucleus loses energy but keeps the same number of protons and neutrons.">
+<title>Figure 22.6 (redrawn): gamma decay. The nucleus loses energy but keeps the same number of protons and neutrons.</title>
+<desc>An excited nucleus X* becomes X and emits a gamma photon; energy level diagram with a downward transition of energy hf.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u22-gm-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="u22-gm-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><circle cx="62" cy="92" r="38" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="62" y="97" class="t" text-anchor="middle">X*</text><text x="62" y="148" class="t sm" text-anchor="middle">excited nucleus</text><line x1="106" y1="92" x2="150" y2="92" stroke="currentColor" stroke-width="1.5" marker-end="url(#u22-gm-a)"/><circle cx="194" cy="92" r="38" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="194" y="97" class="t" text-anchor="middle">X</text><text x="194" y="148" class="t sm" text-anchor="middle">same nucleus, lower energy</text><text x="246" y="98" class="t">+</text><path d="M262.0,92.0 L264.0,96.3 L266.0,96.3 L268.0,92.0 L270.0,87.7 L272.0,87.7 L274.0,92.0 L276.0,96.3 L278.0,96.3 L280.0,92.0 L282.0,87.7 L284.0,87.7 L286.0,92.0 L288.0,96.3 L290.0,96.3 L292.0,92.0 L294.0,87.7 L296.0,87.7 L298.0,92.0 L300.0,96.3 L302.0,96.3 L304.0,92.0 L306.0,87.7 L308.0,87.7 L310.0,92.0 L312.0,96.3 L314.0,96.3 L316.0,92.0 L318.0,87.7 L320.0,87.7 L322.0,92.0 L324.0,96.3 L326.0,96.3 L328.0,92.0 L330.0,87.7 L332.0,87.7" fill="none" class="ac" stroke-width="1.5" /><line x1="330" y1="92" x2="342" y2="92" class="ac" stroke-width="1.5" marker-end="url(#u22-gm-b)"/><text x="300" y="72" class="t ac" text-anchor="middle">γ photon</text><line x1="392" y1="46" x2="540" y2="46" stroke="currentColor" stroke-width="1.5"/><line x1="392" y1="150" x2="540" y2="150" stroke="currentColor" stroke-width="1.5"/><text x="392" y="36" class="t">excited state, energy E₂</text><text x="392" y="170" class="t">ground state, energy E₁</text><line x1="430" y1="50" x2="430" y2="146" class="ac" stroke-width="1.5" marker-end="url(#u22-gm-b)"/><text x="442" y="104" class="t ac">hf = E₂ − E₁</text><text x="280" y="202" class="t mu" text-anchor="middle">Z and A do not change; only energy leaves the nucleus</text>
+</svg>

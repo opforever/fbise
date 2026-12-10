@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-25.2 -25.2 470.4 470.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The given arc (heavy line) is completed to the circle (accent). The points D to H are found by repeated congruent triangles; the centre is never used.">
+<title>The given arc (heavy line) is completed to the circle (accent). The points D to H are found by repeated congruent triangles; the centre is never used.</title>
+<desc>A given arc through A, B and C with equal chords, and the points D, E, F, G and H found by repeating the triangle, joined into the completed circle.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="210" cy="210" r="180" fill="none" class="ac" stroke-width="1.5"/><path d="M365.9,120 A180,180 0 0 0 40.9,148.4" fill="none" stroke="currentColor" stroke-width="2.5"/><polyline points="313.2,62.6 178.7,32.7 62.6,106.8 32.7,241.3 106.8,357.4 241.3,387.3 357.4,313.2 387.3,178.7 313.2,62.6" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="313.2" cy="62.6" r="3" class="ink"/><text x="320.1" y="57.2" class="t" text-anchor="start">A</text><circle cx="178.7" cy="32.7" r="3" class="ink"/><text x="176.7" y="25.4" class="t" text-anchor="middle">B</text><circle cx="62.6" cy="106.8" r="3" class="ink"/><text x="52.7" y="104.4" class="t" text-anchor="end">C</text><circle cx="32.7" cy="241.3" r="3" class="ink"/><text x="20.9" y="247.8" class="t" text-anchor="end">D</text><circle cx="106.8" cy="357.4" r="3" class="ink"/><text x="99.9" y="371.8" class="t" text-anchor="end">E</text><circle cx="241.3" cy="387.3" r="3" class="ink"/><text x="243.3" y="403.6" class="t" text-anchor="middle">F</text><circle cx="357.4" cy="313.2" r="3" class="ink"/><text x="367.3" y="324.6" class="t" text-anchor="start">G</text><circle cx="387.3" cy="178.7" r="3" class="ink"/><text x="399.1" y="181.2" class="t" text-anchor="start">H</text>
+</svg>

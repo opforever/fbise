@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -16.08 604.8 300.16" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Colour wheel. A substance that absorbs one colour looks like the colour on the opposite side of the wheel.">
+<title>Colour wheel. A substance that absorbs one colour looks like the colour on the opposite side of the wheel.</title>
+<desc>A colour wheel with six sectors: red, orange, yellow, green, blue and violet; opposite sectors are complementary colours</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M140,132 L88.0,41.9 A104,104 0 0 1 192.0,41.9 Z" class="soft" stroke="currentColor" stroke-width="1"/><text x="140.0" y="66.0" class="t" text-anchor="middle">red</text><text x="140.0" y="80.0" class="t sm mu" text-anchor="middle">605–700</text><path d="M140,132 L192.0,41.9 A104,104 0 0 1 244.0,132.0 Z" fill="none" stroke="currentColor" stroke-width="1"/><text x="197.2" y="99.0" class="t" text-anchor="middle">orange</text><text x="197.2" y="113.0" class="t sm mu" text-anchor="middle">595–605</text><path d="M140,132 L244.0,132.0 A104,104 0 0 1 192.0,222.1 Z" class="soft" stroke="currentColor" stroke-width="1"/><text x="197.2" y="165.0" class="t" text-anchor="middle">yellow</text><text x="197.2" y="179.0" class="t sm mu" text-anchor="middle">560–595</text><path d="M140,132 L192.0,222.1 A104,104 0 0 1 88.0,222.1 Z" fill="none" stroke="currentColor" stroke-width="1"/><text x="140.0" y="198.0" class="t" text-anchor="middle">green</text><text x="140.0" y="212.0" class="t sm mu" text-anchor="middle">500–560</text><path d="M140,132 L88.0,222.1 A104,104 0 0 1 36.0,132.0 Z" class="soft" stroke="currentColor" stroke-width="1"/><text x="82.8" y="165.0" class="t" text-anchor="middle">blue</text><text x="82.8" y="179.0" class="t sm mu" text-anchor="middle">435–500</text><path d="M140,132 L36.0,132.0 A104,104 0 0 1 88.0,41.9 Z" fill="none" stroke="currentColor" stroke-width="1"/><text x="82.8" y="99.0" class="t" text-anchor="middle">violet</text><text x="82.8" y="113.0" class="t sm mu" text-anchor="middle">400–435</text><text x="290" y="74" class="t sm">absorbs red</text><text x="392" y="74" class="t sm">→ looks blue-green</text><text x="290" y="100" class="t sm">absorbs orange</text><text x="392" y="100" class="t sm">→ looks blue</text><text x="290" y="126" class="t sm">absorbs yellow</text><text x="392" y="126" class="t sm">→ looks blue / violet</text><text x="290" y="152" class="t sm">absorbs green</text><text x="392" y="152" class="t sm">→ looks purple</text><text x="290" y="178" class="t sm">absorbs blue</text><text x="392" y="178" class="t sm">→ looks yellow</text><text x="290" y="204" class="t sm">absorbs violet</text><text x="392" y="204" class="t sm">→ looks yellow-green</text><text x="290" y="244" class="t sm mu">The colour we see is the light that is not absorbed.</text>
+</svg>

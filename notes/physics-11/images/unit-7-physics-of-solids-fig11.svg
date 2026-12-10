@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -16.92 537.6 315.84" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.9: Young&#x27;s modulus. A force F on the area A of a rod of length L changes its length by Δ L : an increase for a stretching force and a decrease for a squeezing force.">
+<title>Figure 7.9: Young&#x27;s modulus. A force F on the area A of a rod of length L changes its length by Δ L : an increase for a stretching force and a decrease for a squeezing force.</title>
+<desc>Two vertical rods: one stretched by forces pulling outward from both ends and one compressed by forces pushing inward, each with L and change in length marked</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u07-young-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="95" y="90" width="50" height="120" class="mu" fill="none" stroke-dasharray="5 4"/><rect x="95" y="72" width="50" height="138" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="95" y="90" width="50" height="120" fill="none"/><line x1="95" y1="90" x2="145" y2="90" class="mu" stroke-width="1" stroke-dasharray="5 4"/><line x1="120" y1="32" x2="120" y2="68" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u07-young-a)"/><line x1="120" y1="214" x2="120" y2="250" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u07-young-a)"/><text x="128" y="58" class="t" font-style="italic">F</text><text x="128" y="238" class="t" font-style="italic">F</text><text x="120" y="154" class="t" text-anchor="middle" font-style="italic">A</text><line x1="74" y1="90" x2="74" y2="210" class="mu" stroke-width="1"/><text x="66" y="154" class="t" text-anchor="end" font-style="italic">L</text><line x1="167" y1="72" x2="167" y2="90" class="mu" stroke-width="1"/><text x="175" y="86" class="t" font-style="italic">ΔL</text><text x="120" y="270" class="t sm mu" text-anchor="middle">Tension: the rod gets longer</text><rect x="315" y="90" width="50" height="120" class="mu" fill="none" stroke-dasharray="5 4"/><rect x="315" y="108" width="50" height="102" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="340" y1="50" x2="340" y2="104" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u07-young-a)"/><line x1="340" y1="250" x2="340" y2="214" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u07-young-a)"/><text x="348" y="76" class="t" font-style="italic">F</text><text x="348" y="238" class="t" font-style="italic">F</text><text x="340" y="164" class="t" text-anchor="middle" font-style="italic">A</text><line x1="294" y1="90" x2="294" y2="210" class="mu" stroke-width="1"/><text x="286" y="154" class="t" text-anchor="end" font-style="italic">L</text><line x1="387" y1="90" x2="387" y2="108" class="mu" stroke-width="1"/><text x="395" y="104" class="t" font-style="italic">ΔL</text><text x="340" y="270" class="t sm mu" text-anchor="middle">Compression: the rod gets shorter</text>
+</svg>

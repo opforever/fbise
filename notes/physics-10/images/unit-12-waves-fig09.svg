@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15.72 537.6 293.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 12.9: Direction of energy and oscillation. In (a) and (b) the pulse moves to the right (the direction of energy transfer). The coloured part of the rope only moves up and down.">
+<title>Figure 12.9: Direction of energy and oscillation. In (a) and (b) the pulse moves to the right (the direction of energy transfer). The coloured part of the rope only moves up and down.</title>
+<desc>Two snapshots of a rope fixed to a wall at the right: in (a) a pulse is moving towards a coloured dot, and in (b) the pulse is at the dot, which is moving up and down while the energy moves to the right</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u12-pulse-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p10u12-pulse-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="250.0" y="18.0" class="t sm mu" text-anchor="middle">direction of energy transfer</text><line x1="210.0" y1="30.0" x2="290.0" y2="30.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u12-pulse-k)"/><path d="M70,96 L200,96 200.0,96.0 L202.0,90.6 L204.0,85.4 L206.0,80.7 L208.0,76.7 L210.0,73.5 L212.0,71.3 L214.0,70.1 L216.0,70.1 L218.0,71.3 L220.0,73.5 L222.0,76.7 L224.0,80.7 L226.0,85.4 L228.0,90.6 L230.0,96.0 L232.0,101.4 L234.0,106.6 L236.0,111.3 L238.0,115.3 L240.0,118.5 L242.0,120.7 L244.0,121.9 L246.0,121.9 L248.0,120.7 L250.0,118.5 L252.0,115.3 L254.0,111.3 L256.0,106.6 L258.0,101.4 L260.0,96.0 L440,96" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="440.0" y1="64.0" x2="440.0" y2="128.0" stroke="currentColor" stroke-width="2.5"/><circle cx="330.0" cy="96.0" r="4.5" class="acf"/><text x="20.0" y="100.0" class="t">(a)</text><path d="M70,206 L315,206 315.0,206.0 L317.0,200.6 L319.0,195.4 L321.0,190.7 L323.0,186.7 L325.0,183.5 L327.0,181.3 L329.0,180.1 L331.0,180.1 L333.0,181.3 L335.0,183.5 L337.0,186.7 L339.0,190.7 L341.0,195.4 L343.0,200.6 L345.0,206.0 L347.0,211.4 L349.0,216.6 L351.0,221.3 L353.0,225.3 L355.0,228.5 L357.0,230.7 L359.0,231.9 L361.0,231.9 L363.0,230.7 L365.0,228.5 L367.0,225.3 L369.0,221.3 L371.0,216.6 L373.0,211.4 L375.0,206.0 L440,206" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="440.0" y1="174.0" x2="440.0" y2="238.0" stroke="currentColor" stroke-width="2.5"/><circle cx="330.0" cy="180.0" r="4.5" class="acf"/><text x="20.0" y="210.0" class="t">(b)</text><line x1="330.0" y1="168.0" x2="330.0" y2="248.0" class="ac" stroke-width="1.5" marker-end="url(#p10u12-pulse-a)" marker-start="url(#p10u12-pulse-a)"/><text x="342.0" y="248.0" class="t sm ac">oscillation of the coloured part</text>
+</svg>

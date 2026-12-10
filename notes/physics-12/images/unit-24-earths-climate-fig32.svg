@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15 604.8 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cold, salty, dense water sinks in the polar seas and flows along the sea floor towards the equator.">
+<title>Cold, salty, dense water sinks in the polar seas and flows along the sea floor towards the equator.</title>
+<desc>Cross-section with warm surface water flowing towards the pole, sea ice and cooling at the polar end, dense water sinking and a deep current returning to the equator.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="lq7-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="lq7-aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="lq7-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><rect x="20.0" y="70.0" width="500.0" height="160.0" rx="0" class="soft"/><line x1="20.0" y1="70.0" x2="520.0" y2="70.0" stroke="currentColor" stroke-width="1.5"/><line x1="20.0" y1="230.0" x2="520.0" y2="230.0" stroke="currentColor" stroke-width="1.5"/><text x="24.0" y="246.0" class="t sm mu">sea floor</text><text x="24.0" y="62.0" class="t sm mu">from the tropics</text><text x="516.0" y="40.0" class="t sm mu" text-anchor="end">polar sea</text><line x1="180.0" y1="38.0" x2="262.0" y2="38.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#lq7-a)"/><text x="180.0" y="30.0" class="t sm">cold polar wind</text><line x1="380.0" y1="66.0" x2="380.0" y2="42.0" class="mu" stroke-width="1.5" marker-end="url(#lq7-m)"/><line x1="408.0" y1="66.0" x2="408.0" y2="42.0" class="mu" stroke-width="1.5" marker-end="url(#lq7-m)"/><line x1="436.0" y1="66.0" x2="436.0" y2="42.0" class="mu" stroke-width="1.5" marker-end="url(#lq7-m)"/><text x="374.0" y="36.0" class="t sm" text-anchor="end">heat lost</text><rect x="452.0" y="63.0" width="66.0" height="9.0" rx="0" class="soft" stroke="currentColor" stroke-width="1"/><text x="478.0" y="86.0" class="t sm">sea ice</text><line x1="40.0" y1="88.0" x2="330.0" y2="88.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#lq7-a)"/><text x="40.0" y="106.0" class="t sm">warmer, less dense surface water moves towards the pole</text><line x1="470.0" y1="92.0" x2="470.0" y2="192.0" class="ac" stroke-width="2.5" marker-end="url(#lq7-aa)"/><text x="462.0" y="140.0" class="t sm ac" text-anchor="end">cold, salty, dense water sinks</text><text x="462.0" y="154.0" class="t sm mu" text-anchor="end">(salt left behind as sea ice forms)</text><line x1="462.0" y1="212.0" x2="60.0" y2="212.0" class="ac" stroke-width="2.5" marker-end="url(#lq7-aa)"/><text x="120.0" y="204.0" class="t sm">deep current flows back towards the equator</text>
+</svg>

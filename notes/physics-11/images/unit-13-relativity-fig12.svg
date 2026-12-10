@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -16.32 582.4 304.64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Spacetime diagram of three objects. Each point is one event (a position and a time). The history of an object is a line, or a curve when it accelerates (accent).">
+<title>Spacetime diagram of three objects. Each point is one event (a position and a time). The history of an object is a line, or a curve when it accelerates (accent).</title>
+<desc>Position horizontal and time vertical; A is a vertical line, B a slanted straight line, C a curve that leans further over as it speeds up, with one event marked on B</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u13-xst-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u13-xst-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="50" y1="240" x2="470" y2="240" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u13-xst-a)"/><line x1="50" y1="240" x2="50" y2="20" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u13-xst-a)"/><text x="470" y="262" class="t" text-anchor="end">position <tspan font-style="italic">x</tspan></text><text x="60" y="26" class="t" text-anchor="start">time <tspan font-style="italic">t</tspan></text><line x1="130" y1="240" x2="130" y2="50" stroke="currentColor" stroke-width="1.5"/><text x="138" y="84" class="t" text-anchor="start">A: at rest</text><line x1="190" y1="240" x2="320" y2="70" stroke="currentColor" stroke-width="1.5"/><text x="330" y="50" class="t" text-anchor="end">B: constant velocity</text><path d="M260,240 Q275,110 430,50" fill="none" class="ac" stroke-width="2.5"/><text x="430" y="38" class="t ac" text-anchor="end">C: speeding up</text><line x1="259" y1="150" x2="259" y2="240" class="mu" stroke-width="1" stroke-dasharray="3 3"/><line x1="50" y1="150" x2="259" y2="150" class="mu" stroke-width="1" stroke-dasharray="3 3"/><circle cx="259" cy="150" r="4" class="ink"/><text x="250" y="142" class="t sm" text-anchor="end">one event (<tspan font-style="italic">x</tspan>, <tspan font-style="italic">t</tspan>)</text>
+</svg>

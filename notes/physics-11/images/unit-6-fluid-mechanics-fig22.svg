@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -16.8 537.6 313.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 6.13: Venturi meter. The pressure difference between points 1 and 2 appears as the height difference h between the two columns.">
+<title>Figure 6.13: Venturi meter. The pressure difference between points 1 and 2 appears as the height difference h between the two columns.</title>
+<desc>A horizontal pipe with a narrow throat in the middle and two vertical tubes above points 1 and 2, whose liquid columns differ in height by h</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u06-long-q10-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p11u06-long-q10-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><path d="M40,110 L150,110 L210,136 L270,136 L330,110 L440,110 L440,190 L330,190 L270,164 L210,164 L150,190 L40,190 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="89" y="40" width="12" height="70" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="90" y="60" width="10" height="50" class="soft"/><rect x="234" y="40" width="12" height="96" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="235" y="95" width="10" height="41" class="soft"/><line x1="101" y1="60" x2="160" y2="60" class="mu" stroke-width="1" stroke-dasharray="3 3"/><line x1="234" y1="95" x2="160" y2="95" class="mu" stroke-width="1" stroke-dasharray="3 3"/><line x1="160" y1="60" x2="160" y2="95" class="ac" stroke-width="1.5" marker-start="url(#p11u06-long-q10-a)" marker-end="url(#p11u06-long-q10-a)"/><text x="152" y="82" class="t ac" text-anchor="end" font-style="italic">h</text><line x1="55" y1="150" x2="85" y2="150" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u06-long-q10-k)"/><text x="52" y="140" class="t" font-style="italic">v<tspan dy="3" font-size="11">1</tspan></text><line x1="222" y1="150" x2="262" y2="150" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u06-long-q10-k)"/><text x="222" y="182" class="t" font-style="italic">v<tspan dy="3" font-size="11">2</tspan></text><text x="95" y="214" class="t" text-anchor="middle">1</text><text x="250" y="214" class="t" text-anchor="middle">2</text>
+</svg>

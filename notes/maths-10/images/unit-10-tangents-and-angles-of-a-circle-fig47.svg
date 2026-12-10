@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15.6 537.6 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Circle with centre O and points P, Q, R, S on it. Angle RPS is 30 degrees. Angles RQS and ROS are to be found.">
+<title>Circle with centre O and points P, Q, R, S on it. Angle RPS is 30 degrees. Angles RQS and ROS are to be found.</title>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="240" cy="130" r="100" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="149.4" y1="172.3" x2="304.3" y2="53.4" stroke="currentColor" stroke-width="1.5"/><line x1="149.4" y1="172.3" x2="182.6" y2="48.1" stroke="currentColor" stroke-width="1.5"/><line x1="182.6" y1="48.1" x2="231.3" y2="229.6" stroke="currentColor" stroke-width="1.5"/><line x1="304.3" y1="53.4" x2="231.3" y2="229.6" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="130" x2="149.4" y2="172.3" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="130" x2="231.3" y2="229.6" stroke="currentColor" stroke-width="1.5"/><circle cx="240" cy="130" r="3" class="ink"/><text x="248.4" y="127.4" class="t" text-anchor="start">O</text><text x="311.3" y="49.5" class="t" text-anchor="start">P</text><text x="176.3" y="43.6" class="t" text-anchor="end">Q</text><text x="139.4" y="181.4" class="t" text-anchor="end">R</text><text x="230.3" y="245.1" class="t" text-anchor="middle">S</text><path d="M283.7 69.2 A26 26 0 0 0 294.3 77.4" fill="none" stroke="currentColor" stroke-width="1"/><text x="278.1" y="92" class="t" text-anchor="middle">30°</text><path d="M175.9 73.2 A26 26 0 0 0 189.4 73.2" fill="none" stroke="currentColor" stroke-width="1.5" class="t ac"/><text x="182.6" y="91.6" class="t ac" text-anchor="middle">?</text><path d="M221.9 138.5 A20 20 0 0 0 238.3 149.9" fill="none" stroke="currentColor" stroke-width="1.5" class="t ac"/><text x="220.5" y="162.4" class="t ac" text-anchor="middle">?</text>
+</svg>

@@ -1,0 +1,44 @@
+### 1. HTTP methods on a notes page
+  GET -> 200
+curl: (18) end of response with 2133563 bytes missing
+  HEAD -> 200
+  OPTIONS -> 204
+  PUT -> 405
+  POST -> 405
+  DELETE -> 405
+  PATCH -> 405
+  TRACE -> 405
+
+### 2. CORS with hostile origin
+  access-control-allow-origin: *
+  HTTP/2 204 
+
+### 3. security headers present/absent on a page
+  strict-transport-security: max-age=63072000; includeSubDomains; preload
+  MISSING  content-security-policy
+  MISSING  x-frame-options
+  MISSING  x-content-type-options
+  MISSING  referrer-policy
+  MISSING  permissions-policy
+  MISSING  cross-origin-opener-policy
+  cache-control: public, max-age=0, must-revalidate
+
+### 4. http -> https
+  HTTP/1.0 308 Permanent Redirect
+  Location: https://fbisefold.vercel.app/
+
+### 5. source maps / debug artifacts
+  /_next/static/chunks/0rse91u7qngtm.js.map -> 403
+  /_next/static/chunks/25kvgcvbp6c14.js.map -> 403
+  /__nextjs_original-stack-frame -> 404
+  /_next/webpack-hmr -> 404
+
+### 6. next/image and server action probes
+  /_next/image?url=%2Fbrand%2Fog.png&w=64&q=75 -> 200 image/png
+  POST / with Next-Action -> 405
+
+### 12. service worker and 404 handling (checked separately)
+  /sw.js                -> 200, 1708 bytes, application/javascript  (offline cache; see EVIDENCE/sw.js)
+  /_not-found           -> 200 (the Next.js not-found page is reachable directly)
+  /404                  -> 404
+  /service-worker.js    -> 404 (only /sw.js exists)

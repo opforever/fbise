@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -13.56 627.2 253.12" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The four membrane transport mechanisms. The first three are passive; active transport needs energy.">
+<title>The four membrane transport mechanisms. The first three are passive; active transport needs energy.</title>
+<desc>Tree diagram: membrane transport divides into passive transport (simple diffusion, facilitated diffusion, osmosis) and active transport (primary and secondary).</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="190" y="14" width="180" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="280" y="36" class="t" text-anchor="middle" font-weight="550">Membrane transport</text><path d="M280,48 L280,66 M135,66 L435,66 M135,66 L135,84 M435,66 L435,84" fill="none" stroke="currentColor" stroke-width="1"/><rect x="20" y="84" width="230" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="135" y="104" class="t" text-anchor="middle" font-weight="550">Passive transport</text><text x="135" y="121" class="t sm" text-anchor="middle">no energy, high to low</text><rect x="335" y="84" width="200" height="46" rx="8" class="ac" fill="none" stroke-width="1.5"/><text x="435" y="104" class="t" text-anchor="middle" font-weight="550">Active transport</text><text x="435" y="121" class="t sm" text-anchor="middle">uses ATP, low to high</text><path d="M135,130 L135,148 M52,148 L218,148 M52,148 L52,166 M135,148 L135,166 M218,148 L218,166" fill="none" stroke="currentColor" stroke-width="1"/><rect x="14" y="166" width="76" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="52" y="184" class="t" text-anchor="middle">Simple</text><text x="52" y="201" class="t" text-anchor="middle">diffusion</text><rect x="97" y="166" width="76" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="135" y="184" class="t" text-anchor="middle">Facilitated</text><text x="135" y="201" class="t" text-anchor="middle">diffusion</text><rect x="180" y="166" width="76" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="218" y="193" class="t" text-anchor="middle">Osmosis</text><path d="M435,130 L435,166" fill="none" stroke="currentColor" stroke-width="1"/><rect x="365" y="166" width="140" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="435" y="184" class="t sm" text-anchor="middle">Primary (ATP) and</text><text x="435" y="200" class="t sm" text-anchor="middle">secondary (ion energy)</text>
+</svg>

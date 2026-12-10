@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.8 582.4 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Accelerations of the point P on the rim, drawn to scale. The tangential part a T and the radial part a R add at right angles to give the total acceleration a .">
+<title>Accelerations of the point P on the rim, drawn to scale. The tangential part a T and the radial part a R add at right angles to give the total acceleration a .</title>
+<desc>A circular wheel with a point on the rim and arrows for the tangential acceleration, the radial acceleration towards the centre and their resultant.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u04-xa-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u04-xa-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p11u04-xa-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><circle cx="170" cy="130" r="100" fill="none" class="mu" stroke-width="1" stroke-dasharray="3 4"/><circle cx="170" cy="130" r="3" class="ink"/><text x="152" y="148" class="t">O</text><circle cx="240.71067811865476" cy="59.28932188134526" r="3" class="ink"/><text x="248.71067811865476" y="73.28932188134526" class="t">P</text><line x1="240.71067811865476" y1="59.28932188134526" x2="184.1" y2="115.9" class="mu" stroke-width="1.5" marker-end="url(#p11u04-xa-m)"/><text x="194.1" y="131.9" class="t mu">a<tspan dy="3" font-size="11">R</tspan></text><line x1="240.71067811865476" y1="59.28932188134526" x2="198.3" y2="16.9" class="mu" stroke-width="1.5" marker-end="url(#p11u04-xa-m)"/><text x="190.3" y="10.9" class="t mu" text-anchor="end">a<tspan dy="3" font-size="11">T</tspan></text><line x1="240.71067811865476" y1="59.28932188134526" x2="141.7" y2="73.4" class="ac" stroke-width="2.5" marker-end="url(#p11u04-xa-a)"/><text x="133.7" y="77.4" class="t ac" text-anchor="end">a</text><text x="320" y="100" class="t">r = 0.50 m</text><text x="320" y="120" class="t">ω = 2.0 rad/s</text><text x="320" y="140" class="t">α = 3.0 rad/s²</text><text x="320" y="168" class="t mu">speeding up</text>
+</svg>

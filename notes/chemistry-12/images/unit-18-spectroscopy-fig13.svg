@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -16.08 604.8 300.16" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The applied field splits one level into two spin states; the gap grows with B_0 .">
+<title>The applied field splits one level into two spin states; the gap grows with B_0 .</title>
+<desc>One energy level at zero field splits into two levels whose gap grows as the applied field increases</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="sq8-spin-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="sq8-spin-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="40" y1="222" x2="40" y2="18" stroke="currentColor" stroke-width="1" marker-end="url(#sq8-spin-arr)"/><text x="30" y="120" class="t sm" text-anchor="middle" transform="rotate(-90 30 120)">energy</text><line x1="40" y1="222" x2="520" y2="222" stroke="currentColor" stroke-width="1" marker-end="url(#sq8-spin-arr)"/><text x="520" y="260" class="t" text-anchor="end">applied field B₀</text><text x="70" y="242" class="t sm mu" text-anchor="middle">B₀ = 0</text><line x1="50" y1="125" x2="90" y2="125" stroke="currentColor" stroke-width="1.5"/><line x1="90" y1="125" x2="470" y2="40" stroke="currentColor" stroke-width="1.5"/><line x1="90" y1="125" x2="470" y2="210" stroke="currentColor" stroke-width="1.5"/><text x="58" y="115" class="t sm">one level</text><text x="300" y="58" class="t sm" text-anchor="end">spin opposed to B₀ (m = −½): higher energy</text><text x="300" y="206" class="t sm" text-anchor="end">spin aligned with B₀ (m = +½): lower energy</text><line x1="300" y1="84" x2="300" y2="164" class="ac" stroke-width="1.5" marker-start="url(#sq8-spin-ac)" marker-end="url(#sq8-spin-ac)"/><text x="307" y="128" class="t ac">ΔE₁</text><line x1="450" y1="46" x2="450" y2="204" class="ac" stroke-width="1.5" marker-start="url(#sq8-spin-ac)" marker-end="url(#sq8-spin-ac)"/><text x="457" y="128" class="t ac">ΔE₂</text><text x="300" y="238" class="t sm mu" text-anchor="middle">weaker field</text><text x="450" y="238" class="t sm mu" text-anchor="middle">stronger field</text>
+</svg>

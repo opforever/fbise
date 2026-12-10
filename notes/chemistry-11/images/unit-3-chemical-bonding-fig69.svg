@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15.6 537.6 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Promotion of a 2s electron and sp hybridisation of carbon in ethyne.">
+<title>Promotion of a 2s electron and sp hybridisation of carbon in ethyne.</title>
+<desc>Three columns of boxes: ground state with 2s full and two unpaired 2p electrons, excited state with four unpaired electrons, and sp hybridised state with two sp orbitals and two 2p orbitals.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u03-ethyneA-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="c11u03-ethyneA-arr-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="52" y="200" width="22" height="18" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="63.0" y="213.0" class="t" text-anchor="middle">↑↓</text><rect x="52" y="110" width="22" height="18" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="63.0" y="123.0" class="t" text-anchor="middle">↑</text><rect x="78" y="110" width="22" height="18" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="89.0" y="123.0" class="t" text-anchor="middle">↑</text><rect x="104" y="110" width="22" height="18" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="172" y="200" width="22" height="18" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="183.0" y="213.0" class="t" text-anchor="middle">↑</text><rect x="172" y="110" width="22" height="18" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="183.0" y="123.0" class="t" text-anchor="middle">↑</text><rect x="198" y="110" width="22" height="18" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="209.0" y="123.0" class="t" text-anchor="middle">↑</text><rect x="224" y="110" width="22" height="18" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="235.0" y="123.0" class="t" text-anchor="middle">↑</text><rect x="312" y="150" width="22" height="18" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="323.0" y="163.0" class="t" text-anchor="middle">↑</text><rect x="338" y="150" width="22" height="18" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="349.0" y="163.0" class="t" text-anchor="middle">↑</text><rect x="312" y="110" width="22" height="18" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="323.0" y="123.0" class="t" text-anchor="middle">↑</text><rect x="338" y="110" width="22" height="18" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="349.0" y="123.0" class="t" text-anchor="middle">↑</text><text x="8.0" y="124.0" class="t sm" text-anchor="start">2p</text><text x="8.0" y="164.0" class="t sm" text-anchor="start">sp</text><text x="8.0" y="214.0" class="t sm" text-anchor="start">2s</text><text x="78.0" y="244.0" class="t sm" text-anchor="middle">ground state</text><text x="198.0" y="244.0" class="t sm" text-anchor="middle">excited state</text><text x="350.0" y="244.0" class="t sm" text-anchor="middle">sp hybridised</text><text x="240.0" y="40.0" class="t sm" text-anchor="middle">promotion of one 2s electron, then mixing one 2s and one 2p orbital</text><text x="240.0" y="60.0" class="t sm" text-anchor="middle">gives 2 sp orbitals (linear) and two unhybridised 2p orbitals</text><line x1="130.0" y1="150.0" x2="166.0" y2="150.0" class="mu" stroke-width="1" marker-end="url(#c11u03-ethyneA-arr)"/><line x1="252.0" y1="150.0" x2="306.0" y2="150.0" class="mu" stroke-width="1" marker-end="url(#c11u03-ethyneA-arr)"/>
+</svg>

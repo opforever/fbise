@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -16.32 604.8 304.64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 21.22: Percentage contribution of the various sources to the total radiation dose per person (the book draws this as a pie chart). Radon gas is the largest single source; natural sources together are 48+14+12+10=84\% and artificial sources 16\% .">
+<title>Figure 21.22: Percentage contribution of the various sources to the total radiation dose per person (the book draws this as a pie chart). Radon gas is the largest single source; natural sources together are 48+14+12+10=84\% and artificial sources 16\% .</title>
+<desc>Horizontal bars for radon gas 48 percent, ground and buildings 14 percent, food and drink 12 percent, cosmic rays 10 percent, medical 14 percent, industrial and others 1.5 percent, nuclear power and weapon tests 0.5 percent</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="12.0" y="30.0" class="t" font-weight="550">Natural</text><text x="202.0" y="52.0" class="t" text-anchor="end">Radon gas from the ground</text><rect x="210" y="40.0" width="240.0" height="16" class="acf"/><text x="458.0" y="52.0" class="t">48 %</text><text x="202.0" y="78.0" class="t" text-anchor="end">Ground and buildings</text><rect x="210" y="66.0" width="70.0" height="16" class="muf"/><text x="288.0" y="78.0" class="t">14 %</text><text x="202.0" y="104.0" class="t" text-anchor="end">Food and drink</text><rect x="210" y="92.0" width="60.0" height="16" class="muf"/><text x="278.0" y="104.0" class="t">12 %</text><text x="202.0" y="130.0" class="t" text-anchor="end">Cosmic rays</text><rect x="210" y="118.0" width="50.0" height="16" class="muf"/><text x="268.0" y="130.0" class="t">10 %</text><text x="12.0" y="166.0" class="t" font-weight="550">Artificial</text><text x="202.0" y="188.0" class="t" text-anchor="end">Medical</text><rect x="210" y="176.0" width="70.0" height="16" class="muf"/><text x="288.0" y="188.0" class="t">14 %</text><text x="202.0" y="214.0" class="t" text-anchor="end">Industrial and others</text><rect x="210" y="202.0" width="7.5" height="16" class="muf"/><text x="225.5" y="214.0" class="t">1.5 %</text><text x="202.0" y="240.0" class="t" text-anchor="end">Nuclear power and weapon tests</text><rect x="210" y="228.0" width="2.5" height="16" class="muf"/><text x="220.5" y="240.0" class="t">0.5 %</text><line x1="210.0" y1="10.0" x2="210.0" y2="248.0" stroke="currentColor" stroke-width="1"/>
+</svg>

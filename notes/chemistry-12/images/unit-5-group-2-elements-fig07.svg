@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15.36 604.8 286.72" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="\ce{Be^2+} has four empty orbitals (one 2s and three 2p). Four water molecules each donate a lone pair into them, giving the tetrahedral \ce{[Be(H2O)4]^2+} ion (after the book&#x27;s figure on p. 89).">
+<title>\ce{Be^2+} has four empty orbitals (one 2s and three 2p). Four water molecules each donate a lone pair into them, giving the tetrahedral \ce{[Be(H2O)4]^2+} ion (after the book&#x27;s figure on p. 89).</title>
+<desc>Orbital box diagrams: Be atom with a filled 2s box, Be2+ ion with empty 2s and 2p boxes, and the complex with four boxes each holding a lone pair from water</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<text x="255" y="22" class="t mu" text-anchor="middle">2s</text><text x="329" y="22" class="t mu" text-anchor="middle">2p</text>
+<text x="16" y="50" class="t">Be atom: 1s² 2s²</text>
+<rect x="240" y="32" width="30" height="26" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="255" y="50" class="t" text-anchor="middle">↑↓</text>
+<rect x="284" y="32" width="30" height="26" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="314" y="32" width="30" height="26" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="344" y="32" width="30" height="26" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="16" y="104" class="t">Be²⁺ ion: 1s² (2s, 2p empty)</text>
+<rect x="240" y="86" width="30" height="26" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="284" y="86" width="30" height="26" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="314" y="86" width="30" height="26" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="344" y="86" width="30" height="26" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="16" y="158" class="t">[Be(H₂O)₄]²⁺: sp³</text>
+<rect x="240" y="140" width="30" height="26" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="255" y="158" class="t ac" text-anchor="middle">xx</text>
+<rect x="284" y="140" width="30" height="26" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="299" y="158" class="t ac" text-anchor="middle">xx</text>
+<rect x="314" y="140" width="30" height="26" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="329" y="158" class="t ac" text-anchor="middle">xx</text>
+<rect x="344" y="140" width="30" height="26" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="359" y="158" class="t ac" text-anchor="middle">xx</text>
+<line x1="255" y1="170" x2="255" y2="198" class="mu" stroke-width="1"/><text x="255" y="214" class="t sm" text-anchor="middle">H₂O</text>
+<line x1="299" y1="170" x2="299" y2="198" class="mu" stroke-width="1"/><text x="299" y="214" class="t sm" text-anchor="middle">H₂O</text>
+<line x1="329" y1="170" x2="329" y2="198" class="mu" stroke-width="1"/><text x="329" y="214" class="t sm" text-anchor="middle">H₂O</text>
+<line x1="359" y1="170" x2="359" y2="198" class="mu" stroke-width="1"/><text x="359" y="214" class="t sm" text-anchor="middle">H₂O</text>
+<text x="16" y="240" class="t sm mu">xx = lone pair donated by the O atom of a water molecule</text>
+<text x="400" y="158" class="t sm">4 dative bonds,</text><text x="400" y="174" class="t sm">tetrahedral</text>
+
+</svg>

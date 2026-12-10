@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -16.56 582.4 309.12" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 8.3: Signs of the six trigonometric ratios in the four quadrants.">
+<title>Figure 8.3: Signs of the six trigonometric ratios in the four quadrants.</title>
+<desc>Four quadrants each listing the six trigonometric ratios with plus or minus signs.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="30" y1="140" x2="490" y2="140" stroke="currentColor" class="mu" stroke-width="1"/><line x1="260" y1="12" x2="260" y2="275" stroke="currentColor" class="mu" stroke-width="1"/><text x="246" y="28" class="t" text-anchor="end" font-weight="550">Quadrant II</text><text x="246" y="46" class="t sm" text-anchor="end">+ sine</text><text x="246" y="62" class="t sm" text-anchor="end">− cosine</text><text x="246" y="78" class="t sm" text-anchor="end">− tangent</text><text x="246" y="94" class="t sm" text-anchor="end">+ cosecant</text><text x="246" y="110" class="t sm" text-anchor="end">− secant</text><text x="246" y="126" class="t sm" text-anchor="end">− cotangent</text><text x="274" y="28" class="t" text-anchor="start" font-weight="550">Quadrant I</text><text x="274" y="46" class="t sm" text-anchor="start">+ sine</text><text x="274" y="62" class="t sm" text-anchor="start">+ cosine</text><text x="274" y="78" class="t sm" text-anchor="start">+ tangent</text><text x="274" y="94" class="t sm" text-anchor="start">+ cosecant</text><text x="274" y="110" class="t sm" text-anchor="start">+ secant</text><text x="274" y="126" class="t sm" text-anchor="start">+ cotangent</text><text x="246" y="160" class="t" text-anchor="end" font-weight="550">Quadrant III</text><text x="246" y="178" class="t sm" text-anchor="end">− sine</text><text x="246" y="194" class="t sm" text-anchor="end">− cosine</text><text x="246" y="210" class="t sm" text-anchor="end">+ tangent</text><text x="246" y="226" class="t sm" text-anchor="end">− cosecant</text><text x="246" y="242" class="t sm" text-anchor="end">− secant</text><text x="246" y="258" class="t sm" text-anchor="end">+ cotangent</text><text x="274" y="160" class="t" text-anchor="start" font-weight="550">Quadrant IV</text><text x="274" y="178" class="t sm" text-anchor="start">− sine</text><text x="274" y="194" class="t sm" text-anchor="start">+ cosine</text><text x="274" y="210" class="t sm" text-anchor="start">− tangent</text><text x="274" y="226" class="t sm" text-anchor="start">− cosecant</text><text x="274" y="242" class="t sm" text-anchor="start">+ secant</text><text x="274" y="258" class="t sm" text-anchor="start">− cotangent</text><text x="492" y="134" class="t" text-anchor="end">x</text>
+</svg>

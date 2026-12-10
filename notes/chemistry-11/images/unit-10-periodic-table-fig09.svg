@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -9 560 168" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nature of the period 3 oxides (Table 10.7), from most basic to most acidic.">
+<title>Nature of the period 3 oxides (Table 10.7), from most basic to most acidic.</title>
+<desc>Seven oxides of period 3 in a row, from Na2O on the left (strongly basic) to Cl2O7 on the right (very strongly acidic). The aluminium oxide Al2O3 in the middle is amphoteric and is outlined in the accent colour.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u10-ex5-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><text x="250" y="22" class="t" text-anchor="middle">Basic character falls, acidic character rises</text><line x1="20" y1="40" x2="480" y2="40" class="mu" stroke-width="1.5" marker-end="url(#c11u10-ex5-arr)"/><rect x="20" y="56" width="58" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="49" y="79" class="t" text-anchor="middle">Na₂O</text><text x="49" y="110" class="t sm" text-anchor="middle">Strongly</text><text x="49" y="124" class="t sm" text-anchor="middle">basic</text><rect x="86" y="56" width="58" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="115" y="79" class="t" text-anchor="middle">MgO</text><text x="115" y="110" class="t sm" text-anchor="middle">Basic</text><rect x="152" y="56" width="58" height="36" rx="4" fill="none" class="ac" stroke-width="2.5"/><text x="181" y="79" class="t" text-anchor="middle">Al₂O₃</text><text x="181" y="110" class="t sm" text-anchor="middle">Amphoteric</text><rect x="218" y="56" width="58" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="247" y="79" class="t" text-anchor="middle">SiO₂</text><text x="247" y="110" class="t sm" text-anchor="middle">Weakly</text><text x="247" y="124" class="t sm" text-anchor="middle">acidic</text><rect x="284" y="56" width="58" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="313" y="79" class="t" text-anchor="middle">P₄O₁₀</text><text x="313" y="110" class="t sm" text-anchor="middle">Acidic</text><rect x="350" y="56" width="58" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="379" y="79" class="t" text-anchor="middle">SO₂</text><text x="379" y="110" class="t sm" text-anchor="middle">Strongly</text><text x="379" y="124" class="t sm" text-anchor="middle">acidic</text><rect x="416" y="56" width="58" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="445" y="79" class="t" text-anchor="middle">Cl₂O₇</text><text x="445" y="110" class="t sm" text-anchor="middle">Very</text><text x="445" y="124" class="t sm" text-anchor="middle">strongly</text><text x="445" y="138" class="t sm" text-anchor="middle">acidic</text>
+</svg>

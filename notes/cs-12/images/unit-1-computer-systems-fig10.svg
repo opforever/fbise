@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -12.6 604.8 235.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="More security usually means more steps for the user.">
+<title>More security usually means more steps for the user.</title>
+<desc>A horizontal line from more usable to more secure with points for no lock, PIN, strong password, password plus OTP, and 2FA plus biometric</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u1-trade-arr-exl6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><line x1="30" y1="100" x2="510" y2="100" stroke="currentColor" stroke-width="1.5" marker-end="url(#u1-trade-arr-exl6)" marker-start="url(#u1-trade-arr-exl6)"/><text x="30" y="30" class="t">More usable</text><text x="30" y="46" class="t sm mu">fast, few steps</text><text x="510" y="30" class="t" text-anchor="end">More secure</text><text x="510" y="46" class="t sm mu" text-anchor="end">more checks, more steps</text><circle cx="70" cy="100" r="5" class="ink"/><text x="70" y="130" class="t sm" text-anchor="middle">No lock</text><circle cx="160" cy="100" r="5" class="ink"/><text x="160" y="80" class="t sm" text-anchor="middle">4-digit PIN</text><circle cx="250" cy="100" r="5" class="ink"/><text x="250" y="130" class="t sm" text-anchor="middle">Strong password</text><circle cx="345" cy="100" r="5" class="ink"/><text x="345" y="80" class="t sm" text-anchor="middle">Password + OTP</text><circle cx="440" cy="100" r="5" class="ink"/><text x="440" y="130" class="t sm" text-anchor="middle">2FA + biometric</text><text x="270" y="185" class="t mu" text-anchor="middle">Designers choose a point that fits the value of the data.</text>
+</svg>

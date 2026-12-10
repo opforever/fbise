@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -14.4 537.6 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The same triangle with the ex-circle opposite A (accent), centre I_1 . Figures are sketches and not drawn to scale.">
+<title>The same triangle with the ex-circle opposite A (accent), centre I_1 . Figures are sketches and not drawn to scale.</title>
+<desc>Equilateral triangle with an ex-circle</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polygon points="240.0,18.0 200.7,86.0 279.3,86.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="240.0" cy="154.0" r="68.0" fill="none" stroke="currentColor" stroke-width="1.5" class="ac"/><line x1="240.0" y1="18.0" x2="175.2" y2="130.2" stroke="currentColor" stroke-width="1" class="mu"/><line x1="240.0" y1="18.0" x2="304.8" y2="130.2" stroke="currentColor" stroke-width="1" class="mu"/><text class="t" x="240.0" y="8.0" text-anchor="middle">A</text><text class="t" x="188.6" y="97.0" text-anchor="middle">B</text><text class="t" x="291.4" y="97.0" text-anchor="middle">C</text><circle cx="240.0" cy="154.0" r="2.5" fill="currentColor"/><text class="t sm" x="246.0" y="150.0" text-anchor="start">I₁</text>
+</svg>

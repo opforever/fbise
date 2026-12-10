@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15 537.6 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The chord AB cuts off the arc \widehat{AB} (accent) whose central angle is 120^\circ .">
+<title>The chord AB cuts off the arc \widehat{AB} (accent) whose central angle is 120^\circ .</title>
+<desc>Circle with a chord AB subtending 120 degrees at the centre O and the minor arc AB drawn on top.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="240" cy="125" r="100" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M326.6,75 A100,100 0 0 1 153.4,75 Z" class="soft"/><circle cx="240" cy="125" r="100" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="326.6" y1="75" x2="153.4" y2="75" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="125" x2="326.6" y2="75" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="125" x2="153.4" y2="75" stroke="currentColor" stroke-width="1.5"/><path d="M326.6,75 A100,100 0 0 0 153.4,75" fill="none" class="ac" stroke-width="2.5"/><circle cx="240" cy="125" r="3" class="ink"/><text x="246" y="141" class="t" text-anchor="start">O</text><text x="333.5" y="71.5" class="t" text-anchor="start">A</text><text x="146.5" y="71.5" class="t" text-anchor="end">B</text><path d="M260.8,113 A24,24 0 0 0 219.2,113" fill="none" class="mu" stroke-width="1"/><text x="240" y="89" class="t sm" text-anchor="middle">120°</text>
+</svg>

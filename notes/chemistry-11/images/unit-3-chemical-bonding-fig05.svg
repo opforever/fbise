@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -10.2 582.4 190.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The two C=O bond dipoles of carbon dioxide are equal and opposite, so the net dipole moment is zero and CO₂ is nonpolar.">
+<title>The two C=O bond dipoles of carbon dioxide are equal and opposite, so the net dipole moment is zero and CO₂ is nonpolar.</title>
+<desc>Linear molecule O double bond C double bond O with lone pairs on each oxygen. Two arrows labelled 0.7 D point from carbon towards each oxygen. The net dipole moment is 0.7 minus 0.7, which is 0.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u03-co2-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><text x="130" y="105" class="t" text-anchor="middle">O</text><text x="260" y="105" class="t" text-anchor="middle">C</text><text x="390" y="105" class="t" text-anchor="middle">O</text><line x1="140" y1="98.4" x2="250" y2="98.4" stroke="currentColor" stroke-width="1.5"/><line x1="140" y1="101.6" x2="250" y2="101.6" stroke="currentColor" stroke-width="1.5"/><line x1="270" y1="98.4" x2="380" y2="98.4" stroke="currentColor" stroke-width="1.5"/><line x1="270" y1="101.6" x2="380" y2="101.6" stroke="currentColor" stroke-width="1.5"/><circle cx="126.8" cy="87" r="1.7" class="ink"/><circle cx="133.2" cy="87" r="1.7" class="ink"/><circle cx="133.2" cy="113" r="1.7" class="ink"/><circle cx="126.8" cy="113" r="1.7" class="ink"/><circle cx="386.8" cy="87" r="1.7" class="ink"/><circle cx="393.2" cy="87" r="1.7" class="ink"/><circle cx="393.2" cy="113" r="1.7" class="ink"/><circle cx="386.8" cy="113" r="1.7" class="ink"/><text x="130" y="146" class="t sm" text-anchor="middle">δ−</text><text x="260" y="76" class="t sm" text-anchor="middle">δ+</text><text x="390" y="146" class="t sm" text-anchor="middle">δ−</text><line x1="252" y1="38" x2="150" y2="38" class="ac" stroke-width="1.5" marker-end="url(#c11u03-co2-a)"/><line x1="252" y1="42" x2="252" y2="34" class="ac" stroke-width="1.5"/><line x1="268" y1="38" x2="370" y2="38" class="ac" stroke-width="1.5" marker-end="url(#c11u03-co2-a)"/><line x1="268" y1="34" x2="268" y2="42" class="ac" stroke-width="1.5"/><text x="160" y="24" class="t sm" text-anchor="middle">0.7 D</text><text x="360" y="24" class="t sm" text-anchor="middle">0.7 D</text><text x="260" y="158" class="t" text-anchor="middle">net dipole moment = 0.7 − 0.7 = 0</text>
+</svg>

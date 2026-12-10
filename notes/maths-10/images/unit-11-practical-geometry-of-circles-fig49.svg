@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -20.484 582.4 382.368" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two intersecting circles have exactly two common tangents EG and FH (accent), both direct.">
+<title>Two intersecting circles have exactly two common tangents EG and FH (accent), both direct.</title>
+<desc>Two intersecting circles of radii 3 cm and 2.5 cm with centres 4.8 cm apart, the auxiliary circles, and the two common tangents EG and FH.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="164" cy="170.7" r="134" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="378.3" cy="170.7" r="111.7" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="164" cy="170.7" r="22.3" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="164" y1="170.7" x2="378.3" y2="170.7" stroke="currentColor" stroke-width="1.5"/><path d="M176.5,120.4 A107.2,107.2 0 0 0 176.5,220.9" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="164" y1="170.7" x2="177.9" y2="37.4" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="378.3" y1="170.7" x2="390" y2="59.7" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="106.9" y1="30" x2="461" y2="67.1" class="ac" stroke-width="2.5"/><line x1="164" y1="170.7" x2="177.9" y2="303.9" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="378.3" y1="170.7" x2="390" y2="281.7" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="106.9" y1="311.4" x2="461" y2="274.3" class="ac" stroke-width="2.5"/><circle cx="164" cy="170.7" r="3" class="ink"/><circle cx="378.3" cy="170.7" r="3" class="ink"/><text x="153" y="175.2" class="t" text-anchor="end">A</text><text x="386.1" y="183" class="t" text-anchor="start">B</text><circle cx="166.3" cy="148.5" r="3" class="ink"/><text x="171.3" y="144.3" class="t" text-anchor="start">C</text><circle cx="166.3" cy="192.9" r="3" class="ink"/><text x="171.8" y="206.9" class="t" text-anchor="start">D</text><circle cx="177.9" cy="37.4" r="3" class="ink"/><text x="172.4" y="32.4" class="t" text-anchor="end">E</text><circle cx="177.9" cy="303.9" r="3" class="ink"/><text x="171.9" y="318.8" class="t" text-anchor="end">F</text><circle cx="390" cy="59.7" r="3" class="ink"/><text x="395.5" y="54.6" class="t" text-anchor="start">G</text><circle cx="390" cy="281.7" r="3" class="ink"/><text x="396" y="296.6" class="t" text-anchor="start">H</text>
+</svg>

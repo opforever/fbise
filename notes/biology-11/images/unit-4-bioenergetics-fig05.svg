@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -7.2 604.8 134.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Accessory pigments pass the light energy they absorb to chlorophyll a, which converts it to chemical energy.">
+<title>Accessory pigments pass the light energy they absorb to chlorophyll a, which converts it to chemical energy.</title>
+<desc>Flow diagram: accessory pigments (chlorophyll b and carotenoids) pass energy to chlorophyll a in the reaction centre, which produces chemical energy as ATP and NADPH.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u04b-ar-fad33" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="20" y="36" width="130" height="48" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="85" y="56" class="t" text-anchor="middle">accessory pigments</text><text x="85" y="74" class="t sm" text-anchor="middle">(Chl b, carotenoids)</text><line x1="150" y1="60" x2="205" y2="60" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04b-ar-fad33)"/><text x="177" y="50" class="t sm" text-anchor="middle">energy</text><rect x="205" y="36" width="150" height="48" fill="none" class="ac" stroke-width="1.5" rx="8"/><text x="280" y="56" class="t ac" text-anchor="middle">chlorophyll a</text><text x="280" y="74" class="t sm" text-anchor="middle">(reaction centre)</text><line x1="355" y1="60" x2="410" y2="60" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04b-ar-fad33)"/><rect x="410" y="36" width="110" height="48" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="465" y="56" class="t" text-anchor="middle">chemical energy</text><text x="465" y="74" class="t sm" text-anchor="middle">(ATP, NADPH)</text>
+</svg>

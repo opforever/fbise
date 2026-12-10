@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -24 627.2 448" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 4.3: Structure of a nephron and its blood supply">
+<title>Figure 4.3: Structure of a nephron and its blood supply</title>
+<desc>Diagram of a nephron: the glomerulus and Bowman&#x27;s capsule, afferent and efferent arterioles, the proximal and distal convoluted tubules, the loop of Henle, the vasa recta and the collecting duct, with the cortex and medulla marked.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="pp-26-B-q3-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><line x1="20" y1="232" x2="540" y2="232" stroke="currentColor" stroke-width="1" class="mu"/><text x="20" y="222" class="t sm">Cortex</text><text x="20" y="252" class="t sm">Medulla</text><circle cx="200" cy="110" r="30" stroke="currentColor" stroke-width="1.5" fill="none"/><circle cx="200" cy="110" r="16" stroke="currentColor" stroke-width="1.5" class="soft"/><path d="M 150 40 L 180 84" stroke="currentColor" stroke-width="2.5" fill="none"/><path d="M 222 84 L 246 46" stroke="currentColor" stroke-width="2.5" fill="none"/><path d="M 230 110 C 270 92, 290 130, 262 146 C 240 160, 286 176, 300 214 L 300 300 C 300 350, 340 350, 340 300 L 340 214 C 340 180, 380 170, 368 140 C 356 110, 384 90, 404 110 C 420 128, 420 160, 432 180 C 442 190, 452 200, 452 232 L 452 380" stroke="currentColor" stroke-width="2.5" fill="none"/><path d="M 272 200 L 272 318 C 272 336, 318 336, 318 318 L 318 230" stroke="currentColor" stroke-width="1.5" fill="none" class="mu"/><text x="130" y="44" class="t" text-anchor="end">Afferent arteriole</text><line x1="136" y1="40" x2="165" y2="62" class="mu" stroke-width="1"/><circle cx="165" cy="62" r="2" class="ink"/><text x="130" y="100" class="t" text-anchor="end">Bowman's capsule</text><line x1="136" y1="96" x2="176" y2="96" class="mu" stroke-width="1"/><circle cx="176" cy="96" r="2" class="ink"/><text x="130" y="134" class="t" text-anchor="end">Glomerulus</text><line x1="136" y1="130" x2="186" y2="118" class="mu" stroke-width="1"/><circle cx="186" cy="118" r="2" class="ink"/><text x="200" y="200" class="t" text-anchor="end">Proximal convoluted tubule</text><line x1="206" y1="196" x2="262" y2="150" class="mu" stroke-width="1"/><circle cx="262" cy="150" r="2" class="ink"/><text x="300" y="34" class="t" text-anchor="start">Efferent arteriole</text><line x1="294" y1="30" x2="240" y2="50" class="mu" stroke-width="1"/><circle cx="240" cy="50" r="2" class="ink"/><text x="440" y="104" class="t">Distal convoluted</text><text x="440" y="120" class="t">tubule</text><line x1="436" y1="110" x2="414" y2="120" stroke="currentColor" stroke-width="1"/><circle cx="414" cy="120" r="2" class="ink"/><text x="470" y="304" class="t" text-anchor="start">Collecting duct</text><line x1="464" y1="300" x2="452" y2="300" class="mu" stroke-width="1"/><circle cx="452" cy="300" r="2" class="ink"/><text x="360" y="272" class="t" text-anchor="start">Vasa recta</text><line x1="354" y1="268" x2="318" y2="268" class="mu" stroke-width="1"/><circle cx="318" cy="268" r="2" class="ink"/><text x="230" y="384" class="t" text-anchor="end">Loop of Henle</text><line x1="236" y1="380" x2="322" y2="352" class="mu" stroke-width="1"/><circle cx="322" cy="352" r="2" class="ink"/>
+</svg>

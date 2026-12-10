@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -17.04 582.4 318.08" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 8.18: Schematic diagram of a heat pump. Work W is done on the working substance. It removes heat Q_2 from the cold reservoir at T_2 and delivers heat Q_1 to the hot reservoir at T_1 . Compare Fig. 8.14, where all the arrows point the other way.">
+<title>Figure 8.18: Schematic diagram of a heat pump. Work W is done on the working substance. It removes heat Q_2 from the cold reservoir at T_2 and delivers heat Q_1 to the hot reservoir at T_1 . Compare Fig. 8.14, where all the arrows point the other way.</title>
+<desc>A block diagram of a refrigerator or heat pump between a cold reservoir at T2 below and a hot reservoir at T1 above, with work W flowing in and heat Q2 absorbed and heat Q1 released</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u08-rf-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="120" y="16" width="280" height="44" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="43" class="t" text-anchor="middle">Hot reservoir T₁</text><line x1="260" y1="110" x2="260" y2="64" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u08-rf-a)"/><text x="272" y="90" class="t">Q₁</text><rect x="200" y="110" width="120" height="64" rx="8" class="ac" fill="none" stroke-width="1.5"/><text x="260" y="147" class="t ac" text-anchor="middle">Heat pump</text><line x1="420" y1="142" x2="324" y2="142" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u08-rf-a)"/><text x="372" y="132" class="t" text-anchor="middle">W</text><line x1="260" y1="224" x2="260" y2="178" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u08-rf-a)"/><text x="272" y="204" class="t">Q₂</text><rect x="120" y="224" width="280" height="44" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="251" class="t" text-anchor="middle">Cold reservoir T₂</text>
+</svg>

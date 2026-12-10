@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-29.4 -10.8 548.8 201.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The omics fields follow the flow of information from DNA to metabolites.">
+<title>The omics fields follow the flow of information from DNA to metabolites.</title>
+<desc>Flow from DNA to RNA to protein to metabolites, with each omics field named under its molecule.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u14-long-q7-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="10" y="70" width="92" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="56" y="97" class="t" text-anchor="middle">DNA</text><rect x="136" y="70" width="92" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="182" y="97" class="t" text-anchor="middle">RNA</text><rect x="262" y="70" width="92" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="308" y="97" class="t" text-anchor="middle">Protein</text><rect x="388" y="70" width="92" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="434" y="97" class="t" text-anchor="middle">Metabolites</text><line x1="105" y1="92" x2="133" y2="92" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-long-q7-arr)"/><text x="119.0" y="56" class="t sm" text-anchor="middle">transcription</text><line x1="231" y1="92" x2="259" y2="92" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-long-q7-arr)"/><text x="245.0" y="56" class="t sm" text-anchor="middle">translation</text><line x1="357" y1="92" x2="385" y2="92" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-long-q7-arr)"/><text x="371.0" y="56" class="t sm" text-anchor="middle">cell processes</text><text x="56" y="138" class="t" text-anchor="middle">Genomics</text><text x="56" y="158" class="t sm" text-anchor="middle">all DNA</text><text x="182" y="138" class="t" text-anchor="middle">Transcriptomics</text><text x="182" y="158" class="t sm" text-anchor="middle">all RNA</text><text x="308" y="138" class="t" text-anchor="middle">Proteomics</text><text x="308" y="158" class="t sm" text-anchor="middle">all proteins</text><text x="434" y="138" class="t" text-anchor="middle">Metabolomics</text><text x="434" y="158" class="t sm" text-anchor="middle">small metabolites</text>
+</svg>

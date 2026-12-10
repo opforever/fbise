@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.8 -15 593.6 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pressure correction. A molecule inside the gas is pulled equally in all directions, so the pulls cancel. A molecule about to strike the wall has neighbours on one side only, so it feels a net inward pull and hits the wall with less momentum (book Fig. 16.3).">
+<title>Pressure correction. A molecule inside the gas is pulled equally in all directions, so the pulls cancel. A molecule about to strike the wall has neighbours on one side only, so it feels a net inward pull and hits the wall with less momentum (book Fig. 16.3).</title>
+<desc>A container with a thick right wall. On the left a molecule is surrounded by six neighbours with six equal arrows towards them. On the right a molecule next to the wall has neighbours only on its left and a thick arrow labelled net inward pull pointing away from the wall.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="u16-att-n-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="u16-att-n-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs>
+<rect x="20" y="20" width="460" height="170" fill="none" class="mu" stroke-width="1"/>
+<line x1="480" y1="20" x2="480" y2="190" stroke="currentColor" stroke-width="5"/>
+<text x="488" y="36" class="t">wall</text>
+<circle cx="202.0" cy="105.0" r="7" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="176.0" cy="60.0" r="7" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="124.0" cy="60.0" r="7" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="98.0" cy="105.0" r="7" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="124.0" cy="150.0" r="7" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="176.0" cy="150.0" r="7" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="428" cy="64" r="7" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="428" cy="146" r="7" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="392" cy="78" r="7" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="392" cy="132" r="7" class="soft" stroke="currentColor" stroke-width="1"/><line x1="160.0" y1="105.0" x2="184.0" y2="105.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-att-n-a)"/><line x1="155.0" y1="96.3" x2="167.0" y2="75.6" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-att-n-a)"/><line x1="145.0" y1="96.3" x2="133.0" y2="75.6" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-att-n-a)"/><line x1="140.0" y1="105.0" x2="116.0" y2="105.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-att-n-a)"/><line x1="145.0" y1="113.7" x2="133.0" y2="134.4" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-att-n-a)"/><line x1="155.0" y1="113.7" x2="167.0" y2="134.4" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-att-n-a)"/><line x1="452.1" y1="96.9" x2="440.3" y2="80.8" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-att-n-a)"/><line x1="452.1" y1="113.1" x2="440.3" y2="129.2" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-att-n-a)"/><line x1="448.7" y1="101.2" x2="430.2" y2="93.6" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-att-n-a)"/><line x1="448.7" y1="108.8" x2="430.2" y2="116.4" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-att-n-a)"/>
+<circle cx="150" cy="105" r="8" class="acf"/>
+<line x1="448" y1="105" x2="380" y2="105" class="ac" stroke-width="2.5" marker-end="url(#u16-att-n-b)"/>
+<circle cx="458" cy="105" r="8" class="acf"/>
+<text x="268" y="110" class="t ac">net inward pull</text>
+<text x="70" y="214" class="t">Molecule inside the gas:</text>
+<text x="84" y="232" class="t mu">attractions cancel</text>
+<text x="300" y="214" class="t">Molecule next to the wall:</text>
+<text x="322" y="232" class="t mu">net pull away from wall</text>
+
+</svg>

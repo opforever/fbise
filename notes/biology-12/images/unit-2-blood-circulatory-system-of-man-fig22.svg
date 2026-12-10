@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -18.84 627.2 351.68" role="img" aria-label="Velocity of blood flow" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Blood velocity is the mirror image of the area curve: fast in the aorta (about 30 cm/s), slowest in the capillaries (about 0.26 cm/s) and faster again in the venules and veins.">
+<title>Blood velocity is the mirror image of the area curve: fast in the aorta (about 30 cm/s), slowest in the capillaries (about 0.26 cm/s) and faster again in the venules and veins.</title>
+<desc>Velocity of blood flow</desc>
+<style>
+.g-grid{stroke:#e4e4ea;stroke-width:1px}
+.g-axis{stroke:#444;stroke-width:1.2px}
+.g-tick{stroke:#444;stroke-width:1px}
+.g-arrowhead{fill:#444}
+.g-arrowhead-c1{fill:#2f6fdb}.g-arrowhead-c2{fill:#c0392b}
+.g-arrowhead-c3{fill:#2a9d8f}.g-arrowhead-c4{fill:#d68910}
+.g-curve,.g-seg,.g-guide{fill:none;stroke-width:2px;stroke-linecap:round;stroke-linejoin:round}
+.g-guide{stroke-width:1.3px}
+.g-dashed{stroke-dasharray:6 5}
+.g-dotted{stroke-dasharray:1.5 4.5}
+.g-area{fill:#2f6fdb;fill-opacity:.16;stroke:none}
+.g-poly{fill:#2f6fdb;fill-opacity:.16;stroke:#2f6fdb;stroke-width:1.5px}
+.g-poly.nofill{fill:none}
+.g-open{fill:#ffffff;stroke-width:1.8px}
+.g-closed{stroke-width:1.8px}
+.g-closed.c1{fill:#2f6fdb}.g-closed.c2{fill:#c0392b}
+.g-closed.c3{fill:#2a9d8f}.g-closed.c4{fill:#d68910}
+.c1{stroke:#2f6fdb}.c2{stroke:#c0392b}.c3{stroke:#2a9d8f}.c4{stroke:#d68910}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+rect:not([class]),circle:not([class]),path:not([class]),line:not([class]),
+polygon:not([class]),polyline:not([class]),ellipse:not([class]){fill:none;stroke:#444}
+</style>
+<defs><clipPath id="g104-clip"><rect x="18" y="32" width="400.5" height="248.31"/></clipPath><marker id="g104-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="g-arrowhead"/></marker><marker id="g104-arr1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="g-arrowhead-c1"/></marker><marker id="g104-arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="g-arrowhead-c2"/></marker><marker id="g104-arr3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="g-arrowhead-c3"/></marker><marker id="g104-arr4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="g-arrowhead-c4"/></marker></defs><line class="g-grid" x1="41.55882352941177" y1="32" x2="41.55882352941177" y2="280.31"/><line class="g-grid" x1="100.45588235294116" y1="32" x2="100.45588235294116" y2="280.31"/><line class="g-grid" x1="159.35294117647058" y1="32" x2="159.35294117647058" y2="280.31"/><line class="g-grid" x1="218.24999999999997" y1="32" x2="218.24999999999997" y2="280.31"/><line class="g-grid" x1="277.14705882352945" y1="32" x2="277.14705882352945" y2="280.31"/><line class="g-grid" x1="336.0441176470588" y1="32" x2="336.0441176470588" y2="280.31"/><line class="g-grid" x1="394.94117647058823" y1="32" x2="394.94117647058823" y2="280.31"/><line class="g-grid" x1="18" y1="280.31" x2="418.5" y2="280.31"/><line class="g-axis" x1="18" y1="280.31" x2="418.5" y2="280.31" marker-end="url(#g104-arr)"/><line class="g-axis" x1="41.55882352941177" y1="280.31" x2="41.55882352941177" y2="32" marker-end="url(#g104-arr)"/><line class="g-tick" x1="100.45588235294116" y1="277.31" x2="100.45588235294116" y2="283.31"/><line class="g-tick" x1="159.35294117647058" y1="277.31" x2="159.35294117647058" y2="283.31"/><line class="g-tick" x1="218.24999999999997" y1="277.31" x2="218.24999999999997" y2="283.31"/><line class="g-tick" x1="277.14705882352945" y1="277.31" x2="277.14705882352945" y2="283.31"/><line class="g-tick" x1="336.0441176470588" y1="277.31" x2="336.0441176470588" y2="283.31"/><line class="g-tick" x1="394.94117647058823" y1="277.31" x2="394.94117647058823" y2="283.31"/><g clip-path="url(#g104-clip)"><line class="g-seg c1" x1="41.55882352941177" y1="56.831" x2="100.45588235294116" y2="106.493"/><line class="g-seg c1" x1="100.45588235294116" y1="106.493" x2="159.35294117647058" y2="205.81699999999998"/><line class="g-seg c1" x1="159.35294117647058" y1="205.81699999999998" x2="218.24999999999997" y2="272.8607"/><line class="g-seg c1" x1="218.24999999999997" y1="272.8607" x2="277.14705882352945" y2="243.0635"/><line class="g-seg c1" x1="277.14705882352945" y1="243.0635" x2="336.0441176470588" y2="180.986"/><line class="g-seg c1" x1="336.0441176470588" y1="180.986" x2="394.94117647058823" y2="131.324"/><circle class="g-closed c2" cx="41.55882352941177" cy="56.831" r="3.6"/><circle class="g-closed c2" cx="100.45588235294116" cy="106.493" r="3.6"/><circle class="g-closed c2" cx="159.35294117647058" cy="205.81699999999998" r="3.6"/><circle class="g-closed c2" cx="218.24999999999997" cy="272.8607" r="3.6"/><circle class="g-closed c2" cx="277.14705882352945" cy="243.0635" r="3.6"/><circle class="g-closed c2" cx="336.0441176470588" cy="180.986" r="3.6"/><circle class="g-closed c2" cx="394.94117647058823" cy="131.324" r="3.6"/></g>
+</svg>

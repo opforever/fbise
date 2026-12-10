@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.6 582.4 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 12.21: Magnetic flux linkage. A coil of N turns, each of area A , in a field B . \theta is the angle between the area vector (the normal) and B .">
+<title>Figure 12.21: Magnetic flux linkage. A coil of N turns, each of area A , in a field B . \theta is the angle between the area vector (the normal) and B .</title>
+<desc>A coil of three turns seen obliquely with vertical field lines B passing through it. An arrow marks the normal to the coil, tilted at an angle theta from the vertical field direction.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u12-fl-coil-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker><marker id="p11u12-fl-coil-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="110" y1="235" x2="110" y2="28" class="mu" stroke-width="1" marker-end="url(#p11u12-fl-coil-m)"/><line x1="170" y1="235" x2="170" y2="28" class="mu" stroke-width="1" marker-end="url(#p11u12-fl-coil-m)"/><line x1="230" y1="235" x2="230" y2="28" class="mu" stroke-width="1" marker-end="url(#p11u12-fl-coil-m)"/><line x1="290" y1="235" x2="290" y2="28" class="mu" stroke-width="1" marker-end="url(#p11u12-fl-coil-m)"/><line x1="350" y1="235" x2="350" y2="28" class="mu" stroke-width="1" marker-end="url(#p11u12-fl-coil-m)"/><text x="362" y="40" class="t" text-anchor="start">B</text><ellipse cx="260" cy="141" rx="120" ry="30" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="260" cy="150" rx="120" ry="30" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="260" cy="159" rx="120" ry="30" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="260" y1="150" x2="291.3" y2="82.9" class="ac" stroke-width="1.5" marker-end="url(#p11u12-fl-coil-a)"/><text x="293.8" y="77.5" class="t ac" text-anchor="start">normal</text><path d="M260,90 A60,60 0 0,1 285.357095704442,95.62153277780101" fill="none" class="mu" stroke-width="1"/><text x="274" y="84" class="t" text-anchor="middle">θ</text><text x="382" y="180" class="t mu" text-anchor="start">area A of each turn</text>
+</svg>

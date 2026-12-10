@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-22.8 -12.9 425.6 240.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The figure as set: bands of DNA in four tubes (1 control, 2 at 0 min, 3 at 20 min, 4 at 40 min).">
+<title>The figure as set: bands of DNA in four tubes (1 control, 2 at 0 min, 3 at 20 min, 4 at 40 min).</title>
+<desc>Four centrifuge tubes. Tube 1 has one band near the top, tube 2 one band low in the tube, tube 3 one band at mid height, tube 4 two bands: one at the top and one at mid height.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M50,20 L50,150 A20,20 0 0 0 90,150 L90,20" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="51" y="35" width="38" height="6" class="ink"/><text x="70" y="12" class="t sm" text-anchor="middle">1</text><text x="70" y="195" class="t sm" text-anchor="middle">Control</text><path d="M135,20 L135,150 A20,20 0 0 0 175,150 L175,20" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="136" y="125" width="38" height="6" class="ink"/><text x="155" y="12" class="t sm" text-anchor="middle">2</text><text x="155" y="195" class="t sm" text-anchor="middle">0 min</text><path d="M220,20 L220,150 A20,20 0 0 0 260,150 L260,20" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="221" y="80" width="38" height="6" class="ink"/><text x="240" y="12" class="t sm" text-anchor="middle">3</text><text x="240" y="195" class="t sm" text-anchor="middle">20 min</text><path d="M305,20 L305,150 A20,20 0 0 0 345,150 L345,20" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="306" y="35" width="38" height="6" class="ink"/><rect x="306" y="80" width="38" height="6" class="ink"/><text x="325" y="12" class="t sm" text-anchor="middle">4</text><text x="325" y="195" class="t sm" text-anchor="middle">40 min</text>
+</svg>

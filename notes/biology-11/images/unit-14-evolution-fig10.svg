@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -16.8 604.8 313.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="How Darwin explained new species on separated islands: populations that reach different habitats, kept apart by a geographical barrier, accumulate different adaptations (in the accent) until they are separate species.">
+<title>How Darwin explained new species on separated islands: populations that reach different habitats, kept apart by a geographical barrier, accumulate different adaptations (in the accent) until they are separate species.</title>
+<desc>A population on the mainland sends some members to habitat 1 and others to habitat 2. A barrier lies between. Each population accumulates adaptations to its own food and, over many generations, they become two species.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u14-spec-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="150" y="10" width="240" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270" y="28" class="t" text-anchor="middle">Ancestral population</text><text x="270" y="43" class="t sm mu" text-anchor="middle">on the mainland</text><line x1="220" y1="50" x2="110" y2="98" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u14-spec-arr)"/><line x1="320" y1="50" x2="430" y2="98" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u14-spec-arr)"/><text x="130" y="80" class="t sm mu" text-anchor="end">some reach</text><text x="410" y="80" class="t sm mu">others reach</text><rect x="20" y="100" width="180" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="110" y="118" class="t" text-anchor="middle">Island or habitat 1</text><text x="110" y="133" class="t sm mu" text-anchor="middle">food type 1</text><rect x="340" y="100" width="180" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="430" y="118" class="t" text-anchor="middle">Island or habitat 2</text><text x="430" y="133" class="t sm mu" text-anchor="middle">food type 2</text><line x1="270" y1="150" x2="270" y2="226" class="mu" stroke-width="1.5"/><text x="270" y="242" class="t sm" text-anchor="middle">geographical barrier</text><line x1="110" y1="140" x2="110" y2="176" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u14-spec-arr)"/><line x1="430" y1="140" x2="430" y2="176" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u14-spec-arr)"/><text x="124" y="164" class="t sm mu">adaptations accumulate</text><rect x="20" y="180" width="180" height="40" rx="8" fill="none" stroke-width="1.5" class="ac"/><text x="110" y="198" class="t" text-anchor="middle">Population 1</text><text x="110" y="213" class="t sm" text-anchor="middle">beak suited to food 1</text><rect x="340" y="180" width="180" height="40" rx="8" fill="none" stroke-width="1.5" class="ac"/><text x="430" y="198" class="t" text-anchor="middle">Population 2</text><text x="430" y="213" class="t sm" text-anchor="middle">beak suited to food 2</text><text x="270" y="266" class="t" text-anchor="middle">over many generations the two populations become different species</text>
+</svg>

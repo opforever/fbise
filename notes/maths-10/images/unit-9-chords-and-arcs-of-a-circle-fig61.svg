@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -16.44 537.6 306.88" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Circle with centre O, equal chords AB and CD, radii to their end points, and angle OAB of 40 degrees.">
+<title>Circle with centre O, equal chords AB and CD, radii to their end points, and angle OAB of 40 degrees.</title>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="240" cy="137" r="105" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="187.5" y1="46.1" x2="338.7" y2="101.1" class="ac" stroke-width="2.5"/><line x1="212.8" y1="238.4" x2="344.6" y2="146.2" class="ac" stroke-width="2.5"/><line x1="240" y1="137" x2="187.5" y2="46.1" class="mu" stroke-width="1"/><line x1="240" y1="137" x2="338.7" y2="101.1" class="mu" stroke-width="1"/><line x1="240" y1="137" x2="212.8" y2="238.4" class="mu" stroke-width="1"/><line x1="240" y1="137" x2="344.6" y2="146.2" class="mu" stroke-width="1"/><circle cx="240" cy="137" r="3" class="ink"/><text x="234" y="153" class="t" text-anchor="end">O</text><line x1="264.5" y1="69.8" x2="261.7" y2="77.3" stroke="currentColor" stroke-width="1"/><line x1="276.4" y1="189" x2="281" y2="195.6" stroke="currentColor" stroke-width="1"/><text x="180.5" y="35.3" class="t" text-anchor="middle">A</text><text x="348.1" y="99.3" class="t" text-anchor="start">B</text><text x="209.2" y="258.8" class="t" text-anchor="middle">C</text><text x="354.6" y="151.6" class="t" text-anchor="start">D</text><path d="M211.9,55 A26,26 0 0 1 200.5,68.6" fill="none" class="mu" stroke-width="1"/><text x="221.5" y="76.1" class="t sm" text-anchor="start">40°</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15.6 604.8 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 5.28: Electroencephalography (EEG). Electrodes on the scalp pick up the electrical activity of the cortex and the recorder draws the EEG pattern (brain waves).">
+<title>Figure 5.28: Electroencephalography (EEG). Electrodes on the scalp pick up the electrical activity of the cortex and the recorder draws the EEG pattern (brain waves).</title>
+<desc>Head with electrodes on the scalp connected to a recorder that produces a wavy EEG trace</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u05-eeg528-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b12u05-eeg528-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="b12u05-eeg528-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><circle cx="110" cy="130" r="70" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="44.2" cy="106.1" r="5" class="acf"/><line x1="44.2" y1="106.1" x2="270" y2="60.0" class="mu" stroke-width="1"/><circle cx="69.8" cy="72.7" r="5" class="acf"/><line x1="69.8" y1="72.7" x2="270" y2="77.5" class="mu" stroke-width="1"/><circle cx="110.0" cy="60.0" r="5" class="acf"/><line x1="110.0" y1="60.0" x2="270" y2="95.0" class="mu" stroke-width="1"/><circle cx="150.2" cy="72.7" r="5" class="acf"/><line x1="150.2" y1="72.7" x2="270" y2="112.5" class="mu" stroke-width="1"/><circle cx="175.8" cy="106.1" r="5" class="acf"/><line x1="175.8" y1="106.1" x2="270" y2="130.0" class="mu" stroke-width="1"/><text x="110" y="215" class="t sm mu" text-anchor="middle">electrodes on the scalp</text><rect x="270" y="44" width="100" height="150" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="320" y="70" class="t" text-anchor="middle">EEG</text><text x="320" y="86" class="t" text-anchor="middle">recorder</text><line x1="370" y1="120" x2="404" y2="120" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u05-eeg528-a)"/><path d="M410,120 L415,104 L420,125 L425,105 L430,129 L435,106 L440,135 L445,116 L450,134 L455,108 L460,128 L465,113 L470,127 L475,113 L480,124 L485,113 L490,134 L495,106 L500,130 L505,114 L510,130 L515,116 L520,135 L525,112 L530,129 L535,112 L540,131" class="ac" fill="none" stroke-width="1.5"/><text x="470" y="160" class="t sm" text-anchor="middle">EEG pattern</text><text x="470" y="174" class="t sm mu" text-anchor="middle">(brain waves)</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -21 604.8 392" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pie chart of the deaths of vultures due to pollution, 2019 to 2023. The largest sector (2020) is in accent; each sector shows its percentage, and the label gives the year, the number of deaths and the angle.">
+<title>Pie chart of the deaths of vultures due to pollution, 2019 to 2023. The largest sector (2020) is in accent; each sector shows its percentage, and the label gives the year, the number of deaths and the angle.</title>
+<desc>Pie chart with five sectors for the years 2019 to 2023 with 250, 400, 275, 350 and 175 deaths, starting at the top and running clockwise. Each sector has its percentage inside and a labelled leader line outside giving year, deaths and angle.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M270,170 L270.00,70.00 A100,100 0 0 1 358.35,123.16 Z" class="soft" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><text x="301.964" y="120.875" class="t sm" text-anchor="middle">17.2%</text><line x1="323.618" y1="80.8869" x2="332.898" y2="65.4634" class="mu" stroke-width="1"/><text x="338.898" y="69.4634" class="t" text-anchor="start">2019: 250 (62.1°)</text><path d="M270,170 L358.35,123.16 A100,100 0 0 1 301.93,264.77 Z" class="soft" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><text x="327.597" y="196.949" class="t sm" text-anchor="middle">27.6%</text><line x1="366.614" y1="208.494" x2="383.335" y2="215.157" class="mu" stroke-width="1"/><text x="389.335" y="219.157" class="t ac" text-anchor="start">2020: 400 (99.3°)</text><path d="M270,170 L301.93,264.77 A100,100 0 0 1 193.78,234.74 Z" class="soft" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><text x="253.413" y="233.74" class="t sm" text-anchor="middle">19.0%</text><line x1="242.177" y1="270.209" x2="237.362" y2="287.553" class="mu" stroke-width="1"/><text x="231.362" y="291.553" class="t" text-anchor="end">2021: 275 (68.3°)</text><path d="M270,170 L193.78,234.74 A100,100 0 0 1 201.23,97.40 Z" class="soft" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><text x="208.091" y="170.643" class="t sm" text-anchor="middle">24.1%</text><line x1="166.153" y1="164.37" x2="148.179" y2="163.395" class="mu" stroke-width="1"/><text x="142.179" y="167.395" class="t" text-anchor="end">2022: 350 (86.9°)</text><path d="M270,170 L201.23,97.40 A100,100 0 0 1 270.00,70.00 Z" class="soft" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><text x="247.051" y="116.403" class="t sm" text-anchor="middle">12.1%</text><line x1="231.506" y1="73.3864" x2="224.843" y2="56.6648" class="mu" stroke-width="1"/><text x="218.843" y="60.6648" class="t" text-anchor="end">2023: 175 (43.4°)</text>
+</svg>

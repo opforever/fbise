@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -19.8 582.4 369.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.4: three points A , B , C are taken on the given arc (solid). Their right bisectors meet at O , and the dashed part is the rest of the circle.">
+<title>Figure 11.4: three points A , B , C are taken on the given arc (solid). Their right bisectors meet at O , and the dashed part is the rest of the circle.</title>
+<desc>A solid arc through points A, B and C at the top. Dashed right bisectors meet at O below the arc. The rest of the circle is drawn dashed in the accent colour.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<path d="M158.3 104.3 A117.5 117.5 0 1 0 366.5 113.4" fill="none" class="ac" stroke-width="2.5" stroke-dasharray="6 4"/>
+<path d="M366.5 113.4 A117.5 117.5 0 0 0 158.3 104.3" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<polygon points="158.3,104.3 249.8,46 366.5,113.4" fill="none" class="mu" stroke-width="1"/>
+<path d="M193.8 42.2 A71.6 71.6 0 0 0 163 32.9" fill="none" class="mu" stroke-width="1"/>
+<path d="M225 130.3 A71.6 71.6 0 0 0 229.6 98.4" fill="none" class="mu" stroke-width="1"/>
+<path d="M183 20.1 A71.6 71.6 0 0 0 178.4 52" fill="none" class="mu" stroke-width="1"/>
+<path d="M214.2 108.2 A71.6 71.6 0 0 0 245.1 117.5" fill="none" class="mu" stroke-width="1"/>
+<line x1="326.3" y1="267.1" x2="193.7" y2="59" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M338.6 49.5 A88.9 88.9 0 0 0 331.2 10.2" fill="none" class="mu" stroke-width="1"/>
+<path d="M259.4 134.4 A88.9 88.9 0 0 0 297.2 121.2" fill="none" class="mu" stroke-width="1"/>
+<path d="M356.8 25 A88.9 88.9 0 0 0 319 38.2" fill="none" class="mu" stroke-width="1"/>
+<path d="M277.6 109.9 A88.9 88.9 0 0 0 285.1 149.2" fill="none" class="mu" stroke-width="1"/>
+<line x1="198.3" y1="269.9" x2="321.7" y2="56.2" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="254.6" y1="286.3" x2="265.4" y2="39.8" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<circle cx="158.3" cy="104.3" r="3" class="ink"/>
+<text x="151.3" y="97.3" class="t" text-anchor="end">A</text>
+<circle cx="249.8" cy="46" r="3" class="ink"/>
+<text x="249.8" y="37" class="t" text-anchor="middle">B</text>
+<circle cx="366.5" cy="113.4" r="3" class="ink"/>
+<text x="373.5" y="106.4" class="t" text-anchor="start">C</text>
+<circle cx="260" cy="163" r="3" class="acf"/>
+<text x="263" y="178" class="t" text-anchor="start">O</text>
+
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33 -8.76 616 163.52" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Timeline of the discovery of viruses.">
+<title>Timeline of the discovery of viruses.</title>
+<desc>Horizontal time line with four dated points: 1884 Chamberland and the rabies agent, 1892 Iwanowsky and tobacco mosaic juice, 1900 filterable viruses, 1935 Stanley crystallises tobacco mosaic virus.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u05-hist-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><line x1="24" y1="70" x2="526" y2="70" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u05-hist-arr)"/><circle cx="70" cy="70" r="5" class="ink"/><text x="70" y="50" class="t" text-anchor="middle" font-weight="550">1884</text><text x="70" y="96" class="t sm" text-anchor="middle">Chamberland: rabies</text><text x="70" y="112" class="t sm" text-anchor="middle">agent passes a</text><text x="70" y="128" class="t sm" text-anchor="middle">porcelain filter</text><circle cx="205" cy="70" r="5" class="acf"/><text x="205" y="50" class="t" text-anchor="middle" font-weight="550">1892</text><text x="205" y="96" class="t sm" text-anchor="middle">Iwanowsky: filtered</text><text x="205" y="112" class="t sm" text-anchor="middle">tobacco juice still</text><text x="205" y="128" class="t sm" text-anchor="middle">causes disease</text><circle cx="340" cy="70" r="5" class="ink"/><text x="340" y="50" class="t" text-anchor="middle" font-weight="550">1900</text><text x="340" y="96" class="t sm" text-anchor="middle">Filterable viruses</text><text x="340" y="112" class="t sm" text-anchor="middle">found in plants</text><text x="340" y="128" class="t sm" text-anchor="middle">and animals</text><circle cx="475" cy="70" r="5" class="ink"/><text x="475" y="50" class="t" text-anchor="middle" font-weight="550">1935</text><text x="475" y="96" class="t sm" text-anchor="middle">Stanley crystallises</text><text x="475" y="112" class="t sm" text-anchor="middle">tobacco mosaic</text><text x="475" y="128" class="t sm" text-anchor="middle">virus (TMV)</text>
+</svg>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-58.8 -15.84 537.6 295.68" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The domain is { a , b , c } , the codomain is { 1 , 2 , 3 , 4 , 5 } and the range (the elements actually hit) is { 1 , 2 , 3 } .">
+<title>The domain is { a , b , c } , the codomain is { 1 , 2 , 3 , 4 , 5 } and the range (the elements actually hit) is { 1 , 2 , 3 } .</title>
+<desc>Arrow diagram: a to 1, b to 2, c to 3; codomain {1,2,3,4,5}; the range {1,2,3} is boxed.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="s113-drc-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="s113-drc-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<ellipse cx="130" cy="156" rx="40" ry="94" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<ellipse cx="290" cy="156" rx="40" ry="94" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="72" y="70" class="t" text-anchor="end">Domain</text>
+<text x="348" y="70" class="t">Codomain</text>
+<path d="M136,54 Q210,6 284,54" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#s113-drc-b)"/>
+<text x="210" y="24" class="t" text-anchor="middle" font-style="italic">f</text>
+<text x="130" y="129" class="t" text-anchor="middle">a</text>
+<text x="130" y="161" class="t" text-anchor="middle">b</text>
+<text x="130" y="193" class="t" text-anchor="middle">c</text>
+<text x="290" y="97" class="t" text-anchor="middle">1</text>
+<text x="290" y="129" class="t" text-anchor="middle">2</text>
+<text x="290" y="161" class="t" text-anchor="middle">3</text>
+<text x="290" y="193" class="t" text-anchor="middle">4</text>
+<text x="290" y="225" class="t" text-anchor="middle">5</text>
+<line x1="146" y1="124" x2="274" y2="92" stroke="currentColor" stroke-width="1.5" marker-end="url(#s113-drc-b)"/>
+<line x1="146" y1="156" x2="274" y2="124" stroke="currentColor" stroke-width="1.5" marker-end="url(#s113-drc-b)"/>
+<line x1="146" y1="188" x2="274" y2="156" stroke="currentColor" stroke-width="1.5" marker-end="url(#s113-drc-b)"/>
+<rect x="270" y="78" width="40" height="88" rx="9" fill="none" class="ac" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="338" y="127" class="t ac">Range</text>
+<line x1="312" y1="122" x2="332" y2="122" class="mu" stroke-width="1"/>
+
+</svg>

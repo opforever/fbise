@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -14.28 604.8 266.56" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 6.7: Negative feedback mechanism of insulin. The response (falling glucose) switches off the stimulus (rising glucose).">
+<title>Figure 6.7: Negative feedback mechanism of insulin. The response (falling glucose) switches off the stimulus (rising glucose).</title>
+<desc>Six numbered boxes in two rows joined by arrows: rising blood glucose; detected by beta cells of the pancreas; pancreas secretes insulin and liver cells take up glucose and store glycogen; most body cells also take up glucose; blood glucose falls and insulin release stops; return to the homeostatic blood glucose level, which leads back to the start.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u06-nf-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="12" y="16" width="150" height="70" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="87.0" y="41.0" class="t sm" text-anchor="middle">(1) Stimulus:</text><text x="87.0" y="55.0" class="t sm" text-anchor="middle">rising blood glucose</text><text x="87.0" y="69.0" class="t sm" text-anchor="middle">level</text><rect x="195" y="16" width="150" height="70" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270.0" y="41.0" class="t sm" text-anchor="middle">(2) High blood glucose</text><text x="270.0" y="55.0" class="t sm" text-anchor="middle">is detected by beta cells</text><text x="270.0" y="69.0" class="t sm" text-anchor="middle">of the pancreas</text><rect x="378" y="16" width="150" height="70" rx="8" fill="none" class="ac" stroke-width="1.5"/><text x="453.0" y="41.0" class="t sm" text-anchor="middle">(3) Pancreas secretes</text><text x="453.0" y="55.0" class="t sm" text-anchor="middle">insulin: liver cells take up</text><text x="453.0" y="69.0" class="t sm" text-anchor="middle">glucose, store glycogen</text><rect x="378" y="150" width="150" height="70" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="453.0" y="175.0" class="t sm" text-anchor="middle">(4) Most body cells</text><text x="453.0" y="189.0" class="t sm" text-anchor="middle">also take up more</text><text x="453.0" y="203.0" class="t sm" text-anchor="middle">glucose</text><rect x="195" y="150" width="150" height="70" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270.0" y="175.0" class="t sm" text-anchor="middle">(5) Blood glucose falls;</text><text x="270.0" y="189.0" class="t sm" text-anchor="middle">insulin release stops</text><text x="270.0" y="203.0" class="t sm" text-anchor="middle">(negative feedback)</text><rect x="12" y="150" width="150" height="70" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="87.0" y="175.0" class="t sm" text-anchor="middle">(6) Return to</text><text x="87.0" y="189.0" class="t sm" text-anchor="middle">homeostatic blood</text><text x="87.0" y="203.0" class="t sm" text-anchor="middle">glucose level</text><line x1="164" y1="51" x2="193" y2="51" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-nf-arr)"/><line x1="347" y1="51" x2="376" y2="51" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-nf-arr)"/><line x1="453" y1="88" x2="453" y2="148" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-nf-arr)"/><line x1="376" y1="185" x2="347" y2="185" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-nf-arr)"/><line x1="193" y1="185" x2="164" y2="185" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-nf-arr)"/><line x1="87" y1="148" x2="87" y2="88" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-nf-arr)"/>
+</svg>

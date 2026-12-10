@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-36 -14.4 672 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nucleophilic addition-elimination: water adds to the \ce{C=O} carbon, then \ce{Cl-} and \ce{H+} are lost. Curly arrows show the movement of electron pairs.">
+<title>Nucleophilic addition-elimination: water adds to the \ce{C=O} carbon, then \ce{Cl-} and \ce{H+} are lost. Curly arrows show the movement of electron pairs.</title>
+<desc>Mechanism in three panels: acyl chloride attacked by water, tetrahedral intermediate, carboxylic acid plus HCl</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="u11-mech-ca" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="u11-mech-ra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<text x="90" y="62" class="t" text-anchor="middle">O</text>
+<line x1="86" y1="68" x2="86" y2="124" stroke="currentColor" stroke-width="1.5"/>
+<line x1="94" y1="68" x2="94" y2="124" stroke="currentColor" stroke-width="1.5"/>
+<text x="90" y="140" class="t" text-anchor="middle">C</text>
+<line x1="83" y1="143" x2="56" y2="166" stroke="currentColor" stroke-width="1.5"/>
+<text x="48" y="182" class="t" text-anchor="middle">R</text>
+<line x1="97" y1="143" x2="124" y2="166" stroke="currentColor" stroke-width="1.5"/>
+<text x="136" y="182" class="t" text-anchor="middle">Cl</text>
+<text x="104" y="56" class="t sm">δ−</text>
+<text x="76" y="136" class="t sm" text-anchor="end">δ+</text>
+<text x="150" y="110" class="t">:OH₂</text>
+<text x="150" y="128" class="t sm mu">water</text>
+<path d="M152,98 C136,84 112,98 101,124" fill="none" class="ac" stroke-width="1.5" marker-end="url(#u11-mech-ca)"/>
+<path d="M83,100 C64,94 64,72 79,60" fill="none" class="ac" stroke-width="1.5" marker-end="url(#u11-mech-ca)"/>
+<text x="90" y="222" class="t sm mu" text-anchor="middle">acyl chloride</text>
+<line x1="205" y1="135" x2="250" y2="135" stroke="currentColor" stroke-width="1.5" marker-end="url(#u11-mech-ra)"/>
+<text x="228" y="125" class="t sm" text-anchor="middle">addition</text>
+<text x="330" y="62" class="t" text-anchor="middle">O</text>
+<text x="341" y="54" class="t sm">−</text>
+<line x1="330" y1="68" x2="330" y2="124" stroke="currentColor" stroke-width="1.5"/>
+<text x="330" y="140" class="t" text-anchor="middle">C</text>
+<line x1="321" y1="135" x2="294" y2="135" stroke="currentColor" stroke-width="1.5"/>
+<text x="285" y="140" class="t" text-anchor="middle">R</text>
+<line x1="339" y1="135" x2="360" y2="135" stroke="currentColor" stroke-width="1.5"/>
+<text x="364" y="140" class="t">OH₂⁺</text>
+<line x1="330" y1="146" x2="330" y2="176" stroke="currentColor" stroke-width="1.5"/>
+<text x="330" y="194" class="t" text-anchor="middle">Cl</text>
+<path d="M319,60 C302,72 306,96 326,100" fill="none" class="ac" stroke-width="1.5" marker-end="url(#u11-mech-ca)"/>
+<path d="M335,158 C352,164 352,182 342,188" fill="none" class="ac" stroke-width="1.5" marker-end="url(#u11-mech-ca)"/>
+<text x="330" y="222" class="t sm mu" text-anchor="middle">tetrahedral intermediate</text>
+<line x1="412" y1="135" x2="458" y2="135" stroke="currentColor" stroke-width="1.5" marker-end="url(#u11-mech-ra)"/>
+<text x="435" y="125" class="t sm" text-anchor="middle">elimination</text>
+<text x="435" y="154" class="t sm mu" text-anchor="middle">−Cl⁻, −H⁺</text>
+<text x="505" y="62" class="t" text-anchor="middle">O</text>
+<line x1="501" y1="68" x2="501" y2="124" stroke="currentColor" stroke-width="1.5"/>
+<line x1="509" y1="68" x2="509" y2="124" stroke="currentColor" stroke-width="1.5"/>
+<text x="505" y="140" class="t" text-anchor="middle">C</text>
+<line x1="498" y1="143" x2="474" y2="166" stroke="currentColor" stroke-width="1.5"/>
+<text x="466" y="182" class="t" text-anchor="middle">R</text>
+<line x1="512" y1="143" x2="536" y2="166" stroke="currentColor" stroke-width="1.5"/>
+<text x="546" y="182" class="t" text-anchor="middle">OH</text>
+<text x="528" y="100" class="t">+ HCl</text>
+<text x="505" y="222" class="t sm mu" text-anchor="middle">carboxylic acid</text>
+
+</svg>

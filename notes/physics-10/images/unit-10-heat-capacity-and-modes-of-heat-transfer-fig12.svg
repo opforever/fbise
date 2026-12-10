@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.16 582.4 264.32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.13: Upwelling and downwelling. (a) Where winds blow along a coast, surface water is pushed away and colder, nutrient-rich water rises from below to replace it. (b) In polar waters the surface water cools, becomes denser and sinks.">
+<title>Figure 10.13: Upwelling and downwelling. (a) Where winds blow along a coast, surface water is pushed away and colder, nutrient-rich water rises from below to replace it. (b) In polar waters the surface water cools, becomes denser and sinks.</title>
+<desc>Two sea cross-sections. In the left one, wind along a coast pushes surface water away from the land and an arrow shows cold deep water rising near the coast. In the right one, surface water moves inwards, cools to about 0 degrees Celsius and an arrow shows it sinking.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u10-up-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><path d="M20,70 L70,70 L100,110 L100,200 L20,200 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="60" y="150" class="t mu" text-anchor="middle">land</text><path d="M85,90 L250,90 L250,200 L100,200 L100,110 Z" class="soft" stroke-width="0"/><line x1="85" y1="90" x2="250" y2="90" stroke="currentColor" stroke-width="1.5"/><circle cx="120" cy="48" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="120" cy="48" r="1.5" class="ink" stroke-width="0"/><text x="132" y="52" class="t sm">wind along the coast</text><text x="112" y="106" class="t sm">surface water moves away</text><line x1="110" y1="118" x2="238" y2="118" class="ac" stroke-width="1.5" marker-end="url(#p10u10-up-a)"/><line x1="125" y1="192" x2="125" y2="128" class="ac" stroke-width="1.5" marker-end="url(#p10u10-up-a)"/><text x="137" y="160" class="t sm">cold, nutrient-rich</text><text x="137" y="174" class="t sm">water rises</text><text x="135" y="222" class="t" text-anchor="middle">(a) upwelling at the coast</text><path d="M270,90 L510,90 L510,200 L270,200 Z" class="soft" stroke-width="0"/><line x1="270" y1="90" x2="510" y2="90" stroke="currentColor" stroke-width="1.5"/><text x="274" y="80" class="t sm">polar water cools to about 0 °C</text><line x1="284" y1="106" x2="374" y2="106" class="ac" stroke-width="1.5" marker-end="url(#p10u10-up-a)"/><line x1="496" y1="106" x2="406" y2="106" class="ac" stroke-width="1.5" marker-end="url(#p10u10-up-a)"/><line x1="390" y1="116" x2="390" y2="190" class="ac" stroke-width="1.5" marker-end="url(#p10u10-up-a)"/><text x="402" y="150" class="t sm">cold, dense</text><text x="402" y="164" class="t sm">water sinks</text><text x="390" y="222" class="t" text-anchor="middle">(b) downwelling in polar waters</text>
+</svg>

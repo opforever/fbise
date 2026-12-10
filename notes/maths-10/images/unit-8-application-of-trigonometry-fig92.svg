@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -12 537.6 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="BC (accent) is the side wanted. Figures are sketches and not drawn to scale.">
+<title>BC (accent) is the side wanted. Figures are sketches and not drawn to scale.</title>
+<desc>Parallelogram ABCD with diagonal BD of 20 inch and angles 30, 30 and 100 degrees</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polygon points="125.7,166.0 331.0,166.0 354.3,34.0 149.0,34.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><line x1="125.7" y1="166.0" x2="354.3" y2="34.0" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/><line x1="331.0" y1="166.0" x2="354.3" y2="34.0" stroke="currentColor" stroke-width="2.5" class="ac"/><text class="t" x="117.7" y="182.0" text-anchor="end">D</text><text class="t" x="339.0" y="182.0" text-anchor="start">C</text><text class="t" x="362.3" y="30.0" text-anchor="start">B</text><text class="t" x="141.0" y="30.0" text-anchor="end">A</text><path d="M165.7,166.0 A40,40 0 0 0 160.3,146.0" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="181.7" y="155.0" text-anchor="middle">30°</text><path d="M305.0,166.0 A26,26 0 0 1 335.6,140.4" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="301.5" y="134.8" text-anchor="middle">100°</text><path d="M310.3,34.0 A44,44 0 0 0 316.2,56.0" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="294.4" y="54.0" text-anchor="middle">30°</text><text class="t" x="234.0" y="88.0" text-anchor="end">20 inch</text><text class="t ac" x="354.7" y="100.0" text-anchor="start">BC</text>
+</svg>

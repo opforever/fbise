@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12 582.4 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="2D displayed formulae of ethane, ethanol and ethene. Every atom and every bond is drawn.">
+<title>2D displayed formulae of ethane, ethanol and ethene. Every atom and every bond is drawn.</title>
+<desc>2D displayed formulae of ethane, ethanol and ethene, with every atom and bond shown.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="54" y1="90" x2="96" y2="90" stroke="currentColor" stroke-width="1.5"/><line x1="17" y1="90" x2="36" y2="90" stroke="currentColor" stroke-width="1.5"/><line x1="45" y1="81" x2="45" y2="50" stroke="currentColor" stroke-width="1.5"/><line x1="45" y1="99" x2="45" y2="130" stroke="currentColor" stroke-width="1.5"/><line x1="105" y1="81" x2="105" y2="50" stroke="currentColor" stroke-width="1.5"/><line x1="105" y1="99" x2="105" y2="130" stroke="currentColor" stroke-width="1.5"/><line x1="114" y1="90" x2="149" y2="90" stroke="currentColor" stroke-width="1.5"/><text x="45" y="95" class="t" text-anchor="middle">C</text><text x="105" y="95" class="t" text-anchor="middle">C</text><text x="8" y="95" class="t" text-anchor="middle">H</text><text x="45" y="45" class="t" text-anchor="middle">H</text><text x="45" y="145" class="t" text-anchor="middle">H</text><text x="105" y="45" class="t" text-anchor="middle">H</text><text x="105" y="145" class="t" text-anchor="middle">H</text><text x="158" y="95" class="t" text-anchor="middle">H</text><line x1="229" y1="90" x2="271" y2="90" stroke="currentColor" stroke-width="1.5"/><line x1="192" y1="90" x2="211" y2="90" stroke="currentColor" stroke-width="1.5"/><line x1="220" y1="81" x2="220" y2="50" stroke="currentColor" stroke-width="1.5"/><line x1="220" y1="99" x2="220" y2="130" stroke="currentColor" stroke-width="1.5"/><line x1="280" y1="81" x2="280" y2="50" stroke="currentColor" stroke-width="1.5"/><line x1="280" y1="99" x2="280" y2="130" stroke="currentColor" stroke-width="1.5"/><line x1="289" y1="90" x2="326" y2="90" stroke="currentColor" stroke-width="1.5"/><line x1="335" y1="81" x2="335" y2="50" stroke="currentColor" stroke-width="1.5"/><text x="220" y="95" class="t" text-anchor="middle">C</text><text x="280" y="95" class="t" text-anchor="middle">C</text><text x="335" y="95" class="t" text-anchor="middle">O</text><text x="183" y="95" class="t" text-anchor="middle">H</text><text x="220" y="45" class="t" text-anchor="middle">H</text><text x="220" y="145" class="t" text-anchor="middle">H</text><text x="280" y="45" class="t" text-anchor="middle">H</text><text x="280" y="145" class="t" text-anchor="middle">H</text><text x="335" y="45" class="t" text-anchor="middle">H</text><line x1="404" y1="86" x2="446" y2="86" stroke="currentColor" stroke-width="1.5"/><line x1="404" y1="94" x2="446" y2="94" stroke="currentColor" stroke-width="1.5"/><line x1="395" y1="81" x2="395" y2="50" stroke="currentColor" stroke-width="1.5"/><line x1="395" y1="99" x2="395" y2="130" stroke="currentColor" stroke-width="1.5"/><line x1="455" y1="81" x2="455" y2="50" stroke="currentColor" stroke-width="1.5"/><line x1="455" y1="99" x2="455" y2="130" stroke="currentColor" stroke-width="1.5"/><text x="395" y="95" class="t" text-anchor="middle">C</text><text x="455" y="95" class="t" text-anchor="middle">C</text><text x="395" y="45" class="t" text-anchor="middle">H</text><text x="395" y="145" class="t" text-anchor="middle">H</text><text x="455" y="45" class="t" text-anchor="middle">H</text><text x="455" y="145" class="t" text-anchor="middle">H</text><text x="75" y="185" class="t" text-anchor="middle">Ethane</text><text x="250" y="185" class="t" text-anchor="middle">Ethanol</text><text x="425" y="185" class="t" text-anchor="middle">Ethene</text>
+</svg>

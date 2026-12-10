@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15 537.6 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Liquid in a flask with a narrow neck. The levels V1, V2 and V3 are marked. The real expansion is the rise from V2 to V3, the apparent expansion is the rise from V1 to V3, and the flask expansion is the fall from V1 to V2.">
+<title>Liquid in a flask with a narrow neck. The levels V1, V2 and V3 are marked. The real expansion is the rise from V2 to V3, the apparent expansion is the rise from V1 to V3, and the flask expansion is the fall from V1 to V2.</title>
+<desc>A flask with a narrow neck and three liquid levels: V1 initial, V2 lower, and V3 highest. The labels give the three expansions.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="150" y="30" width="20" height="110" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="160" cy="190" r="55" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="160" cy="190" r="50" class="soft"/><rect x="150" y="100" width="20" height="42" class="soft"/><line x1="170" y1="100" x2="230" y2="100" class="ac" stroke-width="1.5"/><line x1="170" y1="120" x2="230" y2="120" class="mu" stroke-width="1"/><line x1="170" y1="134" x2="230" y2="134" class="mu" stroke-width="1"/><text class="t" x="238" y="104">V3, final level</text><text class="t" x="238" y="124">V1, initial level</text><text class="t" x="238" y="138">V2, level after the flask expands</text><text class="t sm" x="238" y="170">Apparent expansion: V1 to V3</text><text class="t sm" x="238" y="186">Expansion of flask: V1 to V2</text><text class="t sm" x="238" y="202">Real expansion: V2 to V3</text>
+</svg>

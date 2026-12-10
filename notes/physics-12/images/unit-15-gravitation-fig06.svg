@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -19.5 627.2 364" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 15.5: field lines of a uniform sphere point radially inward. They crowd together near the mass (stronger field) and spread out farther away (weaker field). Over a small region near the surface they are almost parallel.">
+<title>Figure 15.5: field lines of a uniform sphere point radially inward. They crowd together near the mass (stronger field) and spread out farther away (weaker field). Over a small region near the surface they are almost parallel.</title>
+<desc>Radial field lines pointing into a sphere of mass M, and a close-up of parallel downward field lines above the ground</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u15-lines-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="u15-lines-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><circle cx="150.0" cy="165.0" r="50.0" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="144.0" y="170.0" class="t" font-style="italic">M</text><line x1="277.5" y1="112.2" x2="199.9" y2="144.3" stroke="currentColor" stroke-width="1.5" marker-end="url(#u15-lines-a)"/><line x1="202.8" y1="37.5" x2="170.7" y2="115.1" stroke="currentColor" stroke-width="1.5" marker-end="url(#u15-lines-a)"/><line x1="97.2" y1="37.5" x2="129.3" y2="115.1" stroke="currentColor" stroke-width="1.5" marker-end="url(#u15-lines-a)"/><line x1="22.5" y1="112.2" x2="100.1" y2="144.3" stroke="currentColor" stroke-width="1.5" marker-end="url(#u15-lines-a)"/><line x1="22.5" y1="217.8" x2="100.1" y2="185.7" stroke="currentColor" stroke-width="1.5" marker-end="url(#u15-lines-a)"/><line x1="97.2" y1="292.5" x2="129.3" y2="214.9" stroke="currentColor" stroke-width="1.5" marker-end="url(#u15-lines-a)"/><line x1="202.8" y1="292.5" x2="170.7" y2="214.9" stroke="currentColor" stroke-width="1.5" marker-end="url(#u15-lines-a)"/><line x1="277.5" y1="217.8" x2="199.9" y2="185.7" stroke="currentColor" stroke-width="1.5" marker-end="url(#u15-lines-a)"/><text x="284" y="108" class="t" font-style="italic">g</text><text x="32.0" y="318.0" class="t sm mu">lines crowd together near the mass</text><text x="372.0" y="44.0" class="t sm mu">a small region near the surface</text><line x1="385.0" y1="70.0" x2="385.0" y2="228.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#u15-lines-a)"/><line x1="420.0" y1="70.0" x2="420.0" y2="228.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#u15-lines-a)"/><line x1="455.0" y1="70.0" x2="455.0" y2="228.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#u15-lines-a)"/><line x1="490.0" y1="70.0" x2="490.0" y2="228.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#u15-lines-a)"/><line x1="525.0" y1="70.0" x2="525.0" y2="228.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#u15-lines-a)"/><text x="533.0" y="150.0" class="t" font-style="italic">g</text><rect x="365" y="236" width="180" height="26" class="soft"/><text x="420.0" y="254.0" class="t sm mu">ground</text><text x="372.0" y="284.0" class="t sm">lines almost parallel and</text><text x="372.0" y="299.0" class="t sm">equally spaced: uniform field</text>
+</svg>

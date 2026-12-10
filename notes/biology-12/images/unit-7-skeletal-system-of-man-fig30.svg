@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -16.92 604.8 315.84" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cause and effect behind rigor mortis: without ATP the cross-bridges cannot be broken, so the muscles stay locked in partial contraction.">
+<title>Cause and effect behind rigor mortis: without ATP the cross-bridges cannot be broken, so the muscles stay locked in partial contraction.</title>
+<desc>Flow chart of five boxes: ATP is no longer made, ATP runs out, cross-bridges cannot be broken, muscles lock in partial contraction, rigor mortis appears about four hours after death</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u07-rigor-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="15" y="14" width="230" height="54" rx="8" fill="none" class="" stroke="currentColor" stroke-width="1.5"/><text x="130.0" y="37.5" class="t" text-anchor="middle">Death: ATP is no longer</text><text x="130.0" y="53.5" class="t" text-anchor="middle">made</text><rect x="295" y="14" width="230" height="54" rx="8" fill="none" class="" stroke="currentColor" stroke-width="1.5"/><text x="410.0" y="37.5" class="t" text-anchor="middle">The short-lived ATP</text><text x="410.0" y="53.5" class="t" text-anchor="middle">runs out quickly</text><rect x="15" y="100" width="230" height="54" rx="8" fill="none" class="" stroke="currentColor" stroke-width="1.5"/><text x="130.0" y="123.5" class="t" text-anchor="middle">Cross-bridges between actin</text><text x="130.0" y="139.5" class="t" text-anchor="middle">and myosin cannot be broken</text><rect x="295" y="100" width="230" height="54" rx="8" fill="none" class="" stroke="currentColor" stroke-width="1.5"/><text x="410.0" y="123.5" class="t" text-anchor="middle">Muscles lock in partial</text><text x="410.0" y="139.5" class="t" text-anchor="middle">contraction; joints fixed</text><rect x="155" y="186" width="230" height="54" rx="8" fill="none" class="ac" stroke="currentColor" stroke-width="1.5"/><text x="270.0" y="209.5" class="t" text-anchor="middle">Rigor mortis: about 4 hours</text><text x="270.0" y="225.5" class="t" text-anchor="middle">after death, lasts about 34 hours</text><line x1="245" y1="41" x2="293" y2="41" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u07-rigor-k)"/><path d="M410,68 L410,84 L130,84 L130,98" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u07-rigor-k)"/><line x1="245" y1="127" x2="293" y2="127" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u07-rigor-k)"/><path d="M410,154 L410,170 L270,170 L270,184" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u07-rigor-k)"/><text x="270" y="268" class="t sm mu" text-anchor="middle">Rigor mortis disappears when enzymes destroy the muscle proteins</text>
+</svg>

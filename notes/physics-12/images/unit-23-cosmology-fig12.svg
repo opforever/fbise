@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15.9 604.8 296.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 23.7 (redrawn): tracing the expansion back in time leads to a beginning, the Big Bang. The same galaxies are farther apart at each later time, and their paths meet at one point in the past.">
+<title>Figure 23.7 (redrawn): tracing the expansion back in time leads to a beginning, the Big Bang. The same galaxies are farther apart at each later time, and their paths meet at one point in the past.</title>
+<desc>A cone opening to the right from a point labelled Big Bang; slices at later times contain galaxies that are farther apart</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="u23-bg-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<line x1="50" y1="120" x2="500" y2="25" stroke="currentColor" stroke-width="1"/>
+<line x1="50" y1="120" x2="500" y2="215" stroke="currentColor" stroke-width="1"/>
+<line x1="50" y1="120" x2="500" y2="63" class="ac" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="50" y1="120" x2="500" y2="177" class="ac" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="50" y1="120" x2="500" y2="120" class="ac" stroke-width="1" stroke-dasharray="4 4"/>
+<ellipse cx="170" cy="120" rx="9" ry="25.3" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="170" cy="104.8" r="3.5" class="ink"/>
+<circle cx="170" cy="120.0" r="3.5" class="ink"/>
+<circle cx="170" cy="135.2" r="3.5" class="ink"/>
+<ellipse cx="300" cy="120" rx="9" ry="52.8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="300" cy="88.3" r="3.5" class="ink"/>
+<circle cx="300" cy="120.0" r="3.5" class="ink"/>
+<circle cx="300" cy="151.7" r="3.5" class="ink"/>
+<ellipse cx="430" cy="120" rx="9" ry="80.2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="430" cy="71.9" r="3.5" class="ink"/>
+<circle cx="430" cy="120.0" r="3.5" class="ink"/>
+<circle cx="430" cy="168.1" r="3.5" class="ink"/>
+<circle cx="50" cy="120" r="4" class="ink"/>
+<text x="14" y="104" class="t">Big Bang</text>
+
+<line x1="50" y1="238" x2="515" y2="238" stroke="currentColor" stroke-width="1" marker-end="url(#u23-bg-arr)"/>
+<line x1="50" y1="233" x2="50" y2="243" stroke="currentColor" stroke-width="1"/>
+<line x1="430" y1="233" x2="430" y2="243" stroke="currentColor" stroke-width="1"/>
+<text x="50" y="257" class="t sm" text-anchor="middle">t = 0</text>
+<text x="430" y="257" class="t sm" text-anchor="middle">today (13.8 billion years later)</text>
+<text x="515" y="230" class="t sm" text-anchor="end">time</text>
+
+</svg>

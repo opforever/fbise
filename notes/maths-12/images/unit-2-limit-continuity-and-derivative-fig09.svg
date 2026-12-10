@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -18 604.8 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Positions at 9:20 am: S_{1} is y=8\,\mathrm{km} north of O and S_{2} is x=16\,\mathrm{km} west of O.">
+<title>Positions at 9:20 am: S_{1} is y=8\,\mathrm{km} north of O and S_{2} is x=16\,\mathrm{km} west of O.</title>
+<desc>O is the 8:00 position of S2. S1 moves south along the vertical line, S2 moves west along the horizontal line; D joins them.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="e210q11-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<line x1="400" y1="250" x2="400" y2="50" class="mu" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="400" y1="250" x2="90" y2="250" class="mu" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="240" y1="250" x2="400" y2="170" class="ac" stroke-width="1.5"/>
+<circle cx="400" cy="50" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="400" cy="170" r="5" class="acf"/>
+<circle cx="400" cy="250" r="4" class="ink"/>
+<circle cx="240" cy="250" r="5" class="acf"/>
+<line x1="432" y1="110" x2="432" y2="150" stroke="currentColor" stroke-width="1.5" marker-end="url(#e210q11-ar)"/>
+<line x1="230" y1="228" x2="186" y2="228" stroke="currentColor" stroke-width="1.5" marker-end="url(#e210q11-ar)"/>
+<text x="410" y="55" class="t">S₁ at 8:00 (20 km north of O)</text>
+<text x="410" y="175" class="t">S₁ at 9:20</text>
+<text x="440" y="136" class="t mu">south, 9 km/hr</text>
+<text x="408" y="215" class="t">y = 20 − 9t</text>
+<text x="392" y="275" class="t">O</text>
+<text x="408" y="290" class="t mu">(S₂ at 8:00)</text>
+<text x="196" y="275" class="t">S₂ at 9:20</text>
+<text x="178" y="232" class="t mu" text-anchor="end">west, 12 km/hr</text>
+<text x="300" y="268" class="t">x = 12t</text>
+<text x="300" y="196" class="t ac">D</text>
+
+</svg>

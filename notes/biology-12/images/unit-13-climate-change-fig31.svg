@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -18 604.8 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The sea ice feedback loop in the polar regions.">
+<title>The sea ice feedback loop in the polar regions.</title>
+<desc>Four boxes in a cycle with arrows: warming raises temperature, sea ice melts, dark ocean water absorbs more sunlight, the ocean absorbs more heat and warming speeds up, which returns to the first box.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u13-long-q7-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs><rect x="20" y="40" width="200" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="120.0" y="74.5" text-anchor="middle" class="t">Warming raises temperature</text><rect x="320" y="40" width="200" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="420.0" y="74.5" text-anchor="middle" class="t">Sea ice melts</text><rect x="320" y="200" width="200" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="2.5" class="ac"/><text x="420.0" y="226.0" text-anchor="middle" class="t">Dark ocean water is exposed</text><text x="420.0" y="243.0" text-anchor="middle" class="t">and absorbs more sunlight</text><rect x="20" y="200" width="200" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="120.0" y="226.0" text-anchor="middle" class="t">Ocean absorbs more heat</text><text x="120.0" y="243.0" text-anchor="middle" class="t">so warming speeds up</text><line x1="220" y1="70" x2="320" y2="70" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u13-long-q7-arr)"/><line x1="420" y1="100" x2="420" y2="200" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u13-long-q7-arr)"/><line x1="320" y1="230" x2="220" y2="230" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u13-long-q7-arr)"/><line x1="120" y1="200" x2="120" y2="100" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u13-long-q7-arr)"/><text x="270" y="150" text-anchor="middle" class="t">Positive feedback loop</text><text x="270" y="170" text-anchor="middle" class="t sm mu">each step speeds up the next</text>
+</svg>

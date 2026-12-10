@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.5 582.4 252" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 13.15: The three characteristics of sound and what each depends on: loudness on the amplitude of vibration, pitch on the frequency and quality (timbre) on the waveform.">
+<title>Figure 13.15: The three characteristics of sound and what each depends on: loudness on the amplitude of vibration, pitch on the frequency and quality (timbre) on the waveform.</title>
+<desc>A box labelled characteristics of sound with branches to loudness depends on amplitude, pitch depends on frequency and quality depends on waveform.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="16" y="92" width="120" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="76" y="112" class="t" text-anchor="middle">Characteristics</text><text x="76" y="128" class="t" text-anchor="middle">of sound</text><path d="M136 115 L170 115 L170 50 L196 50" stroke="currentColor" fill="none" stroke-width="1"/><rect x="196" y="30" width="130" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="261" y="55" class="t" text-anchor="middle">Loudness</text><line x1="326" y1="50" x2="350" y2="50" class="mu" stroke-width="1"/><text x="356" y="55" class="t" text-anchor="start">depends on amplitude</text><path d="M136 115 L170 115 L170 120 L196 120" stroke="currentColor" fill="none" stroke-width="1"/><rect x="196" y="100" width="130" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="261" y="125" class="t" text-anchor="middle">Pitch</text><line x1="326" y1="120" x2="350" y2="120" class="mu" stroke-width="1"/><text x="356" y="125" class="t" text-anchor="start">depends on frequency</text><path d="M136 115 L170 115 L170 190 L196 190" stroke="currentColor" fill="none" stroke-width="1"/><rect x="196" y="170" width="130" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="261" y="195" class="t" text-anchor="middle">Quality (timbre)</text><line x1="326" y1="190" x2="350" y2="190" class="mu" stroke-width="1"/><text x="356" y="195" class="t" text-anchor="start">depends on waveform</text>
+</svg>

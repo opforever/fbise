@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -10.44 537.6 194.88" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The function f (left) is onto but not one-one: the two arrows to p are in the accent colour. The function g (right) is bijective.">
+<title>The function f (left) is onto but not one-one: the two arrows to p are in the accent colour. The function g (right) is bijective.</title>
+<desc>Two arrow diagrams. f from {1,2,3,4} to {p,q,r}: 1 to p, 2 to q, 3 to p, 4 to r. g from {1,2,3} to {p,q,r}: 1 to p, 2 to q, 3 to r.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="m10u06-w1-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="m10u06-w1-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<text x="120" y="14" class="t" font-weight="550" text-anchor="middle">f</text>
+<text x="55.2" y="32" class="t sm mu" text-anchor="middle">A</text>
+<text x="184.8" y="32" class="t sm mu" text-anchor="middle">B</text>
+<ellipse cx="55.2" cy="96" rx="22" ry="56" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<ellipse cx="184.8" cy="96" rx="22" ry="56" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="55.2" y="64.5" class="t" text-anchor="middle">1</text>
+<text x="55.2" y="88.5" class="t" text-anchor="middle">2</text>
+<text x="55.2" y="112.5" class="t" text-anchor="middle">3</text>
+<text x="55.2" y="136.5" class="t" text-anchor="middle">4</text>
+<text x="184.8" y="76.5" class="t" text-anchor="middle">p</text>
+<text x="184.8" y="100.5" class="t" text-anchor="middle">q</text>
+<text x="184.8" y="124.5" class="t" text-anchor="middle">r</text>
+<line x1="69.2" y1="60" x2="170.8" y2="72" class="ac" stroke-width="1.5" marker-end="url(#m10u06-w1-a)"/>
+<line x1="69.2" y1="84" x2="170.8" y2="96" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u06-w1-b)"/>
+<line x1="69.2" y1="108" x2="170.8" y2="72" class="ac" stroke-width="1.5" marker-end="url(#m10u06-w1-a)"/>
+<line x1="69.2" y1="132" x2="170.8" y2="120" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u06-w1-b)"/>
+<text x="360" y="14" class="t" font-weight="550" text-anchor="middle">g</text>
+<text x="295.2" y="32" class="t sm mu" text-anchor="middle">A′</text>
+<text x="424.8" y="32" class="t sm mu" text-anchor="middle">B</text>
+<ellipse cx="295.2" cy="84" rx="22" ry="44" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<ellipse cx="424.8" cy="84" rx="22" ry="44" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="295.2" y="64.5" class="t" text-anchor="middle">1</text>
+<text x="295.2" y="88.5" class="t" text-anchor="middle">2</text>
+<text x="295.2" y="112.5" class="t" text-anchor="middle">3</text>
+<text x="424.8" y="64.5" class="t" text-anchor="middle">p</text>
+<text x="424.8" y="88.5" class="t" text-anchor="middle">q</text>
+<text x="424.8" y="112.5" class="t" text-anchor="middle">r</text>
+<line x1="309.2" y1="60" x2="410.8" y2="60" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u06-w1-b)"/>
+<line x1="309.2" y1="84" x2="410.8" y2="84" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u06-w1-b)"/>
+<line x1="309.2" y1="108" x2="410.8" y2="108" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u06-w1-b)"/>
+</svg>

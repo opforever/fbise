@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -10.2 582.4 190.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gross and net primary productivity: NPP is what remains of GPP after the producers meet their own respiratory needs.">
+<title>Gross and net primary productivity: NPP is what remains of GPP after the producers meet their own respiratory needs.</title>
+<desc>A wide box GPP splits into a smaller part used in respiration R and a larger part that is net primary productivity NPP.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u15-npp-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="30" y="24" width="460" height="40" rx="0" class="ac" fill="none" stroke-width="2.5"/><text x="260" y="49" class="t ac" text-anchor="middle">GPP: total solar energy fixed by producers in photosynthesis</text><line x1="260" y1="64" x2="260" y2="92" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u15-npp-a)"/><rect x="30" y="98" width="160" height="40" rx="0" class="soft"/><text x="110" y="123" class="t" text-anchor="middle">Used in respiration (R)</text><rect x="190" y="98" width="300" height="40" rx="0" class="ac" fill="none" stroke-width="2.5"/><text x="340" y="123" class="t ac" text-anchor="middle">NPP: left as producer biomass</text><text x="340" y="158" class="t sm mu" text-anchor="middle">available to herbivores, carnivores and decomposers</text>
+</svg>

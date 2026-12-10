@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.8 582.4 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Top view. While the string holds, the tension T turns the stone along the circle. When it breaks the stone leaves along the tangent, the direction of v at that moment.">
+<title>Top view. While the string holds, the tension T turns the stone along the circle. When it breaks the stone leaves along the tangent, the direction of v at that moment.</title>
+<desc>Top view of a stone on a string moving in a circle, with the velocity along the tangent and the straight path after the string breaks.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u04-xs-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u04-xs-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p11u04-xs-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><circle cx="160" cy="140" r="90" fill="none" class="mu" stroke-width="1" stroke-dasharray="3 4"/><line x1="160" y1="140" x2="250" y2="140" stroke="currentColor" stroke-width="1.5"/><circle cx="160" cy="140" r="3" class="ink"/><text x="154" y="160" class="t" text-anchor="end">O</text><circle cx="250" cy="140" r="8" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="228" y="128" class="t" text-anchor="end">T</text><line x1="250" y1="132" x2="250" y2="78" class="ac" stroke-width="2.5" marker-end="url(#p11u04-xs-a)"/><text x="262" y="106" class="t ac">v</text><line x1="250" y1="78" x2="250" y2="30" class="ac" stroke-width="1.5" stroke-dasharray="3 4"/><text x="266" y="40" class="t ac">straight path after</text><text x="266" y="56" class="t ac">the string breaks</text>
+</svg>

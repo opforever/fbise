@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -12.96 604.8 241.92" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A nematocyst, the stinging organelle of a cnidocyte. Left: undischarged, with the thread coiled inside the capsule. Right: discharged, with the lid open, the thread thrown out and barbs showing.">
+<title>A nematocyst, the stinging organelle of a cnidocyte. Left: undischarged, with the thread coiled inside the capsule. Right: discharged, with the lid open, the thread thrown out and barbs showing.</title>
+<desc>Two drawings of a cnidocyte. Undischarged: a capsule inside the cell holds a coiled thread, with the nucleus below. Discharged: the lid is open and the thread with barbs is thrown out of the capsule.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="110" y="16" class="t" text-anchor="middle">Undischarged</text><ellipse cx="110" cy="110" rx="40" ry="70" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="110" cy="98" rx="24" ry="46" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M96,76 q14,-8 28,0 q-28,12 -28,24 q14,12 28,0 q-28,12 -28,22 q14,10 28,-2" fill="none" stroke="currentColor" stroke-width="1"/><ellipse cx="120" cy="150" rx="10" ry="8" class="soft" stroke="currentColor" stroke-width="1"/><line x1="110" y1="56" x2="172" y2="40" class="mu" stroke-width="1"/><text x="178" y="44" class="t sm" text-anchor="start">Nematocyst</text><line x1="122" y1="112" x2="172" y2="112" class="mu" stroke-width="1"/><text x="178" y="116" class="t sm" text-anchor="start">Coiled thread</text><line x1="126" y1="150" x2="172" y2="150" class="mu" stroke-width="1"/><text x="178" y="154" class="t sm" text-anchor="start">Nucleus</text><text x="380" y="16" class="t" text-anchor="middle">Discharged</text><ellipse cx="380" cy="150" rx="32" ry="34" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="380" cy="126" rx="14" ry="36" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="380" cy="126" rx="14" ry="36" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M380,90 C380,60 354,46 370,28 C388,14 410,34 398,56" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="376" y1="86" x2="368" y2="78" stroke="currentColor" stroke-width="1"/><line x1="384" y1="86" x2="392" y2="78" stroke="currentColor" stroke-width="1"/><line x1="372" y1="94" x2="364" y2="86" stroke="currentColor" stroke-width="1"/><ellipse cx="386" cy="164" rx="9" ry="7" class="soft" stroke="currentColor" stroke-width="1"/><line x1="366" y1="40" x2="328" y2="32" class="mu" stroke-width="1"/><text x="322" y="36" class="t sm" text-anchor="end">Thread</text><line x1="388" y1="88" x2="432" y2="76" class="mu" stroke-width="1"/><text x="438" y="80" class="t sm" text-anchor="start">Barb</text><line x1="380" y1="95" x2="432" y2="98" class="mu" stroke-width="1"/><text x="438" y="102" class="t sm" text-anchor="start">Lid</text><line x1="388" y1="165" x2="432" y2="164" class="mu" stroke-width="1"/><text x="438" y="168" class="t sm" text-anchor="start">Nucleus</text><line x1="388" y1="135" x2="432" y2="130" class="mu" stroke-width="1"/><text x="438" y="134" class="t sm" text-anchor="start">Nematocyst</text>
+</svg>

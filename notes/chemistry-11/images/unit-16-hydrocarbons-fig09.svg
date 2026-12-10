@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -16.2 582.4 302.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 16.7: Mechanism of the bromination of ethene. Step 1 gives the cyclic bromonium ion; in step 2 the bromide ion opens the ring to give 1,2-dibromoethane.">
+<title>Figure 16.7: Mechanism of the bromination of ethene. Step 1 gives the cyclic bromonium ion; in step 2 the bromide ion opens the ring to give 1,2-dibromoethane.</title>
+<desc>Two step mechanism. Step one: polarized bromine attacked by the pi bond forming a cyclic bromonium ion and bromide. Step two: bromide opens the ring to give 1,2-dibromoethane.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u16-brm-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="10" y="22" class="t" text-anchor="start" font-weight="550">Step 1</text><text x="40" y="90" class="t" text-anchor="middle">H₂C</text><text x="120" y="90" class="t" text-anchor="middle">CH₂</text><line x1="60" y1="85" x2="100" y2="85" stroke="currentColor" stroke-width="1.5"/><line x1="60" y1="91" x2="100" y2="91" class="ac" stroke-width="1.5"/><path d="M80 80 Q130 30 192 72" fill="none" class="ac" stroke-width="1.5" marker-end="url(#c11u16-brm-arr)"/><text x="205" y="92" class="t" text-anchor="middle">Br</text><text x="265" y="92" class="t" text-anchor="middle">Br</text><line x1="217" y1="88" x2="253" y2="88" stroke="currentColor" stroke-width="1.5"/><text x="205" y="60" class="t sm mu" text-anchor="middle">δ+</text><text x="268" y="60" class="t sm mu" text-anchor="middle">δ−</text><text x="235" y="92" class="t" text-anchor="middle"></text><path d="M235 82 Q262 46 272 74" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u16-brm-arr)"/><line x1="300" y1="88" x2="340" y2="88" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u16-brm-arr)"/><line x1="379" y1="70" x2="411" y2="70" stroke="currentColor" stroke-width="1.5"/><line x1="381" y1="75" x2="391" y2="97" stroke="currentColor" stroke-width="1.5"/><line x1="409" y1="75" x2="399" y2="97" stroke="currentColor" stroke-width="1.5"/><text x="371" y="74" class="t" text-anchor="end">H₂C</text><text x="419" y="74" class="t" text-anchor="start">CH₂</text><text x="395" y="114" class="t" text-anchor="middle">Br⁺</text><text x="470" y="92" class="t" text-anchor="middle">+ Br⁻</text><text x="235" y="122" class="t sm mu" text-anchor="middle">bromine is polarized by the π electrons</text><text x="10" y="162" class="t" text-anchor="start" font-weight="550">Step 2</text><line x1="84" y1="190" x2="116" y2="190" stroke="currentColor" stroke-width="1.5"/><line x1="86" y1="195" x2="96" y2="217" stroke="currentColor" stroke-width="1.5"/><line x1="114" y1="195" x2="104" y2="217" stroke="currentColor" stroke-width="1.5"/><text x="76" y="194" class="t" text-anchor="end">H₂C</text><text x="124" y="194" class="t" text-anchor="start">CH₂</text><text x="100" y="234" class="t" text-anchor="middle">Br⁺</text><text x="210" y="198" class="t" text-anchor="middle">Br⁻</text><path d="M200 186 Q172 148 150 180" fill="none" class="ac" stroke-width="1.5" marker-end="url(#c11u16-brm-arr)"/><path d="M112 204 Q132 212 124 228" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u16-brm-arr)"/><line x1="260" y1="200" x2="300" y2="200" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u16-brm-arr)"/><text x="400" y="198" class="t" text-anchor="middle">BrCH₂–CH₂Br</text><text x="400" y="218" class="t sm mu" text-anchor="middle">1,2-dibromoethane</text><text x="235" y="258" class="t sm mu" text-anchor="middle">Br⁻ attacks a carbon from the side opposite to the bromonium bridge</text>
+</svg>

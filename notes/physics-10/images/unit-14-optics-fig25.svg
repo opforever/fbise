@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.8 582.4 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 14.17: Image formation in a camera. The lens forms a real, inverted, smaller image at distance q on the film or CCD; the object is at distance p .">
+<title>Figure 14.17: Image formation in a camera. The lens forms a real, inverted, smaller image at distance q on the film or CCD; the object is at distance p .</title>
+<desc>An object far from a camera lens. The lens forms a real, inverted, diminished image on the film or CCD inside the camera box; p and q are the object and image distances.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u14-cm-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p10u14-cm-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="20" y1="110" x2="500" y2="110" class="mu" stroke-width="1"/><rect x="216" y="46" width="111.2" height="128" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M230 62 Q242 110 230 158 Q218 110 230 62 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="100" y1="110" x2="100" y2="76" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u14-cm-ink)"/><text x="100" y="128" class="t" text-anchor="middle">object</text><line x1="100" y1="76" x2="230" y2="76" stroke="currentColor" stroke-width="1.5"/><line x1="165" y1="76" x2="167.6" y2="76" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u14-cm-ink)"/><line x1="230" y1="76" x2="311.2" y2="131.2" stroke="currentColor" stroke-width="1.5"/><line x1="270.6" y1="103.6" x2="272.2" y2="104.7" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u14-cm-ink)"/><line x1="100" y1="76" x2="311.2" y2="131.2" stroke="currentColor" stroke-width="1.5"/><line x1="205.6" y1="103.6" x2="209.9" y2="104.7" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u14-cm-ink)"/><line x1="311.2" y1="50" x2="311.2" y2="170" stroke="currentColor" stroke-width="2.5"/><line x1="311.2" y1="110" x2="311.2" y2="131.2" class="ac" stroke-width="1.5" marker-end="url(#p10u14-cm-ac)"/><text x="351.2" y="76" class="t" text-anchor="start">film or CCD</text><text x="230" y="34" class="t" text-anchor="middle">lens</text><line x1="100" y1="188" x2="230" y2="188" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u14-cm-ink)" marker-start="url(#p10u14-cm-ink)"/><text x="165" y="206" class="t" text-anchor="middle">p</text><line x1="230" y1="180" x2="311.2" y2="180" class="ac" stroke-width="1.5" marker-end="url(#p10u14-cm-ac)" marker-start="url(#p10u14-cm-ac)"/><text x="270.6" y="198" class="t ac" text-anchor="middle">q</text><text x="351.2" y="147.2" class="t ac" text-anchor="start">image</text>
+</svg>

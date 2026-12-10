@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 64.12 582.4 221.76" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rusting under a drop of water: iron is oxidized at the centre (anode) and oxygen is reduced at the edge (cathode).">
+<title>Rusting under a drop of water: iron is oxidized at the centre (anode) and oxygen is reduced at the edge (cathode).</title>
+<desc>A water drop on an iron surface. Iron is oxidized to iron(II) ions at the centre of the drop (anode); electrons travel through the iron to the edges of the drop (cathode), where oxygen is reduced to hydroxide ions.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="s-rust-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="30" y="170" width="460" height="44" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="40" y="206" class="t">iron</text><path d="M90,170 C120,70 400,70 430,170 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="260" y="126" class="t mu" text-anchor="middle">water drop with dissolved O₂</text><text x="260" y="156" class="t ac" text-anchor="middle">anode (centre): Fe → Fe²⁺ + 2e⁻</text><text x="82" y="160" class="t" text-anchor="end">cathode</text><text x="438" y="160" class="t">cathode</text><line x1="222" y1="192" x2="122" y2="192" class="ac" stroke-width="1.5" marker-end="url(#s-rust-arr)"/><line x1="298" y1="192" x2="398" y2="192" class="ac" stroke-width="1.5" marker-end="url(#s-rust-arr)"/><text x="260" y="197" class="t ac" text-anchor="middle">e⁻</text><text x="260" y="240" class="t" text-anchor="middle">At the edges (more O₂): O₂ + 2H₂O + 4e⁻ → 4OH⁻</text><text x="260" y="262" class="t" text-anchor="middle">Fe²⁺ + 2OH⁻ → Fe(OH)₂, which O₂ and water turn into rust, Fe₂O₃·xH₂O</text>
+</svg>

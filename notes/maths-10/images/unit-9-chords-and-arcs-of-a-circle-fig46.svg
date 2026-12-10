@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15 537.6 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The smaller circle (accent) has the same centre O and passes through the midpoint M of AB .">
+<title>The smaller circle (accent) has the same centre O and passes through the midpoint M of AB .</title>
+<desc>Circle of radius 10 cm with chord AB of 16 cm, and a smaller concentric circle through the midpoint M of AB.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="240" cy="125" r="100" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="240" cy="125" r="60" fill="none" stroke="currentColor" stroke-width="2.5" class="ac"/><line x1="160" y1="185" x2="320" y2="185" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="125" x2="240" y2="185" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="125" x2="320" y2="185" class="mu" stroke-width="1"/><circle cx="240" cy="125" r="3" class="ink"/><circle cx="240" cy="185" r="3" class="ink"/><polyline points="240,179 246,179 246,185" fill="none" stroke="currentColor" stroke-width="1"/><text x="248" y="119" class="t" text-anchor="start">O</text><text x="152" y="189" class="t" text-anchor="end">A</text><text x="328" y="189" class="t" text-anchor="start">B</text><text x="246" y="201" class="t" text-anchor="start">M</text><text x="240" y="221" class="t sm mu" text-anchor="middle">16 cm</text><text x="250" y="161" class="t ac" text-anchor="start">r</text><text x="308" y="165" class="t sm" text-anchor="start">10 cm</text>
+</svg>

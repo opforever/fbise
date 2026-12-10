@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -9 627.2 168" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The pH scale at 25^\circ\mathrm{C} : below 7 the solution is acidic, at 7 it is neutral and above 7 it is basic.">
+<title>The pH scale at 25^\circ\mathrm{C} : below 7 the solution is acidic, at 7 it is neutral and above 7 it is basic.</title>
+<desc>A horizontal scale from pH 0 to 14. The left half to pH 7 is labelled acidic, pH 7 is marked neutral, and the right half is labelled basic.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u09-phscale-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><path d="M40,70 L516,70" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M40,64 L40,76 M74,64 L74,76 M108,64 L108,76 M142,64 L142,76 M176,64 L176,76 M210,64 L210,76 M244,64 L244,76 M278,60 L278,80 M312,64 L312,76 M346,64 L346,76 M380,64 L380,76 M414,64 L414,76 M448,64 L448,76 M482,64 L482,76 M516,64 L516,76" fill="none" stroke="currentColor" stroke-width="1"/><path d="M278,60 L278,80" fill="none" class="ac" stroke-width="2.5"/><text x="40" y="96" class="t sm" text-anchor="middle">0</text><text x="74" y="96" class="t sm" text-anchor="middle">1</text><text x="108" y="96" class="t sm" text-anchor="middle">2</text><text x="142" y="96" class="t sm" text-anchor="middle">3</text><text x="176" y="96" class="t sm" text-anchor="middle">4</text><text x="210" y="96" class="t sm" text-anchor="middle">5</text><text x="244" y="96" class="t sm" text-anchor="middle">6</text><text x="278" y="96" class="t ac" text-anchor="middle">7</text><text x="312" y="96" class="t sm" text-anchor="middle">8</text><text x="346" y="96" class="t sm" text-anchor="middle">9</text><text x="380" y="96" class="t sm" text-anchor="middle">10</text><text x="414" y="96" class="t sm" text-anchor="middle">11</text><text x="448" y="96" class="t sm" text-anchor="middle">12</text><text x="482" y="96" class="t sm" text-anchor="middle">13</text><text x="516" y="96" class="t sm" text-anchor="middle">14</text><text x="278" y="48" class="t ac" text-anchor="middle">neutral</text><path d="M262,28 L60,28" fill="none" class="mu" stroke-width="1.5" marker-end="url(#c11u09-phscale-arr)"/><text x="60" y="20" class="t">acidic, pH &lt; 7</text><path d="M294,28 L496,28" fill="none" class="mu" stroke-width="1.5" marker-end="url(#c11u09-phscale-arr)"/><text x="496" y="20" class="t" text-anchor="end">basic, pH &gt; 7</text><text x="278" y="124" class="t sm mu" text-anchor="middle">[H⁺] = [OH⁻] = 1.0 × 10⁻⁷ M at 25 °C</text>
+</svg>

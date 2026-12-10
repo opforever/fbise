@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -18 560 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The leaf section of question 11, with X and Y.">
+<title>The leaf section of question 11, with X and Y.</title>
+<desc>Leaf cross-section with X pointing to a palisade mesophyll cell and Y pointing to a cell at the lower epidermis.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs></defs><rect x="110" y="30" width="50" height="16" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="166" y="30" width="50" height="16" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="222" y="30" width="50" height="16" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="278" y="30" width="50" height="16" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="334" y="30" width="50" height="16" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="110" y="50" width="50" height="96" rx="14" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="166" y="50" width="50" height="96" rx="14" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="222" y="50" width="50" height="96" rx="14" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="278" y="50" width="50" height="96" rx="14" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="334" y="50" width="50" height="96" rx="14" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="140" cy="180" rx="24" ry="13" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="196" cy="180" rx="24" ry="13" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="252" cy="180" rx="24" ry="13" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="308" cy="180" rx="24" ry="13" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="110" y="208" width="50" height="16" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="166" y="208" width="50" height="16" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="222" y="208" width="50" height="16" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="334" y="208" width="50" height="16" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="278" y="208" width="15" height="16" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="313" y="208" width="15" height="16" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="390" y="50" width="40" height="96" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="392" y1="66" x2="428" y2="66" class="mu" stroke-width="1"/><line x1="392" y1="90" x2="428" y2="90" class="mu" stroke-width="1"/><line x1="392" y1="114" x2="428" y2="114" class="mu" stroke-width="1"/><line x1="392" y1="138" x2="428" y2="138" class="mu" stroke-width="1"/><line x1="50" y1="96" x2="108" y2="96" class="mu" stroke-width="1"/><text x="30" y="100" class="t">X</text><line x1="300" y1="262" x2="300" y2="226" class="mu" stroke-width="1"/><text x="292" y="280" class="t">Y</text>
+</svg>

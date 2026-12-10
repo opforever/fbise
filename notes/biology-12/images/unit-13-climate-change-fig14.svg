@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-34.8 -19.8 649.6 369.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 13.9: Geographical distribution of the Earth. The numbers such as 2 3 ∘ 2 6 ′ 2 2 ′′ N are geographic coordinates that give the exact latitude. Buenos Aires is marked as an example.">
+<title>Figure 13.9: Geographical distribution of the Earth. The numbers such as 2 3 ∘ 2 6 ′ 2 2 ′′ N are geographic coordinates that give the exact latitude. Buenos Aires is marked as an example.</title>
+<desc>A globe with horizontal lines for the Arctic Circle, Tropic of Cancer, Equator, Tropic of Capricorn and Antarctic Circle, each with its latitude. A vertical curve marks the Prime Meridian. The North and South Poles are labelled and Buenos Aires is marked in the southern hemisphere.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="300" cy="165" r="118" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="253.06095612704195" y1="56.7" x2="346.93904387295805" y2="56.7" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="346.93904387295805" y1="56.7" x2="424" y2="56.7" class="mu" stroke-width="1"/><text x="430" y="55.7" class="t" text-anchor="start">Arctic Circle</text><text x="430" y="69.7" class="t sm mu" text-anchor="start">66°33′39″ N</text><line x1="191.7376974182956" y1="118.1" x2="408.2623025817044" y2="118.1" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="408.2623025817044" y1="118.1" x2="424" y2="118.1" class="mu" stroke-width="1"/><text x="430" y="117.1" class="t" text-anchor="start">Tropic of Cancer</text><text x="430" y="131.1" class="t sm mu" text-anchor="start">23°26′22″ N</text><line x1="182.0" y1="165.0" x2="418.0" y2="165.0" stroke="currentColor" stroke-width="1.5"/><line x1="418.0" y1="165.0" x2="424" y2="165.0" class="mu" stroke-width="1"/><text x="430" y="164.0" class="t" text-anchor="start">Equator</text><text x="430" y="178.0" class="t sm mu" text-anchor="start">0°</text><line x1="191.7376974182956" y1="211.9" x2="408.2623025817044" y2="211.9" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="408.2623025817044" y1="211.9" x2="424" y2="211.9" class="mu" stroke-width="1"/><text x="430" y="210.9" class="t" text-anchor="start">Tropic of Capricorn</text><text x="430" y="224.9" class="t sm mu" text-anchor="start">23°26′22″ S</text><line x1="253.06095612704195" y1="273.3" x2="346.93904387295805" y2="273.3" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="346.93904387295805" y1="273.3" x2="424" y2="273.3" class="mu" stroke-width="1"/><text x="430" y="272.3" class="t" text-anchor="start">Antarctic Circle</text><text x="430" y="286.3" class="t sm mu" text-anchor="start">66°33′39″ S</text><ellipse cx="300" cy="165" rx="40" ry="118" stroke="currentColor" fill="none" stroke-width="1"/><text x="300" y="32" class="t" text-anchor="middle">North Pole (N)</text><text x="300" y="322" class="t" text-anchor="middle">South Pole (S)</text><line x1="300" y1="35" x2="300" y2="47" class="mu" stroke-width="1"/><line x1="300" y1="283" x2="300" y2="295" class="mu" stroke-width="1"/><line x1="150" y1="90" x2="269.11903477521156" y2="90" class="mu" stroke-width="1"/><text x="144" y="88" class="t" text-anchor="end">Prime meridian</text><text x="144" y="102" class="t sm mu" text-anchor="end">longitude 0°</text><text x="14" y="150" class="t" text-anchor="start">Northern hemisphere</text><text x="14" y="200" class="t" text-anchor="start">Southern hemisphere</text><circle cx="217.3" cy="232.0" r="4" class="acf"/><line x1="217.3" y1="232.0" x2="148" y2="262" class="mu" stroke-width="1"/><text x="14" y="266" class="t ac" text-anchor="start">Buenos Aires</text><text x="14" y="282" class="t sm" text-anchor="start">34°34′13″ S, 58°22′54″ W</text>
+</svg>

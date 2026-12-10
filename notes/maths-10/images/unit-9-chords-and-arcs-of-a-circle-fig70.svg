@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15 537.6 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The distance between the chord and the diameter is the perpendicular distance d from the centre to the chord.">
+<title>The distance between the chord and the diameter is the perpendicular distance d from the centre to the chord.</title>
+<desc>Circle of diameter 10 cm with a parallel chord of 6 cm below it and the perpendicular distance d from the centre to the chord.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="240" cy="125" r="100" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="140" y1="125" x2="340" y2="125" class="mu" stroke-width="1.5"/><line x1="180" y1="205" x2="300" y2="205" class="ac" stroke-width="2.5"/><line x1="240" y1="125" x2="240" y2="205" class="mu" stroke-width="1" stroke-dasharray="4 3"/><polyline points="240,199 246,199 246,205" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="240" cy="125" r="3" class="ink"/><line x1="240" y1="125" x2="180" y2="205" class="mu" stroke-width="1"/><text x="248" y="119" class="t" text-anchor="start">O</text><text x="246" y="169" class="t" text-anchor="start">d</text><text x="240" y="221" class="t sm mu" text-anchor="middle">6 cm</text><text x="148" y="119" class="t sm mu" text-anchor="start">diameter 10 cm</text>
+</svg>

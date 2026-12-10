@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.4 582.4 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 18.15: Transistor as a switch. (a) mechanical switch; (b) NPN transistor switch.">
+<title>Figure 18.15: Transistor as a switch. (a) mechanical switch; (b) NPN transistor switch.</title>
+<desc>(a) A lamp, a battery and a mechanical switch in a loop. (b) The same loop with an NPN transistor in the place of the switch, its collector and emitter in the loop.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polyline points="40,98 40,44 108,44" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="120" cy="44" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="111.5" y1="35.5" x2="128.5" y2="52.5" stroke="currentColor" stroke-width="1.5"/><line x1="111.5" y1="52.5" x2="128.5" y2="35.5" stroke="currentColor" stroke-width="1.5"/><polyline points="132,44 200,44 200,102" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="187" y1="107" x2="213" y2="107" stroke="currentColor" stroke-width="1.5"/><line x1="193" y1="113" x2="207" y2="113" stroke="currentColor" stroke-width="2.5"/><text x="219" y="104" class="t sm">+</text><text x="219" y="124" class="t sm">−</text><polyline points="200,118 200,180 40,180 40,122" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="40" cy="98" r="2.5" class="ink"/><circle cx="40" cy="122" r="2.5" class="ink"/><line x1="40" y1="98" x2="27" y2="120" stroke="currentColor" stroke-width="1.5"/><text x="60" y="115" class="t sm mu">switch</text><text x="20" y="222" class="t" font-weight="550">(a) mechanical switch</text><circle cx="300" cy="110" r="24" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="292" y1="96" x2="292" y2="124" stroke="currentColor" stroke-width="2.5"/><line x1="274" y1="110" x2="292" y2="110" stroke="currentColor" stroke-width="1.5"/><line x1="292" y1="103" x2="312" y2="89" stroke="currentColor" stroke-width="1.5"/><line x1="292" y1="117" x2="312" y2="131" stroke="currentColor" stroke-width="1.5"/><path d="M309.6,129.3 L299.6,127.8 L304.8,120.5 Z" class="ink" stroke="currentColor" stroke-width="1"/><circle cx="274" cy="110" r="3" class="ink"/><text x="266" y="114" class="t sm mu" text-anchor="end">B</text><polyline points="312,89 312,44 368,44" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="380" cy="44" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="371.5" y1="35.5" x2="388.5" y2="52.5" stroke="currentColor" stroke-width="1.5"/><line x1="371.5" y1="52.5" x2="388.5" y2="35.5" stroke="currentColor" stroke-width="1.5"/><polyline points="392,44 460,44 460,102" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="447" y1="107" x2="473" y2="107" stroke="currentColor" stroke-width="1.5"/><line x1="453" y1="113" x2="467" y2="113" stroke="currentColor" stroke-width="2.5"/><text x="479" y="104" class="t sm">+</text><text x="479" y="124" class="t sm">−</text><polyline points="460,118 460,180 312,180 312,131" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="322" y="80" class="t sm mu">C</text><text x="322" y="142" class="t sm mu">E</text><text x="260" y="222" class="t" font-weight="550">(b) NPN transistor switch</text>
+</svg>

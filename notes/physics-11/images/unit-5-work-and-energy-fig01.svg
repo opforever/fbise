@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.4 582.4 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 5.1: work done on an object when a force F produces displacement d .">
+<title>Figure 5.1: work done on an object when a force F produces displacement d .</title>
+<desc>A box pulled along the ground by a rope at angle theta to the horizontal, with the force resolved into F cos theta along the displacement and F sin theta perpendicular to it</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u05-work-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u05-work-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="40" y="120" width="130" height="70" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="20.0" y1="190.0" x2="500.0" y2="190.0" stroke="currentColor" stroke-width="1.5"/><line x1="170.0" y1="140.0" x2="334.5" y2="45.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u05-work-a)"/><line x1="170.0" y1="140.0" x2="334.5" y2="140.0" class="ac" stroke-width="1.5" marker-end="url(#p11u05-work-b)"/><line x1="334.5" y1="140.0" x2="334.5" y2="45.0" class="mu" stroke-width="1" stroke-dasharray="5 4"/><path d="M208.0,140.0 A38,38 0 0 0 202.9,121.0" fill="none" stroke="currentColor" stroke-width="1"/><text x="214.0" y="134.0" class="t" font-style="italic">θ</text><text x="260.0" y="75.0" class="t" font-style="italic">F</text><text x="230.0" y="157.0" class="t ac" font-style="italic">F cos θ</text><text x="342.5" y="96.5" class="t mu" font-style="italic">F sin θ</text><text x="370.0" y="41.0" class="t mu">rope</text><line x1="170.0" y1="222.0" x2="430.0" y2="222.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u05-work-a)"/><text x="300.0" y="214.0" class="t" font-style="italic">d</text><text x="60.0" y="160.0" class="t">box</text>
+</svg>

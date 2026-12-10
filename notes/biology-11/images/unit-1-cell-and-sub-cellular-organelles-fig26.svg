@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -8.4 537.6 156.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Formation of a primary lysosome (from Figure 1.21).">
+<title>Formation of a primary lysosome (from Figure 1.21).</title>
+<desc>Flow: enzymes made in the rough ER move in a transport vesicle to the Golgi complex, and a vesicle that buds from the trans face is a primary lysosome.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u01-lf-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="10" y="40" width="110" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="65" y="66" class="t" text-anchor="middle">Rough ER</text><text x="65" y="81" class="t sm" text-anchor="middle">enzymes made</text><circle cx="158" cy="68" r="7" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="120" y1="68" x2="148" y2="68" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u01-lf-arr)"/><line x1="168" y1="68" x2="196" y2="68" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u01-lf-arr)"/><text x="158" y="38" class="t sm" text-anchor="middle">Transport</text><text x="158" y="52" class="t sm" text-anchor="middle">vesicle</text><rect x="200" y="40" width="130" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="265" y="66" class="t" text-anchor="middle">Golgi complex</text><text x="265" y="81" class="t sm" text-anchor="middle">trans face</text><line x1="330" y1="68" x2="372" y2="68" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u01-lf-arr)"/><text x="352" y="38" class="t sm" text-anchor="middle">Vesicle</text><text x="352" y="52" class="t sm" text-anchor="middle">buds off</text><circle cx="396" cy="68" r="14" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="393" cy="66" r="1" class="muf"/><circle cx="399" cy="65" r="1" class="muf"/><circle cx="396" cy="71" r="1" class="muf"/><circle cx="399" cy="71" r="1" class="muf"/><text x="396" y="108" class="t" text-anchor="middle">Primary</text><text x="396" y="124" class="t" text-anchor="middle">lysosome</text>
+</svg>

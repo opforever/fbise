@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -12 627.2 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="How paralytic shellfish poisoning (PSP) reaches humans: from dinoflagellate toxin to shellfish to the human nervous system.">
+<title>How paralytic shellfish poisoning (PSP) reaches humans: from dinoflagellate toxin to shellfish to the human nervous system.</title>
+<desc>Flow chart: dinoflagellates make a neurotoxin, shellfish feeding on them accumulate it, humans eating the shellfish suffer blocked nerve signals and paralysis, and the respiratory muscles may fail.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u07-psp-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="20" y="30" width="160" height="64" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="100.0" y="51.5" class="t" text-anchor="middle">Dinoflagellates in</text><text x="100.0" y="66.5" class="t" text-anchor="middle">bloom make a</text><text x="100.0" y="81.5" class="t" text-anchor="middle">neurotoxin</text><rect x="200" y="30" width="160" height="64" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="280.0" y="51.5" class="t" text-anchor="middle">Shellfish feed on them,</text><text x="280.0" y="66.5" class="t" text-anchor="middle">toxin accumulates</text><text x="280.0" y="81.5" class="t" text-anchor="middle">in the shellfish</text><rect x="380" y="30" width="160" height="64" rx="8" fill="none" class="ac" stroke-width="2.5"/><text x="460.0" y="51.5" class="t" text-anchor="middle">Human eats shellfish:</text><text x="460.0" y="66.5" class="t" text-anchor="middle">nerve signals blocked,</text><text x="460.0" y="81.5" class="t" text-anchor="middle">muscles paralysed</text><path d="M180,62 L198,62" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u07-psp-a)"/><path d="M360,62 L378,62" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u07-psp-a)"/><rect x="380" y="130" width="160" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="460.0" y="151.0" class="t" text-anchor="middle">Respiratory muscles</text><text x="460.0" y="166.0" class="t" text-anchor="middle">affected: failure</text><path d="M460,96 L460,128" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u07-psp-a)"/>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -19.56 604.8 365.12" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 6.6: Positive feedback mechanism of oxytocin during childbirth. Each pass of the cycle makes the next stronger.">
+<title>Figure 6.6: Positive feedback mechanism of oxytocin during childbirth. Each pass of the cycle makes the next stronger.</title>
+<desc>A cycle of five numbered boxes joined by arrows: head of baby pushes against the cervix; nerve impulses go from the cervix to the brain; the brain stimulates the pituitary gland to secrete oxytocin; oxytocin is carried in the blood to the uterus; oxytocin stimulates uterine contractions that push the baby towards the cervix, which returns to step 1.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u06-pf-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="14" y="142" width="196" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="112.0" y="167.0" class="t sm" text-anchor="middle">(1) Head of baby pushes</text><text x="112.0" y="181.0" class="t sm" text-anchor="middle">against the cervix</text><rect x="80" y="22" width="196" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="178.0" y="47.0" class="t sm" text-anchor="middle">(2) Nerve impulses from cervix</text><text x="178.0" y="61.0" class="t sm" text-anchor="middle">transmitted to the brain</text><rect x="330" y="22" width="196" height="56" rx="8" fill="none" class="ac" stroke-width="1.5"/><text x="428.0" y="47.0" class="t sm" text-anchor="middle">(3) Brain stimulates pituitary</text><text x="428.0" y="61.0" class="t sm" text-anchor="middle">gland to secrete oxytocin</text><rect x="330" y="150" width="196" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="428.0" y="175.0" class="t sm" text-anchor="middle">(4) Oxytocin carried in</text><text x="428.0" y="189.0" class="t sm" text-anchor="middle">the bloodstream to the uterus</text><rect x="190" y="250" width="210" height="64" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="295.0" y="272.0" class="t sm" text-anchor="middle">(5) Oxytocin stimulates uterine</text><text x="295.0" y="286.0" class="t sm" text-anchor="middle">contractions and pushes baby</text><text x="295.0" y="300.0" class="t sm" text-anchor="middle">towards the cervix</text><line x1="112" y1="140" x2="112" y2="80" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-pf-arr)"/><line x1="278" y1="50" x2="328" y2="50" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-pf-arr)"/><line x1="428" y1="80" x2="428" y2="148" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-pf-arr)"/><line x1="420" y1="208" x2="372" y2="248" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-pf-arr)"/><line x1="190" y1="280" x2="112" y2="200" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-pf-arr)"/><text x="270" y="150" class="t sm" text-anchor="middle">cycle repeats</text><text x="270" y="166" class="t sm" text-anchor="middle">until the baby</text><text x="270" y="182" class="t sm" text-anchor="middle">is delivered</text>
+</svg>

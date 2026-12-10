@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -22.8 604.8 425.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Double fertilization. The pollen tube releases two sperm nuclei into the embryo sac: one fuses with the egg to give the diploid zygote, the other fuses with the polar nuclei (secondary nucleus) to give the triploid endosperm nucleus.">
+<title>Double fertilization. The pollen tube releases two sperm nuclei into the embryo sac: one fuses with the egg to give the diploid zygote, the other fuses with the polar nuclei (secondary nucleus) to give the triploid endosperm nucleus.</title>
+<desc>Embryo sac with a pollen tube arriving at the egg end. Two sperm nuclei are released; one arrow goes to the egg and one arrow goes to the two polar nuclei in the centre.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u08-fert-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><ellipse cx="170" cy="213" rx="50" ry="95" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="144" cy="146" rx="10" ry="10" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="144" cy="146" r="2.6" class="ink"/><ellipse cx="196" cy="146" rx="10" ry="10" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="196" cy="146" r="2.6" class="ink"/><ellipse cx="170" cy="160" rx="13" ry="13" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="170" cy="160" r="3.4" class="ink"/><ellipse cx="161" cy="213" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="161" cy="213" r="1.6" class="ink"/><ellipse cx="179" cy="216" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="179" cy="216" r="1.6" class="ink"/><ellipse cx="152" cy="286" rx="8" ry="8" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="152" cy="286" r="2.2" class="ink"/><ellipse cx="188" cy="286" rx="8" ry="8" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="188" cy="286" r="2.2" class="ink"/><ellipse cx="170" cy="274" rx="8" ry="8" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="170" cy="274" r="2.2" class="ink"/><path d="M330,14 C290,40 214,50 176,116" stroke="currentColor" fill="none" stroke-width="2.5"/><ellipse cx="206" cy="60" rx="4" ry="4" class="acf"/><ellipse cx="190" cy="76" rx="4" ry="4" class="acf"/><path d="M188,82 C186,92 174,98 172,144" stroke="currentColor" fill="none" stroke-width="1.5" marker-end="url(#b11u08-fert-a)"/><path d="M212,66 C262,100 250,180 184,213" stroke="currentColor" fill="none" stroke-width="1.5" marker-end="url(#b11u08-fert-a)"/><line x1="300" y1="26" x2="330" y2="26" class="mu" stroke-width="1"/><text x="336" y="30" class="t" text-anchor="start">Pollen tube</text><line x1="208" y1="58" x2="330" y2="66" class="mu" stroke-width="1"/><text x="336" y="70" class="t" text-anchor="start">Two sperm nuclei (n)</text><line x1="206" y1="142" x2="300" y2="150" class="mu" stroke-width="1"/><text x="306" y="154" class="t" text-anchor="start">Synergids</text><line x1="181" y1="164" x2="300" y2="200" class="mu" stroke-width="1"/><text x="306" y="204" class="t" text-anchor="start">Egg (n) + sperm nucleus (n)</text><text x="306" y="219" class="t sm" text-anchor="start">forms the zygote (2n)</text><line x1="183" y1="216" x2="300" y2="252" class="mu" stroke-width="1"/><text x="306" y="256" class="t" text-anchor="start">Polar nuclei (n + n) + sperm</text><text x="306" y="271" class="t sm" text-anchor="start">nucleus (n) form the endosperm</text><text x="306" y="285" class="t sm" text-anchor="start">nucleus (3n)</text><line x1="192" y1="284" x2="300" y2="320" class="mu" stroke-width="1"/><text x="306" y="324" class="t" text-anchor="start">Antipodals</text>
+</svg>

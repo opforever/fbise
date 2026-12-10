@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-23.4 -23.4 436.8 436.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Locating the centre: the right bisectors of the chords AB and BC meet at the centre O .">
+<title>Locating the centre: the right bisectors of the chords AB and BC meet at the centre O .</title>
+<desc>A circle with three points A, B and C joined by chords, and the right bisectors of AB and BC meeting at the centre O.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="195" cy="195" r="165" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="40,138.6 272.5,49.3 330.2,289.6 40,138.6" fill="none" stroke="currentColor" stroke-width="1"/><line x1="156.2" y1="93.9" x2="195" y2="195" class="mu" stroke-width="1" stroke-dasharray="4 3"/><polyline points="161.8,91.8 159.7,86.2 154.1,88.3" fill="none" stroke="currentColor" stroke-width="1"/><line x1="301.3" y1="169.5" x2="195" y2="195" class="mu" stroke-width="1" stroke-dasharray="4 3"/><polyline points="302.7,175.3 308.5,173.9 307.1,168.1" fill="none" stroke="currentColor" stroke-width="1"/><line x1="96.6" y1="112.5" x2="99.5" y2="120" stroke="currentColor" stroke-width="1"/><line x1="212.9" y1="67.9" x2="215.8" y2="75.4" stroke="currentColor" stroke-width="1"/><line x1="290.3" y1="106.5" x2="282.5" y2="108.4" stroke="currentColor" stroke-width="1"/><line x1="291.2" y1="110.4" x2="283.5" y2="112.3" stroke="currentColor" stroke-width="1"/><line x1="319.2" y1="226.7" x2="311.4" y2="228.5" stroke="currentColor" stroke-width="1"/><line x1="320.1" y1="230.6" x2="312.3" y2="232.4" stroke="currentColor" stroke-width="1"/><circle cx="40" cy="138.6" r="3" class="ink"/><text x="29.6" y="139.3" class="t" text-anchor="end">A</text><circle cx="272.5" cy="49.3" r="3" class="ink"/><text x="277.6" y="44.1" class="t" text-anchor="start">B</text><circle cx="330.2" cy="289.6" r="3" class="ink"/><text x="339.2" y="300.4" class="t" text-anchor="start">C</text><circle cx="195" cy="195" r="3" class="acf"/><text x="197.1" y="187.7" class="t ac" text-anchor="middle">O</text>
+</svg>

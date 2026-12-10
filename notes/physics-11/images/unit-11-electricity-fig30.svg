@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -16.2 560 302.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.14: Potentiometer (simplified, one comparison cell shown).">
+<title>Figure 11.14: Potentiometer (simplified, one comparison cell shown).</title>
+<desc>Potentiometer: a uniform wire AB driven by a battery V, a standard cell in the comparison branch with a galvanometer G, and a sliding contact N.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="m11u11-long-q6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="m11u11-long-q6-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="60" y1="170" x2="60" y2="50" stroke-width="1.5" stroke="currentColor"/><line x1="60" y1="50" x2="176" y2="50" stroke-width="1.5" stroke="currentColor"/><line x1="176" y1="42" x2="176" y2="58" stroke-width="1.5" stroke="currentColor"/><line x1="186" y1="36" x2="186" y2="64" stroke-width="2.5" stroke="currentColor"/><line x1="186" y1="50" x2="320" y2="50" stroke-width="1.5" stroke="currentColor"/><rect x="320" y="42" width="40" height="16" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="360" y1="50" x2="440" y2="50" stroke-width="1.5" stroke="currentColor"/><line x1="440" y1="50" x2="440" y2="170" stroke-width="1.5" stroke="currentColor"/><text x="172" y="30" class="t" text-anchor="middle">V</text><text x="340" y="34" class="t" text-anchor="middle">Rh</text><line x1="60" y1="170" x2="440" y2="170" stroke-width="2.5" stroke="currentColor"/><text x="46" y="176" class="t" text-anchor="end">A</text><text x="454" y="176" class="t" text-anchor="start">B</text><line x1="300" y1="112" x2="300" y2="166" stroke-width="1.5" class="ac" marker-end="url(#m11u11-long-q6-a)"/><text x="310" y="110" class="t ac" text-anchor="start">N</text><line x1="60" y1="170" x2="60" y2="200" stroke-width="1.5" stroke="currentColor"/><line x1="60" y1="200" x2="110" y2="200" stroke-width="1.5" stroke="currentColor"/><line x1="110" y1="190" x2="110" y2="210" stroke-width="2.5" stroke="currentColor"/><line x1="122" y1="194" x2="122" y2="206" stroke-width="1.5" stroke="currentColor"/><line x1="122" y1="200" x2="218" y2="200" stroke-width="1.5" stroke="currentColor"/><circle cx="230" cy="200" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="230" y="205" class="t" text-anchor="middle">G</text><line x1="242" y1="200" x2="300" y2="200" stroke-width="1.5" stroke="currentColor"/><line x1="300" y1="200" x2="300" y2="170" stroke-width="1.5" stroke="currentColor"/><text x="116" y="184" class="t" text-anchor="middle">ε</text><line x1="60" y1="236" x2="300" y2="236" stroke-width="1" stroke="currentColor"/><line x1="60" y1="228" x2="60" y2="244" stroke-width="1" stroke="currentColor"/><line x1="300" y1="228" x2="300" y2="244" stroke-width="1" stroke="currentColor"/><text x="180" y="256" class="t" text-anchor="middle"><tspan font-style="italic">l</tspan><tspan dy="3" font-size="11">1</tspan></text>
+</svg>

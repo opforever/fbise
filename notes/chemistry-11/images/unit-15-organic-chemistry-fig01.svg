@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -7.92 582.4 147.84" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 15.1: Full structural (2D displayed) formulae of ethane and ethanol.">
+<title>Figure 15.1: Full structural (2D displayed) formulae of ethane and ethanol.</title>
+<desc>Displayed formulae of ethane and ethanol with every atom and every bond drawn.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<g transform="translate(97.0 12.0)"><line x1="48.0" y1="19.0" x2="48.0" y2="35.0" stroke="currentColor" stroke-width="1.5"/><line x1="84.0" y1="19.0" x2="84.0" y2="35.0" stroke="currentColor" stroke-width="1.5"/><line x1="21.0" y1="44.0" x2="39.0" y2="44.0" stroke="currentColor" stroke-width="1.5"/><line x1="57.0" y1="44.0" x2="75.0" y2="44.0" stroke="currentColor" stroke-width="1.5"/><line x1="93.0" y1="44.0" x2="111.0" y2="44.0" stroke="currentColor" stroke-width="1.5"/><line x1="48.0" y1="53.0" x2="48.0" y2="69.0" stroke="currentColor" stroke-width="1.5"/><line x1="84.0" y1="53.0" x2="84.0" y2="69.0" stroke="currentColor" stroke-width="1.5"/><text x="48.0" y="14.5" class="t" text-anchor="middle">H</text><text x="84.0" y="14.5" class="t" text-anchor="middle">H</text><text x="12.0" y="48.5" class="t" text-anchor="middle">H</text><text x="48.0" y="48.5" class="t" text-anchor="middle">C</text><text x="84.0" y="48.5" class="t" text-anchor="middle">C</text><text x="120.0" y="48.5" class="t" text-anchor="middle">H</text><text x="48.0" y="82.5" class="t" text-anchor="middle">H</text><text x="84.0" y="82.5" class="t" text-anchor="middle">H</text></g><text x="163.0" y="116.0" class="t" text-anchor="middle">ethane</text><g transform="translate(255.0 12.0)"><line x1="48.0" y1="19.0" x2="48.0" y2="35.0" stroke="currentColor" stroke-width="1.5"/><line x1="84.0" y1="19.0" x2="84.0" y2="35.0" stroke="currentColor" stroke-width="1.5"/><line x1="21.0" y1="44.0" x2="39.0" y2="44.0" stroke="currentColor" stroke-width="1.5"/><line x1="57.0" y1="44.0" x2="75.0" y2="44.0" stroke="currentColor" stroke-width="1.5"/><line x1="93.0" y1="44.0" x2="111.0" y2="44.0" stroke="currentColor" stroke-width="1.5"/><line x1="129.0" y1="44.0" x2="147.0" y2="44.0" stroke="currentColor" stroke-width="1.5"/><line x1="48.0" y1="53.0" x2="48.0" y2="69.0" stroke="currentColor" stroke-width="1.5"/><line x1="84.0" y1="53.0" x2="84.0" y2="69.0" stroke="currentColor" stroke-width="1.5"/><text x="48.0" y="14.5" class="t" text-anchor="middle">H</text><text x="84.0" y="14.5" class="t" text-anchor="middle">H</text><text x="12.0" y="48.5" class="t" text-anchor="middle">H</text><text x="48.0" y="48.5" class="t" text-anchor="middle">C</text><text x="84.0" y="48.5" class="t" text-anchor="middle">C</text><text x="120.0" y="48.5" class="t" text-anchor="middle">O</text><text x="156.0" y="48.5" class="t" text-anchor="middle">H</text><text x="48.0" y="82.5" class="t" text-anchor="middle">H</text><text x="84.0" y="82.5" class="t" text-anchor="middle">H</text></g><text x="339.0" y="116.0" class="t" text-anchor="middle">ethanol</text>
+</svg>

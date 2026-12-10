@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -18.6 537.6 347.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A well-designed system sits where all three ideas overlap: easy to use, safe, and usable by everyone.">
+<title>A well-designed system sits where all three ideas overlap: easy to use, safe, and usable by everyone.</title>
+<desc>Three overlapping circles labelled usability, security and accessibility, with good design in the middle</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="180" cy="120" r="95" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="300" cy="120" r="95" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="240" cy="205" r="95" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="142" y="88" class="t" text-anchor="middle">Usability</text><text x="142" y="104" class="t sm mu" text-anchor="middle">easy to use</text><text x="338" y="88" class="t" text-anchor="middle">Security</text><text x="338" y="104" class="t sm mu" text-anchor="middle">safe from threats</text><text x="240" y="252" class="t" text-anchor="middle">Accessibility</text><text x="240" y="268" class="t sm mu" text-anchor="middle">usable by everyone</text><text x="240" y="144" class="t ac" text-anchor="middle">Good</text><text x="240" y="160" class="t ac" text-anchor="middle">design</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -11.76 604.8 219.52" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 14.5: Limb vestiges of python. The small leg remnant is what is left of the limbs that snakes have lost. Drawn as a diagram of the book&#x27;s photograph.">
+<title>Figure 14.5: Limb vestiges of python. The small leg remnant is what is left of the limbs that snakes have lost. Drawn as a diagram of the book&#x27;s photograph.</title>
+<desc>Long body of a python with a small spur-like limb vestige near its underside, labelled limb vestige.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M20,90 C80,50 120,130 190,95 C250,60 290,130 360,100 C420,75 450,100 470,96 L478,104 C450,118 420,96 366,122 C300,150 250,84 192,116 C124,150 84,76 24,112 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M300,130 l10,22 l5,-2 l-9,-22" class="ac" fill="none" stroke-width="1.5"/><line x1="318" y1="150" x2="380" y2="168" class="mu" stroke-width="1"/><text x="386" y="172" class="t">limb vestige</text><text x="24" y="146" class="t mu">python</text>
+</svg>

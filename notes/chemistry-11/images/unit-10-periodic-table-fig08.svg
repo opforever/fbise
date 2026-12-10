@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -19.8 582.4 369.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Electron affinity trends from the values in Figure 10.7: across period 2 (top) and down group 17 (bottom).">
+<title>Electron affinity trends from the values in Figure 10.7: across period 2 (top) and down group 17 (bottom).</title>
+<desc>Two trend strips. Across period 2, the electron affinity values from Figure 10.7 rise in size from left to right (Li -60, Be 0, B -27, C -122, N +7, O -141, F -328, Ne 0). Down group 17 from chlorine to iodine, the energy released falls (Cl -349, Br -325, I -295).</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u10-ex3-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><text x="20" y="22" class="t">Across period 2</text><text x="500" y="22" class="t" text-anchor="end">Energy released increases</text><line x1="20" y1="40" x2="436" y2="40" class="ac" stroke-width="1.5" marker-end="url(#c11u10-ex3-arr)"/><rect x="20" y="56" width="44" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="42" y="79" class="t" text-anchor="middle">Li</text><text x="42" y="112" class="t sm mu" text-anchor="middle">−60</text><rect x="72" y="56" width="44" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="94" y="79" class="t" text-anchor="middle">Be</text><text x="94" y="112" class="t sm mu" text-anchor="middle">0</text><rect x="124" y="56" width="44" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="146" y="79" class="t" text-anchor="middle">B</text><text x="146" y="112" class="t sm mu" text-anchor="middle">−27</text><rect x="176" y="56" width="44" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="198" y="79" class="t" text-anchor="middle">C</text><text x="198" y="112" class="t sm mu" text-anchor="middle">−122</text><rect x="228" y="56" width="44" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="250" y="79" class="t" text-anchor="middle">N</text><text x="250" y="112" class="t sm mu" text-anchor="middle">+7</text><rect x="280" y="56" width="44" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="302" y="79" class="t" text-anchor="middle">O</text><text x="302" y="112" class="t sm mu" text-anchor="middle">−141</text><rect x="332" y="56" width="44" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="354" y="79" class="t" text-anchor="middle">F</text><text x="354" y="112" class="t sm mu" text-anchor="middle">−328</text><rect x="384" y="56" width="44" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="406" y="79" class="t" text-anchor="middle">Ne</text><text x="406" y="112" class="t sm mu" text-anchor="middle">0</text><text x="20" y="150" class="t">Down group 17</text><line x1="140" y1="166" x2="140" y2="316" class="ac" stroke-width="1.5" marker-end="url(#c11u10-ex3-arr)"/><text x="20" y="236" class="t">Energy released</text><text x="20" y="252" class="t">falls</text><rect x="160" y="166" width="80" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="200" y="189" class="t" text-anchor="middle">Cl</text><text x="252" y="189" class="t">−349</text><rect x="160" y="216" width="80" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="200" y="239" class="t" text-anchor="middle">Br</text><text x="252" y="239" class="t">−325</text><rect x="160" y="266" width="80" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="200" y="289" class="t" text-anchor="middle">I</text><text x="252" y="289" class="t">−295</text>
+</svg>

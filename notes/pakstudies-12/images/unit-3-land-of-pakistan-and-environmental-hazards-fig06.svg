@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -18 627.2 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Labelled diagram of the greenhouse effect.">
+<title>Labelled diagram of the greenhouse effect.</title>
+<desc>Labelled diagram: sunlight enters through the atmosphere, some energy is reflected to space, and heat from the surface is trapped by greenhouse gases and sent back to the surface.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="u3ghsq-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker>
+<marker id="u3ghsq-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs>
+<circle cx="60" cy="50" r="26" class="soft" stroke="currentColor" stroke-width="1.5"/>
+<text x="60" y="55" class="t" text-anchor="middle">Sun</text>
+<rect x="12" y="110" width="536" height="60" class="soft"/>
+<text x="296" y="132" class="t">Atmosphere with greenhouse gases</text>
+<text x="296" y="152" class="t sm">(CO2, CH4, N2O, CFCs, ozone, water vapour)</text>
+<rect x="12" y="250" width="536" height="38" class="soft"/><line x1="12" y1="250" x2="548" y2="250" stroke="currentColor" stroke-width="1.5"/>
+<text x="280" y="274" class="t" text-anchor="middle">Earth's surface (land and oceans)</text>
+<line x1="80" y1="75" x2="120" y2="245" stroke="currentColor" stroke-width="1.5" marker-end="url(#u3ghsq-a)"/>
+<text x="128" y="205" class="t sm">1. Sunlight enters</text>
+<line x1="225" y1="245" x2="265" y2="30" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#u3ghsq-a)"/>
+<text x="273" y="40" class="t sm">2. Some energy goes back to space</text>
+<line x1="330" y1="245" x2="360" y2="160" class="ac" stroke-width="1.5" marker-end="url(#u3ghsq-b)"/>
+<line x1="365" y1="160" x2="395" y2="243" class="ac" stroke-width="1.5" marker-end="url(#u3ghsq-b)"/>
+<text x="400" y="200" class="t sm">3. Heat (infrared) from the</text>
+<text x="400" y="214" class="t sm">surface is absorbed and</text>
+<text x="400" y="228" class="t sm">re-emitted back down</text>
+<text x="130" y="238" class="t sm">Surface warms</text>
+
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15.36 604.8 286.72" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A flower of the Solanaceae in side view (five united petals forming a funnel-shaped corolla, five sepals), the same flower from above, and a berry.">
+<title>A flower of the Solanaceae in side view (five united petals forming a funnel-shaped corolla, five sepals), the same flower from above, and a berry.</title>
+<desc>Three drawings: a funnel-shaped flower with five lobes and five sepals at its base, the flower seen from above with five united lobes, and a round berry with a calyx on top.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u08-sola-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><path d="M56,70 Q56,54 70,58 Q78,46 92,54 Q100,42 108,54 Q122,46 130,58 Q144,54 144,70 L110,150 L90,150 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M90,152 L80,168 L96,153 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M110,152 L120,168 L104,153 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M96,152 L100,172 L104,152 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="97" y1="170" x2="97" y2="228" stroke="currentColor" stroke-width="1.5"/><line x1="103" y1="170" x2="103" y2="228" stroke="currentColor" stroke-width="1.5"/><text x="100" y="248" class="t sm mu" text-anchor="middle">Flower (side view)</text><ellipse cx="330" cy="126" rx="16" ry="16" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="352.825" cy="142.584" rx="16" ry="16" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="344.107" cy="169.416" rx="16" ry="16" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="315.893" cy="169.416" rx="16" ry="16" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="307.175" cy="142.584" rx="16" ry="16" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="330" cy="150" rx="24" ry="24" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="335.878" y1="141.91" x2="344.107" y2="130.584" stroke="currentColor" stroke-width="1"/><line x1="339.511" y1="153.09" x2="352.825" y2="157.416" stroke="currentColor" stroke-width="1"/><line x1="330" y1="160" x2="330" y2="174" stroke="currentColor" stroke-width="1"/><line x1="320.489" y1="153.09" x2="307.175" y2="157.416" stroke="currentColor" stroke-width="1"/><line x1="324.122" y1="141.91" x2="315.893" y2="130.584" stroke="currentColor" stroke-width="1"/><ellipse cx="330" cy="150" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="330" y="248" class="t sm mu" text-anchor="middle">Flower (from above)</text><ellipse cx="470" cy="150" rx="32" ry="32" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="470" y1="118" x2="470" y2="109" stroke="currentColor" stroke-width="1.5"/><line x1="470" y1="118" x2="485.217" y2="113.837" stroke="currentColor" stroke-width="1.5"/><line x1="470" y1="118" x2="479.405" y2="121.663" stroke="currentColor" stroke-width="1.5"/><line x1="470" y1="118" x2="460.595" y2="121.663" stroke="currentColor" stroke-width="1.5"/><line x1="470" y1="118" x2="454.783" y2="113.837" stroke="currentColor" stroke-width="1.5"/><line x1="470" y1="118" x2="470" y2="98" stroke="currentColor" stroke-width="1.5"/><text x="470" y="248" class="t sm mu" text-anchor="middle">Fruit: berry</text><line x1="130" y1="58" x2="168" y2="34" class="mu" stroke-width="1"/><text x="174" y="38" class="t" text-anchor="start">Five united petals (corolla,</text><text x="174" y="53" class="t" text-anchor="start">funnel-shaped)</text><line x1="116" y1="164" x2="150" y2="206" class="mu" stroke-width="1"/><text x="156" y="210" class="t" text-anchor="start">Five sepals (calyx)</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -13.68 537.6 255.36" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Negative feedback opposes the change; positive feedback increases it.">
+<title>Negative feedback opposes the change; positive feedback increases it.</title>
+<desc>Two rows of three boxes. In negative feedback, a rise in the level leads to a response that lowers it, and the level returns to the set point. In positive feedback, a rise leads to a response that raises it further, and the change grows until the loop is ended.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u08-long-q7-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="10" y="20" class="t" text-anchor="start">Negative feedback: the change is opposed</text><rect x="10" y="30" width="130" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="75" y="60" class="t" text-anchor="middle">Level rises</text><rect x="175" y="30" width="130" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="240" y="51" class="t" text-anchor="middle">Receptor</text><text x="240" y="68" class="t sm" text-anchor="middle">then control centre</text><rect x="340" y="30" width="130" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="405" y="51" class="t" text-anchor="middle">Response</text><text x="405" y="68" class="t sm" text-anchor="middle">lowers the level</text><line x1="140" y1="55" x2="175" y2="55" stroke="currentColor" stroke-width="1.5" fill="none" marker-end="url(#b12u08-long-q7-arr)"/><line x1="305" y1="55" x2="340" y2="55" stroke="currentColor" stroke-width="1.5" fill="none" marker-end="url(#b12u08-long-q7-arr)"/><text x="240" y="100" class="t sm" text-anchor="middle">Result: the level returns to the set point</text><text x="10" y="132" class="t" text-anchor="start">Positive feedback: the change is increased</text><rect x="10" y="142" width="130" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="75" y="172" class="t" text-anchor="middle">Level rises</text><rect x="175" y="142" width="130" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="240" y="163" class="t" text-anchor="middle">Receptor</text><text x="240" y="180" class="t sm" text-anchor="middle">then control centre</text><rect x="340" y="142" width="130" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="405" y="163" class="t" text-anchor="middle">Response</text><text x="405" y="180" class="t sm" text-anchor="middle">raises the level more</text><line x1="140" y1="167" x2="175" y2="167" stroke="currentColor" stroke-width="1.5" fill="none" marker-end="url(#b12u08-long-q7-arr)"/><line x1="305" y1="167" x2="340" y2="167" stroke="currentColor" stroke-width="1.5" fill="none" marker-end="url(#b12u08-long-q7-arr)"/><text x="240" y="212" class="t sm" text-anchor="middle">Result: the change grows until the loop is ended</text>
+</svg>

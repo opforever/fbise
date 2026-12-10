@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.72 582.4 293.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sonar: a pulse goes down to the sea bed and the echo comes back. The depth d is half of the distance covered by the pulse.">
+<title>Sonar: a pulse goes down to the sea bed and the echo comes back. The depth d is half of the distance covered by the pulse.</title>
+<desc>A ship on the surface sends a pulse down to the sea bed; the echo returns to the ship; a double arrow shows the depth d.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<marker id="p10u13-sn-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p10u13-sn-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><rect x="20" y="56" width="480" height="160" rx="0" class="soft" stroke="none" stroke-width="1"/><line x1="20" y1="56" x2="500" y2="56" class="mu" stroke-width="1"/><path d="M56 40 L64 52 L130 52 L138 40 Z" stroke="currentColor" fill="none" stroke-width="1.5"/><rect x="78" y="28" width="32" height="12" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M20 216 L70 206 L120 220 L190 208 L250 222 L320 210 L380 224 L440 212 L500 220" stroke="currentColor" fill="none" stroke-width="2.5"/><line x1="90" y1="52" x2="90" y2="200" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u13-sn-a)"/><line x1="130" y1="200" x2="130" y2="56" class="ac" stroke-width="1.5" marker-end="url(#p10u13-sn-b)"/><text x="150" y="100" class="t" text-anchor="start">pulse goes down</text><text x="150" y="118" class="t ac" text-anchor="start">echo comes back</text><text x="150" y="150" class="t sm mu" text-anchor="start">time for the round trip = t</text><line x1="440" y1="60" x2="440" y2="212" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u13-sn-a)" marker-start="url(#p10u13-sn-a)"/><text x="432" y="134" class="t" text-anchor="end">depth d</text><text x="250" y="247" class="t sm mu" text-anchor="middle">sea bed</text>
+</svg>

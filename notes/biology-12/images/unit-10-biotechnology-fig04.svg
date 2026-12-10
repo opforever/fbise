@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -18.36 582.4 342.72" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.1: Functioning of restriction endonucleases in a bacterial cell. The enzyme (E) cuts the injected viral DNA at its restriction sites; the methylated host DNA is not cut.">
+<title>Figure 10.1: Functioning of restriction endonucleases in a bacterial cell. The enzyme (E) cuts the injected viral DNA at its restriction sites; the methylated host DNA is not cut.</title>
+<desc>A bacteriophage injects its DNA into a bacterial cell. A restriction endonuclease inside the cell cuts the viral DNA into fragments, while the circular host DNA is protected by methyl groups at its restriction sites.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u10-s04-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><ellipse cx="280" cy="180" rx="215" ry="90" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M150,18 L168,28 L168,48 L150,58 L132,48 L132,28 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="150" y1="58" x2="150" y2="104" stroke="currentColor" stroke-width="1.5"/><line x1="150" y1="98" x2="136" y2="116" class="mu" stroke-width="1"/><line x1="150" y1="98" x2="164" y2="116" class="mu" stroke-width="1"/><text x="180" y="42" class="t">Bacteriophage</text><line x1="168" y1="38" x2="176" y2="38" class="mu" stroke-width="1"/><path d="M150,104 L150,120 Q160,126 170,120 T190,120 T210,120 T230,120" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u10-s04-a)"/><circle cx="268" cy="126" r="13" fill="none" class="ac" stroke-width="2.5"/><text x="268" y="131" class="t ac" text-anchor="middle">E</text><path d="M284,120 Q290,126 296,120" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M312,120 Q318,126 324,120" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M340,120 Q346,126 352,120" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="268" y1="113" x2="268" y2="60" class="mu" stroke-width="1"/><text x="274" y="58" class="t">Restriction endonuclease</text><text x="274" y="75" class="t">cleaving viral DNA</text><line x1="318" y1="112" x2="380" y2="100" class="mu" stroke-width="1"/><text x="386" y="104" class="t">Viral DNA fragments</text><circle cx="235" cy="215" r="30" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="265.0" cy="215.0" r="4" class="ink"/><circle cx="224.7" cy="243.2" r="4" class="ink"/><circle cx="209.0" cy="200.0" r="4" class="ink"/><line x1="205" y1="215" x2="192" y2="215" class="mu" stroke-width="1"/><text x="188" y="219" class="t" text-anchor="end">Host DNA</text><line x1="268" y1="215" x2="282" y2="215" class="mu" stroke-width="1"/><text x="288" y="205" class="t">Methyl (CH₃) groups</text><text x="288" y="222" class="t">at restriction sites</text><line x1="280" y1="270" x2="280" y2="284" class="mu" stroke-width="1"/><text x="280" y="296" class="t" text-anchor="middle">Bacterial cell</text>
+</svg>

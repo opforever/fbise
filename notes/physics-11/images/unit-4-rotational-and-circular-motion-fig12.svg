@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -16.8 604.8 313.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 4.10(b): a car on a friction-free banked curve. The normal force F_N is perpendicular to the road; its horizontal component F_N\sin\theta points towards the centre C and is the centripetal force, and F_N\cos\theta balances the weight mg .">
+<title>Figure 4.10(b): a car on a friction-free banked curve. The normal force F_N is perpendicular to the road; its horizontal component F_N\sin\theta points towards the centre C and is the centripetal force, and F_N\cos\theta balances the weight mg .</title>
+<desc>Car on a banked road of angle theta with the normal force, its horizontal and vertical components and the weight</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u04-bank-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u04-bank-c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><path d="M50,240 L430,240 L430,101.7 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M100.0,240.0 A50,50 0 0 0 97.0,222.9" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="106" y="236" class="t" font-style="italic">θ</text><line x1="260" y1="163.6" x2="222.4" y2="60.2" class="ac" stroke-width="1.5" marker-end="url(#p11u04-bank-c)"/><text x="198.4" y="54.2" class="t ac" font-style="italic">F<tspan dy="3" font-size="11">N</tspan></text><line x1="260" y1="163.6" x2="260" y2="60.2" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="260" y1="163.6" x2="222.4" y2="163.6" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u04-bank-a)"/><text x="218.4" y="179.6" class="t" text-anchor="end">F<tspan dy="3" font-size="11">N</tspan> sin θ</text><text x="266" y="74.2" class="t">F<tspan dy="3" font-size="11">N</tspan> cos θ</text><line x1="260" y1="163.6" x2="260" y2="267.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u04-bank-a)"/><text x="268" y="263.0" class="t">mg</text><circle cx="260" cy="163.6" r="6" class="ink"/><line x1="260" y1="163.6" x2="24" y2="163.6" class="mu" stroke-width="1" stroke-dasharray="5 4"/><text x="155.0" y="157.6" class="t" font-style="italic">r</text><circle cx="24" cy="163.6" r="3" class="ink"/><text x="16" y="155.6" class="t">C</text>
+</svg>

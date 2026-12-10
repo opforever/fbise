@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -15 627.2 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3.1: Active site. (a) Which substrate fits the active site? (b) Grouping of amino acids of a polypeptide during the formation of the tertiary structure.">
+<title>Figure 3.1: Active site. (a) Which substrate fits the active site? (b) Grouping of amino acids of a polypeptide during the formation of the tertiary structure.</title>
+<desc>Panel a shows a protease with a notch and three possible substrates, protein, carbohydrate and fat, of which only the protein fits. Panel b shows a folded polypeptide chain in which three amino acids far apart in the chain meet to form the active site.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u03-as-m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="10" y="20" class="t" style="font-weight:550" text-anchor="start">(a)</text><text x="10" y="46" class="t" text-anchor="start">Protease</text><g transform="translate(12,86)"><path d="M0,22 Q0,0 24,0 L40,0 L60,28 L80,0 L96,0 Q120,0 120,22 L120,68 Q120,90 96,90 L24,90 Q0,90 0,68 Z" class="soft" stroke="currentColor" stroke-width="1.5"/></g><text x="12" y="66" class="t ac" text-anchor="start">Active site</text><path d="M40,72 L60,98" class="mu" fill="none" stroke-width="1"/><g transform="translate(150,50)"><path d="M40,0 L60,28 L80,0 L80,-14 L40,-14 Z" class="ac" fill="none" stroke-width="1.5"/></g><text x="240" y="52" class="t ac" text-anchor="start">Protein</text><rect x="172" y="110" width="30" height="30" class="ac" fill="none" stroke-width="1.5"/><text x="214" y="130" class="t" text-anchor="start">Carbohydrate</text><path d="M172,176 L188,164 L204,176 L198,194 L178,194 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="214" y="184" class="t" text-anchor="start">Fat</text><path d="M196,64 L130,92" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u03-as-m1)"/><text x="300" y="20" class="t" style="font-weight:550" text-anchor="start">(b)</text><path d="M330,230 C335,185 372,200 360,170 C348,140 322,150 335,120 C348,92 392,108 420,96 C410,66 468,54 492,86 C510,116 468,132 444,96 C438,110 434,124 438,134 C448,150 408,150 412,176 C416,206 486,196 520,216" fill="none" stroke="currentColor" stroke-width="1.5" /><circle cx="420" cy="96" r="6" class="ac" fill="none" stroke-width="1.5"/><circle cx="444" cy="96" r="6" class="ac" fill="none" stroke-width="1.5"/><circle cx="438" cy="134" r="6" class="ac" fill="none" stroke-width="1.5"/><text x="300" y="60" class="t" text-anchor="start">Part of</text><text x="300" y="76" class="t" text-anchor="start">active site</text><path d="M354,70 L412,92" class="mu" fill="none" stroke-width="1"/><text x="446" y="34" class="t ac" text-anchor="start">Active site</text><path d="M444,40 L436,70" class="mu" fill="none" stroke-width="1"/><text x="300" y="244" class="t sm" text-anchor="start">Residues far apart in the chain meet after folding</text>
+</svg>

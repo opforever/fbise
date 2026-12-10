@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.8 582.4 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The ideal step-down transformer of the example: 24\,\mathrm{W} goes in and 24\,\mathrm{W} comes out.">
+<title>The ideal step-down transformer of the example: 24\,\mathrm{W} goes in and 24\,\mathrm{W} comes out.</title>
+<desc>A transformer with a many-turn primary labelled 1200 turns, 240 V and 0.10 A, and a few-turn secondary labelled 60 turns, 12 V and 2.0 A.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u19-tri-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p10u19-tri-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p10u19-tri-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><path d="M150,44 H370 V194 H150 Z M198,92 H322 V146 H198 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="174" cy="91" rx="32" ry="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="174" cy="99" rx="32" ry="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="174" cy="107" rx="32" ry="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="174" cy="115" rx="32" ry="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="174" cy="123" rx="32" ry="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="174" cy="131" rx="32" ry="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="174" cy="139" rx="32" ry="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="174" cy="147" rx="32" ry="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M142,91 H90 V105" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M142,147 H90 V133" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="90" cy="119" r="14" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M83,119 q4,-8 7,0 t7,0" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="346" cy="111" rx="32" ry="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="346" cy="119" rx="32" ry="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="346" cy="127" rx="32" ry="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M378,111 H430 V105" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M378,127 H430 V133" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="430" cy="119" r="14" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="424" y1="113" x2="436" y2="125" stroke="currentColor" stroke-width="1"/><line x1="424" y1="125" x2="436" y2="113" stroke="currentColor" stroke-width="1"/><text x="20" y="28" class="t sm">N<tspan class="t sm" dy="4">p</tspan><tspan dy="-4"> = 1200 turns</tspan></text><text x="20" y="44" class="t sm">V<tspan class="t sm" dy="4">p</tspan><tspan dy="-4"> = 240 V,  </tspan>I<tspan class="t sm" dy="4">p</tspan><tspan dy="-4"> = 0.10 A</tspan></text><text x="500" y="28" class="t sm" text-anchor="end">N<tspan class="t sm" dy="4">s</tspan><tspan dy="-4"> = 60 turns</tspan></text><text x="500" y="44" class="t sm" text-anchor="end">V<tspan class="t sm" dy="4">s</tspan><tspan dy="-4"> = 12 V,  </tspan>I<tspan class="t sm" dy="4">s</tspan><tspan dy="-4"> = 2.0 A</tspan></text><text x="260" y="226" class="t sm mu" text-anchor="middle">(coil drawings show a few turns only, not to scale)</text>
+</svg>

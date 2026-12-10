@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.72 582.4 293.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.3: Potential energy diagram for the reaction between \ce{NO2} and \ce{F2} . Step 1, with the higher peak, is the slow rate-determining step.">
+<title>Figure 7.3: Potential energy diagram for the reaction between \ce{NO2} and \ce{F2} . Step 1, with the higher peak, is the slow rate-determining step.</title>
+<desc>Potential energy against reaction path for 2NO2 plus F2 giving 2NO2F. The curve rises over a high first peak, falls to a valley (the intermediate), rises over a lower second peak and falls to the products at a lower energy than the reactants. The activation energy of step 1 and the enthalpy change are marked.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u07-pe73-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="c11u07-pe73-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><path d="M60,240 L60,18" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u07-pe73-a)"/><path d="M60,240 L505,240" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="22" y="129" class="t" text-anchor="middle" transform="rotate(-90 22 129)">Energy</text><text x="282" y="260" class="t" text-anchor="middle">Reaction path</text><path class="mu" d="M100,62 L200,62" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3"/><path class="mu" d="M60,172 L478,172" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3"/><path d="M60,172 L115,172 C145,172 150,62 200,62 C245,62 240,128 282,128 C312,128 312,98 348,98 C392,98 388,208 428,208 L470,208" fill="none" stroke="currentColor" stroke-width="1.5"/><path class="ac" d="M88,172 L88,62" fill="none" stroke="currentColor" stroke-width="1.5" marker-start="url(#c11u07-pe73-b)" marker-end="url(#c11u07-pe73-b)"/><text x="94" y="121" class="t ac" text-anchor="start">E<tspan class="t sm" dy="3">a1</tspan></text><text x="66" y="189" class="t" text-anchor="start">2NO₂ + F₂</text><text x="470" y="225" class="t" text-anchor="end">2NO₂F</text><text x="200" y="53" class="t ac" text-anchor="middle">step 1 (slow)</text><text x="348" y="89" class="t" text-anchor="middle">step 2 (fast)</text><text x="282" y="147" class="t" text-anchor="middle">intermediate</text><text x="282" y="161" class="t sm mu" text-anchor="middle">NO₂F + F + NO₂</text><path d="M488,172 L488,208" fill="none" stroke="currentColor" stroke-width="1.5" marker-start="url(#c11u07-pe73-a)" marker-end="url(#c11u07-pe73-a)"/><text x="494" y="194" class="t" text-anchor="start">ΔH</text>
+</svg>

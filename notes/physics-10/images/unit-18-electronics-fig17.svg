@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15 537.6 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Conventional currents in the NPN transistor: I B and I C flow into the transistor and I E flows out of it.">
+<title>Conventional currents in the NPN transistor: I B and I C flow into the transistor and I E flows out of it.</title>
+<desc>An NPN transistor symbol with the base current I_B = 0.15 mA entering the base, the emitter current I_E = 5.0 mA leaving the emitter and the unknown collector current I_C entering the collector.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u18-exnpn-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><circle cx="260" cy="125" r="24" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="252" y1="111" x2="252" y2="139" stroke="currentColor" stroke-width="2.5"/><line x1="234" y1="125" x2="252" y2="125" stroke="currentColor" stroke-width="1.5"/><line x1="252" y1="118" x2="272" y2="104" stroke="currentColor" stroke-width="1.5"/><line x1="252" y1="132" x2="272" y2="146" stroke="currentColor" stroke-width="1.5"/><path d="M269.6,144.3 L259.6,142.8 L264.8,135.5 Z" class="ink" stroke="currentColor" stroke-width="1"/><line x1="124" y1="125" x2="234" y2="125" stroke="currentColor" stroke-width="1.5"/><line x1="272" y1="104" x2="272" y2="56" stroke="currentColor" stroke-width="1.5"/><line x1="272" y1="146" x2="272" y2="194" stroke="currentColor" stroke-width="1.5"/><circle cx="124" cy="125" r="3" class="ink"/><circle cx="272" cy="56" r="3" class="ink"/><circle cx="272" cy="194" r="3" class="ink"/><line x1="130" y1="125" x2="226" y2="125" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u18-exnpn-ink)"/><text x="172" y="115" class="t sm" text-anchor="middle">I<tspan font-size="11" dy="4">B</tspan><tspan dy="-4"> = 0.15 mA</tspan></text><line x1="272" y1="62" x2="272" y2="96" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u18-exnpn-ink)"/><text x="284" y="80" class="t">I<tspan font-size="11" dy="4">C</tspan><tspan dy="-4"> = ?</tspan></text><line x1="272" y1="152" x2="272" y2="186" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u18-exnpn-ink)"/><text x="284" y="174" class="t">I<tspan font-size="11" dy="4">E</tspan><tspan dy="-4"> = 5.0 mA</tspan></text><text x="124" y="145" class="t sm mu">base</text><text x="264" y="52" class="t sm mu" text-anchor="end">collector</text><text x="264" y="198" class="t sm mu" text-anchor="end">emitter</text>
+</svg>

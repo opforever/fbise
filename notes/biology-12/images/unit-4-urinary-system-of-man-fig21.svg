@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -22.8 604.8 425.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 4.2: Internal anatomy of the kidney (longitudinal section)">
+<title>Figure 4.2: Internal anatomy of the kidney (longitudinal section)</title>
+<desc>Labelled section of a kidney showing the cortex, medulla with pyramids, renal pelvis, hilum, ureter, renal artery and renal vein, and the renal capsule.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u04-ex-kid-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><path d="M 225 85 C 300 45, 392 100, 392 200 C 392 300, 330 345, 262 325 C 240 318, 230 300, 240 282 C 258 262, 262 230, 258 200 C 254 170, 236 140, 240 115 C 236 100, 232 92, 225 85 Z" stroke="currentColor" stroke-width="1.5" class="soft"/><path d="M 372,118 L 372,168 L 300,156 L 300,138 Z" stroke="currentColor" stroke-width="1" class="muf"/><path d="M 372,188 L 372,246 L 300,236 L 300,206 Z" stroke="currentColor" stroke-width="1" class="muf"/><path d="M 300 130 L 300 262 L 262 236 L 262 200 Z" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M 236 124 C 200 118, 170 118, 130 108" stroke="currentColor" stroke-width="2.5" fill="none"/><path d="M 236 166 C 200 166, 170 172, 130 182" stroke="currentColor" stroke-width="2.5" fill="none"/><path d="M 262 236 C 258 280, 252 320, 246 372" stroke="currentColor" stroke-width="2.5" fill="none"/><text x="110" y="96" class="t" text-anchor="end">Renal artery</text><line x1="116" y1="92" x2="150" y2="117" class="mu" stroke-width="1"/><circle cx="150" cy="117" r="2" class="ink"/><text x="110" y="154" class="t" text-anchor="end">Renal vein</text><line x1="116" y1="150" x2="150" y2="171" class="mu" stroke-width="1"/><circle cx="150" cy="171" r="2" class="ink"/><text x="110" y="204" class="t" text-anchor="end">Hilum</text><line x1="116" y1="200" x2="250" y2="200" class="mu" stroke-width="1"/><circle cx="250" cy="200" r="2" class="ink"/><text x="110" y="266" class="t" text-anchor="end">Renal pelvis</text><line x1="116" y1="262" x2="262" y2="222" class="mu" stroke-width="1"/><circle cx="262" cy="222" r="2" class="ink"/><text x="110" y="334" class="t" text-anchor="end">Ureter</text><line x1="116" y1="330" x2="251" y2="330" class="mu" stroke-width="1"/><circle cx="251" cy="330" r="2" class="ink"/><text x="420" y="44" class="t" text-anchor="start">Renal capsule</text><line x1="414" y1="40" x2="337" y2="90" class="mu" stroke-width="1"/><circle cx="337" cy="90" r="2" class="ink"/><text x="420" y="124" class="t" text-anchor="start">Renal pyramid</text><line x1="414" y1="120" x2="352" y2="143" class="mu" stroke-width="1"/><circle cx="352" cy="143" r="2" class="ink"/><text x="420" y="204" class="t" text-anchor="start">Renal medulla</text><line x1="414" y1="200" x2="340" y2="218" class="mu" stroke-width="1"/><circle cx="340" cy="218" r="2" class="ink"/><text x="420" y="266" class="t" text-anchor="start">Renal cortex</text><line x1="414" y1="262" x2="378" y2="262" class="mu" stroke-width="1"/><circle cx="378" cy="262" r="2" class="ink"/>
+</svg>

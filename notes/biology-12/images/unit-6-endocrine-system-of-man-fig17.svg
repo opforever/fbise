@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-26.4 -12.84 492.8 239.68" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The pineal gland (accent) is a small gland attached to the hypothalamus. The pituitary gland hangs below the hypothalamus.">
+<title>The pineal gland (accent) is a small gland attached to the hypothalamus. The pituitary gland hangs below the hypothalamus.</title>
+<desc>Side view of the brain with the hypothalamus in the middle, the pituitary gland hanging below it and the small pineal gland attached behind the hypothalamus.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M120,110 Q105,60 160,45 Q220,28 265,52 Q310,78 292,118 Q284,142 258,150 L205,155 Q165,155 150,142 Q122,138 120,110 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M190,152 L186,196 L224,196 L226,152 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="205" cy="120" rx="20" ry="9" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="205" y1="129" x2="205" y2="150" stroke="currentColor" stroke-width="1.5"/><ellipse cx="205" cy="160" rx="11" ry="8" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="246" cy="112" rx="7" ry="5" class="acf"/><line x1="225" y1="118" x2="239" y2="114" stroke="currentColor" stroke-width="1.5"/><text x="110" y="124" class="t" text-anchor="end">Hypothalamus</text><line x1="116" y1="120" x2="183" y2="120" class="mu" stroke-width="1"/><text x="110" y="178" class="t" text-anchor="end">Pituitary gland</text><line x1="116" y1="174" x2="194" y2="162" class="mu" stroke-width="1"/><text x="324" y="92" class="t">Pineal gland</text><line x1="318" y1="88" x2="251" y2="109" class="mu" stroke-width="1"/>
+</svg>

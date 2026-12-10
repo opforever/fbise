@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.1 582.4 263.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.26: \beta=\angle B and \delta=\angle D are half of the two central angles 2\beta and 2\delta at O on the diagonal AC , which together are 360^\circ .">
+<title>Figure 10.26: \beta=\angle B and \delta=\angle D are half of the two central angles 2\beta and 2\delta at O on the diagonal AC , which together are 360^\circ .</title>
+<desc>A circle with centre O and a quadrilateral ABCD inscribed in it. The radii OA and OC are drawn lightly. The angles at B and D are marked beta and delta. At O the central angle on the side of D is marked 2 beta and the reflex central angle on the side of B is marked 2 delta.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<circle cx="260" cy="115" r="90" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<polygon points="229.2,30.4 175.4,145.8 305,192.9 344.6,84.2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="260" y1="115" x2="229.2" y2="30.4" class="mu" stroke-width="1"/>
+<line x1="260" y1="115" x2="305" y2="192.9" class="mu" stroke-width="1"/>
+<path d="M188.6,150.6 A14,14 0 0 0 181.3,133.1" fill="none" class="ac" stroke-width="1"/>
+<text x="197.6" y="140.6" class="t ac" text-anchor="start">β</text>
+<path d="M331.9,78.3 A14,14 0 0 0 339.8,97.4" fill="none" class="ac" stroke-width="1"/>
+<text x="322.4" y="97.4" class="t ac" text-anchor="end">δ</text>
+<path d="M267,127.1 A14,14 0 0 0 255.2,101.8" fill="none" class="mu" stroke-width="1"/>
+<text x="290.8" y="104.6" class="t sm" text-anchor="start">2β</text>
+<path d="M252.5,94.3 A22,22 0 1 0 271,134.1" fill="none" class="mu" stroke-width="1"/>
+<text x="232.8" y="131.7" class="t sm" text-anchor="end">2δ</text>
+<circle cx="260" cy="115" r="3" class="ink"/>
+<circle cx="229.2" cy="30.4" r="3" class="ink"/>
+<circle cx="175.4" cy="145.8" r="3" class="ink"/>
+<circle cx="305" cy="192.9" r="3" class="ink"/>
+<circle cx="344.6" cy="84.2" r="3" class="ink"/>
+<text x="225.1" y="23.7" class="t" text-anchor="end">A</text>
+<text x="165.1" y="154" class="t" text-anchor="end">B</text>
+<text x="311.5" y="208.7" class="t" text-anchor="start">C</text>
+<text x="354.9" y="85" class="t" text-anchor="start">D</text>
+<text x="270" y="119.5" class="t" text-anchor="start">O</text>
+
+</svg>

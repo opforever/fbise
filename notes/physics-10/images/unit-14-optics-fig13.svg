@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Worked example: a ray in crown glass meets the boundary at 45^\circ , which is greater than the critical angle of 41.1^\circ (dashed ray), so it is totally reflected.">
+<title>Worked example: a ray in crown glass meets the boundary at 45^\circ , which is greater than the critical angle of 41.1^\circ (dashed ray), so it is totally reflected.</title>
+<desc>A ray inside glass strikes the glass-air boundary at 45 degrees and is reflected at 45 degrees on the other side of the normal. A dashed ray shows the critical-angle ray that would graze the boundary.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u14-te-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p10u14-te-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="60" y="100" width="400" height="130" rx="0" class="soft" stroke="none"/><line x1="60" y1="100" x2="460" y2="100" class="mu" stroke-width="1"/><line x1="260" y1="18" x2="260" y2="220" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="168.1" y1="191.9" x2="260" y2="100" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u14-te-ink)"/><line x1="260" y1="100" x2="351.9" y2="191.9" class="ac" stroke-width="2.5" marker-end="url(#p10u14-te-ac)"/><line x1="174.5" y1="198" x2="260" y2="100" class="mu" stroke-width="1" stroke-dasharray="5 3"/><line x1="260" y1="100" x2="370" y2="100" class="mu" stroke-width="1" stroke-dasharray="5 3"/><path d="M220.4 139.6 A56 56 0 0 0 260 156" fill="none" stroke="currentColor" stroke-width="1"/><text x="226" y="184" class="t" text-anchor="middle">45°</text><text x="268" y="32" class="t mu" text-anchor="start">normal</text><text x="70" y="90" class="t sm mu" text-anchor="start">air</text><text x="70" y="122" class="t sm mu" text-anchor="start">crown glass: n = 1.52</text><text x="160.1" y="195.9" class="t" text-anchor="end">incident ray</text><text x="359.9" y="195.9" class="t ac" text-anchor="start">totally reflected</text><text x="374" y="116" class="t sm mu" text-anchor="start">dashed: critical ray, 41.1°</text>
+</svg>

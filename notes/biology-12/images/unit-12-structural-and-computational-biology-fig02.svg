@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -11.76 604.8 219.52" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Key and lock: the shape of the biomolecule decides which molecule can interact with it. The matching substrate (left) binds; the wrong shape (right) does not.">
+<title>Key and lock: the shape of the biomolecule decides which molecule can interact with it. The matching substrate (left) binds; the wrong shape (right) does not.</title>
+<desc>Two panels. Left: a substrate shaped like a small block fits the slot (active site) of a biomolecule, so they interact. Right: a triangular substrate does not fit the slot, so there is no interaction.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u12-lk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><path d="M30,70 L100,70 L100,92 L130,92 L130,70 L200,70 L200,150 L30,150 Z" fill="none" class="soft" stroke-width="1.5"/><text x="115" y="125" class="t" text-anchor="middle">biomolecule</text><text x="115" y="142" class="t sm" text-anchor="middle">(active site)</text><path d="M100,34 L130,34 L130,56 L100,56 Z" fill="none" class="ac" stroke-width="2.5"/><line x1="115" y1="58" x2="115" y2="86" class="ac" stroke-width="1.5" marker-end="url(#b12u12-lk)"/><text x="115" y="22" class="t ac" text-anchor="middle">substrate (key)</text><text x="115" y="178" class="t" text-anchor="middle">shape fits: they interact</text><path d="M300,70 L370,70 L370,92 L400,92 L400,70 L470,70 L470,150 L300,150 Z" fill="none" class="soft" stroke-width="1.5"/><text x="385" y="125" class="t" text-anchor="middle">biomolecule</text><text x="385" y="142" class="t sm" text-anchor="middle">(active site)</text><path d="M370,56 L400,56 L385,32 Z" fill="none" class="mu" stroke-width="1.5"/><line x1="385" y1="60" x2="385" y2="80" class="mu" stroke-width="1.5" marker-end="url(#b12u12-lk)"/><text x="385" y="22" class="t mu" text-anchor="middle">wrong shape</text><text x="385" y="178" class="t" text-anchor="middle">shape does not fit: no interaction</text><path d="M360,100 l50,-32 M360,68 l50,32" fill="none" class="mu" stroke-width="1"/>
+</svg>

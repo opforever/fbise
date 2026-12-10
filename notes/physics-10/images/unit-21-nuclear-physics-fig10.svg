@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -12 627.2 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Paths when the magnetic field points out of the page (dots). The directions of the alpha and beta deflections are swapped; the gamma ray still goes straight.">
+<title>Paths when the magnetic field points out of the page (dots). The directions of the alpha and beta deflections are swapped; the gamma ray still goes straight.</title>
+<desc>Beam from a source in a magnetic field out of the page: alpha bends slightly down, beta bends strongly up and gamma goes straight</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u21-fo-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="14.0" y="16.0" class="t" font-weight="550">Field out of the page</text><rect x="14.0" y="76.0" width="40.0" height="28.0" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="34.0" y="94.0" class="t sm" text-anchor="middle">source</text><line x1="54.0" y1="90.0" x2="186.0" y2="90.0" class="mu" stroke-width="1"/><line x1="430.0" y1="14.0" x2="430.0" y2="166.0" stroke="currentColor" stroke-width="2.5"/><path d="M186.0,90.0 L190.0,90.0 Q245.0,90.0 300.0,96.0 L430.0,110.2" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u21-fo-k)"/><text x="440.0" y="114.2" class="t">alpha (α)</text><path d="M186.0,90.0 L190.0,90.0 Q245.0,90.0 300.0,72.0 L430.0,29.5" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u21-fo-k)"/><text x="440.0" y="33.5" class="t">beta (β)</text><line x1="190.0" y1="90.0" x2="430.0" y2="90.0" class="mu" stroke-width="1.5" stroke-dasharray="5 3"/><text x="440.0" y="94.0" class="t mu">gamma (γ)</text><circle cx="204.0" cy="42.0" r="5" fill="none" class="ac" stroke-width="1"/><circle cx="204.0" cy="42.0" r="1.2" class="acf"/><circle cx="231.0" cy="42.0" r="5" fill="none" class="ac" stroke-width="1"/><circle cx="231.0" cy="42.0" r="1.2" class="acf"/><circle cx="258.0" cy="42.0" r="5" fill="none" class="ac" stroke-width="1"/><circle cx="258.0" cy="42.0" r="1.2" class="acf"/><circle cx="285.0" cy="42.0" r="5" fill="none" class="ac" stroke-width="1"/><circle cx="285.0" cy="42.0" r="1.2" class="acf"/><circle cx="204.0" cy="62.0" r="5" fill="none" class="ac" stroke-width="1"/><circle cx="204.0" cy="62.0" r="1.2" class="acf"/><circle cx="231.0" cy="62.0" r="5" fill="none" class="ac" stroke-width="1"/><circle cx="231.0" cy="62.0" r="1.2" class="acf"/><circle cx="258.0" cy="62.0" r="5" fill="none" class="ac" stroke-width="1"/><circle cx="258.0" cy="62.0" r="1.2" class="acf"/><circle cx="285.0" cy="62.0" r="5" fill="none" class="ac" stroke-width="1"/><circle cx="285.0" cy="62.0" r="1.2" class="acf"/><circle cx="204.0" cy="118.0" r="5" fill="none" class="ac" stroke-width="1"/><circle cx="204.0" cy="118.0" r="1.2" class="acf"/><circle cx="231.0" cy="118.0" r="5" fill="none" class="ac" stroke-width="1"/><circle cx="231.0" cy="118.0" r="1.2" class="acf"/><circle cx="258.0" cy="118.0" r="5" fill="none" class="ac" stroke-width="1"/><circle cx="258.0" cy="118.0" r="1.2" class="acf"/><circle cx="285.0" cy="118.0" r="5" fill="none" class="ac" stroke-width="1"/><circle cx="285.0" cy="118.0" r="1.2" class="acf"/><circle cx="204.0" cy="138.0" r="5" fill="none" class="ac" stroke-width="1"/><circle cx="204.0" cy="138.0" r="1.2" class="acf"/><circle cx="231.0" cy="138.0" r="5" fill="none" class="ac" stroke-width="1"/><circle cx="231.0" cy="138.0" r="1.2" class="acf"/><circle cx="258.0" cy="138.0" r="5" fill="none" class="ac" stroke-width="1"/><circle cx="258.0" cy="138.0" r="1.2" class="acf"/><circle cx="285.0" cy="138.0" r="5" fill="none" class="ac" stroke-width="1"/><circle cx="285.0" cy="138.0" r="1.2" class="acf"/><text x="314.0" y="50.0" class="t ac">B</text>
+</svg>

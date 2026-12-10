@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -16.2 537.6 302.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The falling stream: the speed increases from v_1 to v_2 , so the area decreases from A_1 to A_2 .">
+<title>The falling stream: the speed increases from v_1 to v_2 , so the area decreases from A_1 to A_2 .</title>
+<desc>A tap with a stream of water falling from it. The stream gets narrower going down. Two cross-sections are marked A1 and A2, with a short arrow v1 at the upper one and a longer arrow v2 at the lower one.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u06-pp-25-D-q2-ii-or-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="130" y="14" width="120" height="22" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="222" y="36" width="36" height="8" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M225,44 C225,100 233,170 235,252 L245,252 C247,170 255,100 255,44 Z" class="soft ac" stroke-width="1.5"/><line x1="215" y1="86" x2="265" y2="86" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="215" y1="216" x2="265" y2="216" class="mu" stroke-width="1" stroke-dasharray="4 3"/><text x="274" y="90" class="t" font-style="italic">A</text><text x="283" y="94" class="t sm" font-style="italic">1</text><text x="274" y="220" class="t" font-style="italic">A</text><text x="283" y="224" class="t sm" font-style="italic">2</text><line x1="180" y1="72" x2="180" y2="102" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u06-pp-25-D-q2-ii-or-a)"/><text x="160" y="92" class="t" font-style="italic">v</text><text x="168" y="96" class="t sm" font-style="italic">1</text><line x1="180" y1="196" x2="180" y2="246" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u06-pp-25-D-q2-ii-or-a)"/><text x="160" y="226" class="t" font-style="italic">v</text><text x="168" y="230" class="t sm" font-style="italic">2</text>
+</svg>

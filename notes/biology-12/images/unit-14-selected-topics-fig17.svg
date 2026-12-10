@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -19.32 537.6 360.64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Biovector transmission: infected fleas bite a person, who then falls ill and can spread the disease further.">
+<title>Biovector transmission: infected fleas bite a person, who then falls ill and can spread the disease further.</title>
+<desc>Four stages of biovector transmission: an infected flea, infected fleas released into a population, a flea bite, and a person who falls ill.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u14-long-q5-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="60" y="16" width="360" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="2.5" class="ac"/><text x="240.0" y="38.0" class="t" text-anchor="middle">Flea infected with a pathogen</text><text x="240.0" y="56.0" class="t sm" text-anchor="middle">Yersinia pestis, the plague bacterium</text><rect x="60" y="94" width="360" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="240.0" y="116.0" class="t" text-anchor="middle">Infected fleas released into a population</text><text x="240.0" y="134.0" class="t sm" text-anchor="middle">the flea acts as a biovector</text><rect x="60" y="172" width="360" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="240.0" y="194.0" class="t" text-anchor="middle">Flea bites a person</text><text x="240.0" y="212.0" class="t sm" text-anchor="middle">the bacteria pass into the human body</text><rect x="60" y="250" width="360" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="240.0" y="272.0" class="t" text-anchor="middle">Person falls ill with plague</text><text x="240.0" y="290.0" class="t sm" text-anchor="middle">the disease can then spread to others</text><line x1="240.0" y1="70" x2="240.0" y2="92" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-long-q5-arr)"/><line x1="240.0" y1="148" x2="240.0" y2="170" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-long-q5-arr)"/><line x1="240.0" y1="226" x2="240.0" y2="248" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-long-q5-arr)"/>
+</svg>

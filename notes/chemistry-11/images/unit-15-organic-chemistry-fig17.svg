@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -8.4 627.2 156.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 15.18: Elimination of hydrogen bromide from bromoethane by a base. Three curved arrows show the movement of electron pairs.">
+<title>Figure 15.18: Elimination of hydrogen bromide from bromoethane by a base. Three curved arrows show the movement of electron pairs.</title>
+<desc>Mechanism of elimination. The hydroxide ion attacks a partially positive hydrogen on bromoethane, the electrons of the carbon-hydrogen bond form a carbon-carbon double bond, and the electrons of the carbon-bromine bond leave with bromine as bromide. Products: ethene, water and bromide ion.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<g transform="translate(0 -44)"><defs><marker id="p11u15-el-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="36" y="112" class="t" text-anchor="middle">OH⁻</text><text x="76" y="112" class="t" text-anchor="middle">+</text><text x="112" y="112" class="t" text-anchor="middle">H</text><line x1="121" y1="108" x2="145" y2="108" stroke="currentColor" stroke-width="1.5" /><text x="162" y="112" class="t" text-anchor="middle">CH₂</text><line x1="177" y1="108" x2="215" y2="108" stroke="currentColor" stroke-width="1.5" /><text x="230" y="112" class="t" text-anchor="middle">CH₂</text><line x1="245" y1="108" x2="276" y2="108" stroke="currentColor" stroke-width="1.5" /><text x="290" y="112" class="t" text-anchor="middle">Br</text><path d="M44,98 Q78,54 108,98" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u15-el-m)"/><path d="M133,104 Q164,58 194,104" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u15-el-m)"/><path d="M261,104 Q282,66 290,98" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u15-el-m)"/><text x="36" y="152" class="t sm mu" text-anchor="middle">base</text><text x="112" y="138" class="t sm" text-anchor="middle">δ⁺</text><text x="230" y="138" class="t sm" text-anchor="middle">δ⁺</text><text x="290" y="138" class="t sm" text-anchor="middle">δ⁻</text><text x="200" y="166" class="t sm mu" text-anchor="middle">bromoethane</text><line x1="330" y1="108" x2="370" y2="108" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u15-el-m)"/><text x="384" y="112" class="t" text-anchor="start">CH₂=CH₂  +  H₂O  +  Br⁻</text><text x="412" y="138" class="t sm mu" text-anchor="middle">ethene</text></g>
+</svg>

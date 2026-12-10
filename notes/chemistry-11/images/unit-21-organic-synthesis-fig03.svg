@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -17.04 582.4 318.08" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The three-step route from ethene to propanoic acid. The nitrile step adds the third carbon atom.">
+<title>The three-step route from ethene to propanoic acid. The nitrile step adds the third carbon atom.</title>
+<desc>Vertical flow chart from ethene to bromoethane to propanenitrile to propanoic acid, with the reagent and reaction type beside each arrow.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u21-x3-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="c11u21-x3-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="24" y="14" width="160" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="104" y="39" class="t" text-anchor="middle">ethene, 2 C</text><rect x="24" y="86" width="160" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="104" y="111" class="t" text-anchor="middle">bromoethane, 2 C</text><line x1="104" y1="56" x2="104" y2="84" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u21-x3-k)"/><text x="196" y="74" class="t sm" text-anchor="start">HBr, room temperature: electrophilic addition</text><rect x="24" y="158" width="160" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="104" y="183" class="t" text-anchor="middle">propanenitrile, 3 C</text><line x1="104" y1="128" x2="104" y2="156" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u21-x3-k)"/><text x="196" y="146" class="t sm" text-anchor="start">KCN in ethanol, heat: nucleophilic substitution</text><rect x="24" y="230" width="160" height="40" rx="8" fill="none" class="ac" stroke-width="1.5"/><text x="104" y="255" class="t ac" text-anchor="middle">propanoic acid, 3 C</text><line x1="104" y1="200" x2="104" y2="228" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u21-x3-k)"/><text x="196" y="218" class="t sm" text-anchor="start">dilute HCl, reflux: hydrolysis</text>
+</svg>

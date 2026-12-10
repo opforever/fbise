@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -16.8 627.2 313.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The respiratory disorders in this chapter, in three groups.">
+<title>The respiratory disorders in this chapter, in three groups.</title>
+<desc>A tree. Respiratory disorders divides into upper respiratory tract infection (sinusitis, otitis media), lower respiratory tract infection (pneumonia, pulmonary tuberculosis) and disorders of lungs (emphysema, COPD).</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs></defs><rect x="180" y="10" width="200" height="36" rx="8" fill="none" class="ac" stroke-width="1.5"/><text x="280.0" y="32.5" class="t" text-anchor="middle">Respiratory disorders</text><line x1="280" y1="46" x2="280" y2="66" class="mu" stroke-width="1"/><line x1="90" y1="66" x2="470" y2="66" class="mu" stroke-width="1"/><line x1="90" y1="66" x2="90" y2="82" class="mu" stroke-width="1"/><rect x="10" y="82" width="160" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="90.0" y="104.5" class="t" text-anchor="middle">Upper respiratory</text><text x="90.0" y="120.5" class="t" text-anchor="middle">tract infection</text><line x1="90" y1="134" x2="90" y2="154" class="mu" stroke-width="1"/><rect x="12" y="154" width="156" height="34" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="90.0" y="175.5" class="t" text-anchor="middle">Sinusitis</text><line x1="90" y1="188" x2="90" y2="206" class="mu" stroke-width="1"/><rect x="12" y="206" width="156" height="34" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="90.0" y="227.5" class="t" text-anchor="middle">Otitis media</text><text x="90" y="268.0" class="t sm mu" text-anchor="middle">Section 3.6.1</text><line x1="280" y1="66" x2="280" y2="82" class="mu" stroke-width="1"/><rect x="200" y="82" width="160" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="280.0" y="104.5" class="t" text-anchor="middle">Lower respiratory</text><text x="280.0" y="120.5" class="t" text-anchor="middle">tract infection</text><line x1="280" y1="134" x2="280" y2="154" class="mu" stroke-width="1"/><rect x="202" y="154" width="156" height="34" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="280.0" y="175.5" class="t" text-anchor="middle">Pneumonia</text><line x1="280" y1="188" x2="280" y2="206" class="mu" stroke-width="1"/><rect x="202" y="206" width="156" height="34" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="280.0" y="227.5" class="t" text-anchor="middle">Pulmonary tuberculosis</text><text x="280" y="268.0" class="t sm mu" text-anchor="middle">Section 3.6.2</text><line x1="470" y1="66" x2="470" y2="82" class="mu" stroke-width="1"/><rect x="390" y="82" width="160" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="470.0" y="104.5" class="t" text-anchor="middle">Disorders</text><text x="470.0" y="120.5" class="t" text-anchor="middle">of lungs</text><line x1="470" y1="134" x2="470" y2="154" class="mu" stroke-width="1"/><rect x="392" y="154" width="156" height="34" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="470.0" y="175.5" class="t" text-anchor="middle">Emphysema</text><line x1="470" y1="188" x2="470" y2="206" class="mu" stroke-width="1"/><rect x="392" y="206" width="156" height="34" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="470.0" y="227.5" class="t" text-anchor="middle">COPD</text><text x="470" y="268.0" class="t sm mu" text-anchor="middle">Section 3.6.3</text>
+</svg>

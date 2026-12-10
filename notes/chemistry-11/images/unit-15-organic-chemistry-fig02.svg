@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -11.4 627.2 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 15.3: Stereochemical (3D) formula of methane. A plain line is a bond in the plane of the paper, a wedge comes out towards the viewer, and a hashed line goes back behind the plane.">
+<title>Figure 15.3: Stereochemical (3D) formula of methane. A plain line is a bond in the plane of the paper, a wedge comes out towards the viewer, and a hashed line goes back behind the plane.</title>
+<desc>Methane with a carbon at the centre, one hydrogen up and one to the right in the plane of the paper, one hydrogen drawn with a wedge towards the viewer and one with a hashed bond behind the paper, and a key for the three bond styles.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="150" y1="88" x2="150" y2="45" stroke="currentColor" stroke-width="1.5" /><text x="150" y="38" class="t" text-anchor="middle">H</text><line x1="162" y1="100" x2="215" y2="100" stroke="currentColor" stroke-width="1.5" /><text x="228" y="104.5" class="t" text-anchor="middle">H</text><line x1="134.4" y1="91.0" x2="135.1" y2="89.6" stroke="currentColor" stroke-width="1"/><line x1="126.8" y1="88.0" x2="128.2" y2="85.2" stroke="currentColor" stroke-width="1"/><line x1="119.3" y1="85.0" x2="121.4" y2="80.9" stroke="currentColor" stroke-width="1"/><line x1="111.7" y1="82.0" x2="114.5" y2="76.5" stroke="currentColor" stroke-width="1"/><line x1="104.1" y1="79.0" x2="107.6" y2="72.1" stroke="currentColor" stroke-width="1"/><line x1="96.5" y1="76.0" x2="100.7" y2="67.7" stroke="currentColor" stroke-width="1"/><text x="84" y="68" class="t" text-anchor="middle">H</text><polygon points="146.0,108.0 113.8,149.3 122.2,154.7" class="ink"/><text x="112" y="168" class="t" text-anchor="middle">H</text><text x="150" y="104.5" class="t" text-anchor="middle">C</text><line x1="300" y1="60" x2="346" y2="60" stroke="currentColor" stroke-width="1.5" /><text x="358" y="64.5" class="t sm" text-anchor="start">in the plane of the paper</text><polygon points="300.0,92.0 346.0,96.0 346.0,88.0" class="ink"/><text x="358" y="96.5" class="t sm" text-anchor="start">towards the viewer (out of the plane)</text><line x1="307.1" y1="123.4" x2="307.1" y2="124.6" stroke="currentColor" stroke-width="1"/><line x1="314.2" y1="122.8" x2="314.2" y2="125.2" stroke="currentColor" stroke-width="1"/><line x1="321.2" y1="122.2" x2="321.2" y2="125.8" stroke="currentColor" stroke-width="1"/><line x1="328.3" y1="121.5" x2="328.3" y2="126.5" stroke="currentColor" stroke-width="1"/><line x1="335.4" y1="120.9" x2="335.4" y2="127.1" stroke="currentColor" stroke-width="1"/><line x1="342.5" y1="120.3" x2="342.5" y2="127.7" stroke="currentColor" stroke-width="1"/><text x="358" y="128.5" class="t sm" text-anchor="start">away from the viewer (inside the plane)</text>
+</svg>

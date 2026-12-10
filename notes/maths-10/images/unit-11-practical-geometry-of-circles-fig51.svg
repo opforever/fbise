@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -22.338 582.4 416.976" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The line of sight PA (accent) touches the Earth at P , so OP\perp PA .">
+<title>The line of sight PA (accent) touches the Earth at P , so OP\perp PA .</title>
+<desc>The Earth with centre O, a city P on its surface, and the satellite A on the tangent at P at a distance of 14000 km from O.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="186.2" cy="186.2" r="156.2" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="186.2" y1="186.2" x2="186.2" y2="30" stroke="currentColor" stroke-width="1.5"/><line x1="186.2" y1="30" x2="490" y2="30" class="ac" stroke-width="2.5"/><line x1="186.2" y1="186.2" x2="490" y2="30" class="mu" stroke-width="1" stroke-dasharray="4 3"/><polyline points="186.2,37 193.2,37 193.2,30" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="186.2" cy="186.2" r="3" class="ink"/><text x="177.7" y="199.2" class="t" text-anchor="end">O</text><circle cx="186.2" cy="30" r="3" class="ink"/><text x="182.1" y="23.2" class="t" text-anchor="middle">P</text><circle cx="490" cy="30" r="3" class="ink"/><text x="498.5" y="26" class="t" text-anchor="start">A</text><text x="178.2" y="112.6" class="t sm mu" text-anchor="end">6400 km</text><text x="338.1" y="25.5" class="t ac" text-anchor="middle">PA</text><text x="354.1" y="130.6" class="t sm mu" text-anchor="start">14000 km</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -13.8 537.6 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A sector of radius 21 cm with a sector of radius 10 cm cut out of it. The shaded part lies between the two arcs.">
+<title>A sector of radius 21 cm with a sector of radius 10 cm cut out of it. The shaded part lies between the two arcs.</title>
+<desc>Sector of angle 60 degrees and outer radius 21 cm with an inner sector of radius 10 cm removed, leaving a shaded band.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M141,205 L230,205 A170,170 0 0 0 145,57.8 L100.5,134.9 A81,81 0 0 1 141,205 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="60" y1="205" x2="141" y2="205" stroke="currentColor" stroke-width="1.5"/><line x1="60" y1="205" x2="100.5" y2="134.9" stroke="currentColor" stroke-width="1.5"/><circle cx="60" cy="205" r="3" class="ink"/><text x="54" y="221" class="t" text-anchor="end">O</text><path d="M90,205 A30,30 0 0 0 75,179" fill="none" class="mu" stroke-width="1"/><text x="96" y="193" class="t sm" text-anchor="start">60°</text><text x="115" y="221" class="t sm mu" text-anchor="start">10 cm</text><text x="94.5" y="131.4" class="t sm mu" text-anchor="end">21 cm</text><text x="171.9" y="140.4" class="t sm" text-anchor="middle">shaded part</text>
+</svg>

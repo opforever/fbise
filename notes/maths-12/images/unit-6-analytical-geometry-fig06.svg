@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -14.4 537.6 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure (ii): lines a , b , c , m , p , q crossing the line r at A , C and D .">
+<title>Figure (ii): lines a , b , c , m , p , q crossing the line r at A , C and D .</title>
+<desc>Line r with lines a, b, c through A, line m through C, and lines p, q through D</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="ex61q1ii-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><line x1="18.0" y1="120.0" x2="462.0" y2="120.0" stroke="currentColor" stroke-width="1.5" marker-start="url(#ex61q1ii-arr)" marker-end="url(#ex61q1ii-arr)"/><line x1="120.4" y1="190.6" x2="62.8" y2="30.6" stroke="currentColor" stroke-width="1.5" marker-start="url(#ex61q1ii-arr)" marker-end="url(#ex61q1ii-arr)"/><line x1="66.0" y1="189.1" x2="131.8" y2="32.4" stroke="currentColor" stroke-width="1.5" marker-start="url(#ex61q1ii-arr)" marker-end="url(#ex61q1ii-arr)"/><line x1="41.7" y1="165.3" x2="167.4" y2="58.5" stroke="currentColor" stroke-width="1.5" marker-start="url(#ex61q1ii-arr)" marker-end="url(#ex61q1ii-arr)"/><line x1="230.7" y1="206.7" x2="279.3" y2="33.3" stroke="currentColor" stroke-width="1.5" marker-start="url(#ex61q1ii-arr)" marker-end="url(#ex61q1ii-arr)"/><line x1="410.5" y1="204.7" x2="349.5" y2="35.3" stroke="currentColor" stroke-width="1.5" marker-start="url(#ex61q1ii-arr)" marker-end="url(#ex61q1ii-arr)"/><line x1="349.5" y1="204.7" x2="410.5" y2="35.3" stroke="currentColor" stroke-width="1.5" marker-start="url(#ex61q1ii-arr)" marker-end="url(#ex61q1ii-arr)"/><text x="454.0" y="110.0" class="t" font-style="italic">r</text><text x="48.8" y="34.6" class="t" font-style="italic">a</text><text x="137.8" y="36.4" class="t" font-style="italic">b</text><text x="173.4" y="62.5" class="t" font-style="italic">c</text><text x="285.3" y="37.3" class="t" font-style="italic">m</text><text x="335.5" y="39.3" class="t" font-style="italic">p</text><text x="416.5" y="39.3" class="t" font-style="italic">q</text><circle cx="95.0" cy="120.0" r="3" class="ink"/><text x="84" y="113" class="t" text-anchor="end">A</text><circle cx="255.0" cy="120.0" r="3" class="ink"/><text x="263.0" y="138.0" class="t">C</text><circle cx="380.0" cy="120.0" r="3" class="ink"/><text x="396" y="137" class="t">D</text>
+</svg>

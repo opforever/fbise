@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -13.8 537.6 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 4.1: axis of rotation. Every point of the rigid object (P1, P2, P3) moves in a circle, shown dashed, whose centre lies on the axis.">
+<title>Figure 4.1: axis of rotation. Every point of the rigid object (P1, P2, P3) moves in a circle, shown dashed, whose centre lies on the axis.</title>
+<desc>A rigid plate turning about a vertical axis, with three points moving on dashed circles about the axis</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="200" y1="14" x2="200" y2="214" stroke="currentColor" stroke-width="1.5"/><text x="212" y="24" class="t">Axis of rotation</text><ellipse cx="200" cy="120" rx="120" ry="30" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="200" cy="120" rx="40" ry="10" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 3"/><circle cx="162.4" cy="123.4" r="3.5" class="acf"/><text x="169.4" y="117.4" class="t">P<tspan dy="3" font-size="11">1</tspan></text><ellipse cx="200" cy="120" rx="75" ry="19" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 3"/><circle cx="265.0" cy="129.5" r="3.5" class="acf"/><text x="272.0" y="123.5" class="t">P<tspan dy="3" font-size="11">2</tspan></text><ellipse cx="200" cy="120" rx="108" ry="27" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 3"/><circle cx="297.9" cy="108.6" r="3.5" class="acf"/><text x="304.9" y="102.6" class="t">P<tspan dy="3" font-size="11">3</tspan></text><text x="330" y="180" class="t mu">Rigid object</text><line x1="328" y1="176" x2="300" y2="150" class="mu" stroke-width="1"/>
+</svg>

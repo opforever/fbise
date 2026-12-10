@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.6 582.4 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Maxwell&#x27;s demon: fast molecules pass from A to B and slow molecules from B to A, through the window that the demon guards.">
+<title>Maxwell&#x27;s demon: fast molecules pass from A to B and slow molecules from B to A, through the window that the demon guards.</title>
+<desc>Two containers joined by a partition with a small window. A demon at the window lets fast molecules pass from A to B and slow molecules from B to A.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="c11u01-q3-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<rect x="40" y="50" width="440" height="170" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="260" y1="50" x2="260" y2="100" stroke="currentColor" stroke-width="1.5"/>
+<line x1="260" y1="150" x2="260" y2="220" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="260" cy="125" r="8" fill="none" class="ac" stroke-width="2.5"/>
+<text x="236" y="129" class="t" text-anchor="end">Demon</text>
+<line x1="200" y1="108" x2="316" y2="108" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u01-q3-arr)"/>
+<line x1="316" y1="142" x2="200" y2="142" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u01-q3-arr)"/>
+<text x="326" y="112" class="t sm">fast molecules</text>
+<text x="326" y="146" class="t sm">slow molecules</text>
+<text x="150" y="244" class="t" text-anchor="middle">Container A</text>
+<text x="370" y="244" class="t" text-anchor="middle">Container B</text>
+
+</svg>

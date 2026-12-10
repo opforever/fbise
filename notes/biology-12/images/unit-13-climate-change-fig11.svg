@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12.48 582.4 232.96" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 13.8: Effect of invasive species on other species. Native species decline as the invader takes their resources.">
+<title>Figure 13.8: Effect of invasive species on other species. Native species decline as the invader takes their resources.</title>
+<desc>An invasive species box with arrows to three boxes, a snail, a fish and a dragonfly, each marked as declining.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u13-iv-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="170" y="18" width="180" height="40" rx="8" class="ac" fill="none" stroke-width="1.5"/><text x="260" y="43" class="t" text-anchor="middle">invasive species</text><line x1="260" y1="60" x2="95" y2="128" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u13-iv-a)"/><rect x="23" y="130" width="144" height="40" rx="8" stroke="currentColor" fill="none" stroke-width="1.5"/><text x="95" y="155" class="t" text-anchor="middle">snail declines</text><line x1="260" y1="60" x2="260" y2="128" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u13-iv-a)"/><rect x="188" y="130" width="144" height="40" rx="8" stroke="currentColor" fill="none" stroke-width="1.5"/><text x="260" y="155" class="t" text-anchor="middle">fish declines</text><line x1="260" y1="60" x2="425" y2="128" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u13-iv-a)"/><rect x="353" y="130" width="144" height="40" rx="8" stroke="currentColor" fill="none" stroke-width="1.5"/><text x="425" y="155" class="t" text-anchor="middle">dragonfly declines</text><text x="260" y="196" class="t sm mu" text-anchor="middle">native species lose out in the competition for resources</text>
+</svg>

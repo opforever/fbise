@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -18.72 537.6 349.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 21.15: from radiation absorbed to cell damage. The DNA damage (accent) is the step at which the harm can become permanent.">
+<title>Figure 21.15: from radiation absorbed to cell damage. The DNA damage (accent) is the step at which the harm can become permanent.</title>
+<desc>A flow chart. Radiation absorbed by a cell ionizes water, which forms hydroxyl radicals. These damage DNA, which can cause cell death or a mutation that may lead to cancer.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u21-lq7-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="130" y="14" width="220" height="36" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="240" y="37" class="t" text-anchor="middle">Radiation absorbed by a cell</text><line x1="240" y1="50" x2="240" y2="72" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u21-lq7-ink)"/><rect x="130" y="72" width="220" height="36" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="240" y="95" class="t" text-anchor="middle">Water molecules ionized</text><line x1="240" y1="108" x2="240" y2="130" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u21-lq7-ink)"/><rect x="130" y="130" width="220" height="36" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="240" y="153" class="t" text-anchor="middle">Hydroxyl radicals (OH) form</text><line x1="240" y1="166" x2="240" y2="188" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u21-lq7-ink)"/><rect x="130" y="188" width="220" height="36" rx="8" fill="none" class="ac" stroke-width="1.5"/><text x="240" y="211" class="t ac" text-anchor="middle">DNA damaged</text><line x1="210" y1="224" x2="120" y2="262" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u21-lq7-ink)"/><line x1="270" y1="224" x2="360" y2="262" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u21-lq7-ink)"/><rect x="10" y="262" width="220" height="36" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="120" y="285" class="t" text-anchor="middle">Cell death</text><rect x="250" y="262" width="220" height="36" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="360" y="285" class="t" text-anchor="middle">Mutation, may lead to cancer</text>
+</svg>

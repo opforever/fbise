@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -16.8 627.2 313.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The mole links mass, number of particles, gas volume at STP and the volume of a solution. Convert to moles first, then out to the quantity asked for.">
+<title>The mole links mass, number of particles, gas volume at STP and the volume of a solution. Convert to moles first, then out to the quantity asked for.</title>
+<desc>Moles at the centre with four pairs of arrows: to and from mass in grams (multiply or divide by molar mass), number of particles (multiply or divide by 6.023 times 10 to the 23), volume of a gas at STP (multiply or divide by 22.414 cubic decimetres per mole) and volume of solution (divide or multiply by molarity).</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="m11u04-molemap-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="225" y="118" width="110" height="44" rx="8" fill="none" class="ac" stroke-width="2.5"/><text x="280" y="145" class="t ac" text-anchor="middle">moles, n</text><rect x="195" y="16" width="170" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="280" y="43" class="t" text-anchor="middle">mass (g)</text><rect x="195" y="220" width="170" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="280" y="247" class="t" text-anchor="middle">gas volume at STP (dm³)</text><rect x="8" y="118" width="120" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="68" y="136" class="t" text-anchor="middle">number of</text><text x="68" y="153" class="t" text-anchor="middle">particles</text><rect x="432" y="118" width="120" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="492" y="136" class="t" text-anchor="middle">volume of</text><text x="492" y="153" class="t" text-anchor="middle">solution (dm³)</text><path d="M265,116 L265,62" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u04-molemap-arr)"/><path d="M295,62 L295,116" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u04-molemap-arr)"/><text x="259" y="92" class="t sm" text-anchor="end">× molar mass (g/mol)</text><text x="301" y="92" class="t sm">÷ molar mass (g/mol)</text><path d="M265,164 L265,218" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u04-molemap-arr)"/><path d="M295,218 L295,164" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u04-molemap-arr)"/><text x="259" y="196" class="t sm" text-anchor="end">× 22.414 dm³/mol</text><text x="301" y="196" class="t sm">÷ 22.414 dm³/mol</text><path d="M223,132 L130,132" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u04-molemap-arr)"/><path d="M130,148 L223,148" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u04-molemap-arr)"/><text x="176" y="124" class="t sm" text-anchor="middle">× 6.023×10²³</text><text x="176" y="170" class="t sm" text-anchor="middle">÷ 6.023×10²³</text><path d="M337,132 L430,132" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u04-molemap-arr)"/><path d="M430,148 L337,148" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u04-molemap-arr)"/><text x="384" y="124" class="t sm" text-anchor="middle">÷ molarity</text><text x="384" y="170" class="t sm" text-anchor="middle">× molarity</text>
+</svg>

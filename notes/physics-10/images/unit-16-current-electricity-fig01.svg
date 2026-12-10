@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.92 582.4 259.84" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 16.1: Electric current in a simple circuit. The cell is the energy source, the bulb is the load and the coloured arrows show the flow of electrons in the connecting wires.">
+<title>Figure 16.1: Electric current in a simple circuit. The cell is the energy source, the bulb is the load and the coloured arrows show the flow of electrons in the connecting wires.</title>
+<desc>A rectangular circuit with a cell at the top and a bulb at the bottom, with arrows showing electrons flowing from the negative terminal round the wires to the positive terminal.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<marker id="p10u16-ec-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><line x1="70" y1="50" x2="255" y2="50" stroke="currentColor" stroke-width="1.5"/><line x1="255" y1="36" x2="255" y2="64" stroke="currentColor" stroke-width="2.5"/><line x1="265" y1="42" x2="265" y2="58" stroke="currentColor" stroke-width="2.5"/><line x1="265" y1="50" x2="450" y2="50" stroke="currentColor" stroke-width="1.5"/><line x1="450" y1="50" x2="450" y2="180" stroke="currentColor" stroke-width="1.5"/><line x1="450" y1="180" x2="274" y2="180" stroke="currentColor" stroke-width="1.5"/><circle cx="260" cy="180" r="14" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="250" y1="170" x2="270" y2="190" stroke="currentColor" stroke-width="1.5"/><line x1="250" y1="190" x2="270" y2="170" stroke="currentColor" stroke-width="1.5"/><line x1="246" y1="180" x2="70" y2="180" stroke="currentColor" stroke-width="1.5"/><line x1="70" y1="180" x2="70" y2="50" stroke="currentColor" stroke-width="1.5"/><text x="243" y="42" class="t" text-anchor="middle">+</text><text x="277" y="42" class="t" text-anchor="middle">−</text><line x1="330" y1="34" x2="390" y2="34" class="ac" stroke-width="1.5" marker-end="url(#p10u16-ec-a)"/><text x="398" y="38" class="t ac" text-anchor="start">flow of electrons</text><line x1="480" y1="95" x2="480" y2="135" class="ac" stroke-width="1.5" marker-end="url(#p10u16-ec-a)"/><line x1="400" y1="205" x2="340" y2="205" class="ac" stroke-width="1.5" marker-end="url(#p10u16-ec-a)"/><line x1="40" y1="135" x2="40" y2="95" class="ac" stroke-width="1.5" marker-end="url(#p10u16-ec-a)"/><text x="260" y="28" class="t" text-anchor="middle">cell (energy source)</text><text x="260" y="226" class="t" text-anchor="middle">bulb (load)</text><text x="80" y="118" class="t sm mu" text-anchor="start">connecting wire</text>
+</svg>

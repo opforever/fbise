@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -13.92 627.2 259.84" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Response of the equilibrium \ce{CO2 + H2 &lt;=&gt; CO + H2O} when \ce{H2} is added at t_1 . The \ce{H2} curve (accent) jumps up, then falls as the forward reaction uses it. The sketch shows the shape only.">
+<title>Response of the equilibrium \ce{CO2 + H2 &lt;=&gt; CO + H2O} when \ce{H2} is added at t_1 . The \ce{H2} curve (accent) jumps up, then falls as the forward reaction uses it. The sketch shows the shape only.</title>
+<desc>Concentration against time. Four lines are horizontal until a time marked t1, where hydrogen is added and its line jumps upwards. After t1 hydrogen falls partly back, carbon dioxide falls, and carbon monoxide and water vapour rise, then all lines become horizontal again at new levels.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u08-xadd-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="c11u08-xadd-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><path d="M50,206 L50,14" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u08-xadd-a)"/><path d="M50,206 L544,206" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u08-xadd-a)"/><text x="60" y="22" class="t" text-anchor="start">Concentration</text><text x="540" y="224" class="t" text-anchor="end">Time</text><text x="200" y="224" class="t" text-anchor="middle">t₁</text><path class="mu" d="M200,66 L200,206" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3"/><path class="ac" d="M200,30 L200,56" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u08-xadd-b)"/><text x="208" y="40" class="t ac" text-anchor="start">H₂ added</text><path d="M50,100 L200,100 C230,100 250,114 290,114 L520,114" fill="none" stroke="currentColor" stroke-width="1.5"/><path class="ac" d="M50,140 L200,140 L200,66 C225,70 245,80 290,80 L520,80" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M50,168 L200,168 C230,168 250,154 290,154 L520,154" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 3"/><text x="58" y="94" class="t" text-anchor="start">[CO₂]</text><text x="58" y="134" class="t ac" text-anchor="start">[H₂]</text><text x="58" y="162" class="t" text-anchor="start">[CO] = [H₂O]</text><text x="300" y="106" class="t" text-anchor="start">[CO₂] falls</text><text x="300" y="72" class="t ac" text-anchor="start">[H₂] falls back but stays high</text><text x="300" y="146" class="t" text-anchor="start">[CO] and [H₂O] rise</text>
+</svg>

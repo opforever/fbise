@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -12 537.6 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The angle \theta=\angle BDC (accent) is wanted. Figures are sketches and not drawn to scale.">
+<title>The angle \theta=\angle BDC (accent) is wanted. Figures are sketches and not drawn to scale.</title>
+<desc>Parallelogram ABCD with BD 20 cm, DC 15 cm and angle C 120 degrees</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polygon points="53.6,166.0 350.2,166.0 426.4,34.0 129.8,34.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><line x1="53.6" y1="166.0" x2="426.4" y2="34.0" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/><text class="t" x="45.6" y="182.0" text-anchor="end">D</text><text class="t" x="358.2" y="182.0" text-anchor="start">C</text><text class="t" x="434.4" y="30.0" text-anchor="start">B</text><text class="t" x="121.8" y="30.0" text-anchor="end">A</text><path d="M324.2,166.0 A26,26 0 0 1 363.2,143.5" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="327.2" y="130.2" text-anchor="middle">120°</text><path d="M93.6,166.0 A40,40 0 0 0 91.3,152.7" fill="none" stroke="currentColor" stroke-width="1" class="ac"/><text class="t sm ac" x="110.7" y="160.2" text-anchor="middle">θ</text><text class="t" x="234.0" y="88.0" text-anchor="end">20 cm</text><text class="t" x="201.9" y="184.0" text-anchor="middle">15 cm</text>
+</svg>

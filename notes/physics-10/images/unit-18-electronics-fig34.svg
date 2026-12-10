@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -7.8 537.6 145.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gate for question 12: an AND-shaped body with a small circle at the output.">
+<title>Gate for question 12: an AND-shaped body with a small circle at the output.</title>
+<desc>A two-input gate with an AND-shaped body and a small circle at the output, with inputs A and B and output X.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M150,30 H195 A45,45 0 0 1 195,110 H150 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="246" cy="70" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="96" y1="45" x2="150" y2="45" stroke="currentColor" stroke-width="1.5"/><line x1="96" y1="95" x2="150" y2="95" stroke="currentColor" stroke-width="1.5"/><line x1="252" y1="70" x2="300" y2="70" stroke="currentColor" stroke-width="1.5"/><text x="72" y="49" class="t">A</text><text x="72" y="99" class="t">B</text><text x="312" y="74" class="t">X</text>
+</svg>

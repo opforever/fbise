@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -18 604.8 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The hydrological cycle. Water evaporates from the sea and from plants, condenses into clouds, falls as precipitation, and returns to the sea as runoff and groundwater.">
+<title>The hydrological cycle. Water evaporates from the sea and from plants, condenses into clouds, falls as precipitation, and returns to the sea as runoff and groundwater.</title>
+<desc>A mountain and a slope of land beside the sea, with the Sun, a cloud, rain falling on the land, an evaporation arrow from the sea, a transpiration arrow from a tree, runoff along the ground, infiltration into the ground and groundwater flowing to the sea.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="fwc-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="fwc-aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><path d="M0,300 L0,175 L50,120 L95,70 L140,118 L200,168 L330,205 L330,300 Z" stroke="currentColor" fill="none" stroke-width="1.5"/><polygon points="80,86 95,70 110,86 102,82 95,88 88,82" class="soft" stroke="currentColor" stroke-width="1"/><rect x="330.0" y="205.0" width="210.0" height="95.0" rx="0" class="soft"/><path d="M330,205 q10,-5 20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t10,0" stroke="currentColor" fill="none" stroke-width="1"/><circle cx="495.0" cy="42.0" r="15" class="muf"/><path d="M514.0,42.0 L520.0,42.0 M508.4,55.4 L512.7,59.7 M495.0,61.0 L495.0,67.0 M481.6,55.4 L477.3,59.7 M476.0,42.0 L470.0,42.0 M481.6,28.6 L477.3,24.3 M495.0,23.0 L495.0,17.0 M508.4,28.6 L512.7,24.3" class="mu" fill="none" stroke-width="1.5"/><path d="M160,76 A16,16 0 0 1 164,46 A22,22 0 0 1 204,34 A20,20 0 0 1 240,44 A17,17 0 0 1 242,76 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="210.0" y="22.0" class="t sm" text-anchor="middle">condensation (clouds form)</text><path d="M172.0,82 L165.0,104 M188.0,82 L181.0,104 M204.0,82 L197.0,104 M220.0,82 L213.0,104" class="ac" fill="none" stroke-width="1.5" stroke-dasharray="4 3"/><text x="226.0" y="112.0" class="t sm ac">precipitation (P)</text><path d="M430,198 Q420,110 300,70" class="ac" fill="none" stroke-width="1.5" marker-end="url(#fwc-aa)"/><text x="432.0" y="150.0" class="t sm ac">evaporation (E)</text><line x1="265.0" y1="186.0" x2="265.0" y2="170.0" stroke="currentColor" stroke-width="1.5"/><circle cx="265.0" cy="160.0" r="11" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="265.0" y1="146.0" x2="265.0" y2="119.0" class="ac" stroke-width="1.5" marker-end="url(#fwc-aa)"/><text x="273.0" y="134.0" class="t sm">transpiration</text><line x1="283.0" y1="187.0" x2="324.0" y2="199.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#fwc-a)"/><text x="284.0" y="180.0" class="t sm">runoff (Q)</text><line x1="175.0" y1="152.0" x2="175.0" y2="242.0" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#fwc-a)"/><text x="182.0" y="214.0" class="t sm">infiltration</text><line x1="22.0" y1="256.0" x2="326.0" y2="256.0" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#fwc-a)"/><text x="22.0" y="272.0" class="t sm">groundwater flows slowly to the sea</text><text x="22.0" y="292.0" class="t sm mu">storage (ΔS): soil water, groundwater, lakes</text><text x="470.0" y="262.0" class="t" text-anchor="middle">sea</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -12.6 604.8 235.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure: external digestion by a fungal hypha, in four stages.">
+<title>Figure: external digestion by a fungal hypha, in four stages.</title>
+<desc>A hypha grows onto food, releases enzymes, the food is broken down and the products are absorbed.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u07-long7-nut" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="currentColor" stroke="none"/></marker></defs><text x="70" y="22" class="t" text-anchor="middle">1. Growth</text><rect x="20" y="140" width="100" height="34" rx="4" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="70" y="196" class="t sm" text-anchor="middle">food</text><text x="205" y="22" class="t" text-anchor="middle">2. Secretion</text><rect x="155" y="140" width="100" height="34" rx="4" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="205" y="196" class="t sm" text-anchor="middle">food</text><text x="340" y="22" class="t" text-anchor="middle">3. Digestion</text><rect x="290" y="140" width="100" height="34" rx="4" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="340" y="196" class="t sm" text-anchor="middle">food</text><text x="475" y="22" class="t" text-anchor="middle">4. Absorption</text><rect x="425" y="140" width="100" height="34" rx="4" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="475" y="196" class="t sm" text-anchor="middle">food</text><line x1="70" y1="40" x2="70" y2="140" stroke="currentColor" stroke-width="1.5"/><line x1="70" y1="90" x2="54" y2="74" stroke="currentColor" stroke-width="1"/><line x1="70" y1="110" x2="86" y2="96" stroke="currentColor" stroke-width="1"/><line x1="70" y1="130" x2="56" y2="116" stroke="currentColor" stroke-width="1"/><line x1="205" y1="40" x2="205" y2="118" stroke="currentColor" stroke-width="1.5"/><circle cx="183" cy="126" r="4" class="acf"/><circle cx="205" cy="126" r="4" class="acf"/><circle cx="227" cy="126" r="4" class="acf"/><text x="213" y="112" class="t sm">enzymes</text><line x1="340" y1="40" x2="340" y2="118" stroke="currentColor" stroke-width="1.5"/><circle cx="310" cy="152" r="3" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="326" cy="160" r="3" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="342" cy="152" r="3" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="358" cy="162" r="3" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="318" cy="166" r="3" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="350" cy="168" r="3" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="368" cy="152" r="3" fill="none" stroke="currentColor" stroke-width="1"/><line x1="475" y1="40" x2="475" y2="100" stroke="currentColor" stroke-width="1.5"/><line x1="451" y1="136" x2="451" y2="104" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u07-long7-nut)"/><line x1="475" y1="136" x2="475" y2="104" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u07-long7-nut)"/><line x1="499" y1="136" x2="499" y2="104" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u07-long7-nut)"/>
+</svg>

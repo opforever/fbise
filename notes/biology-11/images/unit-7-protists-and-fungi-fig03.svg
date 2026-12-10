@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.4 582.4 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.1(b): Entamoeba histolytica , a parasitic amoeba, showing ectoplasm, endoplasm, ingested red blood cells (RBC), nucleus and nucleolus.">
+<title>Figure 7.1(b): Entamoeba histolytica , a parasitic amoeba, showing ectoplasm, endoplasm, ingested red blood cells (RBC), nucleus and nucleolus.</title>
+<desc>Labelled drawing of Entamoeba histolytica: rounded cell with a small pseudopodium, outer ectoplasm, inner endoplasm with vacuoles containing ingested red blood cells, and a nucleus with a nucleolus.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u07-entamoeba-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><path d="M227.9,56.1 A90,90 0 1,1 193.3,38.1 C196,12 238,18 227.9,56.1 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="170" cy="125" r="78" fill="none" class="mu" stroke-width="1"/><circle cx="130" cy="85" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="205" cy="95" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="125" cy="170" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="215" cy="160" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="215" cy="160" r="2.5" class="muf"/><circle cx="180" cy="190" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="215" cy="125" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="160" cy="135" r="13" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="160" cy="135" r="3.5" class="ink"/><text x="296" y="35" class="t ac" text-anchor="start">Pseudopodium</text><line x1="292" y1="32" x2="232" y2="34" class="ac" stroke-width="1"/><text x="296" y="80" class="t" text-anchor="start">Ectoplasm</text><line x1="292" y1="77" x2="246" y2="88" class="mu" stroke-width="1"/><text x="296" y="120" class="t" text-anchor="start">Endoplasm</text><line x1="292" y1="117" x2="225" y2="118" class="mu" stroke-width="1"/><text x="296" y="160" class="t" text-anchor="start">Ingested RBC</text><line x1="292" y1="157" x2="222" y2="160" class="mu" stroke-width="1"/><text x="296" y="200" class="t" text-anchor="start">Nucleus</text><line x1="292" y1="197" x2="170" y2="142" class="mu" stroke-width="1"/><text x="68" y="70" class="t" text-anchor="end">Nucleolus</text><line x1="72" y1="67" x2="157" y2="132" class="mu" stroke-width="1"/>
+</svg>

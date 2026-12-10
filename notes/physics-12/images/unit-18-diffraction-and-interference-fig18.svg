@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -18.3 582.4 341.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ripple tank arrangement with two dippers driven by one motor.">
+<title>Ripple tank arrangement with two dippers driven by one motor.</title>
+<desc>Side view of a ripple tank with a lamp above, two dippers on a vibrator bar and white paper below.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><clipPath id="l1-app-clip"><rect x="0" y="0" width="520" height="305"/></clipPath></defs><g clip-path="url(#l1-app-clip)"><circle cx="260" cy="28" r="11" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="260" y1="6" x2="260" y2="17" stroke="currentColor" stroke-width="1.5"/><text x="280" y="26" class="t">lamp</text><line x1="252" y1="38" x2="150" y2="250" class="mu" stroke-width="1" stroke-dasharray="4 4"/><line x1="268" y1="38" x2="370" y2="250" class="mu" stroke-width="1" stroke-dasharray="4 4"/><rect x="110" y="128" width="300" height="28" class="soft"/><polyline points="110,128 113,130 116,130.4 119,128.8 122,126.5 125,125.5 128,126.5 131,128.8 134,130.4 137,130 140,128 143,126 146,125.6 149,127.2 152,129.5 155,130.5 158,129.5 161,127.2 164,125.6 167,126 170,128 173,130 176,130.4 179,128.8 182,126.5 185,125.5 188,126.5 191,128.8 194,130.4 197,130 200,128 203,126 206,125.6 209,127.2 212,129.5 215,130.5 218,129.5 221,127.2 224,125.6 227,126 230,128 233,130 236,130.4 239,128.8 242,126.5 245,125.5 248,126.5 251,128.8 254,130.4 257,130 260,128 263,126 266,125.6 269,127.2 272,129.5 275,130.5 278,129.5 281,127.2 284,125.6 287,126 290,128 293,130 296,130.4 299,128.8 302,126.5 305,125.5 308,126.5 311,128.8 314,130.4 317,130 320,128 323,126 326,125.6 329,127.2 332,129.5 335,130.5 338,129.5 341,127.2 344,125.6 347,126 350,128 353,130 356,130.4 359,128.8 362,126.5 365,125.5 368,126.5 371,128.8 374,130.4 377,130 380,128 383,126 386,125.6 389,127.2 392,129.5 395,130.5 398,129.5 401,127.2 404,125.6 407,126 410,128" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="110,110 110,156 410,156 410,110" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="125" y1="156" x2="125" y2="262" stroke="currentColor" stroke-width="1.5"/><line x1="395" y1="156" x2="395" y2="262" stroke="currentColor" stroke-width="1.5"/><line x1="215" y1="95" x2="305" y2="95" stroke="currentColor" stroke-width="3"/><rect x="244" y="80" width="32" height="15" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="260" y1="60" x2="260" y2="80" stroke="currentColor" stroke-width="1.5"/><line x1="228" y1="95" x2="228" y2="124" stroke="currentColor" stroke-width="1.5"/><circle cx="228" cy="126" r="3.5" class="acf"/><line x1="292" y1="95" x2="292" y2="124" stroke="currentColor" stroke-width="1.5"/><circle cx="292" cy="126" r="3.5" class="acf"/><text x="222" y="146" class="t sm">S₁</text><text x="286" y="146" class="t sm">S₂</text><rect x="130" y="262" width="260" height="12" fill="none" stroke="currentColor" stroke-width="1"/><rect x="130" y="262" width="10" height="12" class="ink"/><rect x="170" y="262" width="10" height="12" class="ink"/><rect x="210" y="262" width="10" height="12" class="ink"/><rect x="250" y="262" width="10" height="12" class="ink"/><rect x="290" y="262" width="10" height="12" class="ink"/><rect x="330" y="262" width="10" height="12" class="ink"/><rect x="370" y="262" width="10" height="12" class="ink"/><text x="312" y="76" class="t sm">vibrator (motor)</text><text x="260" y="114" class="t sm" text-anchor="middle">dippers</text><text x="420" y="136" class="t sm">water</text><text x="420" y="160" class="t sm">glass bottom</text><text x="260" y="296" class="t sm" text-anchor="middle">white paper: bright and dark bands (shadow of the pattern)</text></g>
+</svg>

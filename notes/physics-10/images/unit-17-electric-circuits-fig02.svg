@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -12.6 537.6 235.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 17.2(b): The circuit diagram of a physical circuit made of a cell ( ε ), a resistor R and a capacitor C . Wires become straight lines and every component becomes its symbol.">
+<title>Figure 17.2(b): The circuit diagram of a physical circuit made of a cell ( ε ), a resistor R and a capacitor C . Wires become straight lines and every component becomes its symbol.</title>
+<desc>A rectangular circuit diagram with a cell on the left branch, a zigzag resistor R in the middle branch and a capacitor C in the right branch, all joined by straight lines.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polyline points="110,40 390,40" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="110,160 390,160" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="110,40 110,86" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="97" y1="90" x2="123" y2="90" stroke="currentColor" stroke-width="1.5"/><line x1="103" y1="98" x2="117" y2="98" stroke="currentColor" stroke-width="2.5"/><line x1="110" y1="98" x2="110" y2="106" stroke="currentColor" stroke-width="1.5"/><line x1="97" y1="106" x2="123" y2="106" stroke="currentColor" stroke-width="1.5"/><line x1="103" y1="114" x2="117" y2="114" stroke="currentColor" stroke-width="2.5"/><polyline points="110,114 110,160" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="250,40 250,59.2 243,62.6 257,69.4 243,76.2 257,83 243,89.8 257,96.6 243,103.4 257,110.2 243,117 257,123.8 243,130.6 257,137.4 250,140.8 250,160" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="390,40 390,96" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="378" y1="96" x2="402" y2="96" stroke="currentColor" stroke-width="2.5"/><line x1="378" y1="104" x2="402" y2="104" stroke="currentColor" stroke-width="2.5"/><polyline points="390,104 390,160" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="250" cy="40" r="3" class="ink"/><circle cx="250" cy="160" r="3" class="ink"/><text x="92" y="106" class="t" text-anchor="end">ε</text><text x="272" y="104" class="t">R</text><text x="412" y="104" class="t">C</text><text x="130" y="98" class="t sm">+</text><text x="250" y="196" class="t sm mu" text-anchor="middle">cell, resistor and capacitor in parallel</text>
+</svg>

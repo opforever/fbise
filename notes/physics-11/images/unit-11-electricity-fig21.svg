@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -15 560 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The circuit of Assignment 11.5: a 10\,\mathrm{V} cell in the left branch, a 2\,\Omega resistor in the middle branch, and a 6\,\mathrm{V} cell with a 1\,\Omega resistor on the right. The longer plate of each cell (here the upper one) is its positive terminal; the loop currents are taken anticlockwise as in the book&#x27;s figure.">
+<title>The circuit of Assignment 11.5: a 10\,\mathrm{V} cell in the left branch, a 2\,\Omega resistor in the middle branch, and a 6\,\mathrm{V} cell with a 1\,\Omega resistor on the right. The longer plate of each cell (here the upper one) is its positive terminal; the loop currents are taken anticlockwise as in the book&#x27;s figure.</title>
+<desc>A circuit with a 10 V cell on the left, a 2 ohm resistor in the middle branch, and a 6 V cell and 1 ohm resistor on the right. Loop 1 and loop 2 are marked with anticlockwise arrows.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u11-fas115-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><polyline points="80,50 440,50 440,98" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="80,50 80,118" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="66" y1="118" x2="94" y2="118" stroke="currentColor" stroke-width="1.5"/><line x1="72" y1="132" x2="88" y2="132" stroke="currentColor" stroke-width="3.2"/><polyline points="80,132 80,200 320,200" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="280,50 280,85" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="280,85 280,99 272,101.167 288,105.5 272,109.833 288,114.167 272,118.5 288,122.833 272,127.167 288,131.5 272,135.833 288,140.167 272,144.5 288,148.833 280,151 280,165" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="280,165 280,200" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="426" y1="98" x2="454" y2="98" stroke="currentColor" stroke-width="1.5"/><line x1="432" y1="112" x2="448" y2="112" stroke="currentColor" stroke-width="3.2"/><polyline points="440,112 440,200 400,200" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="320,200 334,200 336.167,192 340.5,208 344.833,192 349.167,208 353.5,192 357.833,208 362.167,192 366.5,208 370.833,192 375.167,208 379.5,192 383.833,208 386,200 400,200" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="280" cy="50" r="3.5" class="ink"/><circle cx="280" cy="200" r="3.5" class="ink"/><path d="M198.4,140.4 A24,24 0 1 0 164.6,143.4" class="ac" fill="none" stroke-width="1.5" marker-end="url(#p11u11-fas115-ac)"/><text x="180" y="129" class="t ac" text-anchor="middle">1</text><path d="M378.4,140.4 A24,24 0 1 0 344.6,143.4" class="ac" fill="none" stroke-width="1.5" marker-end="url(#p11u11-fas115-ac)"/><text x="360" y="129" class="t ac" text-anchor="middle">2</text><text x="62" y="129" class="t" text-anchor="end">10 V</text><text x="298" y="129" class="t" text-anchor="start">2 Ω</text><text x="462" y="109" class="t" text-anchor="start">6 V</text><text x="360" y="230" class="t" text-anchor="middle">1 Ω</text>
+</svg>

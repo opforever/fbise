@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33 -9.84 616 183.68" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The flow of genetic information: DNA copies itself (replication), is copied into mRNA (transcription), and the mRNA is decoded into a protein (translation).">
+<title>The flow of genetic information: DNA copies itself (replication), is copied into mRNA (transcription), and the mRNA is decoded into a protein (translation).</title>
+<desc>Three boxes DNA, mRNA and protein joined by arrows labelled transcription and translation, with a curved arrow on DNA labelled replication.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="cd-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="20.0" y="66.0" width="120.0" height="44.0" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="80.0" y="86.0" class="t" text-anchor="middle">DNA</text><text x="80.0" y="101.0" class="t sm mu" text-anchor="middle">(in nucleus)</text><rect x="214.0" y="66.0" width="112.0" height="44.0" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270.0" y="86.0" class="t" text-anchor="middle">mRNA</text><text x="270.0" y="101.0" class="t sm mu" text-anchor="middle">(copy of a gene)</text><rect x="400.0" y="66.0" width="130.0" height="44.0" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="465.0" y="86.0" class="t" text-anchor="middle">protein</text><text x="465.0" y="101.0" class="t sm mu" text-anchor="middle">(polypeptide)</text><line x1="140.0" y1="88.0" x2="210.0" y2="88.0" stroke-width="1.5" stroke="currentColor" marker-end="url(#cd-arr)"/><line x1="326.0" y1="88.0" x2="396.0" y2="88.0" stroke-width="1.5" stroke="currentColor" marker-end="url(#cd-arr)"/><text x="175.0" y="58.0" class="t sm ac" text-anchor="middle">transcription</text><text x="362.0" y="58.0" class="t sm ac" text-anchor="middle">translation</text><text x="270.0" y="136.0" class="t sm" text-anchor="middle">transcription: RNA polymerase copies one DNA strand into mRNA</text><text x="270.0" y="154.0" class="t sm" text-anchor="middle">translation: at a ribosome, tRNA brings amino acids in codon order</text><path d="M52,66 C30,14 110,14 100,62" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#cd-arr)"/><text x="80.0" y="18.0" class="t sm ac" text-anchor="middle">replication</text>
+</svg>

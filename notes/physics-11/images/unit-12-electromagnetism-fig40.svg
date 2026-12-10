@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -17.4 537.6 324.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 12.19 (c): Two wires carrying currents in the same direction attract each other. F_{12} is the force on wire 2 due to wire 1, and F_{21} the force on wire 1 due to wire 2.">
+<title>Figure 12.19 (c): Two wires carrying currents in the same direction attract each other. F_{12} is the force on wire 2 due to wire 1, and F_{21} the force on wire 1 due to wire 2.</title>
+<desc>Two vertical parallel wires with upward currents, circular field lines around each and arrows showing the attractive forces between them.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u12-tw-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u12-tw-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p11u12-tw-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="mu"/></marker></defs><line x1="170" y1="40" x2="170" y2="270" stroke="currentColor" stroke-width="2.5"/><line x1="310" y1="40" x2="310" y2="270" stroke="currentColor" stroke-width="2.5"/><line x1="170" y1="230" x2="170" y2="190" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u12-tw-k)"/><line x1="310" y1="230" x2="310" y2="190" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u12-tw-k)"/><text class="t" x="156" y="210" text-anchor="end">I1</text><text class="t" x="324" y="210">I2</text><circle cx="170" cy="150" r="50" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 3"/><circle cx="310" cy="150" r="50" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 3"/><text class="t" x="120" y="88" text-anchor="middle">B<tspan baseline-shift="sub" font-size="11">1</tspan></text><text class="t" x="360" y="88" text-anchor="middle">B<tspan baseline-shift="sub" font-size="11">2</tspan></text><line x1="310" y1="150" x2="232" y2="150" class="ac" stroke-width="1.5" marker-end="url(#p11u12-tw-a)"/><text class="t ac" x="274" y="142" text-anchor="middle">F</text><text class="t sm" x="274" y="164" text-anchor="middle">12</text><line x1="170" y1="150" x2="212" y2="150" class="ac" stroke-width="1.5" marker-end="url(#p11u12-tw-a)"/><text class="t ac" x="206" y="142" text-anchor="middle">F</text><text class="t sm" x="206" y="164" text-anchor="middle">21</text><line x1="170" y1="92" x2="310" y2="92" class="mu" stroke-width="1" marker-start="url(#p11u12-tw-m)" marker-end="url(#p11u12-tw-m)"/><text class="t sm mu" x="240" y="82" text-anchor="middle">r</text><text class="t sm mu" x="20" y="24">Currents in the same direction: attraction</text>
+</svg>

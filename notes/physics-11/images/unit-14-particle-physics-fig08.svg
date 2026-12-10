@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -11.4 582.4 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 14.7: Left, a baryon (three quarks); right, a meson (a quark and an anti-quark).">
+<title>Figure 14.7: Left, a baryon (three quarks); right, a meson (a quark and an anti-quark).</title>
+<desc>A baryon drawn as a circle holding three quarks and a meson drawn as a circle holding a quark and an anti-quark.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="130" y="18" class="t" text-anchor="middle" font-weight="550">Baryon</text><circle cx="130" cy="84" r="52" fill="none" class="mu" stroke-width="1"/><circle cx="130" cy="58" r="13" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="130" y="62" class="t" text-anchor="middle">q</text><circle cx="106" cy="102" r="13" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="106" y="106" class="t" text-anchor="middle">q</text><circle cx="154" cy="102" r="13" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="154" y="106" class="t" text-anchor="middle">q</text><text x="130" y="166" class="t sm" text-anchor="middle">three quarks</text><text x="390" y="18" class="t" text-anchor="middle" font-weight="550">Meson</text><circle cx="390" cy="84" r="52" fill="none" class="mu" stroke-width="1"/><circle cx="368" cy="84" r="13" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="368" y="88" class="t" text-anchor="middle">q</text><circle cx="412" cy="84" r="13" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="412" y="88" class="t" text-anchor="middle">q̄</text><text x="390" y="166" class="t sm" text-anchor="middle">a quark and an anti-quark</text>
+</svg>

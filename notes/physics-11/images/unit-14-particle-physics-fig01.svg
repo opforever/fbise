@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -8.16 582.4 152.32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two successive alpha decays starting from radium-226. Each decay lowers A by 4 and Z by 2 . The final nucleus is shown in accent.">
+<title>Two successive alpha decays starting from radium-226. Each decay lowers A by 4 and Z by 2 . The final nucleus is shown in accent.</title>
+<desc>Three boxes joined by arrows: radium-226 with A 226 and Z 88, radon-222 with A 222 and Z 86, polonium-218 with A 218 and Z 84, each arrow marked emit alpha</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u14-xchain-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u14-xchain-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="20" y="40" width="120" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="80" y="63" class="t" text-anchor="middle">radium-226</text><text x="80" y="83" class="t sm" text-anchor="middle">A = 226, Z = 88</text><rect x="200" y="40" width="120" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="63" class="t" text-anchor="middle">radon-222</text><text x="260" y="83" class="t sm" text-anchor="middle">A = 222, Z = 86</text><rect x="380" y="40" width="120" height="56" rx="8" fill="none" class="ac" stroke-width="2.5"/><text x="440" y="63" class="t" text-anchor="middle">polonium-218</text><text x="440" y="83" class="t sm" text-anchor="middle">A = 218, Z = 84</text><line x1="146" y1="68" x2="194" y2="68" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u14-xchain-a)"/><text x="170" y="58" class="t sm" text-anchor="middle">emit α</text><line x1="326" y1="68" x2="374" y2="68" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u14-xchain-a)"/><text x="350" y="58" class="t sm" text-anchor="middle">emit α</text><text x="260" y="124" class="t sm mu" text-anchor="middle">total change: A falls by 8, Z falls by 4</text>
+</svg>

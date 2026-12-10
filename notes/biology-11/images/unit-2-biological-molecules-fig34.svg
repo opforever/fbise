@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -17.64 582.4 329.28" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 2.33: Steroid nucleus: three six-carbon rings (A, B and C) and one five-carbon ring (D), with the 17 ring carbons numbered and two methyl groups (18 and 19).">
+<title>Figure 2.33: Steroid nucleus: three six-carbon rings (A, B and C) and one five-carbon ring (D), with the 17 ring carbons numbered and two methyl groups (18 and 19).</title>
+<desc>Three joined hexagons labelled A, B and C and a pentagon labelled D on the right, with the carbons numbered 1 to 17 and two methyl side chains numbered 18 and 19.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u02-f233-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b11u02-f233-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><polygon points="110,134 80.6,151 80.6,185 110,202 139.4,185 139.4,151" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><polygon points="139.4,151 139.4,185 168.9,202 198.3,185 198.3,151 168.9,134" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><polygon points="168.9,134 198.3,151 227.8,134 227.8,100 198.3,83 168.9,100" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><polygon points="227.8,100 227.8,134 260.1,144.5 280.1,117 260.1,89.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><line x1="227.8" y1="100" x2="227.8" y2="76" stroke="currentColor" stroke-width="1.5"/><line x1="139.4" y1="151" x2="139.4" y2="127" stroke="currentColor" stroke-width="1.5"/><text x="110" y="173" class="t" text-anchor="middle">A</text><text x="168.9" y="173" class="t" text-anchor="middle">B</text><text x="198.3" y="122" class="t" text-anchor="middle">C</text><text x="251.2" y="122" class="t" text-anchor="middle">D</text><text x="97.1" y="136.1" class="t sm mu" text-anchor="middle">1</text><text x="67.6" y="155.9" class="t sm mu" text-anchor="middle">2</text><text x="68.6" y="194.1" class="t sm mu" text-anchor="middle">3</text><text x="100.1" y="214.5" class="t sm mu" text-anchor="middle">4</text><text x="130.6" y="198.5" class="t sm mu" text-anchor="middle">5</text><text x="126.7" y="157.4" class="t sm mu" text-anchor="middle">10</text><text x="167" y="218.9" class="t sm mu" text-anchor="middle">6</text><text x="204.2" y="200.6" class="t sm mu" text-anchor="middle">7</text><text x="210.7" y="159.1" class="t sm mu" text-anchor="middle">8</text><text x="160.4" y="128.2" class="t sm mu" text-anchor="middle">9</text><text x="166.4" y="91.2" class="t sm mu" text-anchor="middle">11</text><text x="202.5" y="74.7" class="t sm mu" text-anchor="middle">12</text><text x="237.6" y="95.4" class="t sm mu" text-anchor="middle">13</text><text x="240.5" y="135.5" class="t sm mu" text-anchor="middle">14</text><text x="273.1" y="148.6" class="t sm mu" text-anchor="middle">15</text><text x="292.7" y="117.7" class="t sm mu" text-anchor="middle">16</text><text x="271" y="86.3" class="t sm mu" text-anchor="middle">17</text><text x="227.8" y="71" class="t sm mu" text-anchor="middle">18</text><text x="139.4" y="122" class="t sm mu" text-anchor="middle">19</text><line x1="264.1" y1="148.5" x2="300.1" y2="174.5" class="mu" stroke-width="1"/><text x="306.1" y="178.5" class="t">Five-carbon ring D</text><text x="14" y="262" class="t sm mu">Rings A, B and C are six-carbon rings; ring D has five carbons.</text><text x="14" y="278" class="t sm mu">Numbers 1 to 17 are the ring carbons; 18 and 19 are the two methyl side chains.</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -11.16 582.4 208.32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure: negative control by a repressor and positive control by an activator.">
+<title>Figure: negative control by a repressor and positive control by an activator.</title>
+<desc>Two panels: on the left a repressor sits on the operator and blocks the RNA polymerase; on the right an activator is attached to the promoter region, helping RNA polymerase start transcription of the gene.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u13-q13-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="125" y="22" class="t" text-anchor="middle">Negative control</text><line x1="20" y1="130" x2="40" y2="130" stroke="currentColor" stroke-width="1.5"/><line x1="70" y1="130" x2="88" y2="130" stroke="currentColor" stroke-width="1.5"/><line x1="110" y1="130" x2="128" y2="130" stroke="currentColor" stroke-width="1.5"/><line x1="226" y1="130" x2="230" y2="130" stroke="currentColor" stroke-width="1.5"/><rect x="40" y="118" width="30" height="24" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="55" y="134" class="t sm" text-anchor="middle">P</text><rect x="88" y="118" width="22" height="24" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="99" y="134" class="t sm" text-anchor="middle">O</text><rect x="128" y="118" width="98" height="24" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="177" y="134" class="t sm" text-anchor="middle">gene</text><ellipse cx="55" cy="88" rx="22" ry="14" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="55" y="62" class="t sm" text-anchor="middle">RNA polymerase</text><ellipse cx="100" cy="96" rx="18" ry="10" class="ac" fill="none" stroke-width="1.5"/><text x="100" y="80" class="t sm" text-anchor="middle">repressor</text><line x1="100" y1="106" x2="100" y2="117" stroke="currentColor" stroke-width="1"/><text x="177" y="92" class="t sm" text-anchor="middle">No transcription</text><text x="385" y="22" class="t" text-anchor="middle">Positive control</text><line x1="280" y1="130" x2="300" y2="130" stroke="currentColor" stroke-width="1.5"/><line x1="330" y1="130" x2="388" y2="130" stroke="currentColor" stroke-width="1.5"/><line x1="486" y1="130" x2="490" y2="130" stroke="currentColor" stroke-width="1.5"/><rect x="300" y="118" width="30" height="24" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="315" y="134" class="t sm" text-anchor="middle">P</text><rect x="388" y="118" width="98" height="24" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="437" y="134" class="t sm" text-anchor="middle">gene</text><ellipse cx="315" cy="88" rx="22" ry="14" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="315" y="62" class="t sm" text-anchor="middle">RNA polymerase</text><ellipse cx="370" cy="96" rx="18" ry="10" class="ac" fill="none" stroke-width="1.5"/><text x="370" y="80" class="t sm" text-anchor="middle">activator</text><line x1="400" y1="160" x2="470" y2="160" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u13-q13-arr)"/><text x="435" y="176" class="t sm" text-anchor="middle">transcription</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.8 582.4 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 15.4: The free electron model. (a) In a conductor some electrons are free to wander between the atoms. (b) In an insulator every electron is held firmly by its atom.">
+<title>Figure 15.4: The free electron model. (a) In a conductor some electrons are free to wander between the atoms. (b) In an insulator every electron is held firmly by its atom.</title>
+<desc>Two panels of atoms drawn as circles with a nucleus dot. In the conductor panel several small dots, the free electrons, move between the atoms. In the insulator panel each electron stays on its own atom.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="40.0" cy="60.0" r="24" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="40.0" cy="60.0" r="3" class="ink"/><circle cx="110.0" cy="60.0" r="24" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="110.0" cy="60.0" r="3" class="ink"/><circle cx="180.0" cy="60.0" r="24" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="180.0" cy="60.0" r="3" class="ink"/><circle cx="40.0" cy="130.0" r="24" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="40.0" cy="130.0" r="3" class="ink"/><circle cx="110.0" cy="130.0" r="24" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="110.0" cy="130.0" r="3" class="ink"/><circle cx="180.0" cy="130.0" r="24" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="180.0" cy="130.0" r="3" class="ink"/><circle cx="75.0" cy="42.0" r="3.5" class="acf"/><circle cx="75.0" cy="95.0" r="3.5" class="acf"/><circle cx="145.0" cy="40.0" r="3.5" class="acf"/><circle cx="145.0" cy="94.0" r="3.5" class="acf"/><circle cx="215.0" cy="95.0" r="3.5" class="acf"/><circle cx="110.0" cy="74.0" r="3.5" class="acf"/><circle cx="182.0" cy="72.0" r="3.5" class="acf"/><circle cx="34.0" cy="96.0" r="3.5" class="acf"/><circle cx="115.0" cy="152.0" r="3.5" class="acf"/><circle cx="180.0" cy="152.0" r="3.5" class="acf"/><circle cx="70.0" cy="152.0" r="3.5" class="acf"/><circle cx="218.0" cy="56.0" r="3.5" class="acf"/><circle cx="145.0" cy="100.0" r="3.5" class="acf"/><circle cx="300.0" cy="60.0" r="24" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="300.0" cy="60.0" r="3" class="ink"/><circle cx="289.9" cy="38.2" r="3.5" class="ink"/><circle cx="370.0" cy="60.0" r="24" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="370.0" cy="60.0" r="3" class="ink"/><circle cx="348.2" cy="70.1" r="3.5" class="ink"/><circle cx="440.0" cy="60.0" r="24" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="440.0" cy="60.0" r="3" class="ink"/><circle cx="437.9" cy="36.1" r="3.5" class="ink"/><circle cx="300.0" cy="130.0" r="24" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="300.0" cy="130.0" r="3" class="ink"/><circle cx="286.2" cy="110.3" r="3.5" class="ink"/><circle cx="370.0" cy="130.0" r="24" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="370.0" cy="130.0" r="3" class="ink"/><circle cx="350.3" cy="143.8" r="3.5" class="ink"/><circle cx="440.0" cy="130.0" r="24" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="440.0" cy="130.0" r="3" class="ink"/><circle cx="433.8" cy="106.8" r="3.5" class="ink"/><text x="120.0" y="172.0" class="t" text-anchor="middle">(a) conductor</text><text x="380.0" y="172.0" class="t" text-anchor="middle">(b) insulator</text><text x="120.0" y="196.0" class="t sm mu" text-anchor="middle">free electrons wander between the atoms</text><text x="380.0" y="196.0" class="t sm mu" text-anchor="middle">every electron stays bound to its atom</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -16.8 537.6 313.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Chords AB and CD of the outer circle touch the inner circle at M and N . The radial segments OM and ON are perpendicular to them.">
+<title>Chords AB and CD of the outer circle touch the inner circle at M and N . The radial segments OM and ON are perpendicular to them.</title>
+<desc>Two concentric circles with centre O. The chord AB of the outer circle touches the inner circle at M and the chord CD touches it at N.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="240" cy="140" r="110" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="240" cy="140" r="55" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="144.7" y1="85" x2="335.3" y2="85" stroke="currentColor" stroke-width="1.5"/><line x1="162.2" y1="217.8" x2="346.3" y2="168.5" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="140" x2="240" y2="85" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="140" x2="254.2" y2="193.1" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="140" x2="144.7" y2="85" stroke="currentColor" stroke-width="1" class="mu"/><line x1="240" y1="140" x2="162.2" y2="217.8" stroke="currentColor" stroke-width="1" class="mu"/><polyline points="240,94 249,94 249,85" fill="none" stroke="currentColor" stroke-width="1"/><polyline points="251.9,184.4 260.6,182.1 262.9,190.8" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="240" cy="140" r="3" class="ink"/><text x="230.6" y="147.9" class="t" text-anchor="end">O</text><text x="233.5" y="100.8" class="t" text-anchor="end">M</text><text x="251.1" y="209.2" class="t" text-anchor="middle">N</text><text x="134.3" y="83.5" class="t" text-anchor="end">A</text><text x="345.7" y="83.5" class="t" text-anchor="start">B</text><text x="153.7" y="230.8" class="t" text-anchor="end">C</text><text x="357.8" y="176.1" class="t" text-anchor="start">D</text>
+</svg>

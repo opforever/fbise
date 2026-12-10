@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -18 627.2 336" role="img" aria-label="Bond energy of the halogen molecules from the book&#39;s table: it rises from $\ce{F2}$ to $\ce{Cl2}$ and then falls to $\ce{I2}$." xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bond energy of the halogen molecules from the book&#x27;s table: it rises from F X 2 to Cl X 2 and then falls to I X 2 .">
+<title>Bond energy of the halogen molecules from the book&#x27;s table: it rises from F X 2 to Cl X 2 and then falls to I X 2 .</title>
+<desc>Bond energy of the halogen molecules from the book&#x27;s table: it rises from $\ce{F2}$ to $\ce{Cl2}$ and then falls to $\ce{I2}$.</desc>
+<style>
+.g-grid{stroke:#e4e4ea;stroke-width:1px}
+.g-axis{stroke:#444;stroke-width:1.2px}
+.g-tick{stroke:#444;stroke-width:1px}
+.g-arrowhead{fill:#444}
+.g-arrowhead-c1{fill:#2f6fdb}.g-arrowhead-c2{fill:#c0392b}
+.g-arrowhead-c3{fill:#2a9d8f}.g-arrowhead-c4{fill:#d68910}
+.g-curve,.g-seg,.g-guide{fill:none;stroke-width:2px;stroke-linecap:round;stroke-linejoin:round}
+.g-guide{stroke-width:1.3px}
+.g-dashed{stroke-dasharray:6 5}
+.g-dotted{stroke-dasharray:1.5 4.5}
+.g-area{fill:#2f6fdb;fill-opacity:.16;stroke:none}
+.g-poly{fill:#2f6fdb;fill-opacity:.16;stroke:#2f6fdb;stroke-width:1.5px}
+.g-poly.nofill{fill:none}
+.g-open{fill:#ffffff;stroke-width:1.8px}
+.g-closed{stroke-width:1.8px}
+.g-closed.c1{fill:#2f6fdb}.g-closed.c2{fill:#c0392b}
+.g-closed.c3{fill:#2a9d8f}.g-closed.c4{fill:#d68910}
+.c1{stroke:#2f6fdb}.c2{stroke:#c0392b}.c3{stroke:#2a9d8f}.c4{stroke:#d68910}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+rect:not([class]),circle:not([class]),path:not([class]),line:not([class]),
+polygon:not([class]),polyline:not([class]),ellipse:not([class]){fill:none;stroke:#444}
+</style>
+<defs><clipPath id="g24-clip"><rect x="56.599999999999994" y="32" width="376.9" height="233.678"/></clipPath><marker id="g24-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="g-arrowhead"/></marker><marker id="g24-arr1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="g-arrowhead-c1"/></marker><marker id="g24-arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="g-arrowhead-c2"/></marker><marker id="g24-arr3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="g-arrowhead-c3"/></marker><marker id="g24-arr4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="g-arrowhead-c4"/></marker></defs><line class="g-grid" x1="103.71249999999999" y1="32" x2="103.71249999999999" y2="265.678"/><line class="g-grid" x1="197.93749999999997" y1="32" x2="197.93749999999997" y2="265.678"/><line class="g-grid" x1="292.1625" y1="32" x2="292.1625" y2="265.678"/><line class="g-grid" x1="386.38749999999993" y1="32" x2="386.38749999999993" y2="265.678"/><line class="g-grid" x1="56.599999999999994" y1="265.678" x2="433.5" y2="265.678"/><line class="g-grid" x1="56.599999999999994" y1="207.2585" x2="433.5" y2="207.2585"/><line class="g-grid" x1="56.599999999999994" y1="148.839" x2="433.5" y2="148.839"/><line class="g-grid" x1="56.599999999999994" y1="90.4195" x2="433.5" y2="90.4195"/><line class="g-grid" x1="56.599999999999994" y1="32" x2="433.5" y2="32"/><line class="g-axis" x1="56.599999999999994" y1="265.678" x2="433.5" y2="265.678" marker-end="url(#g24-arr)"/><line class="g-axis" x1="56.599999999999994" y1="265.678" x2="56.599999999999994" y2="32" marker-end="url(#g24-arr)"/><line class="g-tick" x1="103.71249999999999" y1="262.678" x2="103.71249999999999" y2="268.678"/><line class="g-tick" x1="197.93749999999997" y1="262.678" x2="197.93749999999997" y2="268.678"/><line class="g-tick" x1="292.1625" y1="262.678" x2="292.1625" y2="268.678"/><line class="g-tick" x1="386.38749999999993" y1="262.678" x2="386.38749999999993" y2="268.678"/><line class="g-tick" x1="53.599999999999994" y1="265.678" x2="59.599999999999994" y2="265.678"/><line class="g-tick" x1="53.599999999999994" y1="207.2585" x2="59.599999999999994" y2="207.2585"/><line class="g-tick" x1="53.599999999999994" y1="148.839" x2="59.599999999999994" y2="148.839"/><line class="g-tick" x1="53.599999999999994" y1="90.4195" x2="59.599999999999994" y2="90.4195"/><line class="g-tick" x1="53.599999999999994" y1="32" x2="59.599999999999994" y2="32"/><g clip-path="url(#g24-clip)"><line class="g-seg c2" x1="103.71249999999999" y1="200.24815999999998" x2="197.93749999999997" y2="98.59822999999999"/><line class="g-seg c2" x1="197.93749999999997" y1="98.59822999999999" x2="292.1625" y2="157.01773"/><line class="g-seg c2" x1="292.1625" y1="157.01773" x2="386.38749999999993" y2="206.09011"/><circle class="g-closed c2" cx="103.71249999999999" cy="200.24815999999998" r="3.6"/><circle class="g-closed c2" cx="197.93749999999997" cy="98.59822999999999" r="3.6"/><circle class="g-closed c2" cx="292.1625" cy="157.01773" r="3.6"/><circle class="g-closed c2" cx="386.38749999999993" cy="206.09011" r="3.6"/></g>
+</svg>

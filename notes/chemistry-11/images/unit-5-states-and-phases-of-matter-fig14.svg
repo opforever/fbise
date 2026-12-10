@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -11.04 604.8 206.08" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gas pressure: the molecules move at random and strike the walls of the container. The continuous force of the collisions on the wall, divided by the area of the wall, is the pressure.">
+<title>Gas pressure: the molecules move at random and strike the walls of the container. The continuous force of the collisions on the wall, divided by the area of the wall, is the pressure.</title>
+<desc>A box containing small circles with arrows showing random motion. Three circles at the right wall have arrows pointing at the wall, showing the collisions that cause pressure.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u05-gp-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="c11u05-gp-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="12" y="20" width="320" height="150" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="60" cy="50" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="67" y1="55" x2="100" y2="80" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u05-gp-a)"/><circle cx="120" cy="110" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="113" y1="105" x2="90" y2="80" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u05-gp-a)"/><circle cx="180" cy="60" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="187" y1="55" x2="210" y2="35" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u05-gp-a)"/><circle cx="100" cy="145" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="107" y1="140" x2="135" y2="125" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u05-gp-a)"/><circle cx="220" cy="120" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="213" y1="115" x2="195" y2="100" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u05-gp-a)"/><circle cx="268" cy="60" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="276" y1="60" x2="318" y2="60" class="ac" stroke-width="1.5" marker-end="url(#c11u05-gp-b)"/><circle cx="268" cy="100" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="276" y1="100" x2="318" y2="100" class="ac" stroke-width="1.5" marker-end="url(#c11u05-gp-b)"/><circle cx="268" cy="140" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="276" y1="140" x2="318" y2="140" class="ac" stroke-width="1.5" marker-end="url(#c11u05-gp-b)"/><text x="346" y="70" class="t">molecules strike the wall</text><text x="346" y="92" class="t">continuous force on the wall</text><text x="346" y="114" class="t ac">pressure = force / area</text>
+</svg>

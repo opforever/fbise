@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -15.6 627.2 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 17.17 (simplified): A mains circuit. The live wire reaches the appliance through the fuse and switch, the neutral wire returns the current, and the earth wire joins the metal case of the appliance to the ground.">
+<title>Figure 17.17 (simplified): A mains circuit. The live wire reaches the appliance through the fuse and switch, the neutral wire returns the current, and the earth wire joins the metal case of the appliance to the ground.</title>
+<desc>Three horizontal wires from the supply to an appliance in a metal case: the live wire passes through a fuse and a switch to a heating element, the neutral wire returns, and the earth wire is joined to the metal case and to the ground.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="20" y="58" class="t">live wire</text><text x="20" y="118" class="t">neutral wire</text><text x="20" y="188" class="t">earth wire</text><line x1="20" y1="70" x2="110" y2="70" stroke="currentColor" stroke-width="1.5"/><rect x="110" y="63" width="40" height="14" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="150" y1="70" x2="195" y2="70" stroke="currentColor" stroke-width="1.5"/><text x="130" y="56" class="t sm" text-anchor="middle">fuse</text><circle cx="195" cy="70" r="3" class="ink"/><circle cx="255" cy="70" r="3" class="ink"/><line x1="195" y1="70" x2="249" y2="52" stroke="currentColor" stroke-width="1.5"/><text x="225" y="46" class="t sm" text-anchor="middle">switch</text><line x1="255" y1="70" x2="330" y2="70" stroke="currentColor" stroke-width="1.5"/><line x1="20" y1="130" x2="330" y2="130" stroke="currentColor" stroke-width="1.5"/><rect x="330" y="40" width="190" height="190" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="330" y1="70" x2="420" y2="70" stroke="currentColor" stroke-width="1.5"/><polyline points="420,70 420,79.6 413,83 427,89.8 413,96.6 427,103.4 413,110.2 427,117 420,120.4 420,130" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="420" y1="130" x2="330" y2="130" stroke="currentColor" stroke-width="1.5"/><text x="436" y="104" class="t sm">element</text><line x1="20" y1="200" x2="330" y2="200" class="ac" stroke-width="1.5"/><circle cx="330" cy="200" r="3.5" class="ink"/><line x1="60" y1="200" x2="60" y2="208" stroke="currentColor" stroke-width="1.5"/><line x1="48" y1="208" x2="72" y2="208" stroke="currentColor" stroke-width="1.5"/><line x1="52" y1="213" x2="68" y2="213" stroke="currentColor" stroke-width="1.5"/><line x1="56" y1="218" x2="64" y2="218" stroke="currentColor" stroke-width="1.5"/><text x="425" y="214" class="t sm" text-anchor="middle">metal case</text>
+</svg>

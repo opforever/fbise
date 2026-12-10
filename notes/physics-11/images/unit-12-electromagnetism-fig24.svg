@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 12.20 (a): Magnetic flux through a surface. The loop is seen edge-on; \theta is the angle between the field B and the area vector A (the normal to the surface).">
+<title>Figure 12.20 (a): Magnetic flux through a surface. The loop is seen edge-on; \theta is the angle between the field B and the area vector A (the normal to the surface).</title>
+<desc>Horizontal field lines labelled B cross a loop drawn edge-on and tilted. An arrow A, perpendicular to the loop, makes an angle theta with the direction of B.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u12-fx-angle-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker><marker id="p11u12-fx-angle-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="40" y1="50" x2="470" y2="50" class="mu" stroke-width="1" marker-end="url(#p11u12-fx-angle-m)"/><line x1="40" y1="95" x2="470" y2="95" class="mu" stroke-width="1" marker-end="url(#p11u12-fx-angle-m)"/><line x1="40" y1="140" x2="470" y2="140" class="mu" stroke-width="1" marker-end="url(#p11u12-fx-angle-m)"/><line x1="40" y1="185" x2="470" y2="185" class="mu" stroke-width="1" marker-end="url(#p11u12-fx-angle-m)"/><line x1="40" y1="225" x2="470" y2="225" class="mu" stroke-width="1" marker-end="url(#p11u12-fx-angle-m)"/><text x="480" y="119" class="t" text-anchor="start">B</text><polygon points="294.4,198.7 302,192.2 205.6,77.3 198,83.8" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="250" y1="138" x2="311.3" y2="86.6" class="ac" stroke-width="1.5" marker-end="url(#p11u12-fx-angle-a)"/><text x="317.4" y="81.4" class="t ac" text-anchor="start">A</text><path d="M305,138 A55,55 0 0,0 292.1324443715438,102.64668146724034" fill="none" class="mu" stroke-width="1"/><text x="326" y="126" class="t" text-anchor="middle">θ</text>
+</svg>

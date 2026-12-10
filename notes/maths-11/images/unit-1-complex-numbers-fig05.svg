@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.4 582.4 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A simple AC circuit: a voltage source v(t) drives a current i through a resistor R , across which the voltage is v(t)_R .">
+<title>A simple AC circuit: a voltage source v(t) drives a current i through a resistor R , across which the voltage is v(t)_R .</title>
+<desc>A rectangular loop with an AC source on the left and a resistor R on the right, the current i marked on the top wire and the resistor voltage on the right.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="m11u01-ac-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<path d="M70,98 V50 H330 V80" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<path d="M70,142 V190 H330 V152" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="70" cy="120" r="22" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<path d="M57,120 q6.5,-14 13,0 t13,0" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<path d="M330,80 L322,88 L338,100 L322,112 L338,124 L322,136 L338,148 L330,152" fill="none" class="ac" stroke-width="2.5"/>
+<line x1="150" y1="50" x2="230" y2="50" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u01-ac-a)"/>
+<text x="190" y="38" class="t" text-anchor="middle" font-style="italic">i</text>
+<text x="40" y="125" class="t" text-anchor="end">v(t)</text>
+<text x="356" y="120" class="t ac">R</text>
+<line x1="430" y1="180" x2="430" y2="60" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u01-ac-a)"/>
+<text x="444" y="124" class="t">v<tspan dy="4" class="sm">R</tspan><tspan dy="-4">(t)</tspan></text>
+
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -17.4 582.4 324.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 12.5: Structural homology of the myoglobin molecule in different animals. The molecule keeps a similar 3D shape across the tree.">
+<title>Figure 12.5: Structural homology of the myoglobin molecule in different animals. The molecule keeps a similar 3D shape across the tree.</title>
+<desc>A branching tree with a common ancestor on the left and five tips on the right: human, horse, sperm whale, sea turtle and tuna. Each tip carries a small drawing of the same myoglobin shape.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="110" y1="40" x2="372" y2="40" stroke="currentColor" stroke-width="1.5"/><line x1="200" y1="100" x2="372" y2="100" stroke="currentColor" stroke-width="1.5"/><line x1="200" y1="150" x2="372" y2="150" stroke="currentColor" stroke-width="1.5"/><line x1="110" y1="215" x2="372" y2="215" stroke="currentColor" stroke-width="1.5"/><line x1="110" y1="265" x2="372" y2="265" stroke="currentColor" stroke-width="1.5"/><line x1="200" y1="100" x2="200" y2="150" stroke="currentColor" stroke-width="1.5"/><line x1="110" y1="40" x2="110" y2="125" stroke="currentColor" stroke-width="1.5"/><line x1="110" y1="125" x2="200" y2="125" stroke="currentColor" stroke-width="1.5"/><line x1="110" y1="215" x2="110" y2="265" stroke="currentColor" stroke-width="1.5"/><line x1="20" y1="82" x2="110" y2="82" stroke="currentColor" stroke-width="1.5"/><line x1="20" y1="240" x2="110" y2="240" stroke="currentColor" stroke-width="1.5"/><line x1="20" y1="82" x2="20" y2="240" stroke="currentColor" stroke-width="1.5"/><line x1="20" y1="161" x2="6" y2="161" stroke="currentColor" stroke-width="1.5"/><ellipse cx="390" cy="40" rx="16" ry="13" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M380,44 q5,-12 10,-4 q5,8 10,-4" fill="none" stroke="currentColor" stroke-width="1"/><text x="416" y="44" class="t">human</text><ellipse cx="390" cy="100" rx="16" ry="13" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M380,104 q5,-12 10,-4 q5,8 10,-4" fill="none" stroke="currentColor" stroke-width="1"/><text x="416" y="104" class="t">horse</text><ellipse cx="390" cy="150" rx="16" ry="13" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M380,154 q5,-12 10,-4 q5,8 10,-4" fill="none" stroke="currentColor" stroke-width="1"/><text x="416" y="154" class="t">sperm whale</text><ellipse cx="390" cy="215" rx="16" ry="13" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M380,219 q5,-12 10,-4 q5,8 10,-4" fill="none" stroke="currentColor" stroke-width="1"/><text x="416" y="219" class="t">sea turtle</text><ellipse cx="390" cy="265" rx="16" ry="13" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M380,269 q5,-12 10,-4 q5,8 10,-4" fill="none" stroke="currentColor" stroke-width="1"/><text x="416" y="269" class="t">tuna</text><text x="30" y="150" class="t mu">common</text><text x="30" y="167" class="t mu">ancestor</text>
+</svg>

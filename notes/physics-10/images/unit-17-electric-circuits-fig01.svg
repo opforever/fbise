@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.2 582.4 246.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 17.1: A simple circuit. The battery (power source), wires, switch and bulb (load) form one closed loop.">
+<title>Figure 17.1: A simple circuit. The battery (power source), wires, switch and bulb (load) form one closed loop.</title>
+<desc>A rectangular circuit: a battery on the left side, a bulb on the right side, a switch in the bottom wire and plain wires along the top and bottom.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polyline points="170,50 400,50" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="170,50 170,92" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="157" y1="96" x2="183" y2="96" stroke="currentColor" stroke-width="1.5"/><line x1="163" y1="104" x2="177" y2="104" stroke="currentColor" stroke-width="2.5"/><line x1="157" y1="112" x2="183" y2="112" stroke="currentColor" stroke-width="1.5"/><line x1="163" y1="120" x2="177" y2="120" stroke="currentColor" stroke-width="2.5"/><line x1="170" y1="104" x2="170" y2="112" stroke="currentColor" stroke-width="1.5"/><polyline points="170,124 170,170 260,170" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="260" cy="170" r="3" class="ink"/><circle cx="320" cy="170" r="3" class="ink"/><line x1="260" y1="170" x2="314" y2="152" stroke="currentColor" stroke-width="1.5"/><polyline points="320,170 400,170 400,124" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="400" cy="110" r="14" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="390.1" y1="100.1" x2="409.9" y2="119.9" stroke="currentColor" stroke-width="1.5"/><line x1="390.1" y1="119.9" x2="409.9" y2="100.1" stroke="currentColor" stroke-width="1.5"/><polyline points="400,50 400,96" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="186" y="100" class="t sm">+</text><text x="150" y="106" class="t" text-anchor="end">power source</text><text x="150" y="124" class="t" text-anchor="end">(battery)</text><text x="424" y="106" class="t">load</text><text x="424" y="124" class="t">(bulb)</text><text x="285" y="36" class="t" text-anchor="middle">wires</text><text x="290" y="202" class="t" text-anchor="middle">switch</text>
+</svg>

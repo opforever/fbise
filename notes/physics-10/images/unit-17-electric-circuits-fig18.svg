@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="(a) The two resistors in series and (b) in parallel across the same battery.">
+<title>(a) The two resistors in series and (b) in parallel across the same battery.</title>
+<desc>Two circuits with a 12 volt battery: in the first two 10 ohm resistors are in series with a total of 7.2 watts; in the second they are in parallel with a total of 28.8 watts.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="20" y="24" class="t">(a) in series</text><text x="280" y="24" class="t">(b) in parallel</text><polyline points="30,70 50,70" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="50,70 61.2,70 65.2,63 73.1,77 81,63 89,77 96.9,63 104.8,77 108.8,70 120,70" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="120" y1="70" x2="140" y2="70" stroke="currentColor" stroke-width="1.5"/><polyline points="140,70 151.2,70 155.2,63 163.1,77 171,63 179,77 186.9,63 194.8,77 198.8,70 210,70" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="210,70 240,70 240,180 139,180" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="131,180 30,180 30,70" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="131" y1="167" x2="131" y2="193" stroke="currentColor" stroke-width="1.5"/><line x1="139" y1="173" x2="139" y2="187" stroke="currentColor" stroke-width="2.5"/><text x="85" y="50" class="t" text-anchor="middle">10 Ω</text><text x="175" y="50" class="t" text-anchor="middle">10 Ω</text><text x="135" y="212" class="t sm mu" text-anchor="middle">12 V</text><text x="135" y="240" class="t ac" text-anchor="middle">total 7.2 W</text><polyline points="300,60 300,180 391,180" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="399,180 490,180 490,60" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="399" y1="167" x2="399" y2="193" stroke="currentColor" stroke-width="1.5"/><line x1="391" y1="173" x2="391" y2="187" stroke="currentColor" stroke-width="2.5"/><line x1="300" y1="60" x2="340" y2="60" stroke="currentColor" stroke-width="1.5"/><polyline points="340,60 357.6,60 363.8,53 376.3,67 388.8,53 401.2,67 413.7,53 426.2,67 432.4,60 450,60" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="450" y1="60" x2="490" y2="60" stroke="currentColor" stroke-width="1.5"/><text x="395" y="46" class="t" text-anchor="middle">10 Ω</text><line x1="300" y1="120" x2="340" y2="120" stroke="currentColor" stroke-width="1.5"/><polyline points="340,120 357.6,120 363.8,113 376.3,127 388.8,113 401.2,127 413.7,113 426.2,127 432.4,120 450,120" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="450" y1="120" x2="490" y2="120" stroke="currentColor" stroke-width="1.5"/><text x="395" y="106" class="t" text-anchor="middle">10 Ω</text><circle cx="300" cy="120" r="3" class="ink"/><circle cx="490" cy="120" r="3" class="ink"/><text x="395" y="212" class="t sm mu" text-anchor="middle">12 V</text><text x="395" y="240" class="t ac" text-anchor="middle">total 28.8 W</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-25.2 -11.04 470.4 206.08" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="D- and L-glyceraldehyde are mirror images. Every D sugar has the same arrangement at its last chiral carbon as D-glyceraldehyde.">
+<title>D- and L-glyceraldehyde are mirror images. Every D sugar has the same arrangement at its last chiral carbon as D-glyceraldehyde.</title>
+<desc>Fischer projections of D-glyceraldehyde with OH on the right and L-glyceraldehyde with OH on the left, separated by a dashed mirror line.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="210.0" y1="8.0" x2="210.0" y2="128.0" stroke-width="1" class="mu" stroke-dasharray="5 4"/><text x="210.0" y="142.0" class="t sm mu" text-anchor="middle">mirror</text><text x="110.0" y="35.0" class="t" text-anchor="middle">CHO</text><line x1="110.0" y1="40.0" x2="110.0" y2="66.0" stroke-width="1.5" stroke="currentColor"/><text x="110.0" y="80.0" class="t" text-anchor="middle">C</text><line x1="80.0" y1="75.0" x2="102.0" y2="75.0" stroke-width="1.5" stroke="currentColor"/><line x1="118.0" y1="75.0" x2="140.0" y2="75.0" stroke-width="1.5" stroke="currentColor"/><text x="76.0" y="80.0" class="t" text-anchor="end">H</text><text x="144.0" y="80.0" class="t ac" text-anchor="start">OH</text><line x1="110.0" y1="84.0" x2="110.0" y2="106.0" stroke-width="1.5" stroke="currentColor"/><text x="110.0" y="120.0" class="t" text-anchor="middle">CH₂OH</text><text x="110.0" y="160.0" class="t" text-anchor="middle">D-glyceraldehyde</text><text x="110.0" y="176.0" class="t sm mu" text-anchor="middle">OH on the right</text><text x="310.0" y="35.0" class="t" text-anchor="middle">CHO</text><line x1="310.0" y1="40.0" x2="310.0" y2="66.0" stroke-width="1.5" stroke="currentColor"/><text x="310.0" y="80.0" class="t" text-anchor="middle">C</text><line x1="280.0" y1="75.0" x2="302.0" y2="75.0" stroke-width="1.5" stroke="currentColor"/><line x1="318.0" y1="75.0" x2="340.0" y2="75.0" stroke-width="1.5" stroke="currentColor"/><text x="276.0" y="80.0" class="t ac" text-anchor="end">HO</text><text x="344.0" y="80.0" class="t" text-anchor="start">H</text><line x1="310.0" y1="84.0" x2="310.0" y2="106.0" stroke-width="1.5" stroke="currentColor"/><text x="310.0" y="120.0" class="t" text-anchor="middle">CH₂OH</text><text x="310.0" y="160.0" class="t" text-anchor="middle">L-glyceraldehyde</text><text x="310.0" y="176.0" class="t sm mu" text-anchor="middle">OH on the left</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15.72 604.8 293.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 14.9: Galapagos Islands, 965 km west of Ecuador. Schematic sketch of the book&#x27;s map: islands on the left, the coast of Colombia, Ecuador and Peru on the right.">
+<title>Figure 14.9: Galapagos Islands, 965 km west of Ecuador. Schematic sketch of the book&#x27;s map: islands on the left, the coast of Colombia, Ecuador and Peru on the right.</title>
+<desc>Sketch map with a cluster of islands labelled Galapagos Islands on the left, an arrow marked 965 km west of Ecuador, and the South American coast with Colombia, Ecuador and Peru on the right.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u14-gal-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><path d="M430,10 C400,50 420,80 395,110 C380,140 400,170 385,200 C375,225 395,240 390,250 L540,250 L540,10 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="500" y="60" class="t" text-anchor="middle">Colombia</text><text x="480" y="130" class="t" text-anchor="middle">Ecuador</text><text x="480" y="210" class="t" text-anchor="middle">Peru</text><ellipse cx="70" cy="100" rx="24" ry="14" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="48" cy="150" rx="10" ry="7" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="110" cy="130" rx="14" ry="10" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="95" cy="170" rx="12" ry="8" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="150" cy="190" rx="10" ry="7" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="150" cy="100" rx="8" ry="6" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="32" cy="70" rx="8" ry="6" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="130" cy="60" rx="7" ry="5" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="75" cy="200" rx="8" ry="6" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="100" y="36" class="t ac" text-anchor="middle">Galapagos Islands</text><line x1="160" y1="128" x2="384" y2="128" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u14-gal-arr)"/><text x="272" y="118" class="t" text-anchor="middle">965 km</text><text x="272" y="148" class="t sm mu" text-anchor="middle">west of Ecuador</text>
+</svg>

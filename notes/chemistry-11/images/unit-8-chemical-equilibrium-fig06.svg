@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -12 604.8 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Haber&#x27;s process: ammonia is liquefied and removed in the cooler, and the unreacted gases are recycled.">
+<title>Haber&#x27;s process: ammonia is liquefied and removed in the cooler, and the unreacted gases are recycled.</title>
+<desc>Flow diagram of Haber&#x27;s process: nitrogen and hydrogen enter a reactor with an iron catalyst at 400 degrees Celsius and 200 to 300 atmospheres, then a cooler at minus 33.4 degrees Celsius where liquid ammonia is removed and unliquefied nitrogen and hydrogen are recycled to the reactor.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="pp26D-q4-haber-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker><marker id="pp26D-q4-haber-arr-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs>
+<rect x="12" y="38" width="96" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="60" y="58" class="t" text-anchor="middle">N₂ + H₂</text><text x="60" y="76" class="t sm" text-anchor="middle">fresh gases</text>
+<rect x="160" y="28" width="150" height="68" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="235" y="50" class="t" text-anchor="middle">Reactor</text><text x="235" y="68" class="t sm" text-anchor="middle">iron catalyst, 400 °C</text><text x="235" y="84" class="t sm" text-anchor="middle">200 to 300 atm</text>
+<rect x="362" y="38" width="100" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="412" y="58" class="t" text-anchor="middle">Cooler</text><text x="412" y="76" class="t sm" text-anchor="middle">−33.4 °C</text>
+<path d="M108,62 L158,62" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#pp26D-q4-haber-arr)"/>
+<path d="M310,62 L360,62" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#pp26D-q4-haber-arr)"/>
+<path d="M440,86 L440,134" fill="none" class="ac" stroke-width="1.5" marker-end="url(#pp26D-q4-haber-arr-ac)"/>
+<text x="400" y="154" class="t ac">liquid NH₃ removed</text>
+<path d="M385,86 L385,176 L235,176 L235,98" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#pp26D-q4-haber-arr)"/>
+<text x="300" y="194" class="t sm" text-anchor="middle">unliquefied N₂ and H₂ recycled</text>
+</svg>

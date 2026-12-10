@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.8 582.4 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.8: There are five types of stresses: compression, tension, shear, torsion and bending.">
+<title>Figure 7.8: There are five types of stresses: compression, tension, shear, torsion and bending.</title>
+<desc>Five small drawings of a bar or beam with arrows showing compression, tension, shear, torsion and bending</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u07-stress-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="37" y="70" width="34" height="80" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="54" y1="32" x2="54" y2="67" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u07-stress-a)"/><line x1="54" y1="188" x2="54" y2="153" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u07-stress-a)"/><text x="54" y="205" class="t" text-anchor="middle">Compression</text><rect x="139" y="70" width="34" height="80" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="156" y1="67" x2="156" y2="32" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u07-stress-a)"/><line x1="156" y1="153" x2="156" y2="188" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u07-stress-a)"/><text x="156" y="205" class="t" text-anchor="middle">Tension</text><rect x="241" y="70" width="34" height="80" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="237" y1="63" x2="291" y2="63" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u07-stress-a)"/><line x1="279" y1="157" x2="225" y2="157" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u07-stress-a)"/><text x="258" y="205" class="t" text-anchor="middle">Shear</text><rect x="343" y="70" width="34" height="80" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M340,62 A22,8 0 1 1 380,62" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u07-stress-a)"/><path d="M340,158 A22,8 0 1 0 380,158" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u07-stress-a)"/><text x="360" y="205" class="t" text-anchor="middle">Torsion</text><path d="M418,100 Q462,130 506,100" fill="none" stroke="currentColor" stroke-width="4"/><path d="M418,104 L410,120 L426,120 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M506,104 L498,120 L514,120 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="462" y1="62" x2="462" y2="112" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u07-stress-a)"/><text x="462" y="205" class="t" text-anchor="middle">Bending</text>
+</svg>

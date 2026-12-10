@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.4 582.4 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two resistors in parallel. The same potential difference V is across each resistor, and the branch currents I_1 and I_2 add up to the total current I .">
+<title>Two resistors in parallel. The same potential difference V is across each resistor, and the branch currents I_1 and I_2 add up to the total current I .</title>
+<desc>A battery connected across two resistors R1 and R2 in separate branches, with branch currents I1 and I2 and total current I marked.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u17-ppB5-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><polyline points="110,50 110,200 256,200" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="264,200 410,200 410,50" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="264" y1="187" x2="264" y2="213" stroke="currentColor" stroke-width="1.5"/><line x1="256" y1="193" x2="256" y2="207" stroke="currentColor" stroke-width="2.5"/><line x1="110" y1="50" x2="200" y2="50" stroke="currentColor" stroke-width="1.5"/><line x1="320" y1="50" x2="410" y2="50" stroke="currentColor" stroke-width="1.5"/><polyline points="200,50 214,50 219.8,43 231.2,57 242.8,43 254.2,57 265.8,43 277.2,57 288.8,43 300.2,57 306,50 320,50" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="34" class="t" text-anchor="middle">R₁</text><line x1="395" y1="50" x2="350" y2="50" class="ac" stroke-width="1.5" marker-end="url(#p10u17-ppB5-a)"/><text x="372" y="40" class="t ac" text-anchor="middle">I₁</text><circle cx="110" cy="50" r="3" class="ink"/><circle cx="410" cy="50" r="3" class="ink"/><line x1="110" y1="120" x2="200" y2="120" stroke="currentColor" stroke-width="1.5"/><line x1="320" y1="120" x2="410" y2="120" stroke="currentColor" stroke-width="1.5"/><polyline points="200,120 214,120 219.8,113 231.2,127 242.8,113 254.2,127 265.8,113 277.2,127 288.8,113 300.2,127 306,120 320,120" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="104" class="t" text-anchor="middle">R₂</text><line x1="395" y1="120" x2="350" y2="120" class="ac" stroke-width="1.5" marker-end="url(#p10u17-ppB5-a)"/><text x="372" y="110" class="t ac" text-anchor="middle">I₂</text><circle cx="110" cy="120" r="3" class="ink"/><circle cx="410" cy="120" r="3" class="ink"/><line x1="80" y1="50" x2="80" y2="200" class="mu" stroke-width="1"/><line x1="76" y1="50" x2="84" y2="50" class="mu" stroke-width="1"/><line x1="76" y1="200" x2="84" y2="200" class="mu" stroke-width="1"/><text x="68" y="130" class="t" text-anchor="end">V</text><line x1="330" y1="200" x2="380" y2="200" class="ac" stroke-width="1.5" marker-end="url(#p10u17-ppB5-a)"/><text x="355" y="190" class="t ac" text-anchor="middle">I</text><text x="260" y="232" class="t sm mu" text-anchor="middle">the same V across every branch</text>
+</svg>

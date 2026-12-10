@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -12.84 604.8 239.68" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Table 9.2 (drawn as a figure): movement of water in and out of a plant cell in a hypotonic, a hypertonic and an isotonic medium. The accent arrows show the water movement. Each cell has a cell wall (outer outline), a cell membrane around the cytoplasm and a large vacuole.">
+<title>Table 9.2 (drawn as a figure): movement of water in and out of a plant cell in a hypotonic, a hypertonic and an isotonic medium. The accent arrows show the water movement. Each cell has a cell wall (outer outline), a cell membrane around the cytoplasm and a large vacuole.</title>
+<desc>Three plant cells: in a hypotonic medium water enters and the cell is full and turgid; in a hypertonic medium water leaves and the cytoplasm shrinks from the wall; in an isotonic medium water enters and leaves equally.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u09-os-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b11u09-os-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="42" y="70" width="96" height="76" rx="10" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="48" y="76" width="84" height="64" rx="8" class="soft" stroke="currentColor" stroke-width="0"/><ellipse cx="90" cy="108" rx="32" ry="24" class="mu" fill="none" stroke-width="1"/><line x1="90" y1="30" x2="90" y2="64" class="ac" stroke-width="1.5" marker-end="url(#b11u09-os-a)"/><text x="100" y="50" class="t" text-anchor="start">Water in</text><text x="90" y="172" class="t" text-anchor="middle">Hypotonic medium</text><text x="90" y="188" class="t sm mu" text-anchor="middle">Endosmosis:</text><text x="90" y="201" class="t sm mu" text-anchor="middle">cell becomes turgid</text><rect x="222" y="70" width="96" height="76" rx="10" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="240" y="86" width="60" height="44" rx="8" class="soft" stroke="currentColor" stroke-width="0"/><ellipse cx="270" cy="108" rx="16" ry="10" class="mu" fill="none" stroke-width="1"/><line x1="270" y1="64" x2="270" y2="30" class="ac" stroke-width="1.5" marker-end="url(#b11u09-os-a)"/><text x="280" y="50" class="t" text-anchor="start">Water out</text><text x="270" y="172" class="t" text-anchor="middle">Hypertonic medium</text><text x="270" y="188" class="t sm mu" text-anchor="middle">Exosmosis:</text><text x="270" y="201" class="t sm mu" text-anchor="middle">cell becomes flaccid</text><rect x="402" y="70" width="96" height="76" rx="10" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="412" y="80" width="76" height="56" rx="8" class="soft" stroke="currentColor" stroke-width="0"/><ellipse cx="450" cy="108" rx="26" ry="18" class="mu" fill="none" stroke-width="1"/><line x1="438" y1="30" x2="438" y2="64" class="ac" stroke-width="1.5" marker-end="url(#b11u09-os-a)"/><line x1="462" y1="64" x2="462" y2="30" class="ac" stroke-width="1.5" marker-end="url(#b11u09-os-a)"/><text x="472" y="50" class="t" text-anchor="start">In = out</text><text x="450" y="172" class="t" text-anchor="middle">Isotonic medium</text><text x="450" y="188" class="t sm mu" text-anchor="middle">No net movement</text><text x="450" y="201" class="t sm mu" text-anchor="middle">of water</text>
+</svg>

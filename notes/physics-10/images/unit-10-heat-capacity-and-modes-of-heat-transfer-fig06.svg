@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -16.32 604.8 304.64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.4: Measurement of the specific heat of a liquid by the electrical method. The heating resistor (coloured) is immersed in the liquid in an insulated container. The ammeter reads the current through it and the voltmeter the voltage across it, from the 12\,\mathrm{V} DC supply.">
+<title>Figure 10.4: Measurement of the specific heat of a liquid by the electrical method. The heating resistor (coloured) is immersed in the liquid in an insulated container. The ammeter reads the current through it and the voltmeter the voltage across it, from the 12\,\mathrm{V} DC supply.</title>
+<desc>(a) An insulated container with a calorimeter of liquid, a thermometer and a heating resistor immersed in the liquid. (b) The circuit with a supply, an ammeter in series with the heater, and a voltmeter across the heater.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="40" y="86" width="200" height="150" class="mu" fill="none" stroke-width="1.5"/><rect x="54" y="122" width="172" height="102" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="54" y1="98" x2="54" y2="224" stroke="currentColor" stroke-width="1.5"/><line x1="226" y1="98" x2="226" y2="224" stroke="currentColor" stroke-width="1.5"/><rect x="86" y="198" width="108" height="16" class="ac" fill="none" stroke-width="1.5"/><text x="140" y="188" class="t ac" text-anchor="middle">heating resistor</text><line x1="100" y1="62" x2="100" y2="170" stroke="currentColor" stroke-width="1.5"/><circle cx="100" cy="173" r="4" class="ink"/><text x="108" y="72" class="t">thermometer</text><text x="190" y="150" class="t sm">liquid</text><text x="246" y="100" class="t sm mu">insulated</text><text x="246" y="114" class="t sm mu">container</text><text x="10" y="18" class="t">(a) apparatus</text><text x="316" y="18" class="t">(b) circuit</text><line x1="340" y1="60" x2="382" y2="60" stroke="currentColor" stroke-width="1.5"/><circle cx="396" cy="60" r="14" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="396" y="64" class="t" text-anchor="middle">A</text><line x1="410" y1="60" x2="450" y2="60" stroke="currentColor" stroke-width="1.5"/><line x1="340" y1="60" x2="340" y2="115" stroke="currentColor" stroke-width="1.5"/><line x1="328" y1="115" x2="352" y2="115" stroke="currentColor" stroke-width="1.5"/><line x1="334" y1="123" x2="346" y2="123" stroke="currentColor" stroke-width="2.5"/><line x1="340" y1="123" x2="340" y2="200" stroke="currentColor" stroke-width="1.5"/><text x="344" y="152" class="t sm mu">12 V DC</text><line x1="450" y1="60" x2="450" y2="95" stroke="currentColor" stroke-width="1.5"/><rect x="442" y="95" width="16" height="70" class="ac" fill="none" stroke-width="1.5"/><line x1="450" y1="165" x2="450" y2="200" stroke="currentColor" stroke-width="1.5"/><text x="434" y="135" class="t ac" text-anchor="end">heater</text><line x1="340" y1="200" x2="450" y2="200" stroke="currentColor" stroke-width="1.5"/><line x1="450" y1="85" x2="500" y2="85" stroke="currentColor" stroke-width="1.5"/><line x1="500" y1="85" x2="500" y2="116" stroke="currentColor" stroke-width="1.5"/><circle cx="500" cy="130" r="14" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="500" y="134" class="t" text-anchor="middle">V</text><line x1="500" y1="144" x2="500" y2="175" stroke="currentColor" stroke-width="1.5"/><line x1="500" y1="175" x2="450" y2="175" stroke="currentColor" stroke-width="1.5"/><circle cx="450" cy="85" r="2.5" class="ink"/><circle cx="450" cy="175" r="2.5" class="ink"/>
+</svg>

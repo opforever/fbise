@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12.9 582.4 240.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.6: Contact process manufacture of sulphuric acid. The converter ( \ce{V2O5} catalyst) oxidises \ce{SO2} to \ce{SO3} .">
+<title>Figure 11.6: Contact process manufacture of sulphuric acid. The converter ( \ce{V2O5} catalyst) oxidises \ce{SO2} to \ce{SO3} .</title>
+<desc>Flow diagram: sulphur burner, dust remover and purifier, converter with a V2O5 catalyst, absorber, then oleum diluted with water and stored as sulphuric acid.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u11-cp-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="10" y="44" width="100" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="60" y="66" class="t" text-anchor="middle">Sulphur</text><text x="60" y="82" class="t" text-anchor="middle">burner</text><rect x="140" y="44" width="110" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="195" y="66" class="t" text-anchor="middle">Dust remover</text><text x="195" y="82" class="t" text-anchor="middle">/ purifier</text><rect x="280" y="44" width="100" height="50" rx="8" fill="none" class="ac" stroke-width="2.5"/><text x="330" y="66" class="t" text-anchor="middle">Converter</text><text x="330" y="82" class="t sm" text-anchor="middle">V₂O₅ catalyst</text><rect x="410" y="44" width="100" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="460" y="66" class="t" text-anchor="middle">Absorber</text><text x="460" y="82" class="t sm" text-anchor="middle">conc. H₂SO₄</text><path d="M110,69 L138,69" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u11-cp-arr)"/><path d="M250,69 L278,69" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u11-cp-arr)"/><path d="M380,69 L408,69" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u11-cp-arr)"/><text x="124" y="34" class="t sm" text-anchor="middle">SO₂</text><text x="264" y="34" class="t sm" text-anchor="middle">SO₂, O₂</text><text x="394" y="34" class="t sm" text-anchor="middle">SO₃</text><path d="M460,96 L460,138" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u11-cp-arr)"/><text x="450" y="120" class="t sm" text-anchor="end">oleum, then</text><text x="450" y="134" class="t sm" text-anchor="end">dilute with water</text><rect x="410" y="146" width="100" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="460" y="173" class="t" text-anchor="middle">H₂SO₄</text>
+</svg>

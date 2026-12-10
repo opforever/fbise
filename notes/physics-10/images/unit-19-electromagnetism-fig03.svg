@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.8 582.4 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 19.2(b): Top view of two long parallel wires. Dot: current towards you; cross: current away from you. Same direction: the wires attract. Opposite directions: they repel.">
+<title>Figure 19.2(b): Top view of two long parallel wires. Dot: current towards you; cross: current away from you. Same direction: the wires attract. Opposite directions: they repel.</title>
+<desc>Top view of two wires with circles of field around each. In the left pair both currents point out of the page and force arrows point toward each other. In the right pair one current is out and one in, and the force arrows point apart.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u19-par-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p10u19-par-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p10u19-par-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><circle cx="70" cy="100" r="36" fill="none" class="mu" stroke-width="1"/><circle cx="70" cy="100" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="70" cy="100" r="2.5" class="ink"/><circle cx="190" cy="100" r="36" fill="none" class="mu" stroke-width="1"/><circle cx="190" cy="100" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="190" cy="100" r="2.5" class="ink"/><line x1="34" y1="95" x2="34" y2="105" class="mu" stroke-width="1.5" marker-end="url(#p10u19-par-m)"/><line x1="106" y1="105" x2="106" y2="95" class="mu" stroke-width="1.5" marker-end="url(#p10u19-par-m)"/><line x1="154" y1="95" x2="154" y2="105" class="mu" stroke-width="1.5" marker-end="url(#p10u19-par-m)"/><line x1="226" y1="105" x2="226" y2="95" class="mu" stroke-width="1.5" marker-end="url(#p10u19-par-m)"/><line x1="82" y1="150" x2="110" y2="150" class="ac" stroke-width="1.5" marker-end="url(#p10u19-par-a)"/><line x1="178" y1="150" x2="150" y2="150" class="ac" stroke-width="1.5" marker-end="url(#p10u19-par-a)"/><text x="130" y="154" class="t ac" text-anchor="middle">F</text><circle cx="330" cy="100" r="36" fill="none" class="mu" stroke-width="1"/><circle cx="330" cy="100" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="330" cy="100" r="2.5" class="ink"/><circle cx="450" cy="100" r="36" fill="none" class="mu" stroke-width="1"/><circle cx="450" cy="100" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="443.6" y1="93.6" x2="456.4" y2="106.4" stroke="currentColor" stroke-width="1.5"/><line x1="443.6" y1="106.4" x2="456.4" y2="93.6" stroke="currentColor" stroke-width="1.5"/><line x1="294" y1="95" x2="294" y2="105" class="mu" stroke-width="1.5" marker-end="url(#p10u19-par-m)"/><line x1="366" y1="105" x2="366" y2="95" class="mu" stroke-width="1.5" marker-end="url(#p10u19-par-m)"/><line x1="414" y1="105" x2="414" y2="95" class="mu" stroke-width="1.5" marker-end="url(#p10u19-par-m)"/><line x1="486" y1="95" x2="486" y2="105" class="mu" stroke-width="1.5" marker-end="url(#p10u19-par-m)"/><line x1="318" y1="150" x2="290" y2="150" class="ac" stroke-width="1.5" marker-end="url(#p10u19-par-a)"/><line x1="462" y1="150" x2="490" y2="150" class="ac" stroke-width="1.5" marker-end="url(#p10u19-par-a)"/><text x="390" y="154" class="t ac" text-anchor="middle">F</text><text x="130" y="24" class="t" text-anchor="middle">same direction: attract</text><text x="390" y="24" class="t" text-anchor="middle">opposite directions: repel</text><text x="130" y="208" class="t sm mu" text-anchor="middle">fields between the wires cancel</text><text x="390" y="208" class="t sm mu" text-anchor="middle">fields between the wires add</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -15 627.2 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Atherosclerosis: cholesterol plaque narrows the lumen of an artery; later fibres and calcium harden the plaque (arteriosclerosis).">
+<title>Atherosclerosis: cholesterol plaque narrows the lumen of an artery; later fibres and calcium harden the plaque (arteriosclerosis).</title>
+<desc>Three artery cross-sections: normal, with a cholesterol plaque narrowing the lumen, and with a hardened calcified plaque</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u02-ath-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b12u02-ath-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><circle cx="100" cy="100" r="60" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="100" cy="100" r="46" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M40,100 a60,60 0 1,0 120,0 a60,60 0 1,0 -120,0 Z M54,100 a46,46 0 1,0 92,0 a46,46 0 1,0 -92,0 Z" class="soft" fill-rule="evenodd" stroke="none"/><text x="100" y="190" class="t" text-anchor="middle">Normal artery</text><text x="100" y="206" class="t sm" text-anchor="middle">wide lumen</text><circle cx="280" cy="100" r="60" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="280" cy="100" r="46" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M220,100 a60,60 0 1,0 120,0 a60,60 0 1,0 -120,0 Z M234,100 a46,46 0 1,0 92,0 a46,46 0 1,0 -92,0 Z" class="soft" fill-rule="evenodd" stroke="none"/><path d="M246,132 Q280,94 314,132 A46,46 0 0,1 246,132 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="280" y="190" class="t" text-anchor="middle">Atherosclerosis</text><text x="280" y="206" class="t sm" text-anchor="middle">cholesterol plaque</text><text x="280" y="220" class="t sm" text-anchor="middle">narrows the lumen</text><circle cx="460" cy="100" r="60" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="460" cy="100" r="46" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M400,100 a60,60 0 1,0 120,0 a60,60 0 1,0 -120,0 Z M414,100 a46,46 0 1,0 92,0 a46,46 0 1,0 -92,0 Z" class="soft" fill-rule="evenodd" stroke="none"/><path d="M426,132 Q460,94 494,132 A46,46 0 0,1 426,132 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="442" y1="126" x2="446" y2="136" class="mu" stroke-width="1.5"/><line x1="460" y1="126" x2="464" y2="136" class="mu" stroke-width="1.5"/><line x1="478" y1="126" x2="482" y2="136" class="mu" stroke-width="1.5"/><text x="460" y="190" class="t" text-anchor="middle">Arteriosclerosis</text><text x="460" y="206" class="t sm" text-anchor="middle">plaque hardened by</text><text x="460" y="220" class="t sm" text-anchor="middle">deposited fibres and calcium</text>
+</svg>

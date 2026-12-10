@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15.3 604.8 285.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Geostrophic wind in the Northern Hemisphere. The pressure gradient force (towards low pressure) is balanced by the Coriolis force, so the wind blows parallel to the isobars with low pressure on its left.">
+<title>Geostrophic wind in the Northern Hemisphere. The pressure gradient force (towards low pressure) is balanced by the Coriolis force, so the wind blows parallel to the isobars with low pressure on its left.</title>
+<desc>Four horizontal isobars from 996 hPa (low) at the top to 1008 hPa (high) at the bottom; an air parcel starts near the bottom, curves to the right and ends blowing parallel to the isobars, with the pressure gradient force pointing up and the Coriolis force pointing down.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="fgs-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="fgs-aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="20.0" y1="30.0" x2="450.0" y2="30.0" class="mu" stroke-width="1"/><text x="458.0" y="34.0" class="t sm">996 hPa</text><line x1="20.0" y1="110.0" x2="450.0" y2="110.0" class="mu" stroke-width="1"/><text x="458.0" y="114.0" class="t sm">1000 hPa</text><line x1="20.0" y1="170.0" x2="450.0" y2="170.0" class="mu" stroke-width="1"/><text x="458.0" y="174.0" class="t sm">1004 hPa</text><line x1="20.0" y1="225.0" x2="450.0" y2="225.0" class="mu" stroke-width="1"/><text x="458.0" y="229.0" class="t sm">1008 hPa</text><text x="20.0" y="20.0" class="t sm">low pressure</text><text x="20.0" y="245.0" class="t sm">high pressure</text><path d="M60,205 C60,120 130,70 250,70 L436,70" class="ac" fill="none" stroke-width="2.5" marker-end="url(#fgs-aa)"/><circle cx="60.0" cy="205.0" r="4.5" class="acf ac" stroke-width="1.5"/><text x="72.0" y="209.0" class="t sm">air starts moving from high to low pressure</text><text x="92.0" y="146.0" class="t sm ac">deflected to the right</text><text x="250.0" y="92.0" class="t ac">geostrophic wind</text><text x="250.0" y="105.0" class="t sm">(parallel to the isobars)</text><line x1="420.0" y1="66.0" x2="420.0" y2="38.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#fgs-a)"/><text x="414.0" y="48.0" class="t sm" text-anchor="end">pressure gradient force</text><line x1="420.0" y1="74.0" x2="420.0" y2="102.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#fgs-a)"/><text x="428.0" y="94.0" class="t sm">Coriolis force</text>
+</svg>

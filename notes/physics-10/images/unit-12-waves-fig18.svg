@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -11.76 537.6 219.52" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Wavefronts crossing the boundary between two regions of water.">
+<title>Wavefronts crossing the boundary between two regions of water.</title>
+<desc>Straight wavefronts spaced widely on the left and closely on the right of a dashed boundary, with rays crossing it and the spacings marked lambda 1 and lambda 2</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u12-refrown-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p10u12-refrown-u" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><line x1="240.0" y1="30.0" x2="240.0" y2="150.0" class="mu" stroke-width="1" stroke-dasharray="5 4"/><line x1="48.0" y1="50.0" x2="48.0" y2="136.0" stroke="currentColor" stroke-width="1.5"/><line x1="112.0" y1="50.0" x2="112.0" y2="136.0" stroke="currentColor" stroke-width="1.5"/><line x1="176.0" y1="50.0" x2="176.0" y2="136.0" stroke="currentColor" stroke-width="1.5"/><line x1="280.0" y1="50.0" x2="280.0" y2="136.0" stroke="currentColor" stroke-width="1.5"/><line x1="320.0" y1="50.0" x2="320.0" y2="136.0" stroke="currentColor" stroke-width="1.5"/><line x1="360.0" y1="50.0" x2="360.0" y2="136.0" stroke="currentColor" stroke-width="1.5"/><line x1="400.0" y1="50.0" x2="400.0" y2="136.0" stroke="currentColor" stroke-width="1.5"/><line x1="440.0" y1="50.0" x2="440.0" y2="136.0" stroke="currentColor" stroke-width="1.5"/><line x1="24.0" y1="70.0" x2="460.0" y2="70.0" class="mu" stroke-width="1" marker-end="url(#p10u12-refrown-u)"/><line x1="24.0" y1="93.0" x2="460.0" y2="93.0" class="mu" stroke-width="1" marker-end="url(#p10u12-refrown-u)"/><line x1="24.0" y1="116.0" x2="460.0" y2="116.0" class="mu" stroke-width="1" marker-end="url(#p10u12-refrown-u)"/><line x1="112.0" y1="36.0" x2="176.0" y2="36.0" class="ac" stroke-width="1.5" marker-end="url(#p10u12-refrown-a)" marker-start="url(#p10u12-refrown-a)"/><text x="144.0" y="26.0" class="t ac" text-anchor="middle">λ<tspan class="t sm" dy="4">1</tspan></text><line x1="320.0" y1="36.0" x2="360.0" y2="36.0" class="ac" stroke-width="1.5" marker-end="url(#p10u12-refrown-a)" marker-start="url(#p10u12-refrown-a)"/><text x="340.0" y="26.0" class="t ac" text-anchor="middle">λ<tspan class="t sm" dy="4">2</tspan></text><text x="130.0" y="166.0" class="t" text-anchor="middle">deep water</text><text x="360.0" y="166.0" class="t" text-anchor="middle">shallow water</text><text x="240.0" y="188.0" class="t sm mu" text-anchor="middle">boundary</text>
+</svg>

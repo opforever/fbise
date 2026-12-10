@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -18 537.6 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 6.3: Thyroid and parathyroid glands in front view, with the trachea and thyroid cartilage (schematic). One of the four parathyroid glands is shown on each side.">
+<title>Figure 6.3: Thyroid and parathyroid glands in front view, with the trachea and thyroid cartilage (schematic). One of the four parathyroid glands is shown on each side.</title>
+<desc>Front view of the neck: the thyroid cartilage at the top, the trachea below, and the two lobes of the thyroid gland joined by the isthmus, with small parathyroid glands at the lower edge of each lobe.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u06-long-q7-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="ink" stroke="none"/></marker></defs><rect x="212" y="22" width="56" height="26" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="222" y="62" width="36" height="220" rx="6" stroke="none" stroke-width="1.0" class="soft"/><line x1="222" y1="74" x2="258" y2="74" stroke="currentColor" stroke-width="1" class="mu"/><line x1="222" y1="92" x2="258" y2="92" stroke="currentColor" stroke-width="1" class="mu"/><line x1="222" y1="110" x2="258" y2="110" stroke="currentColor" stroke-width="1" class="mu"/><line x1="222" y1="128" x2="258" y2="128" stroke="currentColor" stroke-width="1" class="mu"/><line x1="222" y1="146" x2="258" y2="146" stroke="currentColor" stroke-width="1" class="mu"/><line x1="222" y1="164" x2="258" y2="164" stroke="currentColor" stroke-width="1" class="mu"/><line x1="222" y1="182" x2="258" y2="182" stroke="currentColor" stroke-width="1" class="mu"/><line x1="222" y1="200" x2="258" y2="200" stroke="currentColor" stroke-width="1" class="mu"/><line x1="222" y1="218" x2="258" y2="218" stroke="currentColor" stroke-width="1" class="mu"/><line x1="222" y1="236" x2="258" y2="236" stroke="currentColor" stroke-width="1" class="mu"/><line x1="222" y1="254" x2="258" y2="254" stroke="currentColor" stroke-width="1" class="mu"/><line x1="222" y1="272" x2="258" y2="272" stroke="currentColor" stroke-width="1" class="mu"/><ellipse cx="200" cy="112" rx="34" ry="44" stroke="none" stroke-width="2.5" class="soft ac"/><ellipse cx="280" cy="112" rx="34" ry="44" stroke="none" stroke-width="2.5" class="soft ac"/><rect x="222" y="126" width="36" height="14" rx="4" stroke="none" stroke-width="2.5" class="soft ac"/><circle cx="166" cy="150" r="5" class="acf" stroke="none"/><circle cx="314" cy="150" r="5" class="acf" stroke="none"/><line x1="150" y1="35" x2="212" y2="35" stroke="currentColor" stroke-width="1" class="mu"/><text x="146" y="39" class="t" text-anchor="end">Thyroid cartilage</text><line x1="161" y1="150" x2="150" y2="150" stroke="currentColor" stroke-width="1" class="mu"/><text x="146" y="154" class="t" text-anchor="end">Parathyroid glands</text><line x1="166" y1="100" x2="150" y2="100" stroke="currentColor" stroke-width="1" class="mu"/><text x="146" y="104" class="t" text-anchor="end">Thyroid gland</text><line x1="258" y1="210" x2="326" y2="210" stroke="currentColor" stroke-width="1" class="mu"/><text x="330" y="214" class="t" text-anchor="start">Trachea</text><line x1="258" y1="133" x2="326" y2="133" stroke="currentColor" stroke-width="1" class="mu"/><text x="330" y="137" class="t" text-anchor="start">Thyroid isthmus</text>
+</svg>

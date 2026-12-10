@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-34.8 -10.2 649.6 190.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Volume receptors restore blood volume and pressure after a fall in volume.">
+<title>Volume receptors restore blood volume and pressure after a fall in volume.</title>
+<desc>Chain: blood volume decreases, atrial volume receptors detect it, signal to hypothalamus, ADH increases, kidney retains water, blood volume and pressure increase</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u02-vol-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b12u02-vol-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="10" y="30" width="98" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="59.0" y="57.0" class="t" text-anchor="middle">Blood volume</text><text x="59.0" y="72.0" class="t" text-anchor="middle">decreases</text><line x1="109" y1="60" x2="124" y2="60" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u02-vol-a)"/><rect x="125" y="30" width="98" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="174.0" y="49.5" class="t" text-anchor="middle">Atrial</text><text x="174.0" y="64.5" class="t" text-anchor="middle">receptors detect</text><text x="174.0" y="79.5" class="t" text-anchor="middle">the fall</text><line x1="224" y1="60" x2="239" y2="60" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u02-vol-a)"/><rect x="240" y="30" width="98" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="289.0" y="57.0" class="t" text-anchor="middle">Signal to the</text><text x="289.0" y="72.0" class="t" text-anchor="middle">hypothalamus</text><line x1="339" y1="60" x2="354" y2="60" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u02-vol-a)"/><rect x="355" y="30" width="98" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="404.0" y="49.5" class="t" text-anchor="middle">Hypothalamus</text><text x="404.0" y="64.5" class="t" text-anchor="middle">increases ADH</text><text x="404.0" y="79.5" class="t" text-anchor="middle">production</text><line x1="454" y1="60" x2="469" y2="60" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u02-vol-a)"/><rect x="470" y="30" width="98" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="519.0" y="57.0" class="t" text-anchor="middle">Kidney retains</text><text x="519.0" y="72.0" class="t" text-anchor="middle">water</text><path d="M519.0,92 V130 H59.0 V92" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#b12u02-vol-a)"/><text x="290" y="150" class="t sm" text-anchor="middle">Blood volume increases, so blood pressure increases</text>
+</svg>

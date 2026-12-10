@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -17.76 604.8 331.52" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="(a) Heated at the bottom, the water circulates and the whole beaker warms. (b) Heated near the top, the hot water stays on top, the cold water stays below and there is no circulation.">
+<title>(a) Heated at the bottom, the water circulates and the whole beaker warms. (b) Heated near the top, the hot water stays on top, the cold water stays below and there is no circulation.</title>
+<desc>Two beakers. In the left one a flame under the bottom produces arrows rising in the middle and sinking at the sides. In the right one a heater near the surface sits above a dashed line separating hot less dense water above from cold denser water below, with no arrows.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u10-konv-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="31" y="66" width="178" height="144" class="soft" stroke-width="0" stroke-width="0"/><line x1="30" y1="50" x2="30" y2="210" stroke="currentColor" stroke-width="1.5"/><line x1="210" y1="50" x2="210" y2="210" stroke="currentColor" stroke-width="1.5"/><line x1="30" y1="210" x2="210" y2="210" stroke="currentColor" stroke-width="1.5"/><path d="M120,238 C112,228 116,222 120,214 C126,222 128,228 120,238" class="ac" fill="none" stroke-width="1.5"/><path d="M120,190 L120,106" class="ac" fill="none" stroke-width="1.5" marker-end="url(#p10u10-konv-ac)"/><path d="M120,96 L120,90 Q120,76 134,76 L152,76" class="ac" fill="none" stroke-width="1.5" marker-end="url(#p10u10-konv-ac)"/><path d="M162,76 L172,76 Q186,76 186,90 L186,154" class="ac" fill="none" stroke-width="1.5" marker-end="url(#p10u10-konv-ac)"/><path d="M186,164 L186,176 Q186,190 172,190 L154,190" class="ac" fill="none" stroke-width="1.5" marker-end="url(#p10u10-konv-ac)"/><path d="M120,190 L120,106" class="ac" fill="none" stroke-width="1.5" marker-end="url(#p10u10-konv-ac)"/><path d="M120,96 L120,90 Q120,76 106,76 L88,76" class="ac" fill="none" stroke-width="1.5" marker-end="url(#p10u10-konv-ac)"/><path d="M78,76 L68,76 Q54,76 54,90 L54,154" class="ac" fill="none" stroke-width="1.5" marker-end="url(#p10u10-konv-ac)"/><path d="M54,164 L54,176 Q54,190 68,190 L86,190" class="ac" fill="none" stroke-width="1.5" marker-end="url(#p10u10-konv-ac)"/><circle cx="120" cy="196" r="3" class="ink"/><text x="120" y="282" class="t" text-anchor="middle">(a) heated at the bottom</text><rect x="301" y="66" width="178" height="144" class="soft" stroke-width="0" stroke-width="0"/><line x1="300" y1="50" x2="300" y2="210" stroke="currentColor" stroke-width="1.5"/><line x1="480" y1="50" x2="480" y2="210" stroke="currentColor" stroke-width="1.5"/><line x1="300" y1="210" x2="480" y2="210" stroke="currentColor" stroke-width="1.5"/><rect x="340" y="70" width="100" height="12" class="ac" fill="none" stroke-width="1.5"/><text x="488" y="80" class="t ac">heater</text><line x1="301" y1="122" x2="479" y2="122" class="mu" stroke-dasharray="4 3" stroke-width="1"/><text x="390" y="108" class="t sm" text-anchor="middle">hot, less dense</text><text x="390" y="176" class="t sm" text-anchor="middle">cold, denser</text><text x="390" y="282" class="t" text-anchor="middle">(b) heated near the top</text>
+</svg>

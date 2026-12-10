@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.12 582.4 282.24" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.30: Flow of magma beneath the Earth. Hot magma rises under the oceanic ridge and moves sideways, cools and sinks. These convection currents drag the plates, giving ridge push at the ridge and slab pull at the ocean trench.">
+<title>Figure 10.30: Flow of magma beneath the Earth. Hot magma rises under the oceanic ridge and moves sideways, cools and sinks. These convection currents drag the plates, giving ridge push at the ridge and slab pull at the ocean trench.</title>
+<desc>A cross-section with the lithosphere plates on top and the asthenosphere below. Convection loops of arrows rise under an oceanic ridge, move outwards, and sink further away. Arrows on the plates show ridge push, and a downward arrow at the ocean trench shows slab pull.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u10-mag-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p10u10-mag-i" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="20" y="92" width="480" height="120" class="soft" stroke-width="0"/><line x1="20" y1="80" x2="250" y2="80" stroke="currentColor" stroke-width="2.5"/><path d="M250,80 L400,80 Q440,80 456,124 L466,152" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M236,80 L250,62 L264,80" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="81" y1="200" x2="225" y2="200" class="ac" stroke-width="1.5" marker-end="url(#p10u10-mag-a)"/><line x1="235" y1="190" x2="235" y2="120" class="ac" stroke-width="1.5" marker-end="url(#p10u10-mag-a)"/><line x1="225" y1="110" x2="81" y2="110" class="ac" stroke-width="1.5" marker-end="url(#p10u10-mag-a)"/><line x1="75" y1="120" x2="75" y2="190" class="ac" stroke-width="1.5" marker-end="url(#p10u10-mag-a)"/><line x1="404" y1="200" x2="275" y2="200" class="ac" stroke-width="1.5" marker-end="url(#p10u10-mag-a)"/><line x1="410" y1="120" x2="410" y2="190" class="ac" stroke-width="1.5" marker-end="url(#p10u10-mag-a)"/><line x1="275" y1="110" x2="404" y2="110" class="ac" stroke-width="1.5" marker-end="url(#p10u10-mag-a)"/><line x1="265" y1="190" x2="265" y2="120" class="ac" stroke-width="1.5" marker-end="url(#p10u10-mag-a)"/><line x1="238" y1="72" x2="168" y2="72" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u10-mag-i)"/><line x1="262" y1="72" x2="332" y2="72" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u10-mag-i)"/><text x="250" y="26" class="t" text-anchor="middle">oceanic ridge</text><text x="190" y="60" class="t sm" text-anchor="middle">ridge push</text><text x="312" y="60" class="t sm" text-anchor="middle">ridge push</text><text x="396" y="52" class="t">ocean trench</text><line x1="430" y1="100" x2="448" y2="134" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u10-mag-i)"/><text x="436" y="178" class="t sm">slab pull</text><text x="22" y="70" class="t sm">lithospheric mantle</text><text x="24" y="232" class="t sm">asthenosphere</text><text x="300" y="240" class="t ac" text-anchor="middle">convection currents</text>
+</svg>

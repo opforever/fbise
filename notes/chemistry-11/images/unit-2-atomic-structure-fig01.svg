@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -18.6 582.4 347.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 2.1: Bohr&#x27;s atomic model. Electrons move in shells of fixed energy, K, L, M and N. An electron that jumps to a shell of lower energy gives out the energy difference as a photon.">
+<title>Figure 2.1: Bohr&#x27;s atomic model. Electrons move in shells of fixed energy, K, L, M and N. An electron that jumps to a shell of lower energy gives out the energy difference as a photon.</title>
+<desc>Four concentric circles around a central nucleus labelled K (n = 1), L (n = 2), M (n = 3) and N (n = 4). An electron falls from the M shell to the L shell and a wavy arrow carries away the emitted photon.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u02-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><circle cx="170" cy="160" r="32" class="mu" fill="none" stroke-width="1.5"/><circle cx="170" cy="160" r="66" class="mu" fill="none" stroke-width="1.5"/><circle cx="170" cy="160" r="100" class="mu" fill="none" stroke-width="1.5"/><circle cx="170" cy="160" r="134" class="mu" fill="none" stroke-width="1.5"/><circle cx="170" cy="160" r="9" class="ink" fill="none" stroke-width="1.5"/><text x="170" y="122" class="t sm" text-anchor="middle">K, n = 1</text><text x="170" y="88" class="t sm" text-anchor="middle">L, n = 2</text><text x="170" y="54" class="t sm" text-anchor="middle">M, n = 3</text><text x="170" y="20" class="t sm" text-anchor="middle">N, n = 4</text><circle cx="246.6044443118978" cy="95.72123903134607" r="4.5" class="mu" fill="none" stroke-width="1.5"/><circle cx="220.6" cy="117.6" r="4.5" class="acf"/><line x1="243.6" y1="98.7" x2="223.1" y2="114.6" class="ac" stroke-width="1.5" marker-end="url(#b11u02-arr)"/><path d="M239.6,100.6 L244.1,103.5 L243.2,94.5 L247.2,96.3 L252.2,100.1 L251.4,91.3 L254.9,92.0 L260.3,96.6 L259.6,88.2 L262.6,87.6 L268.3,93.0 L267.9,85.2 L270.3,83.4 L276.2,89.3 L276.2,82.2 L278.0,79.2 L284.1,85.5 L284.5,79.2 L285.8,75.1 L292.0,81.6 L292.8,76.3 L293.6,71.1 L299.8,77.6 L301.1,73.4 L301.5,67.1 L307.6,73.5 L309.4,70.4 L309.4,63.3 L315.3,69.3 L317.7,67.4 L317.3,59.6 L323.0,65.0 L325.9,64.4 L325.3,56.0 L330.7,60.7 L334.2,61.3 L333.4,52.5 L338.4,56.4 L342.4,58.1 L341.5,49.1 L346.0,52.0" class="ac" fill="none" stroke-width="1.5"/><text x="352" y="48" class="t ac">photon emitted</text><text x="352" y="64" class="t sm">(energy hν)</text><text x="352" y="118" class="t">electron falls from</text><text x="352" y="134" class="t">M (n = 3) to L (n = 2)</text><text x="352" y="236" class="t mu">Energy and size of the</text><text x="352" y="252" class="t mu">shells increase from K to N</text>
+</svg>

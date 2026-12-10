@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -24 582.4 448" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Maternal-foetal Rh incompatibility, from the text and Figure 12.5. The highlighted box is the antigen-antibody reaction that destroys the foetal red cells.">
+<title>Maternal-foetal Rh incompatibility, from the text and Figure 12.5. The highlighted box is the antigen-antibody reaction that destroys the foetal red cells.</title>
+<desc>Vertical flow of six boxes. An Rh-negative mother with an Rh-positive foetus makes anti-Rh antibodies after birth; in the second pregnancy they cross the placenta, agglutinate foetal red cells and cause haemolysis, anaemia and jaundice.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u12-ex-long5-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="40" y="10" width="440" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="32" class="t" text-anchor="middle">First pregnancy: Rh-negative mother (dd)</text><text x="260" y="50" class="t" text-anchor="middle">and Rh-positive foetus (Dd or DD)</text><line x1="260" y1="60" x2="260" y2="76" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u12-ex-long5-arr)"/><rect x="40" y="76" width="440" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="98" class="t" text-anchor="middle">Foetal Rh-positive red cells enter the</text><text x="260" y="116" class="t" text-anchor="middle">mother's blood at birth or by bleeding</text><line x1="260" y1="126" x2="260" y2="142" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u12-ex-long5-arr)"/><rect x="40" y="142" width="440" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="164" class="t" text-anchor="middle">Mother makes anti-Rh (anti-D) antibodies</text><text x="260" y="182" class="t" text-anchor="middle">that remain in her blood for life</text><line x1="260" y1="192" x2="260" y2="208" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u12-ex-long5-arr)"/><rect x="40" y="208" width="440" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="230" class="t" text-anchor="middle">Second pregnancy: anti-Rh antibodies cross</text><text x="260" y="248" class="t" text-anchor="middle">the placenta into the foetal blood</text><line x1="260" y1="258" x2="260" y2="274" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u12-ex-long5-arr)"/><rect x="40" y="274" width="440" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5" class="ac"/><text x="260" y="296" class="t" text-anchor="middle">Antibodies agglutinate the D-positive foetal</text><text x="260" y="314" class="t" text-anchor="middle">red cells, which are broken down (haemolysis)</text><line x1="260" y1="324" x2="260" y2="340" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u12-ex-long5-arr)"/><rect x="40" y="340" width="440" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="362" class="t" text-anchor="middle">Anaemia, swollen liver and spleen, bilirubin:</text><text x="260" y="380" class="t" text-anchor="middle">jaundice, brain damage, abortion or stillbirth</text>
+</svg>

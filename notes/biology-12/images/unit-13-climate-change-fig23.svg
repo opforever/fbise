@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -20.04 582.4 374.08" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="How ocean acidification disrupts food chains. Plankton (accent) are at the base of many marine food webs.">
+<title>How ocean acidification disrupts food chains. Plankton (accent) are at the base of many marine food webs.</title>
+<desc>A vertical flow chart of five boxes joined by downward arrows: ocean acidification lowers pH; pteropods and plankton struggle to form shells; plankton populations decline; fish, whales and seabirds have less food; food webs are disrupted.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u13-s15-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="70" y="12" width="380" height="38" rx="8" stroke="currentColor" fill="none" stroke-width="1.5"/><text x="260" y="36" class="t" text-anchor="middle">Ocean acidification lowers the pH of seawater</text><line x1="260" y1="50" x2="260" y2="80" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u13-s15-a)"/><rect x="70" y="80" width="380" height="38" rx="8" stroke="currentColor" fill="none" stroke-width="1.5"/><text x="260" y="104" class="t" text-anchor="middle">Pteropods and other plankton struggle to form shells</text><line x1="260" y1="118" x2="260" y2="148" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u13-s15-a)"/><rect x="70" y="148" width="380" height="38" rx="8" class="ac" fill="none" stroke-width="1.5"/><text x="260" y="172" class="t" text-anchor="middle">Plankton populations decline</text><line x1="260" y1="186" x2="260" y2="216" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u13-s15-a)"/><rect x="70" y="216" width="380" height="38" rx="8" stroke="currentColor" fill="none" stroke-width="1.5"/><text x="260" y="240" class="t" text-anchor="middle">Fish, whales and seabirds have less food</text><line x1="260" y1="254" x2="260" y2="284" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u13-s15-a)"/><rect x="70" y="284" width="380" height="38" rx="8" stroke="currentColor" fill="none" stroke-width="1.5"/><text x="260" y="308" class="t" text-anchor="middle">Entire food webs are disrupted</text>
+</svg>

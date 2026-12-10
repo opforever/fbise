@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -14.76 604.8 275.52" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 9.8: Action of the complement system against a bacterium: complement proteins make holes, water and salts diffuse in, and the bacterium swells and bursts.">
+<title>Figure 9.8: Action of the complement system against a bacterium: complement proteins make holes, water and salts diffuse in, and the bacterium swells and bursts.</title>
+<desc>Three stages of a bacterium. First, complement proteins form complexes that create holes in the cell wall. Second, water and salts diffuse into the bacterium through the holes. Third, the bacterium swells and bursts.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u09-comp-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="25" y="68" width="130" height="64" rx="32.0" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="56" cy="46" r="3" class="acf"/><circle cx="78" cy="52" r="3" class="acf"/><circle cx="102" cy="46" r="3" class="acf"/><circle cx="124" cy="52" r="3" class="acf"/><ellipse cx="90" cy="68" rx="10" ry="5" class="acf" stroke="currentColor" stroke-width="1.5"/><text x="90" y="18" class="t sm" text-anchor="middle">Complement proteins</text><line x1="90" y1="22" x2="80" y2="42" class="mu" stroke-width="1"/><text x="90" y="156" class="t sm" text-anchor="middle">Bacterium</text><rect x="205" y="68" width="130" height="64" rx="32.0" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="234" cy="68" r="4" class="acf"/><circle cx="304" cy="68" r="4" class="acf"/><circle cx="246" cy="132" r="4" class="acf"/><circle cx="294" cy="132" r="4" class="acf"/><line x1="234" y1="34" x2="234" y2="58" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-comp-a)"/><line x1="304" y1="34" x2="304" y2="58" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-comp-a)"/><line x1="246" y1="166" x2="246" y2="142" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-comp-a)"/><line x1="294" y1="166" x2="294" y2="142" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-comp-a)"/><text x="270" y="20" class="t sm" text-anchor="middle">Water and salts</text><rect x="376" y="58" width="148" height="84" rx="42" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="520" y1="118.7" x2="530.5" y2="123.4" class="mu" stroke-width="1"/><line x1="478.6" y1="144.5" x2="482.9" y2="155.6" class="mu" stroke-width="1"/><line x1="420.4" y1="144.2" x2="416" y2="155.3" class="mu" stroke-width="1"/><line x1="379.6" y1="118" x2="369" y2="122.6" class="mu" stroke-width="1"/><line x1="380" y1="81.3" x2="369.5" y2="76.6" class="mu" stroke-width="1"/><line x1="421.4" y1="55.5" x2="417.1" y2="44.4" class="mu" stroke-width="1"/><line x1="479.6" y1="55.8" x2="484" y2="44.7" class="mu" stroke-width="1"/><line x1="520.4" y1="82" x2="531" y2="77.4" class="mu" stroke-width="1"/><circle cx="430" cy="92" r="3" class="mu"/><circle cx="458" cy="108" r="3" class="mu"/><circle cx="478" cy="90" r="3" class="mu"/><text x="90" y="196" class="t sm" text-anchor="middle">1 Activated complement</text><text x="90" y="210" class="t sm" text-anchor="middle">proteins form complexes that</text><text x="90" y="224" class="t sm" text-anchor="middle">create holes in the cell wall</text><text x="270" y="196" class="t sm" text-anchor="middle">2 Water and salts diffuse</text><text x="270" y="210" class="t sm" text-anchor="middle">into the bacterium</text><text x="270" y="224" class="t sm" text-anchor="middle">through the holes</text><text x="450" y="196" class="t sm" text-anchor="middle">3 The bacterium swells</text><text x="450" y="210" class="t sm" text-anchor="middle">and eventually bursts</text>
+</svg>

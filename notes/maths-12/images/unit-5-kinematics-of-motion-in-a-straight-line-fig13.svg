@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -18 537.6 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Height measured from the ground, upwards positive.">
+<title>Height measured from the ground, upwards positive.</title>
+<desc>A tower 176 ft high on the ground; a ball thrown up from its top at 96 ft/s rises to a maximum height of 320 ft above the ground and falls beside the tower to the ground.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="e52q3-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="e52q3-arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs>
+<line x1="20" y1="285" x2="460" y2="285" stroke="currentColor" stroke-width="1.5"/>
+<text x="24" y="298" class="t sm mu">ground</text>
+<polygon points="150,285 190,285 176,144 164,144" class="soft" stroke="currentColor" stroke-width="1.5"/>
+<line x1="170" y1="134" x2="170" y2="104" class="ac" stroke-width="1.5" marker-end="url(#e52q3-arr2)"/>
+<text x="160" y="118" class="t ac" text-anchor="end">u = 96 ft/s</text>
+<circle cx="170" cy="140" r="5" class="acf"/>
+<path d="M190,138 Q200,11 215,31" fill="none" class="mu" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M215,31 Q230,19 240,144 L246,283" fill="none" class="mu" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#e52q3-arr)"/>
+<line x1="100" y1="285" x2="100" y2="144" stroke="currentColor" stroke-width="1" marker-end="url(#e52q3-arr)" marker-start="url(#e52q3-arr)"/>
+<text x="40" y="215" class="t">176 ft</text>
+<line x1="300" y1="285" x2="300" y2="29" stroke="currentColor" stroke-width="1" marker-end="url(#e52q3-arr)" marker-start="url(#e52q3-arr)"/>
+<text x="308" y="65" class="t">maximum height</text><text x="308" y="83" class="t">320 ft</text>
+<line x1="196" y1="29" x2="300" y2="29" class="mu" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="176" y1="144" x2="300" y2="144" class="mu" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="308" y="148" class="t sm">top of the tower</text>
+<text x="308" y="275" class="t sm">ball lands after 7.47 s</text>
+
+</svg>

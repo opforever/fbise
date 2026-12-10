@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -13.2 537.6 246.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The stone leaves the circle at T along the tangent TP . The distance covered is TP .">
+<title>The stone leaves the circle at T along the tangent TP . The distance covered is TP .</title>
+<desc>The stone moves in a circle of radius 3 feet about Ali at O. At T the string breaks and the stone flies along the tangent TP to the point P, 5 feet from O.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="213.3" cy="110" r="80" fill="none" stroke="currentColor" stroke-width="1.5" class="mu"/><line x1="213.3" y1="110" x2="261.3" y2="46" stroke="currentColor" stroke-width="1.5" class="ac"/><line x1="261.3" y1="46" x2="346.7" y2="110" stroke="currentColor" stroke-width="2.5" class="ac"/><line x1="213.3" y1="110" x2="346.7" y2="110" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3"/><polyline points="255.9,53.2 263.1,58.6 268.5,51.4" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="213.3" cy="110" r="3" class="ink"/><circle cx="346.7" cy="110" r="3" class="ink"/><circle cx="261.3" cy="46" r="3" class="ink"/><text x="203.3" y="114.5" class="t" text-anchor="end">Ali (O)</text><text x="356.7" y="114.5" class="t" text-anchor="start">P</text><text x="261.3" y="39.5" class="t" text-anchor="middle">T</text><text x="228.5" y="75.9" class="t" text-anchor="end">3 ft</text><text x="310" y="74.5" class="t ac" text-anchor="start">?</text><text x="320" y="126.5" class="t" text-anchor="middle">5 ft</text>
+</svg>

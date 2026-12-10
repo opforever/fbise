@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -13.56 604.8 253.12" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 21.9: The three types of nuclear emission. A sheet of paper stops alpha rays, thin aluminium stops beta rays, and thick lead is needed to stop gamma rays.">
+<title>Figure 21.9: The three types of nuclear emission. A sheet of paper stops alpha rays, thin aluminium stops beta rays, and thick lead is needed to stop gamma rays.</title>
+<desc>Three arrows for alpha, beta and gamma radiation: alpha stops at a sheet of paper, beta passes paper and stops at thin aluminium, gamma passes both and is stopped by thick lead</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u21-pn-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="14.0" y="74.0" class="t">alpha (α)</text><line x1="100.0" y1="70.0" x2="250.0" y2="70.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u21-pn-k)"/><text x="14.0" y="134.0" class="t">beta (β)</text><line x1="100.0" y1="130.0" x2="350.0" y2="130.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u21-pn-k)"/><text x="14.0" y="194.0" class="t">gamma (γ)</text><line x1="100.0" y1="190.0" x2="452.0" y2="190.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u21-pn-k)"/><line x1="260.0" y1="40.0" x2="260.0" y2="215.0" class="mu" stroke-width="1.5"/><rect x="360.0" y="40.0" width="10.0" height="175.0" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="462.0" y="40.0" width="12.0" height="175.0" class="ink" stroke="currentColor" stroke-width="1.5"/><text x="260.0" y="32.0" class="t sm" text-anchor="middle">sheet of paper</text><text x="365.0" y="32.0" class="t sm" text-anchor="middle">thin aluminium</text><text x="468.0" y="32.0" class="t sm" text-anchor="middle">thick lead</text>
+</svg>

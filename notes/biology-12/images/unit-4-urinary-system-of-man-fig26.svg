@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -19.2 627.2 358.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 4.8: Haemodialysis">
+<title>Figure 4.8: Haemodialysis</title>
+<desc>Diagram of the haemodialysis circuit: the patient&#x27;s blood is pumped through the dialyser, which is supplied with fresh dialysate from a constant temperature bath, and blood returns to the patient.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u04-ex-hd-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="10" y="50" width="110" height="150" rx="8" stroke="currentColor" stroke-width="1.5" fill="none"/><text x="65.0" y="112.5" class="t" text-anchor="middle">Patient</text><text x="65.0" y="129.5" class="t sm" text-anchor="middle">blood leaves</text><text x="65.0" y="146.5" class="t sm" text-anchor="middle">and returns</text><rect x="170" y="62" width="100" height="40" rx="8" stroke="currentColor" stroke-width="1.5" fill="none"/><text x="220.0" y="86.5" class="t" text-anchor="middle">Blood pump</text><rect x="320" y="40" width="150" height="170" rx="4" stroke="currentColor" stroke-width="1.5" fill="none"/><text x="395" y="110" class="t" text-anchor="middle">Dialyser</text><text x="395" y="128" class="t sm" text-anchor="middle">semipermeable</text><text x="395" y="144" class="t sm" text-anchor="middle">cellophane tubes</text><line x1="120" y1="82" x2="170" y2="82" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u04-ex-hd-arr)"/><line x1="270" y1="82" x2="320" y2="82" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u04-ex-hd-arr)"/><line x1="320" y1="170" x2="122" y2="170" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u04-ex-hd-arr)"/><text x="200" y="160" class="t sm">blood returns</text><rect x="10" y="250" width="120" height="44" rx="8" stroke="currentColor" stroke-width="1.5" fill="none"/><text x="70.0" y="276.5" class="t" text-anchor="middle">Fresh dialysate</text><rect x="180" y="250" width="120" height="44" rx="8" stroke="currentColor" stroke-width="1.5" fill="none"/><text x="240.0" y="268.0" class="t sm" text-anchor="middle">Constant</text><text x="240.0" y="285.0" class="t sm" text-anchor="middle">temperature bath</text><rect x="420" y="250" width="120" height="44" rx="8" stroke="currentColor" stroke-width="1.5" fill="none"/><text x="480.0" y="276.5" class="t" text-anchor="middle">Used dialysate</text><line x1="130" y1="272" x2="180" y2="272" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u04-ex-hd-arr)"/><path d="M 300 272 L 360 272 L 360 210" stroke="currentColor" stroke-width="1.5" fill="none" marker-end="url(#b12u04-ex-hd-arr)"/><path d="M 440 40 L 440 22 L 480 22 L 480 250" stroke="currentColor" stroke-width="1.5" fill="none" marker-end="url(#b12u04-ex-hd-arr)"/><text x="20" y="312" class="t sm">Blood and dialysate flow in opposite directions across the membrane.</text>
+</svg>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.92 582.4 259.84" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.8: the angle x between the tangent P T and the chord P A equals the angle x in the alternate segment, at B .">
+<title>Figure 10.8: the angle x between the tangent P T and the chord P A equals the angle x in the alternate segment, at B .</title>
+<desc>A circle with centre O. A horizontal tangent PT touches it at P at the bottom. The chord PA runs up to the right. A point B on the left arc is joined to A and P. The angle APT and the angle ABP are both marked x. The diameter PD and the chord DA are drawn lightly with the angle DPA marked y.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<circle cx="260" cy="110" r="85" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="100" y1="195" x2="430" y2="195" class="ac" stroke-width="1.5"/>
+<line x1="260" y1="195" x2="325.1" y2="55.4" stroke="currentColor" stroke-width="1.5"/>
+<line x1="180.1" y1="80.9" x2="325.1" y2="55.4" stroke="currentColor" stroke-width="1.5"/>
+<line x1="180.1" y1="80.9" x2="260" y2="195" stroke="currentColor" stroke-width="1.5"/>
+<line x1="260" y1="195" x2="260" y2="25" class="mu" stroke-width="1"/>
+<line x1="260" y1="25" x2="325.1" y2="55.4" class="mu" stroke-width="1"/>
+<polyline points="260,186 269,186 269,195" fill="none" stroke="currentColor" stroke-width="1"/>
+<polyline points="321.3,63.5 313.2,59.7 317,51.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<path d="M286,195 A26,26 0 0 0 271,171.4" fill="none" class="ac" stroke-width="1"/>
+<text x="293.7" y="177.5" class="t ac" text-anchor="start">x</text>
+<path d="M191.6,97.3 A20,20 0 0 0 199.8,77.5" fill="none" class="ac" stroke-width="1"/>
+<text x="211.5" y="97.9" class="t ac" text-anchor="start">x</text>
+<path d="M274.4,164.2 A34,34 0 0 0 260,161" fill="none" class="mu" stroke-width="1"/>
+<text x="270" y="154.1" class="t mu" text-anchor="middle">y</text>
+<circle cx="260" cy="110" r="3" class="ink"/>
+<circle cx="260" cy="195" r="3" class="ink"/>
+<circle cx="325.1" cy="55.4" r="3" class="ink"/>
+<circle cx="180.1" cy="80.9" r="3" class="ink"/>
+<circle cx="260" cy="25" r="3" class="ink"/>
+<text x="260" y="214.5" class="t" text-anchor="middle">P</text>
+<text x="440" y="200" class="t" text-anchor="start">T</text>
+<text x="333.5" y="52.8" class="t" text-anchor="start">A</text>
+<text x="169.8" y="81.7" class="t" text-anchor="end">B</text>
+<text x="260" y="17.5" class="t" text-anchor="middle">D</text>
+<text x="269.4" y="111.1" class="t" text-anchor="start">O</text>
+
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.72 582.4 293.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schematic of the four blocks of the periodic table (after Figure 10.2).">
+<title>Schematic of the four blocks of the periodic table (after Figure 10.2).</title>
+<desc>Schematic of the periodic table showing the s-block at groups 1 and 2, the d-block at groups 3 to 12, the p-block at groups 13 to 18 and the f-block as two rows below the table.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M40,30 L88,30 L88,170 L40,170 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M88,90 L328,90 L328,170 L88,170 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M328,50 L448,50 L448,30 L472,30 L472,170 L328,170 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M136,196 L424,196 L424,232 L136,232 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="64" y="104" class="t" text-anchor="middle">s</text><text x="208" y="134" class="t" text-anchor="middle">d</text><text x="400" y="114" class="t" text-anchor="middle">p</text><text x="280" y="218" class="t" text-anchor="middle">f (lanthanides and actinides)</text><text x="64" y="22" class="t sm" text-anchor="middle">Groups 1, 2</text><text x="208" y="82" class="t sm" text-anchor="middle">Groups 3 to 12</text><text x="400" y="22" class="t sm" text-anchor="middle">Groups 13 to 18</text><text x="14" y="104" class="t sm" text-anchor="middle" transform="rotate(-90 14 104)">Periods 1 to 7</text><text x="260" y="254" class="t mu" text-anchor="middle">Two rows placed below the table</text>
+</svg>

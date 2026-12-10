@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -18.72 604.8 349.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure: the life cycle of an ascomycete, with the sexual cycle and the asexual conidia.">
+<title>Figure: the life cycle of an ascomycete, with the sexual cycle and the asexual conidia.</title>
+<desc>Life cycle of an ascomycete: two hyphae fuse, dikaryotic hyphae form an ascocarp, asci contain eight ascospores, which germinate.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u07-long10-asc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="currentColor" stroke="none"/></marker></defs><rect x="20" y="40" width="180" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="110.0" y="62.5" class="t" text-anchor="middle">Haploid hyphae (n)</text><text x="110.0" y="78.5" class="t" text-anchor="middle">of two mating strains</text><rect x="340" y="40" width="180" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="430.0" y="62.5" class="t" text-anchor="middle">Dikaryotic hyphae (n+n)</text><text x="430.0" y="78.5" class="t" text-anchor="middle">form the ascocarp</text><rect x="340" y="200" width="180" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="430.0" y="222.5" class="t" text-anchor="middle">Asci: nuclei fuse,</text><text x="430.0" y="238.5" class="t" text-anchor="middle">zygote (2n)</text><rect x="20" y="200" width="180" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="110.0" y="222.5" class="t" text-anchor="middle">Meiosis, then mitosis:</text><text x="110.0" y="238.5" class="t" text-anchor="middle">8 haploid ascospores</text><line x1="202" y1="66" x2="338" y2="66" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u07-long10-asc)"/><text x="270" y="58" class="t sm" text-anchor="middle">cytoplasm fuses</text><line x1="430" y1="94" x2="430" y2="198" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u07-long10-asc)"/><text x="440" y="140" class="t sm">asci develop</text><text x="440" y="155" class="t sm">inside ascocarp</text><line x1="338" y1="226" x2="202" y2="226" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u07-long10-asc)"/><text x="270" y="270" class="t sm" text-anchor="middle">meiosis, then one mitosis</text><line x1="110" y1="198" x2="110" y2="94" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u07-long10-asc)"/><text x="120" y="140" class="t sm">ascus bursts,</text><text x="120" y="155" class="t sm">spores germinate</text><text x="120" y="170" class="t sm">into haploid mycelium</text><text x="270" y="302" class="t sm" text-anchor="middle">Asexual route: conidia (n) borne on conidiophores germinate into new mycelium</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15 604.8 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Labelled sketch of an electric motor: the coil lies between the poles of the magnet, and the split ring and brushes supply the current.">
+<title>Labelled sketch of an electric motor: the coil lies between the poles of the magnet, and the split ring and brushes supply the current.</title>
+<desc>A rectangular coil between an N pole and an S pole, with the axle joined to a split ring, two brushes pressing on it and a battery joined to the brushes.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u19-ppD6-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="10" y="62" width="50" height="136" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="35" y="135" class="t" text-anchor="middle">N</text><rect x="480" y="62" width="50" height="136" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="505" y="135" class="t" text-anchor="middle">S</text><line x1="64" y1="74" x2="476" y2="74" stroke="currentColor" stroke-width="1" marker-end="url(#p10u19-ppD6-k)"/><text x="270" y="64" class="t sm mu" text-anchor="middle">magnetic field</text><rect x="130" y="100" width="200" height="60" fill="none" stroke="currentColor" stroke-width="2.5"/><line x1="96" y1="130" x2="130" y2="130" stroke="currentColor" stroke-width="1.5"/><line x1="330" y1="130" x2="352" y2="130" stroke="currentColor" stroke-width="1.5"/><text x="96" y="122" class="t sm mu">axle</text><rect x="352" y="114" width="26" height="13" class="ac" fill="none" stroke-width="2.5"/><rect x="352" y="133" width="26" height="13" class="ac" fill="none" stroke-width="2.5"/><rect x="357" y="96" width="16" height="12" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="357" y="152" width="16" height="12" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="373" y1="102" x2="455" y2="102" stroke="currentColor" stroke-width="1.5"/><line x1="455" y1="102" x2="455" y2="212" stroke="currentColor" stroke-width="1.5"/><line x1="365" y1="164" x2="365" y2="212" stroke="currentColor" stroke-width="1.5"/><rect x="200" y="212" width="255" height="26" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="327" y="229" class="t sm" text-anchor="middle">battery</text><text x="385" y="92" class="t sm" text-anchor="start">brushes</text><text x="386" y="128" class="t sm" text-anchor="start">split ring</text><text x="230" y="182" class="t sm" text-anchor="middle">coil (rectangular, many turns)</text>
+</svg>

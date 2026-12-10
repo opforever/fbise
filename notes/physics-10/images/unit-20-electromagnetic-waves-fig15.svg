@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.12 582.4 282.24" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 20.15: Blue colour of the sky. The shorter wavelengths (blue, indigo, violet) are scattered in all directions by the air molecules, while the longer wavelengths (red, orange, yellow) pass through the atmosphere without appreciable scattering.">
+<title>Figure 20.15: Blue colour of the sky. The shorter wavelengths (blue, indigo, violet) are scattered in all directions by the air molecules, while the longer wavelengths (red, orange, yellow) pass through the atmosphere without appreciable scattering.</title>
+<desc>Sunlight from the Sun enters the atmosphere and meets an air molecule, which scatters short-wavelength blue light in all directions, while red, orange and yellow light continues straight to the Earth</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u20-bs-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p10u20-bs-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="20" y="56" width="480" height="134" class="soft" stroke-width="0"/><line x1="20" y1="215" x2="500" y2="215" stroke="currentColor" stroke-width="2.5"/><text x="28" y="238" class="t" text-anchor="start">Earth</text><circle cx="48" cy="30" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="68" y="34" class="t" text-anchor="start">Sun</text><line x1="58" y1="38" x2="196" y2="106" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u20-bs-a)"/><text x="28" y="76" class="t sm" text-anchor="start">atmosphere</text><text x="60" y="112" class="t sm" text-anchor="start">sunlight</text><text x="60" y="124" class="t sm" text-anchor="start">(all colours)</text><circle cx="200" cy="108" r="4" class="ink"/><line x1="200" y1="108" x2="246" y2="74" class="ac" stroke-width="1.5" marker-end="url(#p10u20-bs-b)"/><line x1="200" y1="108" x2="252" y2="112" class="ac" stroke-width="1.5" marker-end="url(#p10u20-bs-b)"/><line x1="200" y1="108" x2="244" y2="148" class="ac" stroke-width="1.5" marker-end="url(#p10u20-bs-b)"/><line x1="200" y1="108" x2="160" y2="150" class="ac" stroke-width="1.5" marker-end="url(#p10u20-bs-b)"/><line x1="200" y1="108" x2="192" y2="62" class="ac" stroke-width="1.5" marker-end="url(#p10u20-bs-b)"/><text x="270" y="70" class="t ac" text-anchor="start">blue light is scattered</text><text x="270" y="82" class="t ac" text-anchor="start">in all directions</text><line x1="206" y1="111" x2="410" y2="214" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u20-bs-a)"/><text x="322" y="140" class="t sm" text-anchor="start">red, orange and yellow</text><text x="322" y="152" class="t sm" text-anchor="start">pass almost straight on</text><line x1="200" y1="114" x2="200" y2="160" class="mu" stroke-width="1"/><text x="200" y="172" class="t sm" text-anchor="middle">air molecule</text>
+</svg>

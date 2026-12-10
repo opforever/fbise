@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -15 560 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cross-section of a stem with annual rings: each ring is one year, with large cells in early wood and small cells in late wood.">
+<title>Cross-section of a stem with annual rings: each ring is one year, with large cells in early wood and small cells in late wood.</title>
+<desc>Concentric rings in a stem cross-section, where the dark line marks the end of each year&#x27;s late wood. On the right, a strip of large cells represents early wood and a strip of small cells represents late wood.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs></defs><circle cx="110" cy="118" r="12" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="110" cy="118" r="28" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="110" cy="118" r="42" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="110" cy="118" r="54" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="110" cy="118" r="64" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="110" cy="118" r="74" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="110" cy="118" r="82" fill="none" class="mu" stroke-width="1"/><line x1="166" y1="62" x2="194" y2="30" class="mu" stroke-width="1"/><text x="198" y="34" class="t sm">late wood</text><text x="110" y="236" class="t sm" text-anchor="middle">one ring = one year</text><text x="380" y="30" class="t sm" text-anchor="middle">early wood: large cells</text><rect x="290" y="40" width="20" height="40" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="314" y="40" width="20" height="40" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="338" y="40" width="20" height="40" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="362" y="40" width="20" height="40" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="386" y="40" width="20" height="40" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><rect x="410" y="40" width="20" height="40" rx="2" fill="none" stroke="currentColor" stroke-width="1"/><text x="380" y="112" class="t sm" text-anchor="middle">late wood: small cells</text><rect x="290" y="122" width="9" height="40" rx="1" fill="none" class="ac" stroke-width="1.5"/><rect x="302" y="122" width="9" height="40" rx="1" fill="none" class="ac" stroke-width="1.5"/><rect x="314" y="122" width="9" height="40" rx="1" fill="none" class="ac" stroke-width="1.5"/><rect x="326" y="122" width="9" height="40" rx="1" fill="none" class="ac" stroke-width="1.5"/><rect x="338" y="122" width="9" height="40" rx="1" fill="none" class="ac" stroke-width="1.5"/><rect x="350" y="122" width="9" height="40" rx="1" fill="none" class="ac" stroke-width="1.5"/><rect x="362" y="122" width="9" height="40" rx="1" fill="none" class="ac" stroke-width="1.5"/><rect x="374" y="122" width="9" height="40" rx="1" fill="none" class="ac" stroke-width="1.5"/><rect x="386" y="122" width="9" height="40" rx="1" fill="none" class="ac" stroke-width="1.5"/><rect x="398" y="122" width="9" height="40" rx="1" fill="none" class="ac" stroke-width="1.5"/><text x="380" y="190" class="t sm" text-anchor="middle">large cells in spring and summer</text><text x="380" y="204" class="t sm" text-anchor="middle">small cells in autumn and winter</text>
+</svg>

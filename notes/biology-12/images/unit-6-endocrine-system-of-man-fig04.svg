@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -12.84 604.8 239.68" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The five chemical groups of hormones, with examples from the book.">
+<title>The five chemical groups of hormones, with examples from the book.</title>
+<desc>A tree. Hormones divide into five chemical groups: steroid, proteinaceous or peptide, catecholamine, amino acid derivative and peptide hormones, each with its examples and the gland that secretes them.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="8" y="100" width="80" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="48" y="125" class="t" text-anchor="middle">Hormones</text><line x1="88" y1="120" x2="108" y2="120" stroke="currentColor" stroke-width="1.5"/><line x1="108" y1="26" x2="108" y2="186" stroke="currentColor" stroke-width="1.5"/><line x1="108" y1="26" x2="124" y2="26" stroke="currentColor" stroke-width="1.5"/><rect x="124" y="8" width="150" height="36" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="199" y="31" class="t" text-anchor="middle">Steroid</text><text x="286" y="22" class="t sm">cortisone, aldosterone, testosterone,</text><text x="286" y="38" class="t sm">estrogen, progesterone</text><line x1="108" y1="66" x2="124" y2="66" stroke="currentColor" stroke-width="1.5"/><rect x="124" y="48" width="150" height="36" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="199" y="71" class="t" text-anchor="middle">Proteinaceous</text><text x="286" y="62" class="t sm">somatotrophic, thyrotrophic, gonadotrophic</text><text x="286" y="78" class="t sm">hormones; insulin</text><line x1="108" y1="106" x2="124" y2="106" stroke="currentColor" stroke-width="1.5"/><rect x="124" y="88" width="150" height="36" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="199" y="111" class="t" text-anchor="middle">Catecholamine</text><text x="286" y="102" class="t sm">adrenaline, noradrenaline</text><text x="286" y="118" class="t sm">(adrenal medulla)</text><line x1="108" y1="146" x2="124" y2="146" stroke="currentColor" stroke-width="1.5"/><rect x="124" y="128" width="150" height="36" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="199" y="151" class="t" text-anchor="middle">Amino acid derivative</text><text x="286" y="142" class="t sm">thyroxine</text><text x="286" y="158" class="t sm">(thyroid gland)</text><line x1="108" y1="186" x2="124" y2="186" stroke="currentColor" stroke-width="1.5"/><rect x="124" y="168" width="150" height="36" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="199" y="191" class="t" text-anchor="middle">Peptide hormones</text><text x="286" y="182" class="t sm">MSH, oxytocin, vasopressin, ACTH,</text><text x="286" y="198" class="t sm">calcitonin, parathormone</text>
+</svg>

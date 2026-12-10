@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -12.6 537.6 235.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Field and poles of the solenoid in the example. Outside the coil the lines run from N to S and inside from S to N. The accent arrow shows the current in the front wire of a turn.">
+<title>Field and poles of the solenoid in the example. Outside the coil the lines run from N to S and inside from S to N. The accent arrow shows the current in the front wire of a turn.</title>
+<desc>A solenoid with N on the left and S on the right, outer closed field lines and an accent arrow inside pointing left, with a small current arrow on the front wire pointing up.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u19-sx-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p10u19-sx-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p10u19-sx-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><path d="M160,82 C88,65 392,65 320,82" fill="none" class="mu" stroke-width="1"/><line x1="234" y1="69.2" x2="246" y2="69.2" class="mu" stroke-width="1.5" marker-end="url(#p10u19-sx-m)"/><path d="M160,110 C88,127 392,127 320,110" fill="none" class="mu" stroke-width="1"/><line x1="234" y1="122.8" x2="246" y2="122.8" class="mu" stroke-width="1.5" marker-end="url(#p10u19-sx-m)"/><path d="M160,82 C68,33.9 412,33.9 320,82" fill="none" class="mu" stroke-width="1"/><line x1="234" y1="45.9" x2="246" y2="45.9" class="mu" stroke-width="1.5" marker-end="url(#p10u19-sx-m)"/><path d="M160,110 C68,158.1 412,158.1 320,110" fill="none" class="mu" stroke-width="1"/><line x1="234" y1="146.1" x2="246" y2="146.1" class="mu" stroke-width="1.5" marker-end="url(#p10u19-sx-m)"/><line x1="166" y1="118" x2="174" y2="74" stroke="currentColor" stroke-width="1.5"/><line x1="174" y1="74" x2="190" y2="118" class="mu" stroke-width="1"/><line x1="190" y1="118" x2="198" y2="74" stroke="currentColor" stroke-width="1.5"/><line x1="198" y1="74" x2="214" y2="118" class="mu" stroke-width="1"/><line x1="214" y1="118" x2="222" y2="74" stroke="currentColor" stroke-width="1.5"/><line x1="222" y1="74" x2="238" y2="118" class="mu" stroke-width="1"/><line x1="238" y1="118" x2="246" y2="74" stroke="currentColor" stroke-width="1.5"/><line x1="246" y1="74" x2="262" y2="118" class="mu" stroke-width="1"/><line x1="262" y1="118" x2="270" y2="74" stroke="currentColor" stroke-width="1.5"/><line x1="270" y1="74" x2="286" y2="118" class="mu" stroke-width="1"/><line x1="286" y1="118" x2="294" y2="74" stroke="currentColor" stroke-width="1.5"/><line x1="216" y1="110" x2="220" y2="82" class="ac" stroke-width="1.5" marker-end="url(#p10u19-sx-a)"/><text x="122" y="100" class="t ac" text-anchor="middle">N</text><text x="358" y="100" class="t ac" text-anchor="middle">S</text><text x="240" y="188" class="t sm mu" text-anchor="middle">front wire of each turn: current upwards</text><text x="240" y="206" class="t sm mu" text-anchor="middle">inside the coil the field runs from S to N</text>
+</svg>

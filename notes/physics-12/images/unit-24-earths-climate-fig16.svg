@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -16.5 604.8 308" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="An ocean oscillation (ENSO). In a normal year strong trade winds push warm water to the western Pacific; in an El Niño year they weaken and the warm water spreads east, moving the rain with it.">
+<title>An ocean oscillation (ENSO). In a normal year strong trade winds push warm water to the western Pacific; in an El Niño year they weaken and the warm water spreads east, moving the rain with it.</title>
+<desc>Two cross-sections of the Pacific between Asia and South America. Normal year: strong trade winds and a thick layer of warm water in the west, cold water rising in the east. El Nino year: weak trade winds and warm water spread towards the east.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="fen-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="fen-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><text x="10.0" y="18.0" class="t" font-weight="550">Normal year</text><rect x="20.0" y="44.0" width="50.0" height="80.0" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="470.0" y="44.0" width="50.0" height="80.0" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="45.0" y="88.0" class="t sm" text-anchor="middle">Asia</text><text x="495.0" y="82.0" class="t sm" text-anchor="middle">South</text><text x="495.0" y="96.0" class="t sm" text-anchor="middle">America</text><line x1="70.0" y1="60.0" x2="470.0" y2="60.0" stroke="currentColor" stroke-width="1"/><line x1="70.0" y1="124.0" x2="470.0" y2="124.0" class="mu" stroke-width="1"/><text x="10.0" y="156.0" class="t" font-weight="550">El Niño year</text><rect x="20.0" y="184.0" width="50.0" height="80.0" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="470.0" y="184.0" width="50.0" height="80.0" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="45.0" y="228.0" class="t sm" text-anchor="middle">Asia</text><text x="495.0" y="222.0" class="t sm" text-anchor="middle">South</text><text x="495.0" y="236.0" class="t sm" text-anchor="middle">America</text><line x1="70.0" y1="200.0" x2="470.0" y2="200.0" stroke="currentColor" stroke-width="1"/><line x1="70.0" y1="264.0" x2="470.0" y2="264.0" class="mu" stroke-width="1"/><path d="M70,60 L470,60 L470,66 Q300,70 70,112 Z" class="soft ac" stroke-width="1"/><text x="78.0" y="80.0" class="t sm ac">warm water</text><line x1="410.0" y1="44.0" x2="170.0" y2="44.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#fen-a)"/><text x="290.0" y="36.0" class="t sm" text-anchor="middle">strong trade winds push warm water west</text><line x1="446.0" y1="116.0" x2="446.0" y2="72.0" class="mu" stroke-width="1.5" marker-end="url(#fen-m)"/><text x="438.0" y="112.0" class="t sm" text-anchor="end">cold water rises</text><path d="M70,200 L470,200 L470,224 Q300,214 70,210 Z" class="soft ac" stroke-width="1"/><line x1="300.0" y1="182.0" x2="250.0" y2="182.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#fen-a)"/><text x="380.0" y="216.0" class="t sm ac" text-anchor="middle">warm water</text><text x="275.0" y="174.0" class="t sm" text-anchor="middle">weak trade winds</text><text x="270.0" y="246.0" class="t sm" text-anchor="middle">warm water spreads east: rain moves east,</text><text x="270.0" y="260.0" class="t sm" text-anchor="middle">drought in Australia and South Asia</text>
+</svg>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -14.1 537.6 263.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Circle with centre O: two chords of 12, the distance 6 from O to one chord, the distance a from O to the other, a radius y to one end of the upper chord, and the angle x between that radius and the chord.">
+<title>Circle with centre O: two chords of 12, the distance 6 from O to one chord, the distance a from O to the other, a radius y to one end of the upper chord, and the angle x between that radius and the chord.</title>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="240" cy="117" r="85" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="197.6" y1="43.5" x2="313.5" y2="74.6" stroke="currentColor" stroke-width="1.5"/><line x1="180" y1="177" x2="300" y2="177" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="117" x2="255.5" y2="59" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="117" x2="240" y2="177" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="117" x2="197.6" y2="43.5" stroke="currentColor" stroke-width="1.5"/><circle cx="240" cy="117" r="3" class="ink"/><polyline points="240,171 246,171 246,177" fill="none" stroke="currentColor" stroke-width="1"/><polyline points="254,64.8 259.8,66.4 261.3,60.6" fill="none" stroke="currentColor" stroke-width="1"/><text x="248" y="123" class="t" text-anchor="start">O</text><text x="240" y="193" class="t" text-anchor="middle">12</text><text x="259.5" y="49" class="t" text-anchor="start">12</text><text x="246" y="151" class="t" text-anchor="start">6</text><text x="239.8" y="90" class="t" text-anchor="end">a</text><path d="M226.6,51.3 A30,30 0 0 1 212.6,69.5" fill="none" class="mu" stroke-width="1"/><text x="233.6" y="53.5" class="t" text-anchor="start">x</text><text x="212.8" y="88.3" class="t" text-anchor="end">y</text>
+</svg>

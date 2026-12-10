@@ -1,0 +1,3805 @@
+{
+ "site": "https://fbisefold.vercel.app",
+ "exported_at": "2026-12-10T20:50:14+0500",
+ "exported_by": "Hermes Agent",
+ "source_pages_fetched": 451,
+ "counts": {
+  "unit_note_files": 392,
+  "note_words_approx": 6085828,
+  "note_figures": 3600,
+  "papers_files": 21,
+  "paper_questions": 3128,
+  "mcq_banks": 11,
+  "mcq_units": 171,
+  "practice_mcqs": 7880,
+  "scenario_sets": 182,
+  "scenario_mcqs": 728,
+  "svg_files": 3911,
+  "png_files": 5887,
+  "markdown_files": 470,
+  "mol_count": 558,
+  "chart_count": 1436,
+  "total_bytes": 614705787,
+  "total_files": 10777
+ },
+ "notes": [
+  {
+   "path": "notes/biology-11/unit-1-cell-and-sub-cellular-organelles.md",
+   "url": "https://fbisefold.vercel.app/biology-11/unit-1-cell-and-sub-cellular-organelles",
+   "subject": "biology-11",
+   "unit": "unit-1-cell-and-sub-cellular-organelles",
+   "title": "Cell and sub-cellular organelles",
+   "figures": 88,
+   "chars": 232530
+  },
+  {
+   "path": "notes/biology-11/unit-10-animalia.md",
+   "url": "https://fbisefold.vercel.app/biology-11/unit-10-animalia",
+   "subject": "biology-11",
+   "unit": "unit-10-animalia",
+   "title": "Animalia",
+   "figures": 44,
+   "chars": 149901
+  },
+  {
+   "path": "notes/biology-11/unit-11-reproduction.md",
+   "url": "https://fbisefold.vercel.app/biology-11/unit-11-reproduction",
+   "subject": "biology-11",
+   "unit": "unit-11-reproduction",
+   "title": "Reproduction",
+   "figures": 22,
+   "chars": 106430
+  },
+  {
+   "path": "notes/biology-11/unit-12-inheritance.md",
+   "url": "https://fbisefold.vercel.app/biology-11/unit-12-inheritance",
+   "subject": "biology-11",
+   "unit": "unit-12-inheritance",
+   "title": "Inheritance",
+   "figures": 40,
+   "chars": 231318
+  },
+  {
+   "path": "notes/biology-11/unit-13-chromosome-and-dna.md",
+   "url": "https://fbisefold.vercel.app/biology-11/unit-13-chromosome-and-dna",
+   "subject": "biology-11",
+   "unit": "unit-13-chromosome-and-dna",
+   "title": "Chromosome and DNA",
+   "figures": 58,
+   "chars": 189009
+  },
+  {
+   "path": "notes/biology-11/unit-14-evolution.md",
+   "url": "https://fbisefold.vercel.app/biology-11/unit-14-evolution",
+   "subject": "biology-11",
+   "unit": "unit-14-evolution",
+   "title": "Evolution",
+   "figures": 25,
+   "chars": 87736
+  },
+  {
+   "path": "notes/biology-11/unit-15-ecology.md",
+   "url": "https://fbisefold.vercel.app/biology-11/unit-15-ecology",
+   "subject": "biology-11",
+   "unit": "unit-15-ecology",
+   "title": "Ecology",
+   "figures": 31,
+   "chars": 119402
+  },
+  {
+   "path": "notes/biology-11/unit-2-biological-molecules.md",
+   "url": "https://fbisefold.vercel.app/biology-11/unit-2-biological-molecules",
+   "subject": "biology-11",
+   "unit": "unit-2-biological-molecules",
+   "title": "Biological molecules",
+   "figures": 67,
+   "chars": 235542
+  },
+  {
+   "path": "notes/biology-11/unit-3-enzymes.md",
+   "url": "https://fbisefold.vercel.app/biology-11/unit-3-enzymes",
+   "subject": "biology-11",
+   "unit": "unit-3-enzymes",
+   "title": "Enzymes",
+   "figures": 29,
+   "chars": 128931
+  },
+  {
+   "path": "notes/biology-11/unit-4-bioenergetics.md",
+   "url": "https://fbisefold.vercel.app/biology-11/unit-4-bioenergetics",
+   "subject": "biology-11",
+   "unit": "unit-4-bioenergetics",
+   "title": "Bioenergetics",
+   "figures": 56,
+   "chars": 190513
+  },
+  {
+   "path": "notes/biology-11/unit-5-acellular-life.md",
+   "url": "https://fbisefold.vercel.app/biology-11/unit-5-acellular-life",
+   "subject": "biology-11",
+   "unit": "unit-5-acellular-life",
+   "title": "Acellular life",
+   "figures": 37,
+   "chars": 127093
+  },
+  {
+   "path": "notes/biology-11/unit-6-prokaryotes.md",
+   "url": "https://fbisefold.vercel.app/biology-11/unit-6-prokaryotes",
+   "subject": "biology-11",
+   "unit": "unit-6-prokaryotes",
+   "title": "Prokaryotes",
+   "figures": 29,
+   "chars": 157177
+  },
+  {
+   "path": "notes/biology-11/unit-7-protists-and-fungi.md",
+   "url": "https://fbisefold.vercel.app/biology-11/unit-7-protists-and-fungi",
+   "subject": "biology-11",
+   "unit": "unit-7-protists-and-fungi",
+   "title": "Protists and fungi",
+   "figures": 41,
+   "chars": 137874
+  },
+  {
+   "path": "notes/biology-11/unit-8-kingdom-plantae.md",
+   "url": "https://fbisefold.vercel.app/biology-11/unit-8-kingdom-plantae",
+   "subject": "biology-11",
+   "unit": "unit-8-kingdom-plantae",
+   "title": "Kingdom Plantae",
+   "figures": 34,
+   "chars": 152225
+  },
+  {
+   "path": "notes/biology-11/unit-9-diversity-in-plant-functions.md",
+   "url": "https://fbisefold.vercel.app/biology-11/unit-9-diversity-in-plant-functions",
+   "subject": "biology-11",
+   "unit": "unit-9-diversity-in-plant-functions",
+   "title": "Diversity in plant functions",
+   "figures": 60,
+   "chars": 220539
+  },
+  {
+   "path": "notes/biology-12/unit-1-digestive-system-of-man.md",
+   "url": "https://fbisefold.vercel.app/biology-12/unit-1-digestive-system-of-man",
+   "subject": "biology-12",
+   "unit": "unit-1-digestive-system-of-man",
+   "title": "Digestive system of man",
+   "figures": 39,
+   "chars": 110404
+  },
+  {
+   "path": "notes/biology-12/unit-10-biotechnology.md",
+   "url": "https://fbisefold.vercel.app/biology-12/unit-10-biotechnology",
+   "subject": "biology-12",
+   "unit": "unit-10-biotechnology",
+   "title": "Biotechnology",
+   "figures": 27,
+   "chars": 136983
+  },
+  {
+   "path": "notes/biology-12/unit-11-biostatistics-and-data-handling.md",
+   "url": "https://fbisefold.vercel.app/biology-12/unit-11-biostatistics-and-data-handling",
+   "subject": "biology-12",
+   "unit": "unit-11-biostatistics-and-data-handling",
+   "title": "Biostatistics and data handling",
+   "figures": 33,
+   "chars": 117314
+  },
+  {
+   "path": "notes/biology-12/unit-12-structural-and-computational-biology.md",
+   "url": "https://fbisefold.vercel.app/biology-12/unit-12-structural-and-computational-biology",
+   "subject": "biology-12",
+   "unit": "unit-12-structural-and-computational-biology",
+   "title": "Structural and computational biology",
+   "figures": 13,
+   "chars": 48542
+  },
+  {
+   "path": "notes/biology-12/unit-13-climate-change.md",
+   "url": "https://fbisefold.vercel.app/biology-12/unit-13-climate-change",
+   "subject": "biology-12",
+   "unit": "unit-13-climate-change",
+   "title": "Climate change",
+   "figures": 33,
+   "chars": 108188
+  },
+  {
+   "path": "notes/biology-12/unit-14-selected-topics.md",
+   "url": "https://fbisefold.vercel.app/biology-12/unit-14-selected-topics",
+   "subject": "biology-12",
+   "unit": "unit-14-selected-topics",
+   "title": "Selected topics",
+   "figures": 20,
+   "chars": 83411
+  },
+  {
+   "path": "notes/biology-12/unit-15-pharmacological-drugs.md",
+   "url": "https://fbisefold.vercel.app/biology-12/unit-15-pharmacological-drugs",
+   "subject": "biology-12",
+   "unit": "unit-15-pharmacological-drugs",
+   "title": "Pharmacological drugs",
+   "figures": 15,
+   "chars": 71453
+  },
+  {
+   "path": "notes/biology-12/unit-2-blood-circulatory-system-of-man.md",
+   "url": "https://fbisefold.vercel.app/biology-12/unit-2-blood-circulatory-system-of-man",
+   "subject": "biology-12",
+   "unit": "unit-2-blood-circulatory-system-of-man",
+   "title": "Blood circulatory system of man",
+   "figures": 48,
+   "chars": 163706
+  },
+  {
+   "path": "notes/biology-12/unit-3-respiratory-system-of-man.md",
+   "url": "https://fbisefold.vercel.app/biology-12/unit-3-respiratory-system-of-man",
+   "subject": "biology-12",
+   "unit": "unit-3-respiratory-system-of-man",
+   "title": "Respiratory system of man",
+   "figures": 38,
+   "chars": 125129
+  },
+  {
+   "path": "notes/biology-12/unit-4-urinary-system-of-man.md",
+   "url": "https://fbisefold.vercel.app/biology-12/unit-4-urinary-system-of-man",
+   "subject": "biology-12",
+   "unit": "unit-4-urinary-system-of-man",
+   "title": "Urinary system of man",
+   "figures": 30,
+   "chars": 127552
+  },
+  {
+   "path": "notes/biology-12/unit-5-nervous-system-of-man.md",
+   "url": "https://fbisefold.vercel.app/biology-12/unit-5-nervous-system-of-man",
+   "subject": "biology-12",
+   "unit": "unit-5-nervous-system-of-man",
+   "title": "Nervous system of man",
+   "figures": 62,
+   "chars": 188687
+  },
+  {
+   "path": "notes/biology-12/unit-6-endocrine-system-of-man.md",
+   "url": "https://fbisefold.vercel.app/biology-12/unit-6-endocrine-system-of-man",
+   "subject": "biology-12",
+   "unit": "unit-6-endocrine-system-of-man",
+   "title": "Endocrine system of man",
+   "figures": 35,
+   "chars": 129578
+  },
+  {
+   "path": "notes/biology-12/unit-7-skeletal-system-of-man.md",
+   "url": "https://fbisefold.vercel.app/biology-12/unit-7-skeletal-system-of-man",
+   "subject": "biology-12",
+   "unit": "unit-7-skeletal-system-of-man",
+   "title": "Skeletal system of man",
+   "figures": 45,
+   "chars": 154646
+  },
+  {
+   "path": "notes/biology-12/unit-8-thermoregulation-and-homeostasis.md",
+   "url": "https://fbisefold.vercel.app/biology-12/unit-8-thermoregulation-and-homeostasis",
+   "subject": "biology-12",
+   "unit": "unit-8-thermoregulation-and-homeostasis",
+   "title": "Thermoregulation and homeostasis",
+   "figures": 29,
+   "chars": 97467
+  },
+  {
+   "path": "notes/biology-12/unit-9-immunity.md",
+   "url": "https://fbisefold.vercel.app/biology-12/unit-9-immunity",
+   "subject": "biology-12",
+   "unit": "unit-9-immunity",
+   "title": "Immunity",
+   "figures": 41,
+   "chars": 160188
+  },
+  {
+   "path": "notes/chemistry-11/unit-1-history-of-chemistry.md",
+   "url": "https://fbisefold.vercel.app/chemistry-11/unit-1-history-of-chemistry",
+   "subject": "chemistry-11",
+   "unit": "unit-1-history-of-chemistry",
+   "title": "History of chemistry",
+   "figures": 6,
+   "chars": 45243
+  },
+  {
+   "path": "notes/chemistry-11/unit-10-periodic-table.md",
+   "url": "https://fbisefold.vercel.app/chemistry-11/unit-10-periodic-table",
+   "subject": "chemistry-11",
+   "unit": "unit-10-periodic-table",
+   "title": "Periodic table",
+   "figures": 10,
+   "chars": 85699
+  },
+  {
+   "path": "notes/chemistry-11/unit-11-nitrogen-and-sulphur.md",
+   "url": "https://fbisefold.vercel.app/chemistry-11/unit-11-nitrogen-and-sulphur",
+   "subject": "chemistry-11",
+   "unit": "unit-11-nitrogen-and-sulphur",
+   "title": "Nitrogen and sulphur",
+   "figures": 10,
+   "chars": 67681
+  },
+  {
+   "path": "notes/chemistry-11/unit-12-halogens.md",
+   "url": "https://fbisefold.vercel.app/chemistry-11/unit-12-halogens",
+   "subject": "chemistry-11",
+   "unit": "unit-12-halogens",
+   "title": "Halogens",
+   "figures": 5,
+   "chars": 48038
+  },
+  {
+   "path": "notes/chemistry-11/unit-13-environmental-chemistry-air.md",
+   "url": "https://fbisefold.vercel.app/chemistry-11/unit-13-environmental-chemistry-air",
+   "subject": "chemistry-11",
+   "unit": "unit-13-environmental-chemistry-air",
+   "title": "Environmental chemistry: air",
+   "figures": 7,
+   "chars": 76495
+  },
+  {
+   "path": "notes/chemistry-11/unit-14-environmental-chemistry-water.md",
+   "url": "https://fbisefold.vercel.app/chemistry-11/unit-14-environmental-chemistry-water",
+   "subject": "chemistry-11",
+   "unit": "unit-14-environmental-chemistry-water",
+   "title": "Environmental chemistry: water",
+   "figures": 5,
+   "chars": 53628
+  },
+  {
+   "path": "notes/chemistry-11/unit-15-organic-chemistry.md",
+   "url": "https://fbisefold.vercel.app/chemistry-11/unit-15-organic-chemistry",
+   "subject": "chemistry-11",
+   "unit": "unit-15-organic-chemistry",
+   "title": "Organic chemistry",
+   "figures": 22,
+   "chars": 162242
+  },
+  {
+   "path": "notes/chemistry-11/unit-16-hydrocarbons.md",
+   "url": "https://fbisefold.vercel.app/chemistry-11/unit-16-hydrocarbons",
+   "subject": "chemistry-11",
+   "unit": "unit-16-hydrocarbons",
+   "title": "Hydrocarbons",
+   "figures": 22,
+   "chars": 134388
+  },
+  {
+   "path": "notes/chemistry-11/unit-17-halogenoalkanes.md",
+   "url": "https://fbisefold.vercel.app/chemistry-11/unit-17-halogenoalkanes",
+   "subject": "chemistry-11",
+   "unit": "unit-17-halogenoalkanes",
+   "title": "Halogenoalkanes",
+   "figures": 7,
+   "chars": 82412
+  },
+  {
+   "path": "notes/chemistry-11/unit-18-alcohol.md",
+   "url": "https://fbisefold.vercel.app/chemistry-11/unit-18-alcohol",
+   "subject": "chemistry-11",
+   "unit": "unit-18-alcohol",
+   "title": "Alcohol",
+   "figures": 3,
+   "chars": 81651
+  },
+  {
+   "path": "notes/chemistry-11/unit-19-carbonyl-compounds.md",
+   "url": "https://fbisefold.vercel.app/chemistry-11/unit-19-carbonyl-compounds",
+   "subject": "chemistry-11",
+   "unit": "unit-19-carbonyl-compounds",
+   "title": "Carbonyl compounds",
+   "figures": 7,
+   "chars": 101581
+  },
+  {
+   "path": "notes/chemistry-11/unit-2-atomic-structure.md",
+   "url": "https://fbisefold.vercel.app/chemistry-11/unit-2-atomic-structure",
+   "subject": "chemistry-11",
+   "unit": "unit-2-atomic-structure",
+   "title": "Atomic structure",
+   "figures": 18,
+   "chars": 156713
+  },
+  {
+   "path": "notes/chemistry-11/unit-20-nitrogen-compounds-amines.md",
+   "url": "https://fbisefold.vercel.app/chemistry-11/unit-20-nitrogen-compounds-amines",
+   "subject": "chemistry-11",
+   "unit": "unit-20-nitrogen-compounds-amines",
+   "title": "Nitrogen compounds: amines",
+   "figures": 5,
+   "chars": 57568
+  },
+  {
+   "path": "notes/chemistry-11/unit-21-organic-synthesis.md",
+   "url": "https://fbisefold.vercel.app/chemistry-11/unit-21-organic-synthesis",
+   "subject": "chemistry-11",
+   "unit": "unit-21-organic-synthesis",
+   "title": "Organic synthesis",
+   "figures": 8,
+   "chars": 87114
+  },
+  {
+   "path": "notes/chemistry-11/unit-22-energy.md",
+   "url": "https://fbisefold.vercel.app/chemistry-11/unit-22-energy",
+   "subject": "chemistry-11",
+   "unit": "unit-22-energy",
+   "title": "Energy",
+   "figures": 6,
+   "chars": 58708
+  },
+  {
+   "path": "notes/chemistry-11/unit-3-chemical-bonding.md",
+   "url": "https://fbisefold.vercel.app/chemistry-11/unit-3-chemical-bonding",
+   "subject": "chemistry-11",
+   "unit": "unit-3-chemical-bonding",
+   "title": "Chemical bonding",
+   "figures": 79,
+   "chars": 195776
+  },
+  {
+   "path": "notes/chemistry-11/unit-4-stoichiometry.md",
+   "url": "https://fbisefold.vercel.app/chemistry-11/unit-4-stoichiometry",
+   "subject": "chemistry-11",
+   "unit": "unit-4-stoichiometry",
+   "title": "Stoichiometry",
+   "figures": 4,
+   "chars": 103171
+  },
+  {
+   "path": "notes/chemistry-11/unit-5-states-and-phases-of-matter.md",
+   "url": "https://fbisefold.vercel.app/chemistry-11/unit-5-states-and-phases-of-matter",
+   "subject": "chemistry-11",
+   "unit": "unit-5-states-and-phases-of-matter",
+   "title": "States and phases of matter",
+   "figures": 23,
+   "chars": 132304
+  },
+  {
+   "path": "notes/chemistry-11/unit-6-energetics.md",
+   "url": "https://fbisefold.vercel.app/chemistry-11/unit-6-energetics",
+   "subject": "chemistry-11",
+   "unit": "unit-6-energetics",
+   "title": "Energetics",
+   "figures": 15,
+   "chars": 162287
+  },
+  {
+   "path": "notes/chemistry-11/unit-7-chemical-kinetics.md",
+   "url": "https://fbisefold.vercel.app/chemistry-11/unit-7-chemical-kinetics",
+   "subject": "chemistry-11",
+   "unit": "unit-7-chemical-kinetics",
+   "title": "Chemical kinetics",
+   "figures": 12,
+   "chars": 110375
+  },
+  {
+   "path": "notes/chemistry-11/unit-8-chemical-equilibrium.md",
+   "url": "https://fbisefold.vercel.app/chemistry-11/unit-8-chemical-equilibrium",
+   "subject": "chemistry-11",
+   "unit": "unit-8-chemical-equilibrium",
+   "title": "Chemical equilibrium",
+   "figures": 6,
+   "chars": 117618
+  },
+  {
+   "path": "notes/chemistry-11/unit-9-acids-bases-chemistry.md",
+   "url": "https://fbisefold.vercel.app/chemistry-11/unit-9-acids-bases-chemistry",
+   "subject": "chemistry-11",
+   "unit": "unit-9-acids-bases-chemistry",
+   "title": "Acids-bases chemistry",
+   "figures": 9,
+   "chars": 130943
+  },
+  {
+   "path": "notes/chemistry-12/unit-1-ethics-and-values-in-chemistry.md",
+   "url": "https://fbisefold.vercel.app/chemistry-12/unit-1-ethics-and-values-in-chemistry",
+   "subject": "chemistry-12",
+   "unit": "unit-1-ethics-and-values-in-chemistry",
+   "title": "Ethics and values in chemistry",
+   "figures": 2,
+   "chars": 64513
+  },
+  {
+   "path": "notes/chemistry-12/unit-10-hydroxy-compounds.md",
+   "url": "https://fbisefold.vercel.app/chemistry-12/unit-10-hydroxy-compounds",
+   "subject": "chemistry-12",
+   "unit": "unit-10-hydroxy-compounds",
+   "title": "Hydroxy compounds",
+   "figures": 12,
+   "chars": 67713
+  },
+  {
+   "path": "notes/chemistry-12/unit-11-carbonyl-compounds.md",
+   "url": "https://fbisefold.vercel.app/chemistry-12/unit-11-carbonyl-compounds",
+   "subject": "chemistry-12",
+   "unit": "unit-11-carbonyl-compounds",
+   "title": "Carbonyl compounds",
+   "figures": 6,
+   "chars": 103824
+  },
+  {
+   "path": "notes/chemistry-12/unit-12-nitrogen-compounds.md",
+   "url": "https://fbisefold.vercel.app/chemistry-12/unit-12-nitrogen-compounds",
+   "subject": "chemistry-12",
+   "unit": "unit-12-nitrogen-compounds",
+   "title": "Nitrogen compounds",
+   "figures": 12,
+   "chars": 100299
+  },
+  {
+   "path": "notes/chemistry-12/unit-13-polymers.md",
+   "url": "https://fbisefold.vercel.app/chemistry-12/unit-13-polymers",
+   "subject": "chemistry-12",
+   "unit": "unit-13-polymers",
+   "title": "Polymers",
+   "figures": 25,
+   "chars": 118951
+  },
+  {
+   "path": "notes/chemistry-12/unit-14-organic-synthesis.md",
+   "url": "https://fbisefold.vercel.app/chemistry-12/unit-14-organic-synthesis",
+   "subject": "chemistry-12",
+   "unit": "unit-14-organic-synthesis",
+   "title": "Organic synthesis",
+   "figures": 3,
+   "chars": 40990
+  },
+  {
+   "path": "notes/chemistry-12/unit-15-biochemistry.md",
+   "url": "https://fbisefold.vercel.app/chemistry-12/unit-15-biochemistry",
+   "subject": "chemistry-12",
+   "unit": "unit-15-biochemistry",
+   "title": "Biochemistry",
+   "figures": 27,
+   "chars": 172673
+  },
+  {
+   "path": "notes/chemistry-12/unit-16-empirical-data-collection-and-analysis.md",
+   "url": "https://fbisefold.vercel.app/chemistry-12/unit-16-empirical-data-collection-and-analysis",
+   "subject": "chemistry-12",
+   "unit": "unit-16-empirical-data-collection-and-analysis",
+   "title": "Empirical data collection and analysis",
+   "figures": 8,
+   "chars": 72932
+  },
+  {
+   "path": "notes/chemistry-12/unit-17-qualitative-analysis-mass-spectrometry.md",
+   "url": "https://fbisefold.vercel.app/chemistry-12/unit-17-qualitative-analysis-mass-spectrometry",
+   "subject": "chemistry-12",
+   "unit": "unit-17-qualitative-analysis-mass-spectrometry",
+   "title": "Qualitative analysis (mass spectrometry)",
+   "figures": 4,
+   "chars": 60838
+  },
+  {
+   "path": "notes/chemistry-12/unit-18-spectroscopy.md",
+   "url": "https://fbisefold.vercel.app/chemistry-12/unit-18-spectroscopy",
+   "subject": "chemistry-12",
+   "unit": "unit-18-spectroscopy",
+   "title": "Spectroscopy",
+   "figures": 16,
+   "chars": 150213
+  },
+  {
+   "path": "notes/chemistry-12/unit-19-chromatography.md",
+   "url": "https://fbisefold.vercel.app/chemistry-12/unit-19-chromatography",
+   "subject": "chemistry-12",
+   "unit": "unit-19-chromatography",
+   "title": "Chromatography",
+   "figures": 12,
+   "chars": 69197
+  },
+  {
+   "path": "notes/chemistry-12/unit-2-electrochemistry.md",
+   "url": "https://fbisefold.vercel.app/chemistry-12/unit-2-electrochemistry",
+   "subject": "chemistry-12",
+   "unit": "unit-2-electrochemistry",
+   "title": "Electrochemistry",
+   "figures": 18,
+   "chars": 177184
+  },
+  {
+   "path": "notes/chemistry-12/unit-20-materials.md",
+   "url": "https://fbisefold.vercel.app/chemistry-12/unit-20-materials",
+   "subject": "chemistry-12",
+   "unit": "unit-20-materials",
+   "title": "Materials",
+   "figures": 13,
+   "chars": 77034
+  },
+  {
+   "path": "notes/chemistry-12/unit-21-medicine.md",
+   "url": "https://fbisefold.vercel.app/chemistry-12/unit-21-medicine",
+   "subject": "chemistry-12",
+   "unit": "unit-21-medicine",
+   "title": "Medicine",
+   "figures": 3,
+   "chars": 68289
+  },
+  {
+   "path": "notes/chemistry-12/unit-22-agriculture.md",
+   "url": "https://fbisefold.vercel.app/chemistry-12/unit-22-agriculture",
+   "subject": "chemistry-12",
+   "unit": "unit-22-agriculture",
+   "title": "Agriculture",
+   "figures": 2,
+   "chars": 96346
+  },
+  {
+   "path": "notes/chemistry-12/unit-23-industry.md",
+   "url": "https://fbisefold.vercel.app/chemistry-12/unit-23-industry",
+   "subject": "chemistry-12",
+   "unit": "unit-23-industry",
+   "title": "Industry",
+   "figures": 3,
+   "chars": 60308
+  },
+  {
+   "path": "notes/chemistry-12/unit-3-chemical-equilibria.md",
+   "url": "https://fbisefold.vercel.app/chemistry-12/unit-3-chemical-equilibria",
+   "subject": "chemistry-12",
+   "unit": "unit-3-chemical-equilibria",
+   "title": "Chemical equilibria",
+   "figures": 8,
+   "chars": 117069
+  },
+  {
+   "path": "notes/chemistry-12/unit-4-acid-base-chemistry.md",
+   "url": "https://fbisefold.vercel.app/chemistry-12/unit-4-acid-base-chemistry",
+   "subject": "chemistry-12",
+   "unit": "unit-4-acid-base-chemistry",
+   "title": "Acid-base chemistry",
+   "figures": 2,
+   "chars": 85145
+  },
+  {
+   "path": "notes/chemistry-12/unit-5-group-2-elements.md",
+   "url": "https://fbisefold.vercel.app/chemistry-12/unit-5-group-2-elements",
+   "subject": "chemistry-12",
+   "unit": "unit-5-group-2-elements",
+   "title": "Group 2 elements",
+   "figures": 10,
+   "chars": 86617
+  },
+  {
+   "path": "notes/chemistry-12/unit-6-the-transition-metals.md",
+   "url": "https://fbisefold.vercel.app/chemistry-12/unit-6-the-transition-metals",
+   "subject": "chemistry-12",
+   "unit": "unit-6-the-transition-metals",
+   "title": "The transition metals",
+   "figures": 40,
+   "chars": 151250
+  },
+  {
+   "path": "notes/chemistry-12/unit-7-organic-chemistry.md",
+   "url": "https://fbisefold.vercel.app/chemistry-12/unit-7-organic-chemistry",
+   "subject": "chemistry-12",
+   "unit": "unit-7-organic-chemistry",
+   "title": "Organic chemistry",
+   "figures": 19,
+   "chars": 118473
+  },
+  {
+   "path": "notes/chemistry-12/unit-8-hydrocarbons.md",
+   "url": "https://fbisefold.vercel.app/chemistry-12/unit-8-hydrocarbons",
+   "subject": "chemistry-12",
+   "unit": "unit-8-hydrocarbons",
+   "title": "Hydrocarbons",
+   "figures": 33,
+   "chars": 151852
+  },
+  {
+   "path": "notes/chemistry-12/unit-9-halogenoalkanes.md",
+   "url": "https://fbisefold.vercel.app/chemistry-12/unit-9-halogenoalkanes",
+   "subject": "chemistry-12",
+   "unit": "unit-9-halogenoalkanes",
+   "title": "Halogenoalkanes",
+   "figures": 8,
+   "chars": 63331
+  },
+  {
+   "path": "notes/cs-12/unit-1-computer-systems.md",
+   "url": "https://fbisefold.vercel.app/cs-12/unit-1-computer-systems",
+   "subject": "cs-12",
+   "unit": "unit-1-computer-systems",
+   "title": "Computer systems",
+   "figures": 15,
+   "chars": 128426
+  },
+  {
+   "path": "notes/cs-12/unit-2-computational-thinking-and-algorithms.md",
+   "url": "https://fbisefold.vercel.app/cs-12/unit-2-computational-thinking-and-algorithms",
+   "subject": "cs-12",
+   "unit": "unit-2-computational-thinking-and-algorithms",
+   "title": "Computational thinking and algorithms",
+   "figures": 25,
+   "chars": 124221
+  },
+  {
+   "path": "notes/cs-12/unit-3-programming-fundamentals.md",
+   "url": "https://fbisefold.vercel.app/cs-12/unit-3-programming-fundamentals",
+   "subject": "cs-12",
+   "unit": "unit-3-programming-fundamentals",
+   "title": "Programming fundamentals",
+   "figures": 1,
+   "chars": 205191
+  },
+  {
+   "path": "notes/cs-12/unit-4-data-and-analysis.md",
+   "url": "https://fbisefold.vercel.app/cs-12/unit-4-data-and-analysis",
+   "subject": "cs-12",
+   "unit": "unit-4-data-and-analysis",
+   "title": "Data and analysis",
+   "figures": 9,
+   "chars": 154136
+  },
+  {
+   "path": "notes/cs-12/unit-5-applications-of-computer-science.md",
+   "url": "https://fbisefold.vercel.app/cs-12/unit-5-applications-of-computer-science",
+   "subject": "cs-12",
+   "unit": "unit-5-applications-of-computer-science",
+   "title": "Applications of computer science",
+   "figures": 13,
+   "chars": 119429
+  },
+  {
+   "path": "notes/cs-12/unit-6-impacts-of-computing.md",
+   "url": "https://fbisefold.vercel.app/cs-12/unit-6-impacts-of-computing",
+   "subject": "cs-12",
+   "unit": "unit-6-impacts-of-computing",
+   "title": "Impacts of computing",
+   "figures": 10,
+   "chars": 112463
+  },
+  {
+   "path": "notes/cs-12/unit-7-digital-literacy.md",
+   "url": "https://fbisefold.vercel.app/cs-12/unit-7-digital-literacy",
+   "subject": "cs-12",
+   "unit": "unit-7-digital-literacy",
+   "title": "Digital literacy",
+   "figures": 6,
+   "chars": 76716
+  },
+  {
+   "path": "notes/cs-12/unit-8-entrepreneurship-in-digital-age.md",
+   "url": "https://fbisefold.vercel.app/cs-12/unit-8-entrepreneurship-in-digital-age",
+   "subject": "cs-12",
+   "unit": "unit-8-entrepreneurship-in-digital-age",
+   "title": "Entrepreneurship in digital age",
+   "figures": 4,
+   "chars": 68147
+  },
+  {
+   "path": "notes/english-10/unit-1-the-paper-and-how-to-score-full-marks.md",
+   "url": "https://fbisefold.vercel.app/english-10/unit-1-the-paper-and-how-to-score-full-marks",
+   "subject": "english-10",
+   "unit": "unit-1-the-paper-and-how-to-score-full-marks",
+   "title": "The paper and how to score full marks",
+   "figures": 0,
+   "chars": 9373
+  },
+  {
+   "path": "notes/english-10/unit-10-prepositions-and-compound-prepositions.md",
+   "url": "https://fbisefold.vercel.app/english-10/unit-10-prepositions-and-compound-prepositions",
+   "subject": "english-10",
+   "unit": "unit-10-prepositions-and-compound-prepositions",
+   "title": "Prepositions and compound prepositions",
+   "figures": 0,
+   "chars": 7520
+  },
+  {
+   "path": "notes/english-10/unit-11-conjunctions-q6-5-marks.md",
+   "url": "https://fbisefold.vercel.app/english-10/unit-11-conjunctions-q6-5-marks",
+   "subject": "english-10",
+   "unit": "unit-11-conjunctions-q6-5-marks",
+   "title": "Conjunctions (Q6, 5 marks)",
+   "figures": 0,
+   "chars": 11346
+  },
+  {
+   "path": "notes/english-10/unit-12-direct-and-indirect-speech-q4-c.md",
+   "url": "https://fbisefold.vercel.app/english-10/unit-12-direct-and-indirect-speech-q4-c",
+   "subject": "english-10",
+   "unit": "unit-12-direct-and-indirect-speech-q4-c",
+   "title": "Direct and indirect speech (Q4 C)",
+   "figures": 0,
+   "chars": 13595
+  },
+  {
+   "path": "notes/english-10/unit-13-vocabulary-connotation-synonyms-word-formation-and-word-bank.md",
+   "url": "https://fbisefold.vercel.app/english-10/unit-13-vocabulary-connotation-synonyms-word-formation-and-word-bank",
+   "subject": "english-10",
+   "unit": "unit-13-vocabulary-connotation-synonyms-word-formation-and-word-bank",
+   "title": "Vocabulary: connotation, synonyms, word formation and word bank",
+   "figures": 0,
+   "chars": 16797
+  },
+  {
+   "path": "notes/english-10/unit-14-figures-of-speech-rhyme-scheme-and-paraphrasing-q3.md",
+   "url": "https://fbisefold.vercel.app/english-10/unit-14-figures-of-speech-rhyme-scheme-and-paraphrasing-q3",
+   "subject": "english-10",
+   "unit": "unit-14-figures-of-speech-rhyme-scheme-and-paraphrasing-q3",
+   "title": "Figures of speech, rhyme scheme and paraphrasing (Q3)",
+   "figures": 0,
+   "chars": 12874
+  },
+  {
+   "path": "notes/english-10/unit-15-examiner-traps-and-tricky-mcqs.md",
+   "url": "https://fbisefold.vercel.app/english-10/unit-15-examiner-traps-and-tricky-mcqs",
+   "subject": "english-10",
+   "unit": "unit-15-examiner-traps-and-tricky-mcqs",
+   "title": "Examiner traps and tricky MCQs",
+   "figures": 0,
+   "chars": 6787
+  },
+  {
+   "path": "notes/english-10/unit-2-reading-comprehension-and-precis-q2-18-marks.md",
+   "url": "https://fbisefold.vercel.app/english-10/unit-2-reading-comprehension-and-precis-q2-18-marks",
+   "subject": "english-10",
+   "unit": "unit-2-reading-comprehension-and-precis-q2-18-marks",
+   "title": "Reading comprehension and precis (Q2, 18 marks)",
+   "figures": 0,
+   "chars": 38896
+  },
+  {
+   "path": "notes/english-10/unit-21-animal-rights-in-islam-showing-compassion.md",
+   "url": "https://fbisefold.vercel.app/english-10/unit-21-animal-rights-in-islam-showing-compassion",
+   "subject": "english-10",
+   "unit": "unit-21-animal-rights-in-islam-showing-compassion",
+   "title": "Animal Rights in Islam: Showing Compassion",
+   "figures": 0,
+   "chars": 18846
+  },
+  {
+   "path": "notes/english-10/unit-22-cultural-festivals-of-pakistan-unity-in-diversity.md",
+   "url": "https://fbisefold.vercel.app/english-10/unit-22-cultural-festivals-of-pakistan-unity-in-diversity",
+   "subject": "english-10",
+   "unit": "unit-22-cultural-festivals-of-pakistan-unity-in-diversity",
+   "title": "Cultural Festivals of Pakistan: Unity in Diversity",
+   "figures": 0,
+   "chars": 11406
+  },
+  {
+   "path": "notes/english-10/unit-23-media-literacy-in-the-modern-age.md",
+   "url": "https://fbisefold.vercel.app/english-10/unit-23-media-literacy-in-the-modern-age",
+   "subject": "english-10",
+   "unit": "unit-23-media-literacy-in-the-modern-age",
+   "title": "Media Literacy in the Modern Age",
+   "figures": 0,
+   "chars": 10890
+  },
+  {
+   "path": "notes/english-10/unit-24-thank-you-maam-langston-hughes.md",
+   "url": "https://fbisefold.vercel.app/english-10/unit-24-thank-you-maam-langston-hughes",
+   "subject": "english-10",
+   "unit": "unit-24-thank-you-maam-langston-hughes",
+   "title": "Thank You, Ma'am (Langston Hughes)",
+   "figures": 0,
+   "chars": 11496
+  },
+  {
+   "path": "notes/english-10/unit-25-how-to-make-better-decisions-about-your-career-timothy-yen.md",
+   "url": "https://fbisefold.vercel.app/english-10/unit-25-how-to-make-better-decisions-about-your-career-timothy-yen",
+   "subject": "english-10",
+   "unit": "unit-25-how-to-make-better-decisions-about-your-career-timothy-yen",
+   "title": "How to Make Better Decisions About Your Career (Timothy Yen)",
+   "figures": 0,
+   "chars": 9137
+  },
+  {
+   "path": "notes/english-10/unit-26-the-alchemist-paulo-coelho.md",
+   "url": "https://fbisefold.vercel.app/english-10/unit-26-the-alchemist-paulo-coelho",
+   "subject": "english-10",
+   "unit": "unit-26-the-alchemist-paulo-coelho",
+   "title": "The Alchemist (Paulo Coelho)",
+   "figures": 0,
+   "chars": 10210
+  },
+  {
+   "path": "notes/english-10/unit-27-the-menace-of-drugs.md",
+   "url": "https://fbisefold.vercel.app/english-10/unit-27-the-menace-of-drugs",
+   "subject": "english-10",
+   "unit": "unit-27-the-menace-of-drugs",
+   "title": "The Menace of Drugs",
+   "figures": 0,
+   "chars": 16900
+  },
+  {
+   "path": "notes/english-10/unit-28-earth-and-environment.md",
+   "url": "https://fbisefold.vercel.app/english-10/unit-28-earth-and-environment",
+   "subject": "english-10",
+   "unit": "unit-28-earth-and-environment",
+   "title": "Earth and Environment",
+   "figures": 0,
+   "chars": 23138
+  },
+  {
+   "path": "notes/english-10/unit-29-adventure-sports.md",
+   "url": "https://fbisefold.vercel.app/english-10/unit-29-adventure-sports",
+   "subject": "english-10",
+   "unit": "unit-29-adventure-sports",
+   "title": "Adventure Sports",
+   "figures": 0,
+   "chars": 9191
+  },
+  {
+   "path": "notes/english-10/unit-3-narrative-writing-q5-6-marks.md",
+   "url": "https://fbisefold.vercel.app/english-10/unit-3-narrative-writing-q5-6-marks",
+   "subject": "english-10",
+   "unit": "unit-3-narrative-writing-q5-6-marks",
+   "title": "Narrative writing (Q5, 6 marks)",
+   "figures": 0,
+   "chars": 18768
+  },
+  {
+   "path": "notes/english-10/unit-30-importance-of-life-skills.md",
+   "url": "https://fbisefold.vercel.app/english-10/unit-30-importance-of-life-skills",
+   "subject": "english-10",
+   "unit": "unit-30-importance-of-life-skills",
+   "title": "Importance of Life Skills",
+   "figures": 0,
+   "chars": 9855
+  },
+  {
+   "path": "notes/english-10/unit-4-essay-writing-q7-10-marks.md",
+   "url": "https://fbisefold.vercel.app/english-10/unit-4-essay-writing-q7-10-marks",
+   "subject": "english-10",
+   "unit": "unit-4-essay-writing-q7-10-marks",
+   "title": "Essay writing (Q7, 10 marks)",
+   "figures": 0,
+   "chars": 28089
+  },
+  {
+   "path": "notes/english-10/unit-41-mother-nature-emily-dickinson.md",
+   "url": "https://fbisefold.vercel.app/english-10/unit-41-mother-nature-emily-dickinson",
+   "subject": "english-10",
+   "unit": "unit-41-mother-nature-emily-dickinson",
+   "title": "Mother Nature (Emily Dickinson)",
+   "figures": 0,
+   "chars": 27248
+  },
+  {
+   "path": "notes/english-10/unit-42-blue-brian-a-haycock.md",
+   "url": "https://fbisefold.vercel.app/english-10/unit-42-blue-brian-a-haycock",
+   "subject": "english-10",
+   "unit": "unit-42-blue-brian-a-haycock",
+   "title": "Blue (Brian A. Haycock)",
+   "figures": 0,
+   "chars": 33057
+  },
+  {
+   "path": "notes/english-10/unit-43-if-rudyard-kipling.md",
+   "url": "https://fbisefold.vercel.app/english-10/unit-43-if-rudyard-kipling",
+   "subject": "english-10",
+   "unit": "unit-43-if-rudyard-kipling",
+   "title": "If— (Rudyard Kipling)",
+   "figures": 0,
+   "chars": 31025
+  },
+  {
+   "path": "notes/english-10/unit-44-the-road-not-taken-robert-frost.md",
+   "url": "https://fbisefold.vercel.app/english-10/unit-44-the-road-not-taken-robert-frost",
+   "subject": "english-10",
+   "unit": "unit-44-the-road-not-taken-robert-frost",
+   "title": "The Road Not Taken (Robert Frost)",
+   "figures": 0,
+   "chars": 13529
+  },
+  {
+   "path": "notes/english-10/unit-45-other-poems-try-try-again-in-spite-of-war-to-the-cuckoo.md",
+   "url": "https://fbisefold.vercel.app/english-10/unit-45-other-poems-try-try-again-in-spite-of-war-to-the-cuckoo",
+   "subject": "english-10",
+   "unit": "unit-45-other-poems-try-try-again-in-spite-of-war-to-the-cuckoo",
+   "title": "Other poems: Try, Try Again; In Spite of War; To the Cuckoo",
+   "figures": 0,
+   "chars": 13035
+  },
+  {
+   "path": "notes/english-10/unit-5-parts-of-speech-nouns-pronouns-adjectives-and-interjections.md",
+   "url": "https://fbisefold.vercel.app/english-10/unit-5-parts-of-speech-nouns-pronouns-adjectives-and-interjections",
+   "subject": "english-10",
+   "unit": "unit-5-parts-of-speech-nouns-pronouns-adjectives-and-interjections",
+   "title": "Parts of speech: nouns, pronouns, adjectives and interjections",
+   "figures": 0,
+   "chars": 17975
+  },
+  {
+   "path": "notes/english-10/unit-51-the-oyster-and-the-pearl-william-saroyan.md",
+   "url": "https://fbisefold.vercel.app/english-10/unit-51-the-oyster-and-the-pearl-william-saroyan",
+   "subject": "english-10",
+   "unit": "unit-51-the-oyster-and-the-pearl-william-saroyan",
+   "title": "The Oyster and the Pearl (William Saroyan)",
+   "figures": 0,
+   "chars": 13522
+  },
+  {
+   "path": "notes/english-10/unit-6-verbs-and-modal-auxiliaries-q4-a.md",
+   "url": "https://fbisefold.vercel.app/english-10/unit-6-verbs-and-modal-auxiliaries-q4-a",
+   "subject": "english-10",
+   "unit": "unit-6-verbs-and-modal-auxiliaries-q4-a",
+   "title": "Verbs and modal auxiliaries (Q4 A)",
+   "figures": 0,
+   "chars": 12840
+  },
+  {
+   "path": "notes/english-10/unit-7-adverbs-and-adverbial-phrases-q4-b.md",
+   "url": "https://fbisefold.vercel.app/english-10/unit-7-adverbs-and-adverbial-phrases-q4-b",
+   "subject": "english-10",
+   "unit": "unit-7-adverbs-and-adverbial-phrases-q4-b",
+   "title": "Adverbs and adverbial phrases (Q4 B)",
+   "figures": 0,
+   "chars": 12148
+  },
+  {
+   "path": "notes/english-10/unit-8-tenses-conditionals-and-verbals.md",
+   "url": "https://fbisefold.vercel.app/english-10/unit-8-tenses-conditionals-and-verbals",
+   "subject": "english-10",
+   "unit": "unit-8-tenses-conditionals-and-verbals",
+   "title": "Tenses, conditionals and verbals",
+   "figures": 0,
+   "chars": 13898
+  },
+  {
+   "path": "notes/english-10/unit-9-phrases-clauses-and-sentences.md",
+   "url": "https://fbisefold.vercel.app/english-10/unit-9-phrases-clauses-and-sentences",
+   "subject": "english-10",
+   "unit": "unit-9-phrases-clauses-and-sentences",
+   "title": "Phrases, clauses and sentences",
+   "figures": 0,
+   "chars": 15894
+  },
+  {
+   "path": "notes/english-11/unit-1-the-paper-and-how-to-score-full-marks.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-1-the-paper-and-how-to-score-full-marks",
+   "subject": "english-11",
+   "unit": "unit-1-the-paper-and-how-to-score-full-marks",
+   "title": "The paper and how to score full marks",
+   "figures": 0,
+   "chars": 5244
+  },
+  {
+   "path": "notes/english-11/unit-10-vocabulary-synonyms-antonyms-spelling-and-meaning-in-context.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-10-vocabulary-synonyms-antonyms-spelling-and-meaning-in-context",
+   "subject": "english-11",
+   "unit": "unit-10-vocabulary-synonyms-antonyms-spelling-and-meaning-in-context",
+   "title": "Vocabulary: synonyms, antonyms, spelling and meaning in context",
+   "figures": 0,
+   "chars": 140237
+  },
+  {
+   "path": "notes/english-11/unit-11-idioms-and-proverbs-q5-a.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-11-idioms-and-proverbs-q5-a",
+   "subject": "english-11",
+   "unit": "unit-11-idioms-and-proverbs-q5-a",
+   "title": "Idioms and proverbs (Q5 A)",
+   "figures": 0,
+   "chars": 95915
+  },
+  {
+   "path": "notes/english-11/unit-12-figures-of-speech-and-literary-terms.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-12-figures-of-speech-and-literary-terms",
+   "subject": "english-11",
+   "unit": "unit-12-figures-of-speech-and-literary-terms",
+   "title": "Figures of speech and literary terms",
+   "figures": 0,
+   "chars": 92734
+  },
+  {
+   "path": "notes/english-11/unit-13-direct-and-indirect-narration-q5-b.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-13-direct-and-indirect-narration-q5-b",
+   "subject": "english-11",
+   "unit": "unit-13-direct-and-indirect-narration-q5-b",
+   "title": "Direct and indirect narration (Q5 B)",
+   "figures": 0,
+   "chars": 102349
+  },
+  {
+   "path": "notes/english-11/unit-14-punctuation-capitalization-and-spelling-q5-c.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-14-punctuation-capitalization-and-spelling-q5-c",
+   "subject": "english-11",
+   "unit": "unit-14-punctuation-capitalization-and-spelling-q5-c",
+   "title": "Punctuation, capitalization and spelling (Q5 C)",
+   "figures": 0,
+   "chars": 114057
+  },
+  {
+   "path": "notes/english-11/unit-15-examiner-traps-and-tricky-mcqs.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-15-examiner-traps-and-tricky-mcqs",
+   "subject": "english-11",
+   "unit": "unit-15-examiner-traps-and-tricky-mcqs",
+   "title": "Examiner traps and tricky MCQs",
+   "figures": 0,
+   "chars": 41005
+  },
+  {
+   "path": "notes/english-11/unit-2-writing-letters-job-applications-reports-and-paragraphs.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-2-writing-letters-job-applications-reports-and-paragraphs",
+   "subject": "english-11",
+   "unit": "unit-2-writing-letters-job-applications-reports-and-paragraphs",
+   "title": "Writing: letters, job applications, reports and paragraphs",
+   "figures": 0,
+   "chars": 37601
+  },
+  {
+   "path": "notes/english-11/unit-21-family-values-in-pakistan.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-21-family-values-in-pakistan",
+   "subject": "english-11",
+   "unit": "unit-21-family-values-in-pakistan",
+   "title": "Family Values in Pakistan",
+   "figures": 0,
+   "chars": 26114
+  },
+  {
+   "path": "notes/english-11/unit-22-shooting-stars-hal-borland.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-22-shooting-stars-hal-borland",
+   "subject": "english-11",
+   "unit": "unit-22-shooting-stars-hal-borland",
+   "title": "Shooting Stars (Hal Borland)",
+   "figures": 0,
+   "chars": 22011
+  },
+  {
+   "path": "notes/english-11/unit-23-butterflies-roger-dean-kiser.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-23-butterflies-roger-dean-kiser",
+   "subject": "english-11",
+   "unit": "unit-23-butterflies-roger-dean-kiser",
+   "title": "Butterflies (Roger Dean Kiser)",
+   "figures": 0,
+   "chars": 23854
+  },
+  {
+   "path": "notes/english-11/unit-24-clean-water-and-sanitation-sdg-6.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-24-clean-water-and-sanitation-sdg-6",
+   "subject": "english-11",
+   "unit": "unit-24-clean-water-and-sanitation-sdg-6",
+   "title": "Clean Water and Sanitation (SDG 6)",
+   "figures": 0,
+   "chars": 26437
+  },
+  {
+   "path": "notes/english-11/unit-25-world-heritage-sites-in-pakistan.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-25-world-heritage-sites-in-pakistan",
+   "subject": "english-11",
+   "unit": "unit-25-world-heritage-sites-in-pakistan",
+   "title": "World Heritage Sites in Pakistan",
+   "figures": 0,
+   "chars": 21427
+  },
+  {
+   "path": "notes/english-11/unit-26-social-media-a-blessing-or-a-curse-you-are-not-alone.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-26-social-media-a-blessing-or-a-curse-you-are-not-alone",
+   "subject": "english-11",
+   "unit": "unit-26-social-media-a-blessing-or-a-curse-you-are-not-alone",
+   "title": "Social Media: A Blessing or a Curse? (You are not Alone!)",
+   "figures": 0,
+   "chars": 20113
+  },
+  {
+   "path": "notes/english-11/unit-27-the-small-woman-the-heroic-story-of-gladys-aylward-alan-burgess.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-27-the-small-woman-the-heroic-story-of-gladys-aylward-alan-burgess",
+   "subject": "english-11",
+   "unit": "unit-27-the-small-woman-the-heroic-story-of-gladys-aylward-alan-burgess",
+   "title": "The Small Woman: The Heroic Story of Gladys Aylward (Alan Burgess)",
+   "figures": 0,
+   "chars": 21911
+  },
+  {
+   "path": "notes/english-11/unit-28-the-three-questions-leo-tolstoy.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-28-the-three-questions-leo-tolstoy",
+   "subject": "english-11",
+   "unit": "unit-28-the-three-questions-leo-tolstoy",
+   "title": "The Three Questions (Leo Tolstoy)",
+   "figures": 0,
+   "chars": 22619
+  },
+  {
+   "path": "notes/english-11/unit-29-choice-of-a-profession-a-dialogue.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-29-choice-of-a-profession-a-dialogue",
+   "subject": "english-11",
+   "unit": "unit-29-choice-of-a-profession-a-dialogue",
+   "title": "Choice of a Profession (A Dialogue)",
+   "figures": 0,
+   "chars": 28795
+  },
+  {
+   "path": "notes/english-11/unit-3-reading-comprehension-and-summary-q2-28-marks.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-3-reading-comprehension-and-summary-q2-28-marks",
+   "subject": "english-11",
+   "unit": "unit-3-reading-comprehension-and-summary-q2-28-marks",
+   "title": "Reading comprehension and summary (Q2, 28 marks)",
+   "figures": 0,
+   "chars": 27509
+  },
+  {
+   "path": "notes/english-11/unit-30-the-ninny-anton-chekhov.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-30-the-ninny-anton-chekhov",
+   "subject": "english-11",
+   "unit": "unit-30-the-ninny-anton-chekhov",
+   "title": "The Ninny (Anton Chekhov)",
+   "figures": 0,
+   "chars": 24885
+  },
+  {
+   "path": "notes/english-11/unit-31-the-last-leaf-o-henry.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-31-the-last-leaf-o-henry",
+   "subject": "english-11",
+   "unit": "unit-31-the-last-leaf-o-henry",
+   "title": "The Last Leaf (O. Henry)",
+   "figures": 0,
+   "chars": 22615
+  },
+  {
+   "path": "notes/english-11/unit-32-the-necklace-guy-de-maupassant.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-32-the-necklace-guy-de-maupassant",
+   "subject": "english-11",
+   "unit": "unit-32-the-necklace-guy-de-maupassant",
+   "title": "The Necklace (Guy de Maupassant)",
+   "figures": 0,
+   "chars": 24478
+  },
+  {
+   "path": "notes/english-11/unit-4-parts-of-speech-and-articles.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-4-parts-of-speech-and-articles",
+   "subject": "english-11",
+   "unit": "unit-4-parts-of-speech-and-articles",
+   "title": "Parts of speech and articles",
+   "figures": 0,
+   "chars": 136008
+  },
+  {
+   "path": "notes/english-11/unit-41-the-wind-robert-louis-stevenson.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-41-the-wind-robert-louis-stevenson",
+   "subject": "english-11",
+   "unit": "unit-41-the-wind-robert-louis-stevenson",
+   "title": "The Wind (Robert Louis Stevenson)",
+   "figures": 0,
+   "chars": 35679
+  },
+  {
+   "path": "notes/english-11/unit-42-the-darkling-thrush-thomas-hardy.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-42-the-darkling-thrush-thomas-hardy",
+   "subject": "english-11",
+   "unit": "unit-42-the-darkling-thrush-thomas-hardy",
+   "title": "The Darkling Thrush (Thomas Hardy)",
+   "figures": 0,
+   "chars": 44449
+  },
+  {
+   "path": "notes/english-11/unit-43-sunshine-after-rain-brenda-winders.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-43-sunshine-after-rain-brenda-winders",
+   "subject": "english-11",
+   "unit": "unit-43-sunshine-after-rain-brenda-winders",
+   "title": "Sunshine After Rain (Brenda Winders)",
+   "figures": 0,
+   "chars": 36609
+  },
+  {
+   "path": "notes/english-11/unit-44-break-break-break-alfred-lord-tennyson.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-44-break-break-break-alfred-lord-tennyson",
+   "subject": "english-11",
+   "unit": "unit-44-break-break-break-alfred-lord-tennyson",
+   "title": "Break, Break, Break (Alfred, Lord Tennyson)",
+   "figures": 0,
+   "chars": 31752
+  },
+  {
+   "path": "notes/english-11/unit-45-blow-blow-thou-winter-wind-william-shakespeare.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-45-blow-blow-thou-winter-wind-william-shakespeare",
+   "subject": "english-11",
+   "unit": "unit-45-blow-blow-thou-winter-wind-william-shakespeare",
+   "title": "Blow, Blow, Thou Winter Wind (William Shakespeare)",
+   "figures": 0,
+   "chars": 35497
+  },
+  {
+   "path": "notes/english-11/unit-46-poems-from-the-papers-outside-the-textbook.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-46-poems-from-the-papers-outside-the-textbook",
+   "subject": "english-11",
+   "unit": "unit-46-poems-from-the-papers-outside-the-textbook",
+   "title": "Poems from the papers outside the textbook",
+   "figures": 0,
+   "chars": 18736
+  },
+  {
+   "path": "notes/english-11/unit-5-phrases-and-clauses.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-5-phrases-and-clauses",
+   "subject": "english-11",
+   "unit": "unit-5-phrases-and-clauses",
+   "title": "Phrases and clauses",
+   "figures": 0,
+   "chars": 92450
+  },
+  {
+   "path": "notes/english-11/unit-51-drama-fourteen-and-the-bishops-candlesticks.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-51-drama-fourteen-and-the-bishops-candlesticks",
+   "subject": "english-11",
+   "unit": "unit-51-drama-fourteen-and-the-bishops-candlesticks",
+   "title": "Drama: Fourteen and The Bishop's Candlesticks",
+   "figures": 0,
+   "chars": 65927
+  },
+  {
+   "path": "notes/english-11/unit-6-sentences-kinds-structure-and-agreement.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-6-sentences-kinds-structure-and-agreement",
+   "subject": "english-11",
+   "unit": "unit-6-sentences-kinds-structure-and-agreement",
+   "title": "Sentences: kinds, structure and agreement",
+   "figures": 0,
+   "chars": 67723
+  },
+  {
+   "path": "notes/english-11/unit-7-tenses-verbals-and-conditionals.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-7-tenses-verbals-and-conditionals",
+   "subject": "english-11",
+   "unit": "unit-7-tenses-verbals-and-conditionals",
+   "title": "Tenses, verbals and conditionals",
+   "figures": 0,
+   "chars": 89051
+  },
+  {
+   "path": "notes/english-11/unit-8-prepositions-and-prepositional-phrases.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-8-prepositions-and-prepositional-phrases",
+   "subject": "english-11",
+   "unit": "unit-8-prepositions-and-prepositional-phrases",
+   "title": "Prepositions and prepositional phrases",
+   "figures": 0,
+   "chars": 70769
+  },
+  {
+   "path": "notes/english-11/unit-9-conjunctions-and-conjunctive-adverbs.md",
+   "url": "https://fbisefold.vercel.app/english-11/unit-9-conjunctions-and-conjunctive-adverbs",
+   "subject": "english-11",
+   "unit": "unit-9-conjunctions-and-conjunctive-adverbs",
+   "title": "Conjunctions and conjunctive adverbs",
+   "figures": 0,
+   "chars": 35507
+  },
+  {
+   "path": "notes/english-12/unit-1-the-paper-and-how-to-score-full-marks.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-1-the-paper-and-how-to-score-full-marks",
+   "subject": "english-12",
+   "unit": "unit-1-the-paper-and-how-to-score-full-marks",
+   "title": "The paper and how to score full marks",
+   "figures": 0,
+   "chars": 12296
+  },
+  {
+   "path": "notes/english-12/unit-10-idioms-proverbs-and-phrasal-verbs.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-10-idioms-proverbs-and-phrasal-verbs",
+   "subject": "english-12",
+   "unit": "unit-10-idioms-proverbs-and-phrasal-verbs",
+   "title": "Idioms, proverbs and phrasal verbs",
+   "figures": 0,
+   "chars": 115080
+  },
+  {
+   "path": "notes/english-12/unit-11-figures-of-speech-and-figurative-language.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-11-figures-of-speech-and-figurative-language",
+   "subject": "english-12",
+   "unit": "unit-11-figures-of-speech-and-figurative-language",
+   "title": "Figures of speech and figurative language",
+   "figures": 0,
+   "chars": 103706
+  },
+  {
+   "path": "notes/english-12/unit-12-poetry-extracts-rhyme-scheme-and-paraphrase-q3-a.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-12-poetry-extracts-rhyme-scheme-and-paraphrase-q3-a",
+   "subject": "english-12",
+   "unit": "unit-12-poetry-extracts-rhyme-scheme-and-paraphrase-q3-a",
+   "title": "Poetry: extracts, rhyme scheme and paraphrase (Q3 A)",
+   "figures": 0,
+   "chars": 85339
+  },
+  {
+   "path": "notes/english-12/unit-13-fiction-and-the-novel-the-pearl-q3-b.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-13-fiction-and-the-novel-the-pearl-q3-b",
+   "subject": "english-12",
+   "unit": "unit-13-fiction-and-the-novel-the-pearl-q3-b",
+   "title": "Fiction and the novel: The Pearl (Q3 B)",
+   "figures": 1,
+   "chars": 93947
+  },
+  {
+   "path": "notes/english-12/unit-14-reading-comprehension-q2-ii-to-vi.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-14-reading-comprehension-q2-ii-to-vi",
+   "subject": "english-12",
+   "unit": "unit-14-reading-comprehension-q2-ii-to-vi",
+   "title": "Reading comprehension (Q2 ii to vi)",
+   "figures": 0,
+   "chars": 136131
+  },
+  {
+   "path": "notes/english-12/unit-15-summary-pr-cis-and-title-q2-i-8-marks.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-15-summary-pr-cis-and-title-q2-i-8-marks",
+   "subject": "english-12",
+   "unit": "unit-15-summary-pr-cis-and-title-q2-i-8-marks",
+   "title": "Summary, précis and title (Q2 i, 8 marks)",
+   "figures": 0,
+   "chars": 84920
+  },
+  {
+   "path": "notes/english-12/unit-16-essay-writing-q4-12-marks.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-16-essay-writing-q4-12-marks",
+   "subject": "english-12",
+   "unit": "unit-16-essay-writing-q4-12-marks",
+   "title": "Essay writing (Q4, 12 marks)",
+   "figures": 0,
+   "chars": 100148
+  },
+  {
+   "path": "notes/english-12/unit-17-direct-and-indirect-narration.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-17-direct-and-indirect-narration",
+   "subject": "english-12",
+   "unit": "unit-17-direct-and-indirect-narration",
+   "title": "Direct and indirect narration",
+   "figures": 0,
+   "chars": 93986
+  },
+  {
+   "path": "notes/english-12/unit-18-punctuation-capitalization-and-spelling.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-18-punctuation-capitalization-and-spelling",
+   "subject": "english-12",
+   "unit": "unit-18-punctuation-capitalization-and-spelling",
+   "title": "Punctuation, capitalization and spelling",
+   "figures": 0,
+   "chars": 114431
+  },
+  {
+   "path": "notes/english-12/unit-19-examiner-traps-tricky-mcqs-and-how-to-beat-them.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-19-examiner-traps-tricky-mcqs-and-how-to-beat-them",
+   "subject": "english-12",
+   "unit": "unit-19-examiner-traps-tricky-mcqs-and-how-to-beat-them",
+   "title": "Examiner traps: tricky MCQs and how to beat them",
+   "figures": 0,
+   "chars": 32470
+  },
+  {
+   "path": "notes/english-12/unit-2-parts-of-speech-and-articles.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-2-parts-of-speech-and-articles",
+   "subject": "english-12",
+   "unit": "unit-2-parts-of-speech-and-articles",
+   "title": "Parts of speech and articles",
+   "figures": 0,
+   "chars": 124038
+  },
+  {
+   "path": "notes/english-12/unit-21-lingkuan-gorge-tu-peng-cheng.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-21-lingkuan-gorge-tu-peng-cheng",
+   "subject": "english-12",
+   "unit": "unit-21-lingkuan-gorge-tu-peng-cheng",
+   "title": "Lingkuan Gorge (Tu Peng-cheng)",
+   "figures": 0,
+   "chars": 24955
+  },
+  {
+   "path": "notes/english-12/unit-22-population-explosion-in-pakistan-dawn.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-22-population-explosion-in-pakistan-dawn",
+   "subject": "english-12",
+   "unit": "unit-22-population-explosion-in-pakistan-dawn",
+   "title": "Population Explosion in Pakistan (Dawn)",
+   "figures": 0,
+   "chars": 23437
+  },
+  {
+   "path": "notes/english-12/unit-23-the-income-tax-man-mark-twain.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-23-the-income-tax-man-mark-twain",
+   "subject": "english-12",
+   "unit": "unit-23-the-income-tax-man-mark-twain",
+   "title": "The Income-Tax Man (Mark Twain)",
+   "figures": 0,
+   "chars": 20307
+  },
+  {
+   "path": "notes/english-12/unit-24-the-blanket-floyd-dell.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-24-the-blanket-floyd-dell",
+   "subject": "english-12",
+   "unit": "unit-24-the-blanket-floyd-dell",
+   "title": "The Blanket (Floyd Dell)",
+   "figures": 0,
+   "chars": 23043
+  },
+  {
+   "path": "notes/english-12/unit-25-stay-hungry-stay-foolish-steve-jobs.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-25-stay-hungry-stay-foolish-steve-jobs",
+   "subject": "english-12",
+   "unit": "unit-25-stay-hungry-stay-foolish-steve-jobs",
+   "title": "Stay Hungry, Stay Foolish (Steve Jobs)",
+   "figures": 0,
+   "chars": 22882
+  },
+  {
+   "path": "notes/english-12/unit-26-tobacco-and-your-health-a-report.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-26-tobacco-and-your-health-a-report",
+   "subject": "english-12",
+   "unit": "unit-26-tobacco-and-your-health-a-report",
+   "title": "Tobacco and Your Health (a report)",
+   "figures": 0,
+   "chars": 20929
+  },
+  {
+   "path": "notes/english-12/unit-27-first-year-at-harrow-winston-churchill.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-27-first-year-at-harrow-winston-churchill",
+   "subject": "english-12",
+   "unit": "unit-27-first-year-at-harrow-winston-churchill",
+   "title": "First Year at Harrow (Winston Churchill)",
+   "figures": 0,
+   "chars": 24791
+  },
+  {
+   "path": "notes/english-12/unit-28-theres-a-new-planet-in-sight-catherine-clark-fox.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-28-theres-a-new-planet-in-sight-catherine-clark-fox",
+   "subject": "english-12",
+   "unit": "unit-28-theres-a-new-planet-in-sight-catherine-clark-fox",
+   "title": "There's a New Planet in Sight (Catherine Clark Fox)",
+   "figures": 0,
+   "chars": 20820
+  },
+  {
+   "path": "notes/english-12/unit-29-the-kaghan-valley-tahir-jahangir.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-29-the-kaghan-valley-tahir-jahangir",
+   "subject": "english-12",
+   "unit": "unit-29-the-kaghan-valley-tahir-jahangir",
+   "title": "The Kaghan Valley (Tahir Jahangir)",
+   "figures": 0,
+   "chars": 21692
+  },
+  {
+   "path": "notes/english-12/unit-3-phrases-and-clauses.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-3-phrases-and-clauses",
+   "subject": "english-12",
+   "unit": "unit-3-phrases-and-clauses",
+   "title": "Phrases and clauses",
+   "figures": 0,
+   "chars": 90566
+  },
+  {
+   "path": "notes/english-12/unit-30-after-twenty-years-o-henry.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-30-after-twenty-years-o-henry",
+   "subject": "english-12",
+   "unit": "unit-30-after-twenty-years-o-henry",
+   "title": "After Twenty Years (O. Henry)",
+   "figures": 0,
+   "chars": 23398
+  },
+  {
+   "path": "notes/english-12/unit-4-sentences-agreement-and-editing-q5-a.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-4-sentences-agreement-and-editing-q5-a",
+   "subject": "english-12",
+   "unit": "unit-4-sentences-agreement-and-editing-q5-a",
+   "title": "Sentences, agreement and editing (Q5 A)",
+   "figures": 0,
+   "chars": 119847
+  },
+  {
+   "path": "notes/english-12/unit-41-rubaiyat-of-omar-khayyam-edward-fitzgerald.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-41-rubaiyat-of-omar-khayyam-edward-fitzgerald",
+   "subject": "english-12",
+   "unit": "unit-41-rubaiyat-of-omar-khayyam-edward-fitzgerald",
+   "title": "Rubaiyat of Omar Khayyam (Edward FitzGerald)",
+   "figures": 0,
+   "chars": 35866
+  },
+  {
+   "path": "notes/english-12/unit-42-the-sea-james-reeves.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-42-the-sea-james-reeves",
+   "subject": "english-12",
+   "unit": "unit-42-the-sea-james-reeves",
+   "title": "The Sea (James Reeves)",
+   "figures": 0,
+   "chars": 24474
+  },
+  {
+   "path": "notes/english-12/unit-43-harvest-hymn-john-betjeman.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-43-harvest-hymn-john-betjeman",
+   "subject": "english-12",
+   "unit": "unit-43-harvest-hymn-john-betjeman",
+   "title": "Harvest Hymn (John Betjeman)",
+   "figures": 0,
+   "chars": 23278
+  },
+  {
+   "path": "notes/english-12/unit-44-the-solitary-reaper-william-wordsworth.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-44-the-solitary-reaper-william-wordsworth",
+   "subject": "english-12",
+   "unit": "unit-44-the-solitary-reaper-william-wordsworth",
+   "title": "The Solitary Reaper (William Wordsworth)",
+   "figures": 0,
+   "chars": 32061
+  },
+  {
+   "path": "notes/english-12/unit-45-london-william-blake-from-the-2026-paper.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-45-london-william-blake-from-the-2026-paper",
+   "subject": "english-12",
+   "unit": "unit-45-london-william-blake-from-the-2026-paper",
+   "title": "London (William Blake), from the 2026 paper",
+   "figures": 0,
+   "chars": 13070
+  },
+  {
+   "path": "notes/english-12/unit-5-tenses-verbals-aspect-and-voice-q5-c.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-5-tenses-verbals-aspect-and-voice-q5-c",
+   "subject": "english-12",
+   "unit": "unit-5-tenses-verbals-aspect-and-voice-q5-c",
+   "title": "Tenses, verbals, aspect and voice (Q5 C)",
+   "figures": 0,
+   "chars": 101996
+  },
+  {
+   "path": "notes/english-12/unit-6-prepositions-prepositional-phrases-and-compound-prepositions-q5-b.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-6-prepositions-prepositional-phrases-and-compound-prepositions-q5-b",
+   "subject": "english-12",
+   "unit": "unit-6-prepositions-prepositional-phrases-and-compound-prepositions-q5-b",
+   "title": "Prepositions, prepositional phrases and compound prepositions (Q5 B)",
+   "figures": 0,
+   "chars": 102385
+  },
+  {
+   "path": "notes/english-12/unit-7-conjunctions-and-transitional-devices-q7.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-7-conjunctions-and-transitional-devices-q7",
+   "subject": "english-12",
+   "unit": "unit-7-conjunctions-and-transitional-devices-q7",
+   "title": "Conjunctions and transitional devices (Q7)",
+   "figures": 0,
+   "chars": 77089
+  },
+  {
+   "path": "notes/english-12/unit-8-word-formation-q6.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-8-word-formation-q6",
+   "subject": "english-12",
+   "unit": "unit-8-word-formation-q6",
+   "title": "Word formation (Q6)",
+   "figures": 0,
+   "chars": 113396
+  },
+  {
+   "path": "notes/english-12/unit-9-vocabulary-synonyms-antonyms-meaning-in-context-connotation.md",
+   "url": "https://fbisefold.vercel.app/english-12/unit-9-vocabulary-synonyms-antonyms-meaning-in-context-connotation",
+   "subject": "english-12",
+   "unit": "unit-9-vocabulary-synonyms-antonyms-meaning-in-context-connotation",
+   "title": "Vocabulary: synonyms, antonyms, meaning in context, connotation",
+   "figures": 0,
+   "chars": 120605
+  },
+  {
+   "path": "notes/maths-10/unit-1-complex-numbers.md",
+   "url": "https://fbisefold.vercel.app/maths-10/unit-1-complex-numbers",
+   "subject": "maths-10",
+   "unit": "unit-1-complex-numbers",
+   "title": "Complex numbers",
+   "figures": 3,
+   "chars": 106099
+  },
+  {
+   "path": "notes/maths-10/unit-10-tangents-and-angles-of-a-circle.md",
+   "url": "https://fbisefold.vercel.app/maths-10/unit-10-tangents-and-angles-of-a-circle",
+   "subject": "maths-10",
+   "unit": "unit-10-tangents-and-angles-of-a-circle",
+   "title": "Tangents and angles of a circle",
+   "figures": 67,
+   "chars": 130505
+  },
+  {
+   "path": "notes/maths-10/unit-11-practical-geometry-of-circles.md",
+   "url": "https://fbisefold.vercel.app/maths-10/unit-11-practical-geometry-of-circles",
+   "subject": "maths-10",
+   "unit": "unit-11-practical-geometry-of-circles",
+   "title": "Practical geometry of circles",
+   "figures": 59,
+   "chars": 112893
+  },
+  {
+   "path": "notes/maths-10/unit-12-basic-statistics.md",
+   "url": "https://fbisefold.vercel.app/maths-10/unit-12-basic-statistics",
+   "subject": "maths-10",
+   "unit": "unit-12-basic-statistics",
+   "title": "Basic statistics",
+   "figures": 24,
+   "chars": 168064
+  },
+  {
+   "path": "notes/maths-10/unit-2-quadratic-equations.md",
+   "url": "https://fbisefold.vercel.app/maths-10/unit-2-quadratic-equations",
+   "subject": "maths-10",
+   "unit": "unit-2-quadratic-equations",
+   "title": "Quadratic equations",
+   "figures": 11,
+   "chars": 154863
+  },
+  {
+   "path": "notes/maths-10/unit-3-matrices-and-determinants.md",
+   "url": "https://fbisefold.vercel.app/maths-10/unit-3-matrices-and-determinants",
+   "subject": "maths-10",
+   "unit": "unit-3-matrices-and-determinants",
+   "title": "Matrices and determinants",
+   "figures": 6,
+   "chars": 135773
+  },
+  {
+   "path": "notes/maths-10/unit-4-linear-and-quadratic-inequalities.md",
+   "url": "https://fbisefold.vercel.app/maths-10/unit-4-linear-and-quadratic-inequalities",
+   "subject": "maths-10",
+   "unit": "unit-4-linear-and-quadratic-inequalities",
+   "title": "Linear and quadratic inequalities",
+   "figures": 57,
+   "chars": 136285
+  },
+  {
+   "path": "notes/maths-10/unit-5-algebraic-fractions.md",
+   "url": "https://fbisefold.vercel.app/maths-10/unit-5-algebraic-fractions",
+   "subject": "maths-10",
+   "unit": "unit-5-algebraic-fractions",
+   "title": "Algebraic fractions",
+   "figures": 4,
+   "chars": 94915
+  },
+  {
+   "path": "notes/maths-10/unit-6-functions-and-graphs.md",
+   "url": "https://fbisefold.vercel.app/maths-10/unit-6-functions-and-graphs",
+   "subject": "maths-10",
+   "unit": "unit-6-functions-and-graphs",
+   "title": "Functions and graphs",
+   "figures": 15,
+   "chars": 131821
+  },
+  {
+   "path": "notes/maths-10/unit-7-vectors-in-plane.md",
+   "url": "https://fbisefold.vercel.app/maths-10/unit-7-vectors-in-plane",
+   "subject": "maths-10",
+   "unit": "unit-7-vectors-in-plane",
+   "title": "Vectors in plane",
+   "figures": 25,
+   "chars": 165332
+  },
+  {
+   "path": "notes/maths-10/unit-8-application-of-trigonometry.md",
+   "url": "https://fbisefold.vercel.app/maths-10/unit-8-application-of-trigonometry",
+   "subject": "maths-10",
+   "unit": "unit-8-application-of-trigonometry",
+   "title": "Application of trigonometry",
+   "figures": 163,
+   "chars": 272313
+  },
+  {
+   "path": "notes/maths-10/unit-9-chords-and-arcs-of-a-circle.md",
+   "url": "https://fbisefold.vercel.app/maths-10/unit-9-chords-and-arcs-of-a-circle",
+   "subject": "maths-10",
+   "unit": "unit-9-chords-and-arcs-of-a-circle",
+   "title": "Chords and arcs of a circle",
+   "figures": 82,
+   "chars": 141013
+  },
+  {
+   "path": "notes/maths-11/unit-1-complex-numbers.md",
+   "url": "https://fbisefold.vercel.app/maths-11/unit-1-complex-numbers",
+   "subject": "maths-11",
+   "unit": "unit-1-complex-numbers",
+   "title": "Complex numbers",
+   "figures": 5,
+   "chars": 163361
+  },
+  {
+   "path": "notes/maths-11/unit-2-matrices-and-determinants.md",
+   "url": "https://fbisefold.vercel.app/maths-11/unit-2-matrices-and-determinants",
+   "subject": "maths-11",
+   "unit": "unit-2-matrices-and-determinants",
+   "title": "Matrices and determinants",
+   "figures": 3,
+   "chars": 358827
+  },
+  {
+   "path": "notes/maths-11/unit-3-vectors-in-space.md",
+   "url": "https://fbisefold.vercel.app/maths-11/unit-3-vectors-in-space",
+   "subject": "maths-11",
+   "unit": "unit-3-vectors-in-space",
+   "title": "Vectors in space",
+   "figures": 52,
+   "chars": 267089
+  },
+  {
+   "path": "notes/maths-11/unit-4-sequences-and-series.md",
+   "url": "https://fbisefold.vercel.app/maths-11/unit-4-sequences-and-series",
+   "subject": "maths-11",
+   "unit": "unit-4-sequences-and-series",
+   "title": "Sequences and series",
+   "figures": 4,
+   "chars": 207085
+  },
+  {
+   "path": "notes/maths-11/unit-5-division-of-polynomials.md",
+   "url": "https://fbisefold.vercel.app/maths-11/unit-5-division-of-polynomials",
+   "subject": "maths-11",
+   "unit": "unit-5-division-of-polynomials",
+   "title": "Division of polynomials",
+   "figures": 3,
+   "chars": 88373
+  },
+  {
+   "path": "notes/maths-11/unit-6-permutation-and-combination.md",
+   "url": "https://fbisefold.vercel.app/maths-11/unit-6-permutation-and-combination",
+   "subject": "maths-11",
+   "unit": "unit-6-permutation-and-combination",
+   "title": "Permutation and combination",
+   "figures": 9,
+   "chars": 123512
+  },
+  {
+   "path": "notes/maths-11/unit-7-mathematical-induction-and-binomial-theorem.md",
+   "url": "https://fbisefold.vercel.app/maths-11/unit-7-mathematical-induction-and-binomial-theorem",
+   "subject": "maths-11",
+   "unit": "unit-7-mathematical-induction-and-binomial-theorem",
+   "title": "Mathematical induction and binomial theorem",
+   "figures": 7,
+   "chars": 195879
+  },
+  {
+   "path": "notes/maths-11/unit-8-fundamental-laws-of-trigonometry.md",
+   "url": "https://fbisefold.vercel.app/maths-11/unit-8-fundamental-laws-of-trigonometry",
+   "subject": "maths-11",
+   "unit": "unit-8-fundamental-laws-of-trigonometry",
+   "title": "Fundamental laws of trigonometry",
+   "figures": 4,
+   "chars": 212357
+  },
+  {
+   "path": "notes/maths-11/unit-9-trigonometric-functions.md",
+   "url": "https://fbisefold.vercel.app/maths-11/unit-9-trigonometric-functions",
+   "subject": "maths-11",
+   "unit": "unit-9-trigonometric-functions",
+   "title": "Trigonometric functions",
+   "figures": 4,
+   "chars": 167422
+  },
+  {
+   "path": "notes/maths-12/unit-1-functions-and-graphs.md",
+   "url": "https://fbisefold.vercel.app/maths-12/unit-1-functions-and-graphs",
+   "subject": "maths-12",
+   "unit": "unit-1-functions-and-graphs",
+   "title": "Functions and graphs",
+   "figures": 11,
+   "chars": 246242
+  },
+  {
+   "path": "notes/maths-12/unit-2-limit-continuity-and-derivative.md",
+   "url": "https://fbisefold.vercel.app/maths-12/unit-2-limit-continuity-and-derivative",
+   "subject": "maths-12",
+   "unit": "unit-2-limit-continuity-and-derivative",
+   "title": "Limit, continuity and derivative",
+   "figures": 12,
+   "chars": 331055
+  },
+  {
+   "path": "notes/maths-12/unit-3-integration.md",
+   "url": "https://fbisefold.vercel.app/maths-12/unit-3-integration",
+   "subject": "maths-12",
+   "unit": "unit-3-integration",
+   "title": "Integration",
+   "figures": 5,
+   "chars": 267272
+  },
+  {
+   "path": "notes/maths-12/unit-4-differential-equations.md",
+   "url": "https://fbisefold.vercel.app/maths-12/unit-4-differential-equations",
+   "subject": "maths-12",
+   "unit": "unit-4-differential-equations",
+   "title": "Differential equations",
+   "figures": 5,
+   "chars": 134479
+  },
+  {
+   "path": "notes/maths-12/unit-5-kinematics-of-motion-in-a-straight-line.md",
+   "url": "https://fbisefold.vercel.app/maths-12/unit-5-kinematics-of-motion-in-a-straight-line",
+   "subject": "maths-12",
+   "unit": "unit-5-kinematics-of-motion-in-a-straight-line",
+   "title": "Kinematics of motion in a straight line",
+   "figures": 14,
+   "chars": 147203
+  },
+  {
+   "path": "notes/maths-12/unit-6-analytical-geometry.md",
+   "url": "https://fbisefold.vercel.app/maths-12/unit-6-analytical-geometry",
+   "subject": "maths-12",
+   "unit": "unit-6-analytical-geometry",
+   "title": "Analytical geometry",
+   "figures": 7,
+   "chars": 175133
+  },
+  {
+   "path": "notes/maths-12/unit-7-conic-section.md",
+   "url": "https://fbisefold.vercel.app/maths-12/unit-7-conic-section",
+   "subject": "maths-12",
+   "unit": "unit-7-conic-section",
+   "title": "Conic section",
+   "figures": 11,
+   "chars": 358754
+  },
+  {
+   "path": "notes/maths-12/unit-8-inverse-trigonometric-functions-and-their-graphs.md",
+   "url": "https://fbisefold.vercel.app/maths-12/unit-8-inverse-trigonometric-functions-and-their-graphs",
+   "subject": "maths-12",
+   "unit": "unit-8-inverse-trigonometric-functions-and-their-graphs",
+   "title": "Inverse trigonometric functions and their graphs",
+   "figures": 10,
+   "chars": 132121
+  },
+  {
+   "path": "notes/pakstudies-12/unit-1-ideology-of-pakistan-and-initial-problems.md",
+   "url": "https://fbisefold.vercel.app/pakstudies-12/unit-1-ideology-of-pakistan-and-initial-problems",
+   "subject": "pakstudies-12",
+   "unit": "unit-1-ideology-of-pakistan-and-initial-problems",
+   "title": "Ideology of Pakistan and initial problems",
+   "figures": 0,
+   "chars": 85026
+  },
+  {
+   "path": "notes/pakstudies-12/unit-10-rights-and-responsibilities.md",
+   "url": "https://fbisefold.vercel.app/pakstudies-12/unit-10-rights-and-responsibilities",
+   "subject": "pakstudies-12",
+   "unit": "unit-10-rights-and-responsibilities",
+   "title": "Rights and responsibilities",
+   "figures": 0,
+   "chars": 79197
+  },
+  {
+   "path": "notes/pakstudies-12/unit-11-foreign-policy-of-pakistan.md",
+   "url": "https://fbisefold.vercel.app/pakstudies-12/unit-11-foreign-policy-of-pakistan",
+   "subject": "pakstudies-12",
+   "unit": "unit-11-foreign-policy-of-pakistan",
+   "title": "Foreign policy of Pakistan",
+   "figures": 1,
+   "chars": 83636
+  },
+  {
+   "path": "notes/pakstudies-12/unit-12-pakistan-and-international-organizations.md",
+   "url": "https://fbisefold.vercel.app/pakstudies-12/unit-12-pakistan-and-international-organizations",
+   "subject": "pakstudies-12",
+   "unit": "unit-12-pakistan-and-international-organizations",
+   "title": "Pakistan and international organizations",
+   "figures": 0,
+   "chars": 70670
+  },
+  {
+   "path": "notes/pakstudies-12/unit-2-political-developments-in-pakistan.md",
+   "url": "https://fbisefold.vercel.app/pakstudies-12/unit-2-political-developments-in-pakistan",
+   "subject": "pakstudies-12",
+   "unit": "unit-2-political-developments-in-pakistan",
+   "title": "Political developments in Pakistan",
+   "figures": 0,
+   "chars": 77191
+  },
+  {
+   "path": "notes/pakstudies-12/unit-3-land-of-pakistan-and-environmental-hazards.md",
+   "url": "https://fbisefold.vercel.app/pakstudies-12/unit-3-land-of-pakistan-and-environmental-hazards",
+   "subject": "pakstudies-12",
+   "unit": "unit-3-land-of-pakistan-and-environmental-hazards",
+   "title": "Land of Pakistan and environmental hazards",
+   "figures": 8,
+   "chars": 93928
+  },
+  {
+   "path": "notes/pakstudies-12/unit-4-natural-vegetation-and-forests-of-pakistan.md",
+   "url": "https://fbisefold.vercel.app/pakstudies-12/unit-4-natural-vegetation-and-forests-of-pakistan",
+   "subject": "pakstudies-12",
+   "unit": "unit-4-natural-vegetation-and-forests-of-pakistan",
+   "title": "Natural vegetation and forests of Pakistan",
+   "figures": 1,
+   "chars": 66489
+  },
+  {
+   "path": "notes/pakstudies-12/unit-5-mineral-power-resources-and-telecommunication.md",
+   "url": "https://fbisefold.vercel.app/pakstudies-12/unit-5-mineral-power-resources-and-telecommunication",
+   "subject": "pakstudies-12",
+   "unit": "unit-5-mineral-power-resources-and-telecommunication",
+   "title": "Mineral, power resources and telecommunication",
+   "figures": 0,
+   "chars": 81946
+  },
+  {
+   "path": "notes/pakstudies-12/unit-6-industry-livestock-and-fish-farming.md",
+   "url": "https://fbisefold.vercel.app/pakstudies-12/unit-6-industry-livestock-and-fish-farming",
+   "subject": "pakstudies-12",
+   "unit": "unit-6-industry-livestock-and-fish-farming",
+   "title": "Industry, livestock and fish farming",
+   "figures": 0,
+   "chars": 73913
+  },
+  {
+   "path": "notes/pakstudies-12/unit-7-national-integration-and-social-cohesion.md",
+   "url": "https://fbisefold.vercel.app/pakstudies-12/unit-7-national-integration-and-social-cohesion",
+   "subject": "pakstudies-12",
+   "unit": "unit-7-national-integration-and-social-cohesion",
+   "title": "National integration and social cohesion",
+   "figures": 0,
+   "chars": 92397
+  },
+  {
+   "path": "notes/pakstudies-12/unit-8-recreation-tourism.md",
+   "url": "https://fbisefold.vercel.app/pakstudies-12/unit-8-recreation-tourism",
+   "subject": "pakstudies-12",
+   "unit": "unit-8-recreation-tourism",
+   "title": "Recreation: tourism",
+   "figures": 1,
+   "chars": 66949
+  },
+  {
+   "path": "notes/pakstudies-12/unit-9-constitutional-development.md",
+   "url": "https://fbisefold.vercel.app/pakstudies-12/unit-9-constitutional-development",
+   "subject": "pakstudies-12",
+   "unit": "unit-9-constitutional-development",
+   "title": "Constitutional development",
+   "figures": 0,
+   "chars": 87024
+  },
+  {
+   "path": "notes/physics-10/unit-10-heat-capacity-and-modes-of-heat-transfer.md",
+   "url": "https://fbisefold.vercel.app/physics-10/unit-10-heat-capacity-and-modes-of-heat-transfer",
+   "subject": "physics-10",
+   "unit": "unit-10-heat-capacity-and-modes-of-heat-transfer",
+   "title": "Heat capacity and modes of heat transfer",
+   "figures": 40,
+   "chars": 185529
+  },
+  {
+   "path": "notes/physics-10/unit-11-thermal-expansion-and-change-of-state.md",
+   "url": "https://fbisefold.vercel.app/physics-10/unit-11-thermal-expansion-and-change-of-state",
+   "subject": "physics-10",
+   "unit": "unit-11-thermal-expansion-and-change-of-state",
+   "title": "Thermal expansion and change of state",
+   "figures": 24,
+   "chars": 161608
+  },
+  {
+   "path": "notes/physics-10/unit-12-waves.md",
+   "url": "https://fbisefold.vercel.app/physics-10/unit-12-waves",
+   "subject": "physics-10",
+   "unit": "unit-12-waves",
+   "title": "Waves",
+   "figures": 28,
+   "chars": 94003
+  },
+  {
+   "path": "notes/physics-10/unit-13-sound.md",
+   "url": "https://fbisefold.vercel.app/physics-10/unit-13-sound",
+   "subject": "physics-10",
+   "unit": "unit-13-sound",
+   "title": "Sound",
+   "figures": 19,
+   "chars": 134186
+  },
+  {
+   "path": "notes/physics-10/unit-14-optics.md",
+   "url": "https://fbisefold.vercel.app/physics-10/unit-14-optics",
+   "subject": "physics-10",
+   "unit": "unit-14-optics",
+   "title": "Optics",
+   "figures": 51,
+   "chars": 190793
+  },
+  {
+   "path": "notes/physics-10/unit-15-electrostatics.md",
+   "url": "https://fbisefold.vercel.app/physics-10/unit-15-electrostatics",
+   "subject": "physics-10",
+   "unit": "unit-15-electrostatics",
+   "title": "Electrostatics",
+   "figures": 37,
+   "chars": 127141
+  },
+  {
+   "path": "notes/physics-10/unit-16-current-electricity.md",
+   "url": "https://fbisefold.vercel.app/physics-10/unit-16-current-electricity",
+   "subject": "physics-10",
+   "unit": "unit-16-current-electricity",
+   "title": "Current electricity",
+   "figures": 23,
+   "chars": 111300
+  },
+  {
+   "path": "notes/physics-10/unit-17-electric-circuits.md",
+   "url": "https://fbisefold.vercel.app/physics-10/unit-17-electric-circuits",
+   "subject": "physics-10",
+   "unit": "unit-17-electric-circuits",
+   "title": "Electric circuits",
+   "figures": 36,
+   "chars": 161495
+  },
+  {
+   "path": "notes/physics-10/unit-18-electronics.md",
+   "url": "https://fbisefold.vercel.app/physics-10/unit-18-electronics",
+   "subject": "physics-10",
+   "unit": "unit-18-electronics",
+   "title": "Electronics",
+   "figures": 48,
+   "chars": 134464
+  },
+  {
+   "path": "notes/physics-10/unit-19-electromagnetism.md",
+   "url": "https://fbisefold.vercel.app/physics-10/unit-19-electromagnetism",
+   "subject": "physics-10",
+   "unit": "unit-19-electromagnetism",
+   "title": "Electromagnetism",
+   "figures": 42,
+   "chars": 113276
+  },
+  {
+   "path": "notes/physics-10/unit-20-electromagnetic-waves.md",
+   "url": "https://fbisefold.vercel.app/physics-10/unit-20-electromagnetic-waves",
+   "subject": "physics-10",
+   "unit": "unit-20-electromagnetic-waves",
+   "title": "Electromagnetic waves",
+   "figures": 25,
+   "chars": 133017
+  },
+  {
+   "path": "notes/physics-10/unit-21-nuclear-physics.md",
+   "url": "https://fbisefold.vercel.app/physics-10/unit-21-nuclear-physics",
+   "subject": "physics-10",
+   "unit": "unit-21-nuclear-physics",
+   "title": "Nuclear physics",
+   "figures": 29,
+   "chars": 198403
+  },
+  {
+   "path": "notes/physics-11/unit-1-physical-quantities-and-measurements.md",
+   "url": "https://fbisefold.vercel.app/physics-11/unit-1-physical-quantities-and-measurements",
+   "subject": "physics-11",
+   "unit": "unit-1-physical-quantities-and-measurements",
+   "title": "Physical quantities and measurements",
+   "figures": 9,
+   "chars": 102835
+  },
+  {
+   "path": "notes/physics-11/unit-10-electrostatics.md",
+   "url": "https://fbisefold.vercel.app/physics-11/unit-10-electrostatics",
+   "subject": "physics-11",
+   "unit": "unit-10-electrostatics",
+   "title": "Electrostatics",
+   "figures": 29,
+   "chars": 100381
+  },
+  {
+   "path": "notes/physics-11/unit-11-electricity.md",
+   "url": "https://fbisefold.vercel.app/physics-11/unit-11-electricity",
+   "subject": "physics-11",
+   "unit": "unit-11-electricity",
+   "title": "Electricity",
+   "figures": 38,
+   "chars": 156721
+  },
+  {
+   "path": "notes/physics-11/unit-12-electromagnetism.md",
+   "url": "https://fbisefold.vercel.app/physics-11/unit-12-electromagnetism",
+   "subject": "physics-11",
+   "unit": "unit-12-electromagnetism",
+   "title": "Electromagnetism",
+   "figures": 44,
+   "chars": 167057
+  },
+  {
+   "path": "notes/physics-11/unit-13-relativity.md",
+   "url": "https://fbisefold.vercel.app/physics-11/unit-13-relativity",
+   "subject": "physics-11",
+   "unit": "unit-13-relativity",
+   "title": "Relativity",
+   "figures": 16,
+   "chars": 83853
+  },
+  {
+   "path": "notes/physics-11/unit-14-particle-physics.md",
+   "url": "https://fbisefold.vercel.app/physics-11/unit-14-particle-physics",
+   "subject": "physics-11",
+   "unit": "unit-14-particle-physics",
+   "title": "Particle physics",
+   "figures": 30,
+   "chars": 163959
+  },
+  {
+   "path": "notes/physics-11/unit-2-vectors.md",
+   "url": "https://fbisefold.vercel.app/physics-11/unit-2-vectors",
+   "subject": "physics-11",
+   "unit": "unit-2-vectors",
+   "title": "Vectors",
+   "figures": 14,
+   "chars": 80864
+  },
+  {
+   "path": "notes/physics-11/unit-3-translatory-motion.md",
+   "url": "https://fbisefold.vercel.app/physics-11/unit-3-translatory-motion",
+   "subject": "physics-11",
+   "unit": "unit-3-translatory-motion",
+   "title": "Translatory motion",
+   "figures": 23,
+   "chars": 123585
+  },
+  {
+   "path": "notes/physics-11/unit-4-rotational-and-circular-motion.md",
+   "url": "https://fbisefold.vercel.app/physics-11/unit-4-rotational-and-circular-motion",
+   "subject": "physics-11",
+   "unit": "unit-4-rotational-and-circular-motion",
+   "title": "Rotational and circular motion",
+   "figures": 36,
+   "chars": 144620
+  },
+  {
+   "path": "notes/physics-11/unit-5-work-and-energy.md",
+   "url": "https://fbisefold.vercel.app/physics-11/unit-5-work-and-energy",
+   "subject": "physics-11",
+   "unit": "unit-5-work-and-energy",
+   "title": "Work and energy",
+   "figures": 17,
+   "chars": 86422
+  },
+  {
+   "path": "notes/physics-11/unit-6-fluid-mechanics.md",
+   "url": "https://fbisefold.vercel.app/physics-11/unit-6-fluid-mechanics",
+   "subject": "physics-11",
+   "unit": "unit-6-fluid-mechanics",
+   "title": "Fluid mechanics",
+   "figures": 31,
+   "chars": 146107
+  },
+  {
+   "path": "notes/physics-11/unit-7-physics-of-solids.md",
+   "url": "https://fbisefold.vercel.app/physics-11/unit-7-physics-of-solids",
+   "subject": "physics-11",
+   "unit": "unit-7-physics-of-solids",
+   "title": "Physics of solids",
+   "figures": 21,
+   "chars": 123053
+  },
+  {
+   "path": "notes/physics-11/unit-8-heat-and-thermodynamics.md",
+   "url": "https://fbisefold.vercel.app/physics-11/unit-8-heat-and-thermodynamics",
+   "subject": "physics-11",
+   "unit": "unit-8-heat-and-thermodynamics",
+   "title": "Heat and thermodynamics",
+   "figures": 24,
+   "chars": 173401
+  },
+  {
+   "path": "notes/physics-11/unit-9-waves.md",
+   "url": "https://fbisefold.vercel.app/physics-11/unit-9-waves",
+   "subject": "physics-11",
+   "unit": "unit-9-waves",
+   "title": "Waves",
+   "figures": 44,
+   "chars": 154072
+  },
+  {
+   "path": "notes/physics-12/unit-15-gravitation.md",
+   "url": "https://fbisefold.vercel.app/physics-12/unit-15-gravitation",
+   "subject": "physics-12",
+   "unit": "unit-15-gravitation",
+   "title": "Gravitation",
+   "figures": 21,
+   "chars": 140186
+  },
+  {
+   "path": "notes/physics-12/unit-16-statistical-mechanics-and-thermodynamics.md",
+   "url": "https://fbisefold.vercel.app/physics-12/unit-16-statistical-mechanics-and-thermodynamics",
+   "subject": "physics-12",
+   "unit": "unit-16-statistical-mechanics-and-thermodynamics",
+   "title": "Statistical mechanics and thermodynamics",
+   "figures": 15,
+   "chars": 143570
+  },
+  {
+   "path": "notes/physics-12/unit-17-simple-harmonic-motion.md",
+   "url": "https://fbisefold.vercel.app/physics-12/unit-17-simple-harmonic-motion",
+   "subject": "physics-12",
+   "unit": "unit-17-simple-harmonic-motion",
+   "title": "Simple harmonic motion",
+   "figures": 21,
+   "chars": 170878
+  },
+  {
+   "path": "notes/physics-12/unit-18-diffraction-and-interference.md",
+   "url": "https://fbisefold.vercel.app/physics-12/unit-18-diffraction-and-interference",
+   "subject": "physics-12",
+   "unit": "unit-18-diffraction-and-interference",
+   "title": "Diffraction and interference",
+   "figures": 27,
+   "chars": 114003
+  },
+  {
+   "path": "notes/physics-12/unit-19-electric-potential-and-capacitor.md",
+   "url": "https://fbisefold.vercel.app/physics-12/unit-19-electric-potential-and-capacitor",
+   "subject": "physics-12",
+   "unit": "unit-19-electric-potential-and-capacitor",
+   "title": "Electric potential and capacitor",
+   "figures": 29,
+   "chars": 141495
+  },
+  {
+   "path": "notes/physics-12/unit-20-alternating-current.md",
+   "url": "https://fbisefold.vercel.app/physics-12/unit-20-alternating-current",
+   "subject": "physics-12",
+   "unit": "unit-20-alternating-current",
+   "title": "Alternating current",
+   "figures": 58,
+   "chars": 147020
+  },
+  {
+   "path": "notes/physics-12/unit-21-quantum-physics.md",
+   "url": "https://fbisefold.vercel.app/physics-12/unit-21-quantum-physics",
+   "subject": "physics-12",
+   "unit": "unit-21-quantum-physics",
+   "title": "Quantum physics",
+   "figures": 20,
+   "chars": 166721
+  },
+  {
+   "path": "notes/physics-12/unit-22-nuclear-physics.md",
+   "url": "https://fbisefold.vercel.app/physics-12/unit-22-nuclear-physics",
+   "subject": "physics-12",
+   "unit": "unit-22-nuclear-physics",
+   "title": "Nuclear physics",
+   "figures": 25,
+   "chars": 171851
+  },
+  {
+   "path": "notes/physics-12/unit-23-cosmology.md",
+   "url": "https://fbisefold.vercel.app/physics-12/unit-23-cosmology",
+   "subject": "physics-12",
+   "unit": "unit-23-cosmology",
+   "title": "Cosmology",
+   "figures": 19,
+   "chars": 99962
+  },
+  {
+   "path": "notes/physics-12/unit-24-earths-climate.md",
+   "url": "https://fbisefold.vercel.app/physics-12/unit-24-earths-climate",
+   "subject": "physics-12",
+   "unit": "unit-24-earths-climate",
+   "title": "Earth's climate",
+   "figures": 39,
+   "chars": 162754
+  },
+  {
+   "path": "notes/physics-12/unit-25-medical-imaging.md",
+   "url": "https://fbisefold.vercel.app/physics-12/unit-25-medical-imaging",
+   "subject": "physics-12",
+   "unit": "unit-25-medical-imaging",
+   "title": "Medical imaging",
+   "figures": 19,
+   "chars": 81064
+  },
+  {
+   "path": "notes/physics-12/unit-26-nature-of-science-a-debate.md",
+   "url": "https://fbisefold.vercel.app/physics-12/unit-26-nature-of-science-a-debate",
+   "subject": "physics-12",
+   "unit": "unit-26-nature-of-science-a-debate",
+   "title": "Nature of science: a debate",
+   "figures": 8,
+   "chars": 55563
+  },
+  {
+   "path": "notes/tarjuma-10/unit-1-surah-al-anam.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-10/unit-1-surah-al-anam",
+   "subject": "tarjuma-10",
+   "unit": "unit-1-surah-al-anam",
+   "title": "Surah Al-An'am",
+   "figures": 0,
+   "chars": 170845
+  },
+  {
+   "path": "notes/tarjuma-10/unit-10-surah-al-kahf.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-10/unit-10-surah-al-kahf",
+   "subject": "tarjuma-10",
+   "unit": "unit-10-surah-al-kahf",
+   "title": "Surah Al-Kahf",
+   "figures": 0,
+   "chars": 146726
+  },
+  {
+   "path": "notes/tarjuma-10/unit-11-surah-al-muminun.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-10/unit-11-surah-al-muminun",
+   "subject": "tarjuma-10",
+   "unit": "unit-11-surah-al-muminun",
+   "title": "Surah Al-Mu'minun",
+   "figures": 0,
+   "chars": 102061
+  },
+  {
+   "path": "notes/tarjuma-10/unit-12-surah-az-zumar.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-10/unit-12-surah-az-zumar",
+   "subject": "tarjuma-10",
+   "unit": "unit-12-surah-az-zumar",
+   "title": "Surah Az-Zumar",
+   "figures": 0,
+   "chars": 107540
+  },
+  {
+   "path": "notes/tarjuma-10/unit-13-surah-ghafir-al-mumin.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-10/unit-13-surah-ghafir-al-mumin",
+   "subject": "tarjuma-10",
+   "unit": "unit-13-surah-ghafir-al-mumin",
+   "title": "Surah Ghafir (Al-Mu'min)",
+   "figures": 0,
+   "chars": 100287
+  },
+  {
+   "path": "notes/tarjuma-10/unit-14-surah-fussilat-ha-mim-as-sajdah.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-10/unit-14-surah-fussilat-ha-mim-as-sajdah",
+   "subject": "tarjuma-10",
+   "unit": "unit-14-surah-fussilat-ha-mim-as-sajdah",
+   "title": "Surah Fussilat (Ha-Mim As-Sajdah)",
+   "figures": 0,
+   "chars": 93302
+  },
+  {
+   "path": "notes/tarjuma-10/unit-15-surah-ash-shura.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-10/unit-15-surah-ash-shura",
+   "subject": "tarjuma-10",
+   "unit": "unit-15-surah-ash-shura",
+   "title": "Surah Ash-Shura",
+   "figures": 0,
+   "chars": 90864
+  },
+  {
+   "path": "notes/tarjuma-10/unit-16-long-questions-27-topics.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-10/unit-16-long-questions-27-topics",
+   "subject": "tarjuma-10",
+   "unit": "unit-16-long-questions-27-topics",
+   "title": "Long questions (27 topics)",
+   "figures": 0,
+   "chars": 619706
+  },
+  {
+   "path": "notes/tarjuma-10/unit-17-the-80-selected-words.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-10/unit-17-the-80-selected-words",
+   "subject": "tarjuma-10",
+   "unit": "unit-17-the-80-selected-words",
+   "title": "The 80 selected words",
+   "figures": 0,
+   "chars": 81924
+  },
+  {
+   "path": "notes/tarjuma-10/unit-18-exam-guide.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-10/unit-18-exam-guide",
+   "subject": "tarjuma-10",
+   "unit": "unit-18-exam-guide",
+   "title": "Exam guide",
+   "figures": 0,
+   "chars": 101017
+  },
+  {
+   "path": "notes/tarjuma-10/unit-2-surah-al-araf.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-10/unit-2-surah-al-araf",
+   "subject": "tarjuma-10",
+   "unit": "unit-2-surah-al-araf",
+   "title": "Surah Al-A'raf",
+   "figures": 0,
+   "chars": 156078
+  },
+  {
+   "path": "notes/tarjuma-10/unit-3-surah-yunus.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-10/unit-3-surah-yunus",
+   "subject": "tarjuma-10",
+   "unit": "unit-3-surah-yunus",
+   "title": "Surah Yunus",
+   "figures": 0,
+   "chars": 163872
+  },
+  {
+   "path": "notes/tarjuma-10/unit-4-surah-hud.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-10/unit-4-surah-hud",
+   "subject": "tarjuma-10",
+   "unit": "unit-4-surah-hud",
+   "title": "Surah Hud",
+   "figures": 0,
+   "chars": 143559
+  },
+  {
+   "path": "notes/tarjuma-10/unit-5-surah-ar-rad.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-10/unit-5-surah-ar-rad",
+   "subject": "tarjuma-10",
+   "unit": "unit-5-surah-ar-rad",
+   "title": "Surah Ar-Ra'd",
+   "figures": 0,
+   "chars": 84721
+  },
+  {
+   "path": "notes/tarjuma-10/unit-6-surah-ibrahim.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-10/unit-6-surah-ibrahim",
+   "subject": "tarjuma-10",
+   "unit": "unit-6-surah-ibrahim",
+   "title": "Surah Ibrahim",
+   "figures": 0,
+   "chars": 104276
+  },
+  {
+   "path": "notes/tarjuma-10/unit-7-surah-al-hijr.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-10/unit-7-surah-al-hijr",
+   "subject": "tarjuma-10",
+   "unit": "unit-7-surah-al-hijr",
+   "title": "Surah Al-Hijr",
+   "figures": 0,
+   "chars": 108148
+  },
+  {
+   "path": "notes/tarjuma-10/unit-8-surah-an-nahl.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-10/unit-8-surah-an-nahl",
+   "subject": "tarjuma-10",
+   "unit": "unit-8-surah-an-nahl",
+   "title": "Surah An-Nahl",
+   "figures": 0,
+   "chars": 126973
+  },
+  {
+   "path": "notes/tarjuma-10/unit-9-surah-al-isra-bani-israil.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-10/unit-9-surah-al-isra-bani-israil",
+   "subject": "tarjuma-10",
+   "unit": "unit-9-surah-al-isra-bani-israil",
+   "title": "Surah Al-Isra (Bani Israil)",
+   "figures": 0,
+   "chars": 130163
+  },
+  {
+   "path": "notes/tarjuma-11/unit-1-surah-al-baqarah.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-11/unit-1-surah-al-baqarah",
+   "subject": "tarjuma-11",
+   "unit": "unit-1-surah-al-baqarah",
+   "title": "Surah Al-Baqarah",
+   "figures": 0,
+   "chars": 395073
+  },
+  {
+   "path": "notes/tarjuma-11/unit-2-surah-aal-e-imran.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-11/unit-2-surah-aal-e-imran",
+   "subject": "tarjuma-11",
+   "unit": "unit-2-surah-aal-e-imran",
+   "title": "Surah Aal-e-Imran",
+   "figures": 0,
+   "chars": 237557
+  },
+  {
+   "path": "notes/tarjuma-11/unit-3-surah-al-anfal.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-11/unit-3-surah-al-anfal",
+   "subject": "tarjuma-11",
+   "unit": "unit-3-surah-al-anfal",
+   "title": "Surah Al-Anfal",
+   "figures": 0,
+   "chars": 147524
+  },
+  {
+   "path": "notes/tarjuma-11/unit-4-surah-at-tawbah.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-11/unit-4-surah-at-tawbah",
+   "subject": "tarjuma-11",
+   "unit": "unit-4-surah-at-tawbah",
+   "title": "Surah At-Tawbah",
+   "figures": 0,
+   "chars": 195965
+  },
+  {
+   "path": "notes/tarjuma-11/unit-5-long-questions-25-topics.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-11/unit-5-long-questions-25-topics",
+   "subject": "tarjuma-11",
+   "unit": "unit-5-long-questions-25-topics",
+   "title": "Long questions (25 topics)",
+   "figures": 0,
+   "chars": 772821
+  },
+  {
+   "path": "notes/tarjuma-11/unit-6-the-80-selected-words.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-11/unit-6-the-80-selected-words",
+   "subject": "tarjuma-11",
+   "unit": "unit-6-the-80-selected-words",
+   "title": "The 80 selected words",
+   "figures": 0,
+   "chars": 102088
+  },
+  {
+   "path": "notes/tarjuma-11/unit-7-exam-guide.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-11/unit-7-exam-guide",
+   "subject": "tarjuma-11",
+   "unit": "unit-7-exam-guide",
+   "title": "Exam guide",
+   "figures": 0,
+   "chars": 99906
+  },
+  {
+   "path": "notes/tarjuma-12/unit-1-surah-an-nisa.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-12/unit-1-surah-an-nisa",
+   "subject": "tarjuma-12",
+   "unit": "unit-1-surah-an-nisa",
+   "title": "Surah An-Nisa",
+   "figures": 0,
+   "chars": 208231
+  },
+  {
+   "path": "notes/tarjuma-12/unit-10-surah-al-hashr.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-12/unit-10-surah-al-hashr",
+   "subject": "tarjuma-12",
+   "unit": "unit-10-surah-al-hashr",
+   "title": "Surah Al-Hashr",
+   "figures": 0,
+   "chars": 78451
+  },
+  {
+   "path": "notes/tarjuma-12/unit-11-surah-al-mumtahanah.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-12/unit-11-surah-al-mumtahanah",
+   "subject": "tarjuma-12",
+   "unit": "unit-11-surah-al-mumtahanah",
+   "title": "Surah Al-Mumtahanah",
+   "figures": 0,
+   "chars": 77704
+  },
+  {
+   "path": "notes/tarjuma-12/unit-12-surah-as-saff.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-12/unit-12-surah-as-saff",
+   "subject": "tarjuma-12",
+   "unit": "unit-12-surah-as-saff",
+   "title": "Surah As-Saff",
+   "figures": 0,
+   "chars": 60197
+  },
+  {
+   "path": "notes/tarjuma-12/unit-13-surah-al-jumuah.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-12/unit-13-surah-al-jumuah",
+   "subject": "tarjuma-12",
+   "unit": "unit-13-surah-al-jumuah",
+   "title": "Surah Al-Jumu'ah",
+   "figures": 0,
+   "chars": 53949
+  },
+  {
+   "path": "notes/tarjuma-12/unit-14-surah-al-munafiqun.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-12/unit-14-surah-al-munafiqun",
+   "subject": "tarjuma-12",
+   "unit": "unit-14-surah-al-munafiqun",
+   "title": "Surah Al-Munafiqun",
+   "figures": 0,
+   "chars": 54720
+  },
+  {
+   "path": "notes/tarjuma-12/unit-15-surah-at-taghabun.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-12/unit-15-surah-at-taghabun",
+   "subject": "tarjuma-12",
+   "unit": "unit-15-surah-at-taghabun",
+   "title": "Surah At-Taghabun",
+   "figures": 0,
+   "chars": 64836
+  },
+  {
+   "path": "notes/tarjuma-12/unit-16-surah-at-talaq.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-12/unit-16-surah-at-talaq",
+   "subject": "tarjuma-12",
+   "unit": "unit-16-surah-at-talaq",
+   "title": "Surah At-Talaq",
+   "figures": 0,
+   "chars": 65612
+  },
+  {
+   "path": "notes/tarjuma-12/unit-17-surah-at-tahrim.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-12/unit-17-surah-at-tahrim",
+   "subject": "tarjuma-12",
+   "unit": "unit-17-surah-at-tahrim",
+   "title": "Surah At-Tahrim",
+   "figures": 0,
+   "chars": 66541
+  },
+  {
+   "path": "notes/tarjuma-12/unit-18-long-questions-27-topics.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-12/unit-18-long-questions-27-topics",
+   "subject": "tarjuma-12",
+   "unit": "unit-18-long-questions-27-topics",
+   "title": "Long questions (27 topics)",
+   "figures": 0,
+   "chars": 670509
+  },
+  {
+   "path": "notes/tarjuma-12/unit-19-the-80-selected-words.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-12/unit-19-the-80-selected-words",
+   "subject": "tarjuma-12",
+   "unit": "unit-19-the-80-selected-words",
+   "title": "The 80 selected words",
+   "figures": 0,
+   "chars": 87152
+  },
+  {
+   "path": "notes/tarjuma-12/unit-2-surah-al-maidah.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-12/unit-2-surah-al-maidah",
+   "subject": "tarjuma-12",
+   "unit": "unit-2-surah-al-maidah",
+   "title": "Surah Al-Ma'idah",
+   "figures": 0,
+   "chars": 193586
+  },
+  {
+   "path": "notes/tarjuma-12/unit-20-exam-guide.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-12/unit-20-exam-guide",
+   "subject": "tarjuma-12",
+   "unit": "unit-20-exam-guide",
+   "title": "Exam guide",
+   "figures": 0,
+   "chars": 94672
+  },
+  {
+   "path": "notes/tarjuma-12/unit-3-surah-an-nur.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-12/unit-3-surah-an-nur",
+   "subject": "tarjuma-12",
+   "unit": "unit-3-surah-an-nur",
+   "title": "Surah An-Nur",
+   "figures": 0,
+   "chars": 150195
+  },
+  {
+   "path": "notes/tarjuma-12/unit-4-surah-al-ahzab.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-12/unit-4-surah-al-ahzab",
+   "subject": "tarjuma-12",
+   "unit": "unit-4-surah-al-ahzab",
+   "title": "Surah Al-Ahzab",
+   "figures": 0,
+   "chars": 154338
+  },
+  {
+   "path": "notes/tarjuma-12/unit-5-surah-muhammad.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-12/unit-5-surah-muhammad",
+   "subject": "tarjuma-12",
+   "unit": "unit-5-surah-muhammad",
+   "title": "Surah Muhammad",
+   "figures": 0,
+   "chars": 85548
+  },
+  {
+   "path": "notes/tarjuma-12/unit-6-surah-al-fath.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-12/unit-6-surah-al-fath",
+   "subject": "tarjuma-12",
+   "unit": "unit-6-surah-al-fath",
+   "title": "Surah Al-Fath",
+   "figures": 0,
+   "chars": 79839
+  },
+  {
+   "path": "notes/tarjuma-12/unit-7-surah-al-hujurat.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-12/unit-7-surah-al-hujurat",
+   "subject": "tarjuma-12",
+   "unit": "unit-7-surah-al-hujurat",
+   "title": "Surah Al-Hujurat",
+   "figures": 0,
+   "chars": 82738
+  },
+  {
+   "path": "notes/tarjuma-12/unit-8-surah-al-hadid.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-12/unit-8-surah-al-hadid",
+   "subject": "tarjuma-12",
+   "unit": "unit-8-surah-al-hadid",
+   "title": "Surah Al-Hadid",
+   "figures": 0,
+   "chars": 105616
+  },
+  {
+   "path": "notes/tarjuma-12/unit-9-surah-al-mujadilah.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-12/unit-9-surah-al-mujadilah",
+   "subject": "tarjuma-12",
+   "unit": "unit-9-surah-al-mujadilah",
+   "title": "Surah Al-Mujadilah",
+   "figures": 0,
+   "chars": 82436
+  },
+  {
+   "path": "notes/urdu-10/unit-1-the-paper-and-how-to-score-full-marks.md",
+   "url": "https://fbisefold.vercel.app/urdu-10/unit-1-the-paper-and-how-to-score-full-marks",
+   "subject": "urdu-10",
+   "unit": "unit-1-the-paper-and-how-to-score-full-marks",
+   "title": "The paper and how to score full marks",
+   "figures": 0,
+   "chars": 17333
+  },
+  {
+   "path": "notes/urdu-10/unit-11-akhlaq-e-nabvi.md",
+   "url": "https://fbisefold.vercel.app/urdu-10/unit-11-akhlaq-e-nabvi",
+   "subject": "urdu-10",
+   "unit": "unit-11-akhlaq-e-nabvi",
+   "title": "Akhlaq-e-Nabvi",
+   "figures": 0,
+   "chars": 40989
+  },
+  {
+   "path": "notes/urdu-10/unit-12-mohsin-mohalla.md",
+   "url": "https://fbisefold.vercel.app/urdu-10/unit-12-mohsin-mohalla",
+   "subject": "urdu-10",
+   "unit": "unit-12-mohsin-mohalla",
+   "title": "Mohsin Mohalla",
+   "figures": 0,
+   "chars": 40675
+  },
+  {
+   "path": "notes/urdu-10/unit-13-kaffara.md",
+   "url": "https://fbisefold.vercel.app/urdu-10/unit-13-kaffara",
+   "subject": "urdu-10",
+   "unit": "unit-13-kaffara",
+   "title": "Kaffara",
+   "figures": 0,
+   "chars": 42633
+  },
+  {
+   "path": "notes/urdu-10/unit-14-chughal-khor.md",
+   "url": "https://fbisefold.vercel.app/urdu-10/unit-14-chughal-khor",
+   "subject": "urdu-10",
+   "unit": "unit-14-chughal-khor",
+   "title": "Chughal Khor",
+   "figures": 0,
+   "chars": 35675
+  },
+  {
+   "path": "notes/urdu-10/unit-15-dastak.md",
+   "url": "https://fbisefold.vercel.app/urdu-10/unit-15-dastak",
+   "subject": "urdu-10",
+   "unit": "unit-15-dastak",
+   "title": "Dastak",
+   "figures": 0,
+   "chars": 35344
+  },
+  {
+   "path": "notes/urdu-10/unit-16-old-age-home.md",
+   "url": "https://fbisefold.vercel.app/urdu-10/unit-16-old-age-home",
+   "subject": "urdu-10",
+   "unit": "unit-16-old-age-home",
+   "title": "Old Age Home",
+   "figures": 0,
+   "chars": 41610
+  },
+  {
+   "path": "notes/urdu-10/unit-17-mera-gaon.md",
+   "url": "https://fbisefold.vercel.app/urdu-10/unit-17-mera-gaon",
+   "subject": "urdu-10",
+   "unit": "unit-17-mera-gaon",
+   "title": "Mera Gaon",
+   "figures": 0,
+   "chars": 43310
+  },
+  {
+   "path": "notes/urdu-10/unit-18-sir-syed-ka-bachpan.md",
+   "url": "https://fbisefold.vercel.app/urdu-10/unit-18-sir-syed-ka-bachpan",
+   "subject": "urdu-10",
+   "unit": "unit-18-sir-syed-ka-bachpan",
+   "title": "Sir Syed ka Bachpan",
+   "figures": 0,
+   "chars": 51607
+  },
+  {
+   "path": "notes/urdu-10/unit-19-sawere-jo-kal-aankh-meri-khuli.md",
+   "url": "https://fbisefold.vercel.app/urdu-10/unit-19-sawere-jo-kal-aankh-meri-khuli",
+   "subject": "urdu-10",
+   "unit": "unit-19-sawere-jo-kal-aankh-meri-khuli",
+   "title": "Sawere Jo Kal Aankh Meri Khuli",
+   "figures": 0,
+   "chars": 44979
+  },
+  {
+   "path": "notes/urdu-10/unit-2-letters-applications-informative-reports-and-sketches.md",
+   "url": "https://fbisefold.vercel.app/urdu-10/unit-2-letters-applications-informative-reports-and-sketches",
+   "subject": "urdu-10",
+   "unit": "unit-2-letters-applications-informative-reports-and-sketches",
+   "title": "Letters, applications, informative reports and sketches",
+   "figures": 0,
+   "chars": 35136
+  },
+  {
+   "path": "notes/urdu-10/unit-20-babul-ke-khandar.md",
+   "url": "https://fbisefold.vercel.app/urdu-10/unit-20-babul-ke-khandar",
+   "subject": "urdu-10",
+   "unit": "unit-20-babul-ke-khandar",
+   "title": "Babul ke Khandar",
+   "figures": 0,
+   "chars": 42416
+  },
+  {
+   "path": "notes/urdu-10/unit-21-kuchh-zariya-e-taleem-ke-baare-mein.md",
+   "url": "https://fbisefold.vercel.app/urdu-10/unit-21-kuchh-zariya-e-taleem-ke-baare-mein",
+   "subject": "urdu-10",
+   "unit": "unit-21-kuchh-zariya-e-taleem-ke-baare-mein",
+   "title": "Kuchh Zariya-e-Taleem ke Baare Mein",
+   "figures": 0,
+   "chars": 38123
+  },
+  {
+   "path": "notes/urdu-10/unit-3-essay-writing-with-model-essays.md",
+   "url": "https://fbisefold.vercel.app/urdu-10/unit-3-essay-writing-with-model-essays",
+   "subject": "urdu-10",
+   "unit": "unit-3-essay-writing-with-model-essays",
+   "title": "Essay writing with model essays",
+   "figures": 0,
+   "chars": 62822
+  },
+  {
+   "path": "notes/urdu-10/unit-31-hamd-doosra-kaun-hai-jahan-tu-hai-ameer-minai.md",
+   "url": "https://fbisefold.vercel.app/urdu-10/unit-31-hamd-doosra-kaun-hai-jahan-tu-hai-ameer-minai",
+   "subject": "urdu-10",
+   "unit": "unit-31-hamd-doosra-kaun-hai-jahan-tu-hai-ameer-minai",
+   "title": "Hamd: Doosra kaun hai jahan tu hai (Ameer Minai)",
+   "figures": 0,
+   "chars": 44847
+  },
+  {
+   "path": "notes/urdu-10/unit-32-naat-rasool-e-mujtaba-kahiye-mahir-ul-qadri.md",
+   "url": "https://fbisefold.vercel.app/urdu-10/unit-32-naat-rasool-e-mujtaba-kahiye-mahir-ul-qadri",
+   "subject": "urdu-10",
+   "unit": "unit-32-naat-rasool-e-mujtaba-kahiye-mahir-ul-qadri",
+   "title": "Naat: Rasool-e-Mujtaba kahiye (Mahir-ul-Qadri)",
+   "figures": 0,
+   "chars": 46450
+  },
+  {
+   "path": "notes/urdu-10/unit-33-khitab-ba-jawanan-e-islam-allama-iqbal.md",
+   "url": "https://fbisefold.vercel.app/urdu-10/unit-33-khitab-ba-jawanan-e-islam-allama-iqbal",
+   "subject": "urdu-10",
+   "unit": "unit-33-khitab-ba-jawanan-e-islam-allama-iqbal",
+   "title": "Khitab ba Jawanan-e-Islam (Allama Iqbal)",
+   "figures": 0,
+   "chars": 62145
+  },
+  {
+   "path": "notes/urdu-10/unit-34-aamad-e-subh-mir-anees.md",
+   "url": "https://fbisefold.vercel.app/urdu-10/unit-34-aamad-e-subh-mir-anees",
+   "subject": "urdu-10",
+   "unit": "unit-34-aamad-e-subh-mir-anees",
+   "title": "Aamad-e-Subh (Mir Anees)",
+   "figures": 0,
+   "chars": 75331
+  },
+  {
+   "path": "notes/urdu-10/unit-35-aadmi-nama-nazir-akbarabadi.md",
+   "url": "https://fbisefold.vercel.app/urdu-10/unit-35-aadmi-nama-nazir-akbarabadi",
+   "subject": "urdu-10",
+   "unit": "unit-35-aadmi-nama-nazir-akbarabadi",
+   "title": "Aadmi Nama (Nazir Akbarabadi)",
+   "figures": 0,
+   "chars": 56688
+  },
+  {
+   "path": "notes/urdu-10/unit-36-waghaira-anwar-masood.md",
+   "url": "https://fbisefold.vercel.app/urdu-10/unit-36-waghaira-anwar-masood",
+   "subject": "urdu-10",
+   "unit": "unit-36-waghaira-anwar-masood",
+   "title": "Waghaira (Anwar Masood)",
+   "figures": 0,
+   "chars": 43244
+  },
+  {
+   "path": "notes/urdu-10/unit-4-grammar-singular-and-plural-synonyms-look-alike-words-words-with-two-m.md",
+   "url": "https://fbisefold.vercel.app/urdu-10/unit-4-grammar-singular-and-plural-synonyms-look-alike-words-words-with-two-m",
+   "subject": "urdu-10",
+   "unit": "unit-4-grammar-singular-and-plural-synonyms-look-alike-words-words-with-two-m",
+   "title": "Grammar: singular and plural, synonyms, look-alike words, words with two meanings and word constructions",
+   "figures": 0,
+   "chars": 30174
+  },
+  {
+   "path": "notes/urdu-10/unit-41-ghazal-bazicha-e-atfal-hai-duniya-mere-aage-ghalib.md",
+   "url": "https://fbisefold.vercel.app/urdu-10/unit-41-ghazal-bazicha-e-atfal-hai-duniya-mere-aage-ghalib",
+   "subject": "urdu-10",
+   "unit": "unit-41-ghazal-bazicha-e-atfal-hai-duniya-mere-aage-ghalib",
+   "title": "Ghazal: Bazicha-e-atfal hai duniya mere aage (Ghalib)",
+   "figures": 0,
+   "chars": 49212
+  },
+  {
+   "path": "notes/urdu-10/unit-42-ghazal-asar-us-ko-zara-nahin-hota-momin.md",
+   "url": "https://fbisefold.vercel.app/urdu-10/unit-42-ghazal-asar-us-ko-zara-nahin-hota-momin",
+   "subject": "urdu-10",
+   "unit": "unit-42-ghazal-asar-us-ko-zara-nahin-hota-momin",
+   "title": "Ghazal: Asar us ko zara nahin hota (Momin)",
+   "figures": 0,
+   "chars": 45127
+  },
+  {
+   "path": "notes/urdu-10/unit-43-ghazal-hai-mashq-e-sukhan-jaari-hasrat-mohani.md",
+   "url": "https://fbisefold.vercel.app/urdu-10/unit-43-ghazal-hai-mashq-e-sukhan-jaari-hasrat-mohani",
+   "subject": "urdu-10",
+   "unit": "unit-43-ghazal-hai-mashq-e-sukhan-jaari-hasrat-mohani",
+   "title": "Ghazal: Hai mashq-e-sukhan jaari (Hasrat Mohani)",
+   "figures": 0,
+   "chars": 41867
+  },
+  {
+   "path": "notes/urdu-10/unit-44-ghazal-yun-kehne-ko-pairaya-e-izhar-bohat-hai-zehra-nigah.md",
+   "url": "https://fbisefold.vercel.app/urdu-10/unit-44-ghazal-yun-kehne-ko-pairaya-e-izhar-bohat-hai-zehra-nigah",
+   "subject": "urdu-10",
+   "unit": "unit-44-ghazal-yun-kehne-ko-pairaya-e-izhar-bohat-hai-zehra-nigah",
+   "title": "Ghazal: Yun kehne ko pairaya-e-izhar bohat hai (Zehra Nigah)",
+   "figures": 0,
+   "chars": 40524
+  },
+  {
+   "path": "notes/urdu-10/unit-5-grammar-compounds-kinds-of-sentence-parsing-correct-sentences-idioms-a.md",
+   "url": "https://fbisefold.vercel.app/urdu-10/unit-5-grammar-compounds-kinds-of-sentence-parsing-correct-sentences-idioms-a",
+   "subject": "urdu-10",
+   "unit": "unit-5-grammar-compounds-kinds-of-sentence-parsing-correct-sentences-idioms-a",
+   "title": "Grammar: compounds, kinds of sentence, parsing, correct sentences, idioms and proverbs",
+   "figures": 0,
+   "chars": 25145
+  },
+  {
+   "path": "notes/urdu-10/unit-6-grammar-punctuation-marks.md",
+   "url": "https://fbisefold.vercel.app/urdu-10/unit-6-grammar-punctuation-marks",
+   "subject": "urdu-10",
+   "unit": "unit-6-grammar-punctuation-marks",
+   "title": "Grammar: punctuation marks",
+   "figures": 0,
+   "chars": 16101
+  },
+  {
+   "path": "notes/urdu-10/unit-7-grammar-kinds-of-poetry-and-parts-of-a-verse-and-ghazal.md",
+   "url": "https://fbisefold.vercel.app/urdu-10/unit-7-grammar-kinds-of-poetry-and-parts-of-a-verse-and-ghazal",
+   "subject": "urdu-10",
+   "unit": "unit-7-grammar-kinds-of-poetry-and-parts-of-a-verse-and-ghazal",
+   "title": "Grammar: kinds of poetry and parts of a verse and ghazal",
+   "figures": 0,
+   "chars": 24008
+  },
+  {
+   "path": "notes/urdu-10/unit-8-grammar-figures-of-speech-ilm-e-bayan-and-poetic-devices-ilm-e-badee.md",
+   "url": "https://fbisefold.vercel.app/urdu-10/unit-8-grammar-figures-of-speech-ilm-e-bayan-and-poetic-devices-ilm-e-badee",
+   "subject": "urdu-10",
+   "unit": "unit-8-grammar-figures-of-speech-ilm-e-bayan-and-poetic-devices-ilm-e-badee",
+   "title": "Grammar: figures of speech (ilm-e-bayan) and poetic devices (ilm-e-badee)",
+   "figures": 0,
+   "chars": 30679
+  },
+  {
+   "path": "notes/urdu-11/unit-1-the-paper-and-how-to-score-full-marks.md",
+   "url": "https://fbisefold.vercel.app/urdu-11/unit-1-the-paper-and-how-to-score-full-marks",
+   "subject": "urdu-11",
+   "unit": "unit-1-the-paper-and-how-to-score-full-marks",
+   "title": "The paper and how to score full marks",
+   "figures": 0,
+   "chars": 35374
+  },
+  {
+   "path": "notes/urdu-11/unit-11-akhlaq-e-hasana.md",
+   "url": "https://fbisefold.vercel.app/urdu-11/unit-11-akhlaq-e-hasana",
+   "subject": "urdu-11",
+   "unit": "unit-11-akhlaq-e-hasana",
+   "title": "Akhlaq-e-Hasana",
+   "figures": 0,
+   "chars": 39264
+  },
+  {
+   "path": "notes/urdu-11/unit-12-naya-qanoon.md",
+   "url": "https://fbisefold.vercel.app/urdu-11/unit-12-naya-qanoon",
+   "subject": "urdu-11",
+   "unit": "unit-12-naya-qanoon",
+   "title": "Naya Qanoon",
+   "figures": 0,
+   "chars": 36601
+  },
+  {
+   "path": "notes/urdu-11/unit-13-tareekh-ka-kafan.md",
+   "url": "https://fbisefold.vercel.app/urdu-11/unit-13-tareekh-ka-kafan",
+   "subject": "urdu-11",
+   "unit": "unit-13-tareekh-ka-kafan",
+   "title": "Tareekh ka Kafan",
+   "figures": 0,
+   "chars": 42066
+  },
+  {
+   "path": "notes/urdu-11/unit-14-dehleez.md",
+   "url": "https://fbisefold.vercel.app/urdu-11/unit-14-dehleez",
+   "subject": "urdu-11",
+   "unit": "unit-14-dehleez",
+   "title": "Dehleez",
+   "figures": 0,
+   "chars": 40536
+  },
+  {
+   "path": "notes/urdu-11/unit-15-aur-pakistan-ban-gaya.md",
+   "url": "https://fbisefold.vercel.app/urdu-11/unit-15-aur-pakistan-ban-gaya",
+   "subject": "urdu-11",
+   "unit": "unit-15-aur-pakistan-ban-gaya",
+   "title": "Aur Pakistan Ban Gaya",
+   "figures": 0,
+   "chars": 51706
+  },
+  {
+   "path": "notes/urdu-11/unit-16-aik-ustad-adalat-ke-katehray-mein.md",
+   "url": "https://fbisefold.vercel.app/urdu-11/unit-16-aik-ustad-adalat-ke-katehray-mein",
+   "subject": "urdu-11",
+   "unit": "unit-16-aik-ustad-adalat-ke-katehray-mein",
+   "title": "Aik Ustad Adalat ke Katehray Mein",
+   "figures": 0,
+   "chars": 43045
+  },
+  {
+   "path": "notes/urdu-11/unit-17-makateeb-e-ghalib.md",
+   "url": "https://fbisefold.vercel.app/urdu-11/unit-17-makateeb-e-ghalib",
+   "subject": "urdu-11",
+   "unit": "unit-17-makateeb-e-ghalib",
+   "title": "Makateeb-e-Ghalib",
+   "figures": 0,
+   "chars": 49752
+  },
+  {
+   "path": "notes/urdu-11/unit-18-faqa-mein-roza.md",
+   "url": "https://fbisefold.vercel.app/urdu-11/unit-18-faqa-mein-roza",
+   "subject": "urdu-11",
+   "unit": "unit-18-faqa-mein-roza",
+   "title": "Faqa mein Roza",
+   "figures": 0,
+   "chars": 57086
+  },
+  {
+   "path": "notes/urdu-11/unit-19-pakistani-zabanen-aur-un-ka-bahami-rishta.md",
+   "url": "https://fbisefold.vercel.app/urdu-11/unit-19-pakistani-zabanen-aur-un-ka-bahami-rishta",
+   "subject": "urdu-11",
+   "unit": "unit-19-pakistani-zabanen-aur-un-ka-bahami-rishta",
+   "title": "Pakistani Zabanen aur un ka Bahami Rishta",
+   "figures": 0,
+   "chars": 51349
+  },
+  {
+   "path": "notes/urdu-11/unit-2-writing-applications-reportage-analytic-reports-and-memos.md",
+   "url": "https://fbisefold.vercel.app/urdu-11/unit-2-writing-applications-reportage-analytic-reports-and-memos",
+   "subject": "urdu-11",
+   "unit": "unit-2-writing-applications-reportage-analytic-reports-and-memos",
+   "title": "Writing: applications, reportage, analytic reports and memos",
+   "figures": 0,
+   "chars": 45807
+  },
+  {
+   "path": "notes/urdu-11/unit-20-charpai.md",
+   "url": "https://fbisefold.vercel.app/urdu-11/unit-20-charpai",
+   "subject": "urdu-11",
+   "unit": "unit-20-charpai",
+   "title": "Charpai",
+   "figures": 0,
+   "chars": 52156
+  },
+  {
+   "path": "notes/urdu-11/unit-21-hamd-kis-ka-nizam-rahnuma-hai-hafeez-taib.md",
+   "url": "https://fbisefold.vercel.app/urdu-11/unit-21-hamd-kis-ka-nizam-rahnuma-hai-hafeez-taib",
+   "subject": "urdu-11",
+   "unit": "unit-21-hamd-kis-ka-nizam-rahnuma-hai-hafeez-taib",
+   "title": "Hamd: Kis ka nizam rahnuma hai (Hafeez Taib)",
+   "figures": 0,
+   "chars": 47647
+  },
+  {
+   "path": "notes/urdu-11/unit-22-naat-tujh-sa-koi-nahin-syed-nafees-shah.md",
+   "url": "https://fbisefold.vercel.app/urdu-11/unit-22-naat-tujh-sa-koi-nahin-syed-nafees-shah",
+   "subject": "urdu-11",
+   "unit": "unit-22-naat-tujh-sa-koi-nahin-syed-nafees-shah",
+   "title": "Naat: Tujh sa koi nahin (Syed Nafees Shah)",
+   "figures": 0,
+   "chars": 49396
+  },
+  {
+   "path": "notes/urdu-11/unit-23-milli-naghma-khuda-kare-ke-meri-arz-e-pak-par-utre-ahmad-nadeem-qasmi.md",
+   "url": "https://fbisefold.vercel.app/urdu-11/unit-23-milli-naghma-khuda-kare-ke-meri-arz-e-pak-par-utre-ahmad-nadeem-qasmi",
+   "subject": "urdu-11",
+   "unit": "unit-23-milli-naghma-khuda-kare-ke-meri-arz-e-pak-par-utre-ahmad-nadeem-qasmi",
+   "title": "Milli Naghma: Khuda kare ke meri arz-e-pak par utre (Ahmad Nadeem Qasmi)",
+   "figures": 0,
+   "chars": 41240
+  },
+  {
+   "path": "notes/urdu-11/unit-24-ae-wadi-e-lolab-allama-iqbal.md",
+   "url": "https://fbisefold.vercel.app/urdu-11/unit-24-ae-wadi-e-lolab-allama-iqbal",
+   "subject": "urdu-11",
+   "unit": "unit-24-ae-wadi-e-lolab-allama-iqbal",
+   "title": "Ae Wadi-e-Lolab (Allama Iqbal)",
+   "figures": 0,
+   "chars": 39278
+  },
+  {
+   "path": "notes/urdu-11/unit-25-khara-dinner-syed-muhammad-jafri.md",
+   "url": "https://fbisefold.vercel.app/urdu-11/unit-25-khara-dinner-syed-muhammad-jafri",
+   "subject": "urdu-11",
+   "unit": "unit-25-khara-dinner-syed-muhammad-jafri",
+   "title": "Khara Dinner (Syed Muhammad Jafri)",
+   "figures": 0,
+   "chars": 56009
+  },
+  {
+   "path": "notes/urdu-11/unit-26-azadi-ehsan-danish.md",
+   "url": "https://fbisefold.vercel.app/urdu-11/unit-26-azadi-ehsan-danish",
+   "subject": "urdu-11",
+   "unit": "unit-26-azadi-ehsan-danish",
+   "title": "Azadi (Ehsan Danish)",
+   "figures": 0,
+   "chars": 58510
+  },
+  {
+   "path": "notes/urdu-11/unit-27-rahman-baba-dekh-jis-par-hai-aasra-mera-tr-taha-khan.md",
+   "url": "https://fbisefold.vercel.app/urdu-11/unit-27-rahman-baba-dekh-jis-par-hai-aasra-mera-tr-taha-khan",
+   "subject": "urdu-11",
+   "unit": "unit-27-rahman-baba-dekh-jis-par-hai-aasra-mera-tr-taha-khan",
+   "title": "Rahman Baba: Dekh jis par hai aasra mera (tr. Taha Khan)",
+   "figures": 0,
+   "chars": 51213
+  },
+  {
+   "path": "notes/urdu-11/unit-3-grammar-gender-singular-and-plural-opposites-synonyms-prefixes-and-suf.md",
+   "url": "https://fbisefold.vercel.app/urdu-11/unit-3-grammar-gender-singular-and-plural-opposites-synonyms-prefixes-and-suf",
+   "subject": "urdu-11",
+   "unit": "unit-3-grammar-gender-singular-and-plural-opposites-synonyms-prefixes-and-suf",
+   "title": "Grammar: gender, singular and plural, opposites, synonyms, prefixes and suffixes",
+   "figures": 0,
+   "chars": 30438
+  },
+  {
+   "path": "notes/urdu-11/unit-31-ghazal-patta-patta-boota-boota-mir.md",
+   "url": "https://fbisefold.vercel.app/urdu-11/unit-31-ghazal-patta-patta-boota-boota-mir",
+   "subject": "urdu-11",
+   "unit": "unit-31-ghazal-patta-patta-boota-boota-mir",
+   "title": "Ghazal: Patta patta boota boota (Mir)",
+   "figures": 0,
+   "chars": 48567
+  },
+  {
+   "path": "notes/urdu-11/unit-32-ghazal-sar-mein-sauda-bhi-nahin-firaq.md",
+   "url": "https://fbisefold.vercel.app/urdu-11/unit-32-ghazal-sar-mein-sauda-bhi-nahin-firaq",
+   "subject": "urdu-11",
+   "unit": "unit-32-ghazal-sar-mein-sauda-bhi-nahin-firaq",
+   "title": "Ghazal: Sar mein sauda bhi nahin (Firaq)",
+   "figures": 0,
+   "chars": 47561
+  },
+  {
+   "path": "notes/urdu-11/unit-33-ghazal-be-chain-bahut-phirna-munir-niazi.md",
+   "url": "https://fbisefold.vercel.app/urdu-11/unit-33-ghazal-be-chain-bahut-phirna-munir-niazi",
+   "subject": "urdu-11",
+   "unit": "unit-33-ghazal-be-chain-bahut-phirna-munir-niazi",
+   "title": "Ghazal: Be-chain bahut phirna (Munir Niazi)",
+   "figures": 0,
+   "chars": 36754
+  },
+  {
+   "path": "notes/urdu-11/unit-34-ghazal-silsile-tor-gaya-faraz.md",
+   "url": "https://fbisefold.vercel.app/urdu-11/unit-34-ghazal-silsile-tor-gaya-faraz",
+   "subject": "urdu-11",
+   "unit": "unit-34-ghazal-silsile-tor-gaya-faraz",
+   "title": "Ghazal: Silsile tor gaya (Faraz)",
+   "figures": 0,
+   "chars": 36844
+  },
+  {
+   "path": "notes/urdu-11/unit-35-ghazal-baadbaan-khulne-se-pehle-parveen-shakir.md",
+   "url": "https://fbisefold.vercel.app/urdu-11/unit-35-ghazal-baadbaan-khulne-se-pehle-parveen-shakir",
+   "subject": "urdu-11",
+   "unit": "unit-35-ghazal-baadbaan-khulne-se-pehle-parveen-shakir",
+   "title": "Ghazal: Baadbaan khulne se pehle (Parveen Shakir)",
+   "figures": 0,
+   "chars": 47983
+  },
+  {
+   "path": "notes/urdu-11/unit-4-grammar-compounds-word-constructions-correct-sentences-and-idioms.md",
+   "url": "https://fbisefold.vercel.app/urdu-11/unit-4-grammar-compounds-word-constructions-correct-sentences-and-idioms",
+   "subject": "urdu-11",
+   "unit": "unit-4-grammar-compounds-word-constructions-correct-sentences-and-idioms",
+   "title": "Grammar: compounds, word constructions, correct sentences and idioms",
+   "figures": 0,
+   "chars": 27721
+  },
+  {
+   "path": "notes/urdu-11/unit-5-grammar-huroof-interjections-and-other-particles-and-punctuation.md",
+   "url": "https://fbisefold.vercel.app/urdu-11/unit-5-grammar-huroof-interjections-and-other-particles-and-punctuation",
+   "subject": "urdu-11",
+   "unit": "unit-5-grammar-huroof-interjections-and-other-particles-and-punctuation",
+   "title": "Grammar: huroof (interjections and other particles) and punctuation",
+   "figures": 0,
+   "chars": 22673
+  },
+  {
+   "path": "notes/urdu-11/unit-6-grammar-kinds-of-poetry-and-parts-of-a-verse.md",
+   "url": "https://fbisefold.vercel.app/urdu-11/unit-6-grammar-kinds-of-poetry-and-parts-of-a-verse",
+   "subject": "urdu-11",
+   "unit": "unit-6-grammar-kinds-of-poetry-and-parts-of-a-verse",
+   "title": "Grammar: kinds of poetry and parts of a verse",
+   "figures": 0,
+   "chars": 28335
+  },
+  {
+   "path": "notes/urdu-11/unit-7-grammar-figures-of-speech-ilm-e-bayan.md",
+   "url": "https://fbisefold.vercel.app/urdu-11/unit-7-grammar-figures-of-speech-ilm-e-bayan",
+   "subject": "urdu-11",
+   "unit": "unit-7-grammar-figures-of-speech-ilm-e-bayan",
+   "title": "Grammar: figures of speech (ilm-e-bayan)",
+   "figures": 0,
+   "chars": 25396
+  },
+  {
+   "path": "notes/urdu-12/unit-1-the-paper-and-how-to-score-full-marks.md",
+   "url": "https://fbisefold.vercel.app/urdu-12/unit-1-the-paper-and-how-to-score-full-marks",
+   "subject": "urdu-12",
+   "unit": "unit-1-the-paper-and-how-to-score-full-marks",
+   "title": "The paper and how to score full marks",
+   "figures": 0,
+   "chars": 19309
+  },
+  {
+   "path": "notes/urdu-12/unit-11-kamal-e-nafs-aur-makarim-e-akhlaq.md",
+   "url": "https://fbisefold.vercel.app/urdu-12/unit-11-kamal-e-nafs-aur-makarim-e-akhlaq",
+   "subject": "urdu-12",
+   "unit": "unit-11-kamal-e-nafs-aur-makarim-e-akhlaq",
+   "title": "Kamal-e-Nafs aur Makarim-e-Akhlaq",
+   "figures": 0,
+   "chars": 51684
+  },
+  {
+   "path": "notes/urdu-12/unit-12-mehshar.md",
+   "url": "https://fbisefold.vercel.app/urdu-12/unit-12-mehshar",
+   "subject": "urdu-12",
+   "unit": "unit-12-mehshar",
+   "title": "Mehshar",
+   "figures": 0,
+   "chars": 41019
+  },
+  {
+   "path": "notes/urdu-12/unit-13-maan-ji.md",
+   "url": "https://fbisefold.vercel.app/urdu-12/unit-13-maan-ji",
+   "subject": "urdu-12",
+   "unit": "unit-13-maan-ji",
+   "title": "Maan Ji",
+   "figures": 0,
+   "chars": 42442
+  },
+  {
+   "path": "notes/urdu-12/unit-14-rustam-aur-sohrab.md",
+   "url": "https://fbisefold.vercel.app/urdu-12/unit-14-rustam-aur-sohrab",
+   "subject": "urdu-12",
+   "unit": "unit-14-rustam-aur-sohrab",
+   "title": "Rustam aur Sohrab",
+   "figures": 0,
+   "chars": 40167
+  },
+  {
+   "path": "notes/urdu-12/unit-15-shakhon-par-jale-hue-basere.md",
+   "url": "https://fbisefold.vercel.app/urdu-12/unit-15-shakhon-par-jale-hue-basere",
+   "subject": "urdu-12",
+   "unit": "unit-15-shakhon-par-jale-hue-basere",
+   "title": "Shakhon par jale hue basere",
+   "figures": 0,
+   "chars": 51247
+  },
+  {
+   "path": "notes/urdu-12/unit-16-shuru-qisse-ka.md",
+   "url": "https://fbisefold.vercel.app/urdu-12/unit-16-shuru-qisse-ka",
+   "subject": "urdu-12",
+   "unit": "unit-16-shuru-qisse-ka",
+   "title": "Shuru qisse ka",
+   "figures": 0,
+   "chars": 53731
+  },
+  {
+   "path": "notes/urdu-12/unit-17-bahadur-khan-ki-sarguzasht.md",
+   "url": "https://fbisefold.vercel.app/urdu-12/unit-17-bahadur-khan-ki-sarguzasht",
+   "subject": "urdu-12",
+   "unit": "unit-17-bahadur-khan-ki-sarguzasht",
+   "title": "Bahadur Khan ki sarguzasht",
+   "figures": 0,
+   "chars": 49459
+  },
+  {
+   "path": "notes/urdu-12/unit-18-coffee.md",
+   "url": "https://fbisefold.vercel.app/urdu-12/unit-18-coffee",
+   "subject": "urdu-12",
+   "unit": "unit-18-coffee",
+   "title": "Coffee",
+   "figures": 0,
+   "chars": 43926
+  },
+  {
+   "path": "notes/urdu-12/unit-19-minar.md",
+   "url": "https://fbisefold.vercel.app/urdu-12/unit-19-minar",
+   "subject": "urdu-12",
+   "unit": "unit-19-minar",
+   "title": "Minar",
+   "figures": 0,
+   "chars": 46739
+  },
+  {
+   "path": "notes/urdu-12/unit-2-letters-tehniyat-namay-invitations-and-essays.md",
+   "url": "https://fbisefold.vercel.app/urdu-12/unit-2-letters-tehniyat-namay-invitations-and-essays",
+   "subject": "urdu-12",
+   "unit": "unit-2-letters-tehniyat-namay-invitations-and-essays",
+   "title": "Letters, tehniyat namay, invitations and essays",
+   "figures": 0,
+   "chars": 65791
+  },
+  {
+   "path": "notes/urdu-12/unit-20-nazariya-e-pakistan.md",
+   "url": "https://fbisefold.vercel.app/urdu-12/unit-20-nazariya-e-pakistan",
+   "subject": "urdu-12",
+   "unit": "unit-20-nazariya-e-pakistan",
+   "title": "Nazariya-e-Pakistan",
+   "figures": 0,
+   "chars": 58757
+  },
+  {
+   "path": "notes/urdu-12/unit-21-hamd-kabe-ki-raunaq.md",
+   "url": "https://fbisefold.vercel.app/urdu-12/unit-21-hamd-kabe-ki-raunaq",
+   "subject": "urdu-12",
+   "unit": "unit-21-hamd-kabe-ki-raunaq",
+   "title": "Hamd: Kabe ki raunaq",
+   "figures": 0,
+   "chars": 44602
+  },
+  {
+   "path": "notes/urdu-12/unit-22-naat-dilon-ke-saath-jabeenein.md",
+   "url": "https://fbisefold.vercel.app/urdu-12/unit-22-naat-dilon-ke-saath-jabeenein",
+   "subject": "urdu-12",
+   "unit": "unit-22-naat-dilon-ke-saath-jabeenein",
+   "title": "Naat: Dilon ke saath jabeenein",
+   "figures": 0,
+   "chars": 33725
+  },
+  {
+   "path": "notes/urdu-12/unit-23-main-roze-se-hoon-zamir-jafri.md",
+   "url": "https://fbisefold.vercel.app/urdu-12/unit-23-main-roze-se-hoon-zamir-jafri",
+   "subject": "urdu-12",
+   "unit": "unit-23-main-roze-se-hoon-zamir-jafri",
+   "title": "Main roze se hoon (Zamir Jafri)",
+   "figures": 0,
+   "chars": 40285
+  },
+  {
+   "path": "notes/urdu-12/unit-24-nisar-main-teri-galiyon-ke-faiz.md",
+   "url": "https://fbisefold.vercel.app/urdu-12/unit-24-nisar-main-teri-galiyon-ke-faiz",
+   "subject": "urdu-12",
+   "unit": "unit-24-nisar-main-teri-galiyon-ke-faiz",
+   "title": "Nisar main teri galiyon ke (Faiz)",
+   "figures": 0,
+   "chars": 67501
+  },
+  {
+   "path": "notes/urdu-12/unit-25-insan-e-kamil-ki-barakaat-hafeez-jalandhari.md",
+   "url": "https://fbisefold.vercel.app/urdu-12/unit-25-insan-e-kamil-ki-barakaat-hafeez-jalandhari",
+   "subject": "urdu-12",
+   "unit": "unit-25-insan-e-kamil-ki-barakaat-hafeez-jalandhari",
+   "title": "Insan-e-Kamil ki barakaat (Hafeez Jalandhari)",
+   "figures": 0,
+   "chars": 148287
+  },
+  {
+   "path": "notes/urdu-12/unit-26-nayi-nasl-ka-nauha-amjad-islam-amjad.md",
+   "url": "https://fbisefold.vercel.app/urdu-12/unit-26-nayi-nasl-ka-nauha-amjad-islam-amjad",
+   "subject": "urdu-12",
+   "unit": "unit-26-nayi-nasl-ka-nauha-amjad-islam-amjad",
+   "title": "Nayi nasl ka nauha (Amjad Islam Amjad)",
+   "figures": 0,
+   "chars": 43295
+  },
+  {
+   "path": "notes/urdu-12/unit-27-dastan-tayyari-mein-bagh-ki-mir-hasan.md",
+   "url": "https://fbisefold.vercel.app/urdu-12/unit-27-dastan-tayyari-mein-bagh-ki-mir-hasan",
+   "subject": "urdu-12",
+   "unit": "unit-27-dastan-tayyari-mein-bagh-ki-mir-hasan",
+   "title": "Dastan tayyari mein bagh ki (Mir Hasan)",
+   "figures": 0,
+   "chars": 131856
+  },
+  {
+   "path": "notes/urdu-12/unit-3-grammar-plurals-compounds-idioms-and-correct-sentences.md",
+   "url": "https://fbisefold.vercel.app/urdu-12/unit-3-grammar-plurals-compounds-idioms-and-correct-sentences",
+   "subject": "urdu-12",
+   "unit": "unit-3-grammar-plurals-compounds-idioms-and-correct-sentences",
+   "title": "Grammar: plurals, compounds, idioms and correct sentences",
+   "figures": 0,
+   "chars": 28010
+  },
+  {
+   "path": "notes/urdu-12/unit-31-ghazal-jag-mein-aa-kar-dard.md",
+   "url": "https://fbisefold.vercel.app/urdu-12/unit-31-ghazal-jag-mein-aa-kar-dard",
+   "subject": "urdu-12",
+   "unit": "unit-31-ghazal-jag-mein-aa-kar-dard",
+   "title": "Ghazal: Jag mein aa kar (Dard)",
+   "figures": 0,
+   "chars": 26909
+  },
+  {
+   "path": "notes/urdu-12/unit-32-ghazal-sab-kahan-kuchh-lala-o-gul-mein-ghalib.md",
+   "url": "https://fbisefold.vercel.app/urdu-12/unit-32-ghazal-sab-kahan-kuchh-lala-o-gul-mein-ghalib",
+   "subject": "urdu-12",
+   "unit": "unit-32-ghazal-sab-kahan-kuchh-lala-o-gul-mein-ghalib",
+   "title": "Ghazal: Sab kahan kuchh lala-o-gul mein (Ghalib)",
+   "figures": 0,
+   "chars": 41779
+  },
+  {
+   "path": "notes/urdu-12/unit-33-ghazal-sitaron-se-aage-iqbal.md",
+   "url": "https://fbisefold.vercel.app/urdu-12/unit-33-ghazal-sitaron-se-aage-iqbal",
+   "subject": "urdu-12",
+   "unit": "unit-33-ghazal-sitaron-se-aage-iqbal",
+   "title": "Ghazal: Sitaron se aage (Iqbal)",
+   "figures": 0,
+   "chars": 37856
+  },
+  {
+   "path": "notes/urdu-12/unit-34-ghazal-wahi-khwab-aankhon-mein-daal-de-mohsin-ehsan.md",
+   "url": "https://fbisefold.vercel.app/urdu-12/unit-34-ghazal-wahi-khwab-aankhon-mein-daal-de-mohsin-ehsan",
+   "subject": "urdu-12",
+   "unit": "unit-34-ghazal-wahi-khwab-aankhon-mein-daal-de-mohsin-ehsan",
+   "title": "Ghazal: Wahi khwab aankhon mein daal de (Mohsin Ehsan)",
+   "figures": 0,
+   "chars": 51628
+  },
+  {
+   "path": "notes/urdu-12/unit-35-ghazal-ye-fakhr-to-hasil-hai-ada-jafri.md",
+   "url": "https://fbisefold.vercel.app/urdu-12/unit-35-ghazal-ye-fakhr-to-hasil-hai-ada-jafri",
+   "subject": "urdu-12",
+   "unit": "unit-35-ghazal-ye-fakhr-to-hasil-hai-ada-jafri",
+   "title": "Ghazal: Ye fakhr to hasil hai (Ada Jafri)",
+   "figures": 0,
+   "chars": 29799
+  },
+  {
+   "path": "notes/urdu-12/unit-4-grammar-particles-and-punctuation.md",
+   "url": "https://fbisefold.vercel.app/urdu-12/unit-4-grammar-particles-and-punctuation",
+   "subject": "urdu-12",
+   "unit": "unit-4-grammar-particles-and-punctuation",
+   "title": "Grammar: particles and punctuation",
+   "figures": 0,
+   "chars": 19195
+  },
+  {
+   "path": "notes/urdu-12/unit-5-grammar-kinds-of-poetry-and-parts-of-a-verse.md",
+   "url": "https://fbisefold.vercel.app/urdu-12/unit-5-grammar-kinds-of-poetry-and-parts-of-a-verse",
+   "subject": "urdu-12",
+   "unit": "unit-5-grammar-kinds-of-poetry-and-parts-of-a-verse",
+   "title": "Grammar: kinds of poetry and parts of a verse",
+   "figures": 0,
+   "chars": 22029
+  },
+  {
+   "path": "notes/urdu-12/unit-6-grammar-figures-of-speech-and-poetic-devices.md",
+   "url": "https://fbisefold.vercel.app/urdu-12/unit-6-grammar-figures-of-speech-and-poetic-devices",
+   "subject": "urdu-12",
+   "unit": "unit-6-grammar-figures-of-speech-and-poetic-devices",
+   "title": "Grammar: figures of speech and poetic devices",
+   "figures": 0,
+   "chars": 24354
+  }
+ ],
+ "papers": [
+  {
+   "path": "papers/biology-11/papers.md",
+   "url": "https://fbisefold.vercel.app/biology-11/papers",
+   "subject": "biology-11",
+   "questions": 210,
+   "figures": 68
+  },
+  {
+   "path": "papers/biology-12/papers.md",
+   "url": "https://fbisefold.vercel.app/biology-12/papers",
+   "subject": "biology-12",
+   "questions": 112,
+   "figures": 32
+  },
+  {
+   "path": "papers/chemistry-11/papers.md",
+   "url": "https://fbisefold.vercel.app/chemistry-11/papers",
+   "subject": "chemistry-11",
+   "questions": 228,
+   "figures": 25
+  },
+  {
+   "path": "papers/chemistry-12/papers.md",
+   "url": "https://fbisefold.vercel.app/chemistry-12/papers",
+   "subject": "chemistry-12",
+   "questions": 146,
+   "figures": 33
+  },
+  {
+   "path": "papers/cs-12/papers.md",
+   "url": "https://fbisefold.vercel.app/cs-12/papers",
+   "subject": "cs-12",
+   "questions": 133,
+   "figures": 7
+  },
+  {
+   "path": "papers/english-10/papers.md",
+   "url": "https://fbisefold.vercel.app/english-10/papers",
+   "subject": "english-10",
+   "questions": 124,
+   "figures": 0
+  },
+  {
+   "path": "papers/english-11/papers.md",
+   "url": "https://fbisefold.vercel.app/english-11/papers",
+   "subject": "english-11",
+   "questions": 232,
+   "figures": 0
+  },
+  {
+   "path": "papers/english-12/papers.md",
+   "url": "https://fbisefold.vercel.app/english-12/papers",
+   "subject": "english-12",
+   "questions": 167,
+   "figures": 0
+  },
+  {
+   "path": "papers/maths-10/papers.md",
+   "url": "https://fbisefold.vercel.app/maths-10/papers",
+   "subject": "maths-10",
+   "questions": 117,
+   "figures": 21
+  },
+  {
+   "path": "papers/maths-11/papers.md",
+   "url": "https://fbisefold.vercel.app/maths-11/papers",
+   "subject": "maths-11",
+   "questions": 248,
+   "figures": 1
+  },
+  {
+   "path": "papers/maths-12/papers.md",
+   "url": "https://fbisefold.vercel.app/maths-12/papers",
+   "subject": "maths-12",
+   "questions": 177,
+   "figures": 4
+  },
+  {
+   "path": "papers/pakstudies-12/papers.md",
+   "url": "https://fbisefold.vercel.app/pakstudies-12/papers",
+   "subject": "pakstudies-12",
+   "questions": 128,
+   "figures": 2
+  },
+  {
+   "path": "papers/physics-10/papers.md",
+   "url": "https://fbisefold.vercel.app/physics-10/papers",
+   "subject": "physics-10",
+   "questions": 126,
+   "figures": 34
+  },
+  {
+   "path": "papers/physics-11/papers.md",
+   "url": "https://fbisefold.vercel.app/physics-11/papers",
+   "subject": "physics-11",
+   "questions": 208,
+   "figures": 48
+  },
+  {
+   "path": "papers/physics-12/papers.md",
+   "url": "https://fbisefold.vercel.app/physics-12/papers",
+   "subject": "physics-12",
+   "questions": 132,
+   "figures": 27
+  },
+  {
+   "path": "papers/tarjuma-10/papers.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-10/papers",
+   "subject": "tarjuma-10",
+   "questions": 37,
+   "figures": 0
+  },
+  {
+   "path": "papers/tarjuma-11/papers.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-11/papers",
+   "subject": "tarjuma-11",
+   "questions": 124,
+   "figures": 0
+  },
+  {
+   "path": "papers/tarjuma-12/papers.md",
+   "url": "https://fbisefold.vercel.app/tarjuma-12/papers",
+   "subject": "tarjuma-12",
+   "questions": 31,
+   "figures": 0
+  },
+  {
+   "path": "papers/urdu-10/papers.md",
+   "url": "https://fbisefold.vercel.app/urdu-10/papers",
+   "subject": "urdu-10",
+   "questions": 145,
+   "figures": 0
+  },
+  {
+   "path": "papers/urdu-11/papers.md",
+   "url": "https://fbisefold.vercel.app/urdu-11/papers",
+   "subject": "urdu-11",
+   "questions": 174,
+   "figures": 0
+  },
+  {
+   "path": "papers/urdu-12/papers.md",
+   "url": "https://fbisefold.vercel.app/urdu-12/papers",
+   "subject": "urdu-12",
+   "questions": 129,
+   "figures": 0
+  }
+ ],
+ "mcqs": [
+  {
+   "path": "mcqs/biology-11.json",
+   "subject": "biology-11",
+   "units": 15,
+   "practice_mcqs": 856,
+   "scenario_sets": 43,
+   "scenario_mcqs": 172,
+   "bytes": 735692
+  },
+  {
+   "path": "mcqs/biology-12.json",
+   "subject": "biology-12",
+   "units": 15,
+   "practice_mcqs": 871,
+   "scenario_sets": 0,
+   "scenario_mcqs": 0,
+   "bytes": 666737
+  },
+  {
+   "path": "mcqs/chemistry-11.json",
+   "subject": "chemistry-11",
+   "units": 22,
+   "practice_mcqs": 1033,
+   "scenario_sets": 56,
+   "scenario_mcqs": 224,
+   "bytes": 876425
+  },
+  {
+   "path": "mcqs/chemistry-12.json",
+   "subject": "chemistry-12",
+   "units": 23,
+   "practice_mcqs": 985,
+   "scenario_sets": 0,
+   "scenario_mcqs": 0,
+   "bytes": 748455
+  },
+  {
+   "path": "mcqs/english-12.json",
+   "subject": "english-12",
+   "units": 30,
+   "practice_mcqs": 1372,
+   "scenario_sets": 0,
+   "scenario_mcqs": 0,
+   "bytes": 662068
+  },
+  {
+   "path": "mcqs/maths-11.json",
+   "subject": "maths-11",
+   "units": 9,
+   "practice_mcqs": 616,
+   "scenario_sets": 30,
+   "scenario_mcqs": 120,
+   "bytes": 427853
+  },
+  {
+   "path": "mcqs/physics-11.json",
+   "subject": "physics-11",
+   "units": 14,
+   "practice_mcqs": 815,
+   "scenario_sets": 53,
+   "scenario_mcqs": 212,
+   "bytes": 709593
+  },
+  {
+   "path": "mcqs/tarjuma-11.json",
+   "subject": "tarjuma-11",
+   "units": 5,
+   "practice_mcqs": 420,
+   "scenario_sets": 0,
+   "scenario_mcqs": 0,
+   "bytes": 406217
+  },
+  {
+   "path": "mcqs/urdu-10.json",
+   "subject": "urdu-10",
+   "units": 12,
+   "practice_mcqs": 189,
+   "scenario_sets": 0,
+   "scenario_mcqs": 0,
+   "bytes": 95449
+  },
+  {
+   "path": "mcqs/urdu-11.json",
+   "subject": "urdu-11",
+   "units": 11,
+   "practice_mcqs": 330,
+   "scenario_sets": 0,
+   "scenario_mcqs": 0,
+   "bytes": 138630
+  },
+  {
+   "path": "mcqs/urdu-12.json",
+   "subject": "urdu-12",
+   "units": 15,
+   "practice_mcqs": 393,
+   "scenario_sets": 0,
+   "scenario_mcqs": 0,
+   "bytes": 205718
+  }
+ ]
+}

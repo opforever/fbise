@@ -1,0 +1,460 @@
+=== units ===
+   unit unit-1-cell-and-sub-cellular-organelles                                figs= 87
+   unit unit-10-animalia                                                       figs= 44
+   unit unit-11-reproduction                                                   figs= 19
+   unit unit-12-inheritance                                                    figs= 40
+   unit unit-13-chromosome-and-dna                                             figs= 58
+   unit unit-14-evolution                                                      figs= 24
+   unit unit-15-ecology                                                        figs= 30
+   unit unit-2-biological-molecules                                            figs= 67
+   unit unit-3-enzymes                                                         figs= 26
+   unit unit-4-bioenergetics                                                   figs= 54
+   unit unit-5-acellular-life                                                  figs= 37
+   unit unit-6-prokaryotes                                                     figs= 27
+   unit unit-7-protists-and-fungi                                              figs= 41
+   unit unit-8-kingdom-plantae                                                 figs= 34
+   unit unit-9-diversity-in-plant-functions                                    figs= 59
+  biology-11: 647 figures (646 png)
+   unit unit-1-digestive-system-of-man                                         figs= 39
+   unit unit-10-biotechnology                                                  figs= 25
+   unit unit-11-biostatistics-and-data-handling                                figs= 33
+   unit unit-12-structural-and-computational-biology                           figs= 13
+   unit unit-13-climate-change                                                 figs= 33
+   unit unit-14-selected-topics                                                figs= 20
+   unit unit-15-pharmacological-drugs                                          figs= 15
+   unit unit-2-blood-circulatory-system-of-man                                 figs= 46
+   unit unit-3-respiratory-system-of-man                                       figs= 38
+   unit unit-4-urinary-system-of-man                                           figs= 30
+   unit unit-5-nervous-system-of-man                                           figs= 60
+   unit unit-6-endocrine-system-of-man                                         figs= 34
+   unit unit-7-skeletal-system-of-man                                          figs= 45
+   unit unit-8-thermoregulation-and-homeostasis                                figs= 26
+   unit unit-9-immunity                                                        figs= 40
+  biology-12: 497 figures (495 png)
+   unit unit-1-history-of-chemistry                                            figs=  6
+   unit unit-10-periodic-table                                                 figs= 10
+   unit unit-11-nitrogen-and-sulphur                                           figs= 10
+   unit unit-12-halogens                                                       figs=  3
+   unit unit-13-environmental-chemistry-air                                    figs=  7
+   unit unit-14-environmental-chemistry-water                                  figs=  5
+   unit unit-15-organic-chemistry                                              figs= 22
+   unit unit-16-hydrocarbons                                                   figs= 22
+   unit unit-17-halogenoalkanes                                                figs=  7
+   unit unit-18-alcohol                                                        figs=  3
+   unit unit-19-carbonyl-compounds                                             figs=  7
+   unit unit-2-atomic-structure                                                figs= 18
+   unit unit-20-nitrogen-compounds-amines                                      figs=  5
+   unit unit-21-organic-synthesis                                              figs=  8
+   unit unit-22-energy                                                         figs=  6
+   unit unit-3-chemical-bonding                                                figs= 79
+   unit unit-4-stoichiometry                                                   figs=  4
+   unit unit-5-states-and-phases-of-matter                                     figs= 21
+   unit unit-6-energetics                                                      figs= 15
+   unit unit-7-chemical-kinetics                                               figs= 11
+   unit unit-8-chemical-equilibrium                                            figs=  4
+   unit unit-9-acids-bases-chemistry                                           figs=  9
+  chemistry-11: 282 figures (280 png)
+   unit unit-1-ethics-and-values-in-chemistry                                  figs=  2
+   unit unit-10-hydroxy-compounds                                              figs= 12
+   unit unit-11-carbonyl-compounds                                             figs=  5
+   unit unit-12-nitrogen-compounds                                             figs= 12
+   unit unit-13-polymers                                                       figs= 25
+   unit unit-14-organic-synthesis                                              figs=  3
+   unit unit-15-biochemistry                                                   figs= 27
+   unit unit-16-empirical-data-collection-and-analysis                         figs=  8
+   unit unit-17-qualitative-analysis-mass-spectrometry                         figs=  2
+   unit unit-18-spectroscopy                                                   figs= 16
+   unit unit-19-chromatography                                                 figs= 11
+   unit unit-2-electrochemistry                                                figs= 18
+   unit unit-20-materials                                                      figs= 13
+   unit unit-21-medicine                                                       figs=  2
+   unit unit-22-agriculture                                                    figs=  2
+   unit unit-23-industry                                                       figs=  3
+   unit unit-3-chemical-equilibria                                             figs=  5
+   unit unit-4-acid-base-chemistry                                             figs=  2
+   unit unit-5-group-2-elements                                                figs=  7
+   unit unit-6-the-transition-metals                                           figs= 38
+   unit unit-7-organic-chemistry                                               figs= 18
+   unit unit-8-hydrocarbons                                                    figs= 33
+   unit unit-9-halogenoalkanes                                                 figs=  8
+  chemistry-12: 272 figures (272 png)
+   unit unit-1-computer-systems                                                figs= 15
+   unit unit-2-computational-thinking-and-algorithms                           figs= 24
+   unit unit-3-programming-fundamentals                                        figs=  1
+   unit unit-4-data-and-analysis                                               figs=  5
+   unit unit-5-applications-of-computer-science                                figs= 13
+   unit unit-6-impacts-of-computing                                            figs= 10
+   unit unit-7-digital-literacy                                                figs=  6
+   unit unit-8-entrepreneurship-in-digital-age                                 figs=  4
+  cs-12: 78 figures (78 png)
+   unit unit-1-the-paper-and-how-to-score-full-marks                           figs=  0
+   unit unit-10-prepositions-and-compound-prepositions                         figs=  0
+   unit unit-11-conjunctions-q6-5-marks                                        figs=  0
+   unit unit-12-direct-and-indirect-speech-q4-c                                figs=  0
+   unit unit-13-vocabulary-connotation-synonyms-word-formation-and-word-bank   figs=  0
+   unit unit-14-figures-of-speech-rhyme-scheme-and-paraphrasing-q3             figs=  0
+   unit unit-15-examiner-traps-and-tricky-mcqs                                 figs=  0
+   unit unit-2-reading-comprehension-and-precis-q2-18-marks                    figs=  0
+   unit unit-21-animal-rights-in-islam-showing-compassion                      figs=  0
+   unit unit-22-cultural-festivals-of-pakistan-unity-in-diversity              figs=  0
+   unit unit-23-media-literacy-in-the-modern-age                               figs=  0
+   unit unit-24-thank-you-maam-langston-hughes                                 figs=  0
+   unit unit-25-how-to-make-better-decisions-about-your-career-timothy-yen     figs=  0
+   unit unit-26-the-alchemist-paulo-coelho                                     figs=  0
+   unit unit-27-the-menace-of-drugs                                            figs=  0
+   unit unit-28-earth-and-environment                                          figs=  0
+   unit unit-29-adventure-sports                                               figs=  0
+   unit unit-3-narrative-writing-q5-6-marks                                    figs=  0
+   unit unit-30-importance-of-life-skills                                      figs=  0
+   unit unit-4-essay-writing-q7-10-marks                                       figs=  0
+   unit unit-41-mother-nature-emily-dickinson                                  figs=  0
+   unit unit-42-blue-brian-a-haycock                                           figs=  0
+   unit unit-43-if-rudyard-kipling                                             figs=  0
+   unit unit-44-the-road-not-taken-robert-frost                                figs=  0
+   unit unit-45-other-poems-try-try-again-in-spite-of-war-to-the-cuckoo        figs=  0
+   unit unit-5-parts-of-speech-nouns-pronouns-adjectives-and-interjections     figs=  0
+   unit unit-51-the-oyster-and-the-pearl-william-saroyan                       figs=  0
+   unit unit-6-verbs-and-modal-auxiliaries-q4-a                                figs=  0
+   unit unit-7-adverbs-and-adverbial-phrases-q4-b                              figs=  0
+   unit unit-8-tenses-conditionals-and-verbals                                 figs=  0
+   unit unit-9-phrases-clauses-and-sentences                                   figs=  0
+  english-10: 0 figures (0 png)
+   unit unit-1-the-paper-and-how-to-score-full-marks                           figs=  0
+   unit unit-10-vocabulary-synonyms-antonyms-spelling-and-meaning-in-context   figs=  0
+   unit unit-11-idioms-and-proverbs-q5-a                                       figs=  0
+   unit unit-12-figures-of-speech-and-literary-terms                           figs=  0
+   unit unit-13-direct-and-indirect-narration-q5-b                             figs=  0
+   unit unit-14-punctuation-capitalization-and-spelling-q5-c                   figs=  0
+   unit unit-15-examiner-traps-and-tricky-mcqs                                 figs=  0
+   unit unit-2-writing-letters-job-applications-reports-and-paragraphs         figs=  0
+   unit unit-21-family-values-in-pakistan                                      figs=  0
+   unit unit-22-shooting-stars-hal-borland                                     figs=  0
+   unit unit-23-butterflies-roger-dean-kiser                                   figs=  0
+   unit unit-24-clean-water-and-sanitation-sdg-6                               figs=  0
+   unit unit-25-world-heritage-sites-in-pakistan                               figs=  0
+   unit unit-26-social-media-a-blessing-or-a-curse-you-are-not-alone           figs=  0
+   unit unit-27-the-small-woman-the-heroic-story-of-gladys-aylward-alan-burgess figs=  0
+   unit unit-28-the-three-questions-leo-tolstoy                                figs=  0
+   unit unit-29-choice-of-a-profession-a-dialogue                              figs=  0
+   unit unit-3-reading-comprehension-and-summary-q2-28-marks                   figs=  0
+   unit unit-30-the-ninny-anton-chekhov                                        figs=  0
+   unit unit-31-the-last-leaf-o-henry                                          figs=  0
+   unit unit-32-the-necklace-guy-de-maupassant                                 figs=  0
+   unit unit-4-parts-of-speech-and-articles                                    figs=  0
+   unit unit-41-the-wind-robert-louis-stevenson                                figs=  0
+   unit unit-42-the-darkling-thrush-thomas-hardy                               figs=  0
+   unit unit-43-sunshine-after-rain-brenda-winders                             figs=  0
+   unit unit-44-break-break-break-alfred-lord-tennyson                         figs=  0
+   unit unit-45-blow-blow-thou-winter-wind-william-shakespeare                 figs=  0
+   unit unit-46-poems-from-the-papers-outside-the-textbook                     figs=  0
+   unit unit-5-phrases-and-clauses                                             figs=  0
+   unit unit-51-drama-fourteen-and-the-bishops-candlesticks                    figs=  0
+   unit unit-6-sentences-kinds-structure-and-agreement                         figs=  0
+   unit unit-7-tenses-verbals-and-conditionals                                 figs=  0
+   unit unit-8-prepositions-and-prepositional-phrases                          figs=  0
+   unit unit-9-conjunctions-and-conjunctive-adverbs                            figs=  0
+  english-11: 0 figures (0 png)
+   unit unit-1-the-paper-and-how-to-score-full-marks                           figs=  0
+   unit unit-10-idioms-proverbs-and-phrasal-verbs                              figs=  0
+   unit unit-11-figures-of-speech-and-figurative-language                      figs=  0
+   unit unit-12-poetry-extracts-rhyme-scheme-and-paraphrase-q3-a               figs=  0
+   unit unit-13-fiction-and-the-novel-the-pearl-q3-b                           figs=  1
+   unit unit-14-reading-comprehension-q2-ii-to-vi                              figs=  0
+   unit unit-15-summary-pr-cis-and-title-q2-i-8-marks                          figs=  0
+   unit unit-16-essay-writing-q4-12-marks                                      figs=  0
+   unit unit-17-direct-and-indirect-narration                                  figs=  0
+   unit unit-18-punctuation-capitalization-and-spelling                        figs=  0
+   unit unit-19-examiner-traps-tricky-mcqs-and-how-to-beat-them                figs=  0
+   unit unit-2-parts-of-speech-and-articles                                    figs=  0
+   unit unit-21-lingkuan-gorge-tu-peng-cheng                                   figs=  0
+   unit unit-22-population-explosion-in-pakistan-dawn                          figs=  0
+   unit unit-23-the-income-tax-man-mark-twain                                  figs=  0
+   unit unit-24-the-blanket-floyd-dell                                         figs=  0
+   unit unit-25-stay-hungry-stay-foolish-steve-jobs                            figs=  0
+   unit unit-26-tobacco-and-your-health-a-report                               figs=  0
+   unit unit-27-first-year-at-harrow-winston-churchill                         figs=  0
+   unit unit-28-theres-a-new-planet-in-sight-catherine-clark-fox               figs=  0
+   unit unit-29-the-kaghan-valley-tahir-jahangir                               figs=  0
+   unit unit-3-phrases-and-clauses                                             figs=  0
+   unit unit-30-after-twenty-years-o-henry                                     figs=  0
+   unit unit-4-sentences-agreement-and-editing-q5-a                            figs=  0
+   unit unit-41-rubaiyat-of-omar-khayyam-edward-fitzgerald                     figs=  0
+   unit unit-42-the-sea-james-reeves                                           figs=  0
+   unit unit-43-harvest-hymn-john-betjeman                                     figs=  0
+   unit unit-44-the-solitary-reaper-william-wordsworth                         figs=  0
+   unit unit-45-london-william-blake-from-the-2026-paper                       figs=  0
+   unit unit-5-tenses-verbals-aspect-and-voice-q5-c                            figs=  0
+   unit unit-6-prepositions-prepositional-phrases-and-compound-prepositions-q5-b figs=  0
+   unit unit-7-conjunctions-and-transitional-devices-q7                        figs=  0
+   unit unit-8-word-formation-q6                                               figs=  0
+   unit unit-9-vocabulary-synonyms-antonyms-meaning-in-context-connotation     figs=  0
+  english-12: 1 figures (1 png)
+   unit unit-1-complex-numbers                                                 figs=  3
+   unit unit-10-tangents-and-angles-of-a-circle                                figs= 67
+   unit unit-11-practical-geometry-of-circles                                  figs= 59
+   unit unit-12-basic-statistics                                               figs= 19
+   unit unit-2-quadratic-equations                                             figs=  8
+   unit unit-3-matrices-and-determinants                                       figs=  6
+   unit unit-4-linear-and-quadratic-inequalities                               figs= 55
+   unit unit-5-algebraic-fractions                                             figs=  3
+   unit unit-6-functions-and-graphs                                            figs= 15
+   unit unit-7-vectors-in-plane                                                figs= 21
+   unit unit-8-application-of-trigonometry                                     figs=163
+   unit unit-9-chords-and-arcs-of-a-circle                                     figs= 82
+  maths-10: 501 figures (500 png)
+   unit unit-1-complex-numbers                                                 figs=  4
+   unit unit-2-matrices-and-determinants                                       figs=  3
+   unit unit-3-vectors-in-space                                                figs= 52
+   unit unit-4-sequences-and-series                                            figs=  2
+   unit unit-5-division-of-polynomials                                         figs=  3
+   unit unit-6-permutation-and-combination                                     figs=  9
+   unit unit-7-mathematical-induction-and-binomial-theorem                     figs=  6
+   unit unit-8-fundamental-laws-of-trigonometry                                figs=  2
+   unit unit-9-trigonometric-functions                                         figs=  3
+  maths-11: 84 figures (82 png)
+   unit unit-1-functions-and-graphs                                            figs=  9
+   unit unit-2-limit-continuity-and-derivative                                 figs= 10
+   unit unit-3-integration                                                     figs=  4
+   unit unit-4-differential-equations                                          figs=  5
+   unit unit-5-kinematics-of-motion-in-a-straight-line                         figs=  5
+   unit unit-6-analytical-geometry                                             figs=  4
+   unit unit-7-conic-section                                                   figs=  7
+   unit unit-8-inverse-trigonometric-functions-and-their-graphs                figs=  7
+  maths-12: 51 figures (51 png)
+   unit unit-1-ideology-of-pakistan-and-initial-problems                       figs=  0
+   unit unit-10-rights-and-responsibilities                                    figs=  0
+   unit unit-11-foreign-policy-of-pakistan                                     figs=  1
+   unit unit-12-pakistan-and-international-organizations                       figs=  0
+   unit unit-2-political-developments-in-pakistan                              figs=  0
+   unit unit-3-land-of-pakistan-and-environmental-hazards                      figs=  8
+   unit unit-4-natural-vegetation-and-forests-of-pakistan                      figs=  1
+   unit unit-5-mineral-power-resources-and-telecommunication                   figs=  0
+   unit unit-6-industry-livestock-and-fish-farming                             figs=  0
+   unit unit-7-national-integration-and-social-cohesion                        figs=  0
+   unit unit-8-recreation-tourism                                              figs=  0
+   unit unit-9-constitutional-development                                      figs=  0
+  pakstudies-12: 10 figures (10 png)
+   unit unit-10-heat-capacity-and-modes-of-heat-transfer                       figs= 38
+   unit unit-11-thermal-expansion-and-change-of-state                          figs= 22
+   unit unit-12-waves                                                          figs= 22
+   unit unit-13-sound                                                          figs= 17
+   unit unit-14-optics                                                         figs= 49
+   unit unit-15-electrostatics                                                 figs= 35
+   unit unit-16-current-electricity                                            figs= 15
+   unit unit-17-electric-circuits                                              figs= 35
+   unit unit-18-electronics                                                    figs= 46
+   unit unit-19-electromagnetism                                               figs= 39
+   unit unit-20-electromagnetic-waves                                          figs= 21
+   unit unit-21-nuclear-physics                                                figs= 28
+  physics-10: 367 figures (360 png)
+   unit unit-1-physical-quantities-and-measurements                            figs=  9
+   unit unit-10-electrostatics                                                 figs= 28
+   unit unit-11-electricity                                                    figs= 38
+   unit unit-12-electromagnetism                                               figs= 43
+   unit unit-13-relativity                                                     figs= 12
+   unit unit-14-particle-physics                                               figs= 28
+   unit unit-2-vectors                                                         figs= 14
+   unit unit-3-translatory-motion                                              figs= 19
+   unit unit-4-rotational-and-circular-motion                                  figs= 36
+   unit unit-5-work-and-energy                                                 figs= 14
+   unit unit-6-fluid-mechanics                                                 figs= 30
+   unit unit-7-physics-of-solids                                               figs= 21
+   unit unit-8-heat-and-thermodynamics                                         figs= 22
+   unit unit-9-waves                                                           figs= 44
+  physics-11: 358 figures (357 png)
+   unit unit-15-gravitation                                                    figs= 20
+   unit unit-16-statistical-mechanics-and-thermodynamics                       figs= 15
+   unit unit-17-simple-harmonic-motion                                         figs= 22
+   unit unit-18-diffraction-and-interference                                   figs= 23
+   unit unit-19-electric-potential-and-capacitor                               figs= 28
+   unit unit-20-alternating-current                                            figs= 55
+   unit unit-21-quantum-physics                                                figs= 20
+   unit unit-22-nuclear-physics                                                figs= 25
+   unit unit-23-cosmology                                                      figs= 17
+   unit unit-24-earths-climate                                                 figs= 38
+   unit unit-25-medical-imaging                                                figs= 17
+   unit unit-26-nature-of-science-a-debate                                     figs=  6
+  physics-12: 285 figures (285 png)
+   unit unit-1-surah-al-anam                                                   figs=  0
+   unit unit-10-surah-al-kahf                                                  figs=  0
+   unit unit-11-surah-al-muminun                                               figs=  0
+   unit unit-12-surah-az-zumar                                                 figs=  0
+   unit unit-13-surah-ghafir-al-mumin                                          figs=  0
+   unit unit-14-surah-fussilat-ha-mim-as-sajdah                                figs=  0
+   unit unit-15-surah-ash-shura                                                figs=  0
+   unit unit-16-long-questions-27-topics                                       figs=  0
+   unit unit-17-the-80-selected-words                                          figs=  0
+   unit unit-18-exam-guide                                                     figs=  0
+   unit unit-2-surah-al-araf                                                   figs=  0
+   unit unit-3-surah-yunus                                                     figs=  0
+   unit unit-4-surah-hud                                                       figs=  0
+   unit unit-5-surah-ar-rad                                                    figs=  0
+   unit unit-6-surah-ibrahim                                                   figs=  0
+   unit unit-7-surah-al-hijr                                                   figs=  0
+   unit unit-8-surah-an-nahl                                                   figs=  0
+   unit unit-9-surah-al-isra-bani-israil                                       figs=  0
+  tarjuma-10: 0 figures (0 png)
+   unit unit-1-surah-al-baqarah                                                figs=  0
+   unit unit-2-surah-aal-e-imran                                               figs=  0
+   unit unit-3-surah-al-anfal                                                  figs=  0
+   unit unit-4-surah-at-tawbah                                                 figs=  0
+   unit unit-5-long-questions-25-topics                                        figs=  0
+   unit unit-6-the-80-selected-words                                           figs=  0
+   unit unit-7-exam-guide                                                      figs=  0
+  tarjuma-11: 0 figures (0 png)
+   unit unit-1-surah-an-nisa                                                   figs=  0
+   unit unit-10-surah-al-hashr                                                 figs=  0
+   unit unit-11-surah-al-mumtahanah                                            figs=  0
+   unit unit-12-surah-as-saff                                                  figs=  0
+   unit unit-13-surah-al-jumuah                                                figs=  0
+   unit unit-14-surah-al-munafiqun                                             figs=  0
+   unit unit-15-surah-at-taghabun                                              figs=  0
+   unit unit-16-surah-at-talaq                                                 figs=  0
+   unit unit-17-surah-at-tahrim                                                figs=  0
+   unit unit-18-long-questions-27-topics                                       figs=  0
+   unit unit-19-the-80-selected-words                                          figs=  0
+   unit unit-2-surah-al-maidah                                                 figs=  0
+   unit unit-20-exam-guide                                                     figs=  0
+   unit unit-3-surah-an-nur                                                    figs=  0
+   unit unit-4-surah-al-ahzab                                                  figs=  0
+   unit unit-5-surah-muhammad                                                  figs=  0
+   unit unit-6-surah-al-fath                                                   figs=  0
+   unit unit-7-surah-al-hujurat                                                figs=  0
+   unit unit-8-surah-al-hadid                                                  figs=  0
+   unit unit-9-surah-al-mujadilah                                              figs=  0
+  tarjuma-12: 0 figures (0 png)
+   unit unit-1-the-paper-and-how-to-score-full-marks                           figs=  0
+   unit unit-11-akhlaq-e-nabvi                                                 figs=  0
+   unit unit-12-mohsin-mohalla                                                 figs=  0
+   unit unit-13-kaffara                                                        figs=  0
+   unit unit-14-chughal-khor                                                   figs=  0
+   unit unit-15-dastak                                                         figs=  0
+   unit unit-16-old-age-home                                                   figs=  0
+   unit unit-17-mera-gaon                                                      figs=  0
+   unit unit-18-sir-syed-ka-bachpan                                            figs=  0
+   unit unit-19-sawere-jo-kal-aankh-meri-khuli                                 figs=  0
+   unit unit-2-letters-applications-informative-reports-and-sketches           figs=  0
+   unit unit-20-babul-ke-khandar                                               figs=  0
+   unit unit-21-kuchh-zariya-e-taleem-ke-baare-mein                            figs=  0
+   unit unit-3-essay-writing-with-model-essays                                 figs=  0
+   unit unit-31-hamd-doosra-kaun-hai-jahan-tu-hai-ameer-minai                  figs=  0
+   unit unit-32-naat-rasool-e-mujtaba-kahiye-mahir-ul-qadri                    figs=  0
+   unit unit-33-khitab-ba-jawanan-e-islam-allama-iqbal                         figs=  0
+   unit unit-34-aamad-e-subh-mir-anees                                         figs=  0
+   unit unit-35-aadmi-nama-nazir-akbarabadi                                    figs=  0
+   unit unit-36-waghaira-anwar-masood                                          figs=  0
+   unit unit-4-grammar-singular-and-plural-synonyms-look-alike-words-words-with-two-m figs=  0
+   unit unit-41-ghazal-bazicha-e-atfal-hai-duniya-mere-aage-ghalib             figs=  0
+   unit unit-42-ghazal-asar-us-ko-zara-nahin-hota-momin                        figs=  0
+   unit unit-43-ghazal-hai-mashq-e-sukhan-jaari-hasrat-mohani                  figs=  0
+   unit unit-44-ghazal-yun-kehne-ko-pairaya-e-izhar-bohat-hai-zehra-nigah      figs=  0
+   unit unit-5-grammar-compounds-kinds-of-sentence-parsing-correct-sentences-idioms-a figs=  0
+   unit unit-6-grammar-punctuation-marks                                       figs=  0
+   unit unit-7-grammar-kinds-of-poetry-and-parts-of-a-verse-and-ghazal         figs=  0
+   unit unit-8-grammar-figures-of-speech-ilm-e-bayan-and-poetic-devices-ilm-e-badee figs=  0
+  urdu-10: 0 figures (0 png)
+   unit unit-1-the-paper-and-how-to-score-full-marks                           figs=  0
+   unit unit-11-akhlaq-e-hasana                                                figs=  0
+   unit unit-12-naya-qanoon                                                    figs=  0
+   unit unit-13-tareekh-ka-kafan                                               figs=  0
+   unit unit-14-dehleez                                                        figs=  0
+   unit unit-15-aur-pakistan-ban-gaya                                          figs=  0
+   unit unit-16-aik-ustad-adalat-ke-katehray-mein                              figs=  0
+   unit unit-17-makateeb-e-ghalib                                              figs=  0
+   unit unit-18-faqa-mein-roza                                                 figs=  0
+   unit unit-19-pakistani-zabanen-aur-un-ka-bahami-rishta                      figs=  0
+   unit unit-2-writing-applications-reportage-analytic-reports-and-memos       figs=  0
+   unit unit-20-charpai                                                        figs=  0
+   unit unit-21-hamd-kis-ka-nizam-rahnuma-hai-hafeez-taib                      figs=  0
+   unit unit-22-naat-tujh-sa-koi-nahin-syed-nafees-shah                        figs=  0
+   unit unit-23-milli-naghma-khuda-kare-ke-meri-arz-e-pak-par-utre-ahmad-nadeem-qasmi figs=  0
+   unit unit-24-ae-wadi-e-lolab-allama-iqbal                                   figs=  0
+   unit unit-25-khara-dinner-syed-muhammad-jafri                               figs=  0
+   unit unit-26-azadi-ehsan-danish                                             figs=  0
+   unit unit-27-rahman-baba-dekh-jis-par-hai-aasra-mera-tr-taha-khan           figs=  0
+   unit unit-3-grammar-gender-singular-and-plural-opposites-synonyms-prefixes-and-suf figs=  0
+   unit unit-31-ghazal-patta-patta-boota-boota-mir                             figs=  0
+   unit unit-32-ghazal-sar-mein-sauda-bhi-nahin-firaq                          figs=  0
+   unit unit-33-ghazal-be-chain-bahut-phirna-munir-niazi                       figs=  0
+   unit unit-34-ghazal-silsile-tor-gaya-faraz                                  figs=  0
+   unit unit-35-ghazal-baadbaan-khulne-se-pehle-parveen-shakir                 figs=  0
+   unit unit-4-grammar-compounds-word-constructions-correct-sentences-and-idioms figs=  0
+   unit unit-5-grammar-huroof-interjections-and-other-particles-and-punctuation figs=  0
+   unit unit-6-grammar-kinds-of-poetry-and-parts-of-a-verse                    figs=  0
+   unit unit-7-grammar-figures-of-speech-ilm-e-bayan                           figs=  0
+  urdu-11: 0 figures (0 png)
+   unit unit-1-the-paper-and-how-to-score-full-marks                           figs=  0
+   unit unit-11-kamal-e-nafs-aur-makarim-e-akhlaq                              figs=  0
+   unit unit-12-mehshar                                                        figs=  0
+   unit unit-13-maan-ji                                                        figs=  0
+   unit unit-14-rustam-aur-sohrab                                              figs=  0
+   unit unit-15-shakhon-par-jale-hue-basere                                    figs=  0
+   unit unit-16-shuru-qisse-ka                                                 figs=  0
+   unit unit-17-bahadur-khan-ki-sarguzasht                                     figs=  0
+   unit unit-18-coffee                                                         figs=  0
+   unit unit-19-minar                                                          figs=  0
+   unit unit-2-letters-tehniyat-namay-invitations-and-essays                   figs=  0
+   unit unit-20-nazariya-e-pakistan                                            figs=  0
+   unit unit-21-hamd-kabe-ki-raunaq                                            figs=  0
+   unit unit-22-naat-dilon-ke-saath-jabeenein                                  figs=  0
+   unit unit-23-main-roze-se-hoon-zamir-jafri                                  figs=  0
+   unit unit-24-nisar-main-teri-galiyon-ke-faiz                                figs=  0
+   unit unit-25-insan-e-kamil-ki-barakaat-hafeez-jalandhari                    figs=  0
+   unit unit-26-nayi-nasl-ka-nauha-amjad-islam-amjad                           figs=  0
+   unit unit-27-dastan-tayyari-mein-bagh-ki-mir-hasan                          figs=  0
+   unit unit-3-grammar-plurals-compounds-idioms-and-correct-sentences          figs=  0
+   unit unit-31-ghazal-jag-mein-aa-kar-dard                                    figs=  0
+   unit unit-32-ghazal-sab-kahan-kuchh-lala-o-gul-mein-ghalib                  figs=  0
+   unit unit-33-ghazal-sitaron-se-aage-iqbal                                   figs=  0
+   unit unit-34-ghazal-wahi-khwab-aankhon-mein-daal-de-mohsin-ehsan            figs=  0
+   unit unit-35-ghazal-ye-fakhr-to-hasil-hai-ada-jafri                         figs=  0
+   unit unit-4-grammar-particles-and-punctuation                               figs=  0
+   unit unit-5-grammar-kinds-of-poetry-and-parts-of-a-verse                    figs=  0
+   unit unit-6-grammar-figures-of-speech-and-poetic-devices                    figs=  0
+  urdu-12: 0 figures (0 png)
+=== papers ===
+   papers biology-11   questions= 210 figs= 67
+   papers biology-12   questions= 112 figs= 31
+   papers chemistry-11 questions= 228 figs= 25
+   papers chemistry-12 questions= 146 figs= 32
+   papers cs-12        questions= 133 figs=  7
+   papers english-10   questions= 124 figs=  0
+   papers english-11   questions= 232 figs=  0
+   papers english-12   questions= 167 figs=  0
+   papers maths-10     questions= 117 figs= 20
+   papers maths-11     questions= 248 figs=  1
+   papers maths-12     questions= 177 figs=  3
+   papers pakstudies-12 questions= 128 figs=  2
+   papers physics-10   questions= 126 figs= 34
+   papers physics-11   questions= 208 figs= 48
+   papers physics-12   questions= 132 figs= 26
+   papers tarjuma-10   questions=  37 figs=  0
+   papers tarjuma-11   questions= 124 figs=  0
+   papers tarjuma-12   questions=  31 figs=  0
+   papers urdu-10      questions= 145 figs=  0
+   papers urdu-11      questions= 174 figs=  0
+   papers urdu-12      questions= 129 figs=  0
+=== mcqs ===
+   (no mcq json for biology-11)
+   (no mcq json for biology-12)
+   (no mcq json for chemistry-11)
+   (no mcq json for chemistry-12)
+   (no mcq json for cs-12)
+   (no mcq json for english-10)
+   (no mcq json for english-11)
+   (no mcq json for english-12)
+   (no mcq json for maths-10)
+   (no mcq json for maths-11)
+   (no mcq json for maths-12)
+   (no mcq json for pakstudies-12)
+   (no mcq json for physics-10)
+   (no mcq json for physics-12)
+   (no mcq json for tarjuma-10)
+   (no mcq json for tarjuma-11)
+   (no mcq json for tarjuma-12)
+   (no mcq json for urdu-10)
+   (no mcq json for urdu-11)
+   (no mcq json for urdu-12)
+   mcqs physics-11     units=14 mcqs=  815 scenarios=53(+212)
+=== indexes ===
+done in 510.4s

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -18 537.6 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 12.13: The field lines of a straight wire carrying current out of the page are circles around the wire. The field is strongest close to the wire.">
+<title>Figure 12.13: The field lines of a straight wire carrying current out of the page are circles around the wire. The field is strongest close to the wire.</title>
+<desc>Concentric circles of field lines around a central wire, with arrows showing counterclockwise direction when the current points out of the page.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u12-wf-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><circle cx="240" cy="150" r="6" class="ink"/><circle cx="240" cy="150" r="50" fill="none" class="ac" stroke-width="1.5"/><path d="M285.3,171.1 A50,50 0 0 0 285.3,128.9" fill="none" class="ac" stroke-width="1.5" marker-end="url(#p11u12-wf-a)"/><circle cx="240" cy="150" r="90" fill="none" class="ac" stroke-width="1.5"/><path d="M321.6,188.0 A90,90 0 0 0 321.6,112.0" fill="none" class="ac" stroke-width="1.5" marker-end="url(#p11u12-wf-a)"/><circle cx="240" cy="150" r="130" fill="none" class="ac" stroke-width="1.5"/><path d="M357.8,204.9 A130,130 0 0 0 357.8,95.1" fill="none" class="ac" stroke-width="1.5" marker-end="url(#p11u12-wf-a)"/><text class="t" x="248" y="138">I</text><text class="t sm mu" x="16" y="284">current out of the page</text><text class="t" x="365" y="90">B</text>
+</svg>

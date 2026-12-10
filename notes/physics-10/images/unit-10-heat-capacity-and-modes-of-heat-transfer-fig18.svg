@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.4 582.4 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.20: Leslie cube seen from above. The hollow cube is filled with hot water and its four sides have different surfaces. An infrared detector placed at the same distance from each side in turn measures the radiation that side emits.">
+<title>Figure 10.20: Leslie cube seen from above. The hollow cube is filled with hot water and its four sides have different surfaces. An infrared detector placed at the same distance from each side in turn measures the radiation that side emits.</title>
+<desc>A plan view of a square Leslie cube with its four sides labelled matt black, matt white, shiny black and shiny silver, and hot water inside. An infrared detector on the right points at one side.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u10-les-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="150" y="34" width="200" height="170" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="250" y="64" class="t" text-anchor="middle">matt black</text><text x="250" y="188" class="t" text-anchor="middle">shiny silver</text><text x="158" y="124" class="t">matt white</text><text x="342" y="124" class="t" text-anchor="end">shiny black</text><text x="250" y="152" class="t mu" text-anchor="middle">hot water inside</text><rect x="400" y="90" width="100" height="60" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="450" y="116" class="t sm" text-anchor="middle">infrared</text><text x="450" y="132" class="t sm" text-anchor="middle">detector</text><line x1="398" y1="120" x2="354" y2="120" class="ac" stroke-width="1.5" marker-end="url(#p10u10-les-a)"/><text x="450" y="172" class="t sm" text-anchor="middle">held at the same</text><text x="450" y="186" class="t sm" text-anchor="middle">distance from each face</text>
+</svg>

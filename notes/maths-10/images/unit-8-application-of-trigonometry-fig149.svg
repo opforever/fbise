@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15.6 537.6 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The kite PSRQ ; the diagonal d=PR joins the points where a 20 side meets a 35 side. \theta (accent) is the angle between the longer sides. Figures are sketches and not drawn to scale.">
+<title>The kite PSRQ ; the diagonal d=PR joins the points where a 20 side meets a 35 side. \theta (accent) is the angle between the longer sides. Figures are sketches and not drawn to scale.</title>
+<desc>Kite with sides 20 and 35 and diagonal d</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polygon points="166.7,86.7 240.0,40.0 313.3,86.7 240.0,220.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><line x1="166.7" y1="86.7" x2="313.3" y2="86.7" stroke="currentColor" stroke-width="2.5" stroke-dasharray="4 3" class="ac"/><text class="t" x="158.7" y="90.7" text-anchor="end">P</text><text class="t" x="321.3" y="90.7" text-anchor="start">R</text><text class="t" x="240.0" y="32.0" text-anchor="middle">S</text><text class="t" x="240.0" y="238.0" text-anchor="middle">Q</text><text class="t" x="195.3" y="61.4" text-anchor="end">20</text><text class="t" x="284.7" y="61.4" text-anchor="start">20</text><text class="t" x="195.3" y="163.4" text-anchor="end">35</text><text class="t" x="284.7" y="163.4" text-anchor="start">35</text><text class="t ac" x="240.0" y="102.7" text-anchor="middle">d</text><path d="M221.4,51.8 A22,22 0 0 0 258.6,51.8" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="240.0" y="78.0" text-anchor="middle">115°</text><path d="M252.5,197.2 A26,26 0 0 0 227.5,197.2" fill="none" stroke="currentColor" stroke-width="1" class="ac"/><text class="t sm ac ac" x="240.0" y="180.0" text-anchor="middle">θ</text>
+</svg>

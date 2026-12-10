@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -18 627.2 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="CT scanning. Left: the X-ray tube and the detectors rotate together around the patient and record one slice from many directions. Right: the couch moves the patient along the axis, and the computer stacks the 2-D slices into a 3-D image.">
+<title>CT scanning. Left: the X-ray tube and the detectors rotate together around the patient and record one slice from many directions. Right: the couch moves the patient along the axis, and the computer stacks the 2-D slices into a 3-D image.</title>
+<desc>End view of a CT gantry with an X-ray tube at the top, a fan beam through the patient and an arc of detectors below, and a stack of five slices beside it</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u25-ctg-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="u25-ctg-arra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><circle cx="150" cy="150" r="115" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="150" cy="150" r="102" fill="none" class="mu" stroke-width="1"/><polygon points="150,56 102.5,232.3 197.5,232.3" class="soft"/><line x1="150" y1="56" x2="102.5" y2="232.3" class="mu" stroke-width="1" stroke-dasharray="5 3"/><line x1="150" y1="56" x2="197.5" y2="232.3" class="mu" stroke-width="1" stroke-dasharray="5 3"/><rect x="135" y="40" width="30" height="16" class="ink"/><line x1="96" y1="40" x2="133" y2="47" class="mu" stroke-width="1"/><text x="12" y="40" class="t">X-ray tube</text><ellipse cx="150" cy="160" rx="48" ry="30" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="128" y="165" class="t sm">patient</text><rect x="95" y="192" width="110" height="7" class="muf"/><path d="M67.7,197.5 A95,95 0 0,0 232.3,197.5" fill="none" class="mu" stroke-width="7"/><line x1="222" y1="222" x2="252" y2="262" class="mu" stroke-width="1"/><text x="232" y="280" class="t">detectors</text><path d="M270.3,193.8 A128,128 0 0,0 248.1,67.7" fill="none" class="ac" stroke-width="1.5" marker-end="url(#u25-ctg-arra)"/><text x="286" y="126" class="t ac">rotate</text><text x="286" y="142" class="t ac">together</text><ellipse cx="445" cy="70" rx="58" ry="14" class="soft" stroke="currentColor" stroke-width="1"/><ellipse cx="445" cy="106" rx="58" ry="14" class="soft" stroke="currentColor" stroke-width="1"/><ellipse cx="445" cy="142" rx="58" ry="14" class="soft" stroke="currentColor" stroke-width="1"/><ellipse cx="445" cy="178" rx="58" ry="14" class="soft" stroke="currentColor" stroke-width="1"/><ellipse cx="445" cy="214" rx="58" ry="14" class="soft" stroke="currentColor" stroke-width="1"/><text x="508" y="74" class="t sm">slice 1</text><text x="508" y="218" class="t sm">slice 5</text><line x1="370" y1="56" x2="370" y2="226" stroke="currentColor" stroke-width="1.5" marker-end="url(#u25-ctg-arr)"/><text x="342" y="250" class="t">couch moves along the axis</text><text x="342" y="270" class="t">2-D slices are stacked by</text><text x="342" y="288" class="t">the computer into a 3-D image</text>
+</svg>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -19.2 537.6 358.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure: the ladder, wall and ground form a right-angled triangle with sides x , x+7 and 13 (metres).">
+<title>Figure: the ladder, wall and ground form a right-angled triangle with sides x , x+7 and 13 (metres).</title>
+<desc>A right-angled triangle formed by a vertical wall, the ground and a ladder drawn in accent from the top of the wall to the ground. The wall is labelled height x plus 7, the ground foot x, and the ladder 13 m.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<line x1="150" y1="30" x2="150" y2="270" stroke="currentColor" stroke-width="2.5"/>
+<line x1="150" y1="270" x2="330" y2="270" stroke="currentColor" stroke-width="1.5"/>
+<line x1="150" y1="30" x2="250" y2="270" class="ac" stroke-width="2.5"/>
+<polyline points="150,258 162,258 162,270" fill="none" stroke="currentColor" stroke-width="1"/>
+<text x="138" y="155" text-anchor="end" class="t">height x + 7</text>
+<text x="200" y="296" text-anchor="middle" class="t">foot x</text>
+<text x="216" y="140" class="t ac">ladder 13 m</text>
+<text x="150" y="18" text-anchor="middle" class="t sm">wall</text>
+<text x="330" y="262" text-anchor="end" class="t sm">ground</text>
+
+</svg>

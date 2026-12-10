@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -14.4 560 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The logic circuit: a NAND gate and a NOR gate take inputs A and B, and their outputs feed a NAND gate that gives X.">
+<title>The logic circuit: a NAND gate and a NOR gate take inputs A and B, and their outputs feed a NAND gate that gives X.</title>
+<desc>Inputs A and B feed a NAND gate (top) and a NOR gate (bottom). Their outputs feed a third gate, an AND shape with a circle at the output, giving X.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M150,30 H195 A40,40 0 0 1 195,110 H150 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="241" cy="70" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M150,140 Q185,140 225,180 Q185,220 150,220 Q170,180 150,140 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="231" cy="180" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M330,80 H370 A50,50 0 0 1 370,180 H330 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="426" cy="130" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M30,50 H150 M30,90 H150 M60,50 V160 H156 M80,90 V200 H156" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="60" cy="50" r="2.5" fill="currentColor"/><circle cx="80" cy="90" r="2.5" fill="currentColor"/><path d="M247,70 H305 V110 H330 M237,180 H305 V150 H330" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M432,130 H470" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="14" y="54" class="t">A</text><text x="14" y="94" class="t">B</text><text x="478" y="134" class="t">X</text>
+</svg>

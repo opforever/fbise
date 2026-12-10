@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -10.8 582.4 201.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 18.20: NOT gate. (a) switch depiction; (b) circuit symbol.">
+<title>Figure 18.20: NOT gate. (a) switch depiction; (b) circuit symbol.</title>
+<desc>(a) A battery, a series resistor R and a lamp, with a switch A connected across the lamp. (b) The NOT gate symbol with input A and output X equal to A bar.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="20" y="172" class="t" font-weight="550">(a) switch circuit</text><text x="300" y="172" class="t" font-weight="550">(b) circuit symbol</text><polyline points="30,88 30,45 70,45" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="70,45 77.5,51 82.5,39 87.5,51 92.5,39 97.5,51 102.5,39 110,45" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="110,45 200,45 200,83" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="200" cy="95" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="191.5" y1="86.5" x2="208.5" y2="103.5" stroke="currentColor" stroke-width="1.5"/><line x1="191.5" y1="103.5" x2="208.5" y2="86.5" stroke="currentColor" stroke-width="1.5"/><polyline points="200,107 200,145 30,145 30,98" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="17" y1="92" x2="43" y2="92" stroke="currentColor" stroke-width="1.5"/><line x1="23" y1="98" x2="37" y2="98" stroke="currentColor" stroke-width="2.5"/><text x="49" y="89" class="t sm">+</text><text x="49" y="109" class="t sm">−</text><polyline points="140,45 140,80" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="140" cy="80" r="2.5" class="ink"/><circle cx="140" cy="110" r="2.5" class="ink"/><line x1="140" y1="80" x2="127" y2="108" stroke="currentColor" stroke-width="1.5"/><polyline points="140,110 140,145" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="140" cy="45" r="2.5" class="ink"/><circle cx="140" cy="145" r="2.5" class="ink"/><text x="158" y="96" class="t">A</text><text x="90" y="28" class="t" text-anchor="middle">R</text><path d="M380,70 L422,88 L380,106 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="426" cy="88" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="358" y1="88" x2="380" y2="88" stroke="currentColor" stroke-width="1.5"/><line x1="430" y1="88" x2="452" y2="88" stroke="currentColor" stroke-width="1.5"/><text x="352" y="92" class="t" text-anchor="end">A</text><text x="460" y="92" class="t">X = </text><text x="488" y="92.0" class="t"><tspan text-decoration="overline">A</tspan></text>
+</svg>

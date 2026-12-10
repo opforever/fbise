@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15.6 537.6 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Velocity triangle: V_N=10 , V_E=5 , resultant V and the angle \theta from north.">
+<title>Velocity triangle: V_N=10 , V_E=5 , resultant V and the angle \theta from north.</title>
+<desc>Right triangle with a vertical side V_N of 10 km/h pointing north, a horizontal side V_E of 5 km/h pointing east, the hypotenuse V as the resultant and the angle theta between V_N and V.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u03-pp25D-boat-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs><line x1="140" y1="220" x2="140" y2="72" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u03-pp25D-boat-ar)"/><line x1="140" y1="70" x2="213" y2="70" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u03-pp25D-boat-ar)" stroke-dasharray="0"/><line x1="140" y1="220" x2="213" y2="72" class="ac" stroke-width="2.5" marker-end="url(#p11u03-pp25D-boat-ar)"/><path d="M140 86 L156 86 L156 70" fill="none" stroke="currentColor" stroke-width="1"/><path d="M140 180 A40 40 0 0 1 157.9 184.2" fill="none" stroke="currentColor" stroke-width="1"/><text class="t" x="128" y="150" text-anchor="end">V_N = 10 km/h</text><text class="t" x="176" y="56" text-anchor="middle">V_E = 5 km/h</text><text class="t" x="196" y="160">V</text><text class="t" x="144" y="168">θ</text><text class="t sm mu" x="140" y="244" text-anchor="middle">start</text><text class="t sm mu" x="140" y="40" text-anchor="middle">north</text>
+</svg>

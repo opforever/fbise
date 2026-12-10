@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -11.4 537.6 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.4: A small positive test charge q placed near an object carrying a much larger positive charge Q experiences an electric field \vec E established by the source charge Q . The test charge is assumed so small that the field of the source charge is unaffected by its presence.">
+<title>Figure 10.4: A small positive test charge q placed near an object carrying a much larger positive charge Q experiences an electric field \vec E established by the source charge Q . The test charge is assumed so small that the field of the source charge is unaffected by its presence.</title>
+<desc>A large charged sphere labelled source charge Q on the left, and a small positive test charge q on the right with an arrow labelled E pointing away from the source.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u10-ef-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><circle cx="130" cy="100" r="52" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="108" y="80.5" class="t" text-anchor="middle">+</text><text x="132" y="76.5" class="t" text-anchor="middle">+</text><text x="152" y="90.5" class="t" text-anchor="middle">+</text><text x="100" y="106.5" class="t" text-anchor="middle">+</text><text x="126" y="102.5" class="t" text-anchor="middle">+</text><text x="150" y="116.5" class="t" text-anchor="middle">+</text><text x="112" y="130.5" class="t" text-anchor="middle">+</text><text x="136" y="134.5" class="t" text-anchor="middle">+</text><text x="130" y="176" class="t" text-anchor="middle">Source charge Q</text><circle cx="350" cy="100" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="350" y="104.5" class="t" text-anchor="middle">+</text><text x="350" y="140" class="t" text-anchor="middle">Test charge q</text><line x1="366" y1="100" x2="430" y2="100" class="ac" stroke-width="1.5" marker-end="url(#p11u10-ef-a)"/><text x="398" y="88" class="t ac" text-anchor="middle">E</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -8.4 604.8 156.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 5.30: Principle of an MRI scanner">
+<title>Figure 5.30: Principle of an MRI scanner</title>
+<desc>Four boxes show the chain of an MRI scan: a giant magnet, radio waves into the body, a receiver that detects signals, and a computer that builds the image.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u05-f10-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="12" y="14" width="112" height="74" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="68" y="38" class="t" text-anchor="middle">Giant magnet</text><text x="68" y="58" class="t sm" text-anchor="middle">strong field</text><text x="68" y="74" class="t sm" text-anchor="middle">around patient</text><rect x="146" y="14" width="112" height="74" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="202" y="38" class="t" text-anchor="middle">Radio waves</text><text x="202" y="58" class="t sm" text-anchor="middle">sent into</text><text x="202" y="74" class="t sm" text-anchor="middle">the body</text><rect x="280" y="14" width="112" height="74" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="336" y="38" class="t" text-anchor="middle">Receiver</text><text x="336" y="58" class="t sm" text-anchor="middle">detects signals</text><text x="336" y="74" class="t sm" text-anchor="middle">from tissues</text><rect x="414" y="14" width="112" height="74" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="470" y="38" class="t" text-anchor="middle">Computer</text><text x="470" y="58" class="t sm" text-anchor="middle">builds a detailed</text><text x="470" y="74" class="t sm" text-anchor="middle">image</text><line x1="128" y1="51" x2="144" y2="51" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u05-f10-arr)"/><line x1="262" y1="51" x2="278" y2="51" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u05-f10-arr)"/><line x1="396" y1="51" x2="412" y2="51" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u05-f10-arr)"/><text x="270" y="128" class="t sm" text-anchor="middle">The patient lies inside the magnet on a moveable bed.</text>
+</svg>

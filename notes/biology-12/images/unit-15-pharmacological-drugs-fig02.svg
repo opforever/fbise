@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -14.64 604.8 273.28" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The four parts of preclinical development. Lead compounds are tested in all four ways before any human receives them.">
+<title>The four parts of preclinical development. Lead compounds are tested in all four ways before any human receives them.</title>
+<desc>A box of lead compounds with arrows to four boxes: in vitro studies, in vivo studies, toxicology studies and formulation development, each with its purpose.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u15-pre-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="12" y="100" width="104" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="64.0" y="119.0" class="t" text-anchor="middle">Lead</text><text x="64.0" y="136.0" class="t" text-anchor="middle">compounds</text><line x1="116" y1="123" x2="172" y2="35" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u15-pre-a)"/><rect x="174" y="12" width="354" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="190" y="31" class="t" text-anchor="start">In vitro studies</text><text x="190" y="48" class="t sm" text-anchor="start">In a laboratory: effects on cells and biological systems</text><line x1="116" y1="123" x2="172" y2="93" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u15-pre-a)"/><rect x="174" y="70" width="354" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="190" y="89" class="t" text-anchor="start">In vivo studies</text><text x="190" y="106" class="t sm" text-anchor="start">In animal models: safety, efficacy, pharmacokinetics</text><line x1="116" y1="123" x2="172" y2="151" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u15-pre-a)"/><rect x="174" y="128" width="354" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="190" y="147" class="t" text-anchor="start">Toxicology studies</text><text x="190" y="164" class="t sm" text-anchor="start">Potential toxicology and side effects</text><line x1="116" y1="123" x2="172" y2="209" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u15-pre-a)"/><rect x="174" y="186" width="354" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="190" y="205" class="t" text-anchor="start">Formulation development</text><text x="190" y="222" class="t sm" text-anchor="start">Drug formulation for stability, delivery and dosage</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12 582.4 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.7: Experimental demonstration of thermal expansion in solids. The heated rod expands lengthways (coloured arrow) and presses on the bolt until the bolt snaps.">
+<title>Figure 11.7: Experimental demonstration of thermal expansion in solids. The heated rod expands lengthways (coloured arrow) and presses on the bolt until the bolt snaps.</title>
+<desc>A metal rod held horizontally between two posts on stands with a bolt and nut at its right end and a Bunsen burner under it</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u11-demo-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="40" y="168" width="440" height="8" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="50" y="70" width="16" height="98" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="454" y="70" width="16" height="98" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="66" y="100" width="340" height="18" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="406" y="104" width="48" height="10" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="436" y="96" width="10" height="26" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="160" y1="118" x2="160" y2="168" stroke="currentColor" stroke-width="1.5"/><line x1="320" y1="118" x2="320" y2="168" stroke="currentColor" stroke-width="1.5"/><path d="M226,168 L232,142 L248,142 L254,168 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M240,140 C232,130 238,126 240,120 C242,126 248,130 240,140 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="290" y1="86" x2="392" y2="86" class="ac" stroke-width="1.5" marker-end="url(#p10u11-demo-a)"/><text x="205" y="76" class="t ac">expansion pushes on the bolt</text><line x1="400" y1="44" x2="430" y2="96" class="mu" stroke-width="1"/><text x="330" y="38" class="t">metal bolt and nut</text><text x="96" y="92" class="t">metal rod</text><text x="150" y="150" class="t" text-anchor="end">stand</text><text x="262" y="162" class="t">Bunsen burner</text>
+</svg>

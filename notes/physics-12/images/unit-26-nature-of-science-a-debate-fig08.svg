@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-58.8 -21 537.6 392" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The ball leaves P horizontally with speed v . In time t it would reach Q along the tangent, but it falls \tfrac12gt^2 . The Earth&#x27;s surface drops by h=\mathrm{SQ} below the tangent, and \mathrm{OQ}=R+h .">
+<title>The ball leaves P horizontally with speed v . In time t it would reach Q along the tangent, but it falls \tfrac12gt^2 . The Earth&#x27;s surface drops by h=\mathrm{SQ} below the tangent, and \mathrm{OQ}=R+h .</title>
+<desc>Geometry: Earth centre O, radius OP, tangent PQ of length vt, point S on the surface below Q, drop h between S and Q</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u26-q13d-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="u26-q13d-arra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><path d="M60,128.8 A210,210 0 0,1 322.8,275.6" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="40" y="300" class="t mu">Earth</text><circle cx="120" cy="330" r="3.5" class="ink"/><text x="102" y="334" class="t">O</text><line x1="120" y1="330" x2="120" y2="120" stroke="currentColor" stroke-width="1"/><text x="102" y="225" class="t">R</text><line x1="120" y1="330" x2="330" y2="120" stroke="currentColor" stroke-width="1"/><text x="200" y="224" class="t" text-anchor="end">R + h</text><line x1="120" y1="120" x2="330" y2="120" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 4"/><text x="201" y="110" class="t">x = vt (tangent)</text><path d="M120,134 L134,134 L134,120" fill="none" stroke="currentColor" stroke-width="1"/><line x1="268.5" y1="181.5" x2="330" y2="120" class="ac" stroke-width="2.5"/><text x="307" y="163" class="t ac">h</text><path d="M120,120 Q220,120 268.5,181.5" fill="none" class="ac" stroke-width="1.5" stroke-dasharray="4 3"/><circle cx="120" cy="120" r="6" class="acf"/><line x1="128" y1="94" x2="180" y2="94" stroke="currentColor" stroke-width="1.5" marker-end="url(#u26-q13d-arr)"/><text x="186" y="98" class="t">v</text><text x="104" y="114" class="t">P</text><text x="336" y="118" class="t">Q</text><circle cx="268.5" cy="181.5" r="3" class="ink"/><text x="272" y="206" class="t">S</text><text x="135" y="165" class="t sm ac">ball falls ½gt²</text>
+</svg>

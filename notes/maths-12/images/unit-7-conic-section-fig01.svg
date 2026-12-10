@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -18 537.6 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A right circular cone: vertex O, axis O A , radius A P and generator O P .">
+<title>A right circular cone: vertex O, axis O A , radius A P and generator O P .</title>
+<desc>A right circular cone with vertex O at the bottom, base circle with centre A, points P and Q on the circle, the axis OA and the generator OP.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="u7-cone-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<ellipse cx="240" cy="70" rx="130" ry="26" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="110" y1="70" x2="240" y2="270" stroke="currentColor" stroke-width="1.5"/>
+<line x1="370" y1="70" x2="240" y2="270" class="ac" stroke-width="2.5"/>
+<line x1="240" y1="270" x2="240" y2="22" stroke="currentColor" stroke-width="1" stroke-dasharray="5 4" marker-end="url(#u7-cone-arr)"/>
+<line x1="240" y1="70" x2="370" y2="70" stroke="currentColor" stroke-width="1"/>
+<circle cx="240" cy="70" r="3" class="ink"/><circle cx="370" cy="70" r="3" class="ink"/><circle cx="110" cy="70" r="3" class="ink"/><circle cx="240" cy="270" r="3" class="ink"/>
+<text x="246" y="62" class="t">A</text>
+<text x="378" y="66" class="t">P</text>
+<text x="88" y="66" class="t">Q</text>
+<text x="232" y="292" class="t">O</text>
+<text x="252" y="286" class="t sm mu">vertex</text>
+<text x="310" y="180" class="t ac">generator OP</text>
+<text x="248" y="160" class="t sm mu">axis OA</text>
+<text x="290" y="63" class="t sm mu">radius AP</text>
+
+</svg>

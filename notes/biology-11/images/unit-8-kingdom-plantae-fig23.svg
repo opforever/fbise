@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -14.16 604.8 264.32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A flower of the Brassicaceae seen from above (four petals in a cross, the cruciform arrangement, alternating with four sepals) and a silique, the long slender fruit that contains seeds.">
+<title>A flower of the Brassicaceae seen from above (four petals in a cross, the cruciform arrangement, alternating with four sepals) and a silique, the long slender fruit that contains seeds.</title>
+<desc>Left: top view of a flower with four petals arranged as a cross and four small sepals between them. Right: a long slender pod, the silique, with seeds in two rows.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u08-brass-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><ellipse cx="100" cy="90" rx="6" ry="11" fill="none" stroke="currentColor" stroke-width="1"/><ellipse cx="140" cy="90" rx="6" ry="11" fill="none" stroke="currentColor" stroke-width="1"/><ellipse cx="100" cy="130" rx="6" ry="11" fill="none" stroke="currentColor" stroke-width="1"/><ellipse cx="140" cy="130" rx="6" ry="11" fill="none" stroke="currentColor" stroke-width="1"/><ellipse cx="120" cy="80" rx="13" ry="22" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="120" cy="140" rx="13" ry="22" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="90" cy="110" rx="22" ry="13" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="150" cy="110" rx="22" ry="13" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="120" cy="110" rx="7" ry="7" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="120" cy="110" r="2" class="ink"/><text x="120" y="22" class="t sm mu" text-anchor="middle">Flower seen from above</text><line x1="156" y1="102" x2="196" y2="56" class="mu" stroke-width="1"/><text x="202" y="56" class="t" text-anchor="start">Petal (four petals in a</text><text x="202" y="71" class="t" text-anchor="start">cross-like arrangement)</text><line x1="142" y1="88" x2="196" y2="132" class="mu" stroke-width="1"/><text x="202" y="136" class="t" text-anchor="start">Sepal</text><rect x="280" y="176" width="220" height="22" rx="11" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="292" y1="187" x2="488" y2="187" stroke="currentColor" stroke-width="1"/><ellipse cx="304" cy="181" rx="4" ry="4" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="326" cy="193" rx="4" ry="4" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="348" cy="181" rx="4" ry="4" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="370" cy="193" rx="4" ry="4" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="392" cy="181" rx="4" ry="4" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="414" cy="193" rx="4" ry="4" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="436" cy="181" rx="4" ry="4" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="458" cy="193" rx="4" ry="4" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="480" cy="181" rx="4" ry="4" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M500,187 L514,187" stroke="currentColor" fill="none" stroke-width="1.5"/><line x1="440" y1="176" x2="440" y2="152" class="mu" stroke-width="1"/><text x="440" y="144" class="t" text-anchor="middle">Silique (long, slender fruit)</text><line x1="348" y1="193" x2="348" y2="214" class="mu" stroke-width="1"/><text x="348" y="228" class="t" text-anchor="middle">Seeds</text>
+</svg>

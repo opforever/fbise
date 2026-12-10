@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -11.4 537.6 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shapes of the px and py orbitals (dumbbells along the x and y axes) and the dz² orbital (two lobes along the z axis with a ring around the nucleus).">
+<title>Shapes of the px and py orbitals (dumbbells along the x and y axes) and the dz² orbital (two lobes along the z axis with a ring around the nucleus).</title>
+<desc>Three drawings: a dumbbell along the x axis labelled px, a dumbbell along the y axis labelled py, and two lobes along the z axis with a ring in the xy plane labelled dz squared.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="0" y1="90" x2="160" y2="90" class="mu" stroke-width="1"/><line x1="80" y1="20" x2="80" y2="160" class="mu" stroke-width="1"/><text x="168" y="94" class="t sm mu" text-anchor="middle">x</text><text x="80" y="15" class="t sm mu" text-anchor="middle">y</text><path d="M0,0 C 12.4,-22 62,-22 62,0 C 62,22 12.4,22 0,0 Z" class="soft" stroke="currentColor" stroke-width="1.5" transform="translate(80,90) rotate(0)"/><path d="M0,0 C 12.4,-22 62,-22 62,0 C 62,22 12.4,22 0,0 Z" class="soft" stroke="currentColor" stroke-width="1.5" transform="translate(80,90) rotate(180)"/><text x="80" y="178" class="t" text-anchor="middle">px</text><line x1="160" y1="90" x2="320" y2="90" class="mu" stroke-width="1"/><line x1="240" y1="20" x2="240" y2="160" class="mu" stroke-width="1"/><text x="328" y="94" class="t sm mu" text-anchor="middle">x</text><text x="240" y="15" class="t sm mu" text-anchor="middle">y</text><path d="M0,0 C 12.4,-22 62,-22 62,0 C 62,22 12.4,22 0,0 Z" class="soft" stroke="currentColor" stroke-width="1.5" transform="translate(240,90) rotate(-90)"/><path d="M0,0 C 12.4,-22 62,-22 62,0 C 62,22 12.4,22 0,0 Z" class="soft" stroke="currentColor" stroke-width="1.5" transform="translate(240,90) rotate(90)"/><text x="240" y="178" class="t" text-anchor="middle">py</text><line x1="400" y1="20" x2="400" y2="160" class="mu" stroke-width="1"/><text x="400" y="14" class="t sm mu" text-anchor="middle">z</text><ellipse cx="400" cy="90" rx="30" ry="9" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M0,0 C 10.4,-17 52,-17 52,0 C 52,17 10.4,17 0,0 Z" class="soft" stroke="currentColor" stroke-width="1.5" transform="translate(400,84) rotate(-90)"/><path d="M0,0 C 10.4,-17 52,-17 52,0 C 52,17 10.4,17 0,0 Z" class="soft" stroke="currentColor" stroke-width="1.5" transform="translate(400,96) rotate(90)"/><text x="400" y="178" class="t" text-anchor="middle">dz²</text>
+</svg>

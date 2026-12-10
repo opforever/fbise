@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="P ( a , b ) and its mirror image P ′ ( − a , b ) in the y -axis. ∠ R O P ′ = θ and ∠ R O P = ∠ R ′ O P ′ = 18 0 ∘ − θ .">
+<title>P ( a , b ) and its mirror image P ′ ( − a , b ) in the y -axis. ∠ R O P ′ = θ and ∠ R O P = ∠ R ′ O P ′ = 18 0 ∘ − θ .</title>
+<desc>Unit circle with P in the first quadrant and its reflection P-prime in the second quadrant, angles theta and 180 minus theta marked.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="130" y1="130" x2="400" y2="130" stroke="currentColor" class="mu" stroke-width="1"/><line x1="260" y1="8" x2="260" y2="245" stroke="currentColor" class="mu" stroke-width="1"/><circle cx="260" cy="130" r="100" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="260" y1="130" x2="317.35764363510464" y2="48.08479557110083" stroke="currentColor" stroke-width="1.5"/><line x1="260" y1="130" x2="202.6423563648954" y2="48.08479557110083" stroke="currentColor" class="ac" stroke-width="1.5"/><line x1="202.6423563648954" y1="48.08479557110083" x2="317.35764363510464" y2="48.08479557110083" stroke="currentColor" class="mu" stroke-width="1" stroke-dasharray="4 3"/><path d="M284.0,130.0 A24,24 0 0 0 246.2,110.3" fill="none" stroke="currentColor" class="ac" stroke-width="1.5"/><path d="M240.5,102.1 A34,34 0 0 0 226.0,130.0" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="271" y="97" class="t ac" text-anchor="middle">θ</text><text x="204" y="106" class="t sm" text-anchor="middle">180° − θ</text><text x="325.35764363510464" y="42.08479557110083" class="t" text-anchor="start">P(a, b)</text><text x="194.6423563648954" y="42.08479557110083" class="t" text-anchor="end">P′(−a, b)</text><text x="368" y="148" class="t" text-anchor="start">R(1, 0)</text><text x="152" y="148" class="t" text-anchor="end">R′(−1, 0)</text><text x="268" y="146" class="t" text-anchor="start">O</text><text x="398" y="124" class="t" text-anchor="end">x</text><text x="268" y="20" class="t" text-anchor="start">y</text>
+</svg>

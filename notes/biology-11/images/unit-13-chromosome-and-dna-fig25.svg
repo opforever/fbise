@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -13.32 604.8 248.64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 13.23: Termination of translation. A release factor recognises the stop codon at the A site, the polypeptide (accent) is released and the ribosome falls apart into its two subunits.">
+<title>Figure 13.23: Termination of translation. A release factor recognises the stop codon at the A site, the polypeptide (accent) is released and the ribosome falls apart into its two subunits.</title>
+<desc>Three panels. 1: the ribosome has a stop codon at the A site and a release factor bound there. 2: the finished polypeptide is released. 3: the large and small ribosomal subunits separate from the mRNA and the tRNA is released.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u13-te" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="100" y="18" class="t" text-anchor="middle">1  Stop codon at A site</text><text x="270" y="18" class="t" text-anchor="middle">2  Polypeptide released</text><text x="440" y="18" class="t" text-anchor="middle">3  Subunits separate</text><path d="M42,144 A58,24 0 0 0 158,144 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M42,136 A58,52 0 0 1 158,136 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="28" y1="140" x2="172" y2="140" stroke="currentColor" stroke-width="2.5"/><rect x="91" y="100" width="18" height="32" rx="8" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="100" cy="92" r="5" class="acf"/><circle cx="100" cy="88" r="4" class="acf"/><circle cx="91" cy="80" r="4" class="acf"/><circle cx="82" cy="72" r="4" class="acf"/><circle cx="73" cy="64" r="4" class="acf"/><ellipse cx="138" cy="118" rx="13" ry="22" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="154" y="74" class="t sm">release factor</text><line x1="152" y1="78" x2="140" y2="98" class="mu" stroke-width="1"/><text x="138" y="162" class="t sm" text-anchor="middle">stop codon</text><path d="M212,144 A58,24 0 0 0 328,144 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M212,136 A58,52 0 0 1 328,136 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="198" y1="140" x2="342" y2="140" stroke="currentColor" stroke-width="2.5"/><rect x="261" y="100" width="18" height="32" rx="8" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="308" cy="118" rx="13" ry="22" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="250" cy="60" r="4" class="acf"/><circle cx="259" cy="52" r="4" class="acf"/><circle cx="268" cy="44" r="4" class="acf"/><circle cx="277" cy="36" r="4" class="acf"/><text x="292" y="44" class="t sm">free polypeptide</text><path d="M382,106 A58,52 0 0 1 498,106 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M382,176 A58,24 0 0 0 498,176 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="368" y1="148" x2="512" y2="148" stroke="currentColor" stroke-width="2.5"/><text x="440" y="210" class="t sm" text-anchor="middle">mRNA and tRNA released</text><text x="100" y="196" class="t sm" text-anchor="middle">release factor recognises</text><text x="100" y="210" class="t sm" text-anchor="middle">UAG, UAA or UGA</text><text x="270" y="196" class="t sm" text-anchor="middle">chain leaves the tRNA</text><text x="270" y="210" class="t sm" text-anchor="middle">(no tRNA fits a stop codon)</text>
+</svg>

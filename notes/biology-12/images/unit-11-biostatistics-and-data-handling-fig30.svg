@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.28 582.4 266.56" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The three kinds of variable: the independent variable is changed and affects the dependent variable, while the controlled variables are held constant.">
+<title>The three kinds of variable: the independent variable is changed and affects the dependent variable, while the controlled variables are held constant.</title>
+<desc>Two boxes, independent variable on the left and dependent variable on the right, joined by an arrow labelled affects. A box below lists the controlled variables kept constant for both.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u11-long8-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="14" y="14" width="200" height="84" rx="8" fill="none" stroke="currentColor" stroke-width="2.5"/><text x="114" y="36" class="t ac" text-anchor="middle">Independent variable</text><text x="114" y="56" class="t sm" text-anchor="middle">the cause, changed by</text><text x="114" y="72" class="t sm" text-anchor="middle">the experimenter</text><text x="114" y="88" class="t sm" text-anchor="middle">e.g. light intensity</text><rect x="306" y="14" width="200" height="84" rx="8" fill="none" stroke="currentColor" stroke-width="2.5"/><text x="406" y="36" class="t ac" text-anchor="middle">Dependent variable</text><text x="406" y="56" class="t sm" text-anchor="middle">the effect, measured</text><text x="406" y="72" class="t sm" text-anchor="middle">by the experimenter</text><text x="406" y="88" class="t sm" text-anchor="middle">e.g. plant height (cm)</text><line x1="214" y1="56" x2="302" y2="56" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u11-long8-arr)"/><text x="258" y="46" class="t sm" text-anchor="middle">affects</text><rect x="60" y="140" width="400" height="84" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="162" class="t" text-anchor="middle">Controlled (constant) variables</text><text x="260" y="182" class="t sm" text-anchor="middle">kept the same in every group so that they do not</text><text x="260" y="198" class="t sm" text-anchor="middle">influence the result</text><text x="260" y="214" class="t sm" text-anchor="middle">e.g. water, temperature, soil, type of plant</text><line x1="140" y1="140" x2="140" y2="98" class="mu" stroke-width="1"/><line x1="380" y1="140" x2="380" y2="98" class="mu" stroke-width="1"/><text x="258" y="126" class="t sm" text-anchor="middle">held constant for both</text>
+</svg>

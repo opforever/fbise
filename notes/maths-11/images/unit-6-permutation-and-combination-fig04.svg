@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -13.8 537.6 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 6.2: Objects a,b,c,d placed round a circle. Turning the circle gives abcd , bcda , cdab and dabc , which are all the same arrangement because the position of each object relative to the others does not change.">
+<title>Figure 6.2: Objects a,b,c,d placed round a circle. Turning the circle gives abcd , bcda , cdab and dabc , which are all the same arrangement because the position of each object relative to the others does not change.</title>
+<desc>A circle with four points labelled a at the bottom, b on the right, c at the top and d on the left.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="240" cy="115" r="75" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="240" cy="40" r="4" class="ink"/><circle cx="315" cy="115" r="4" class="ink"/><circle cx="240" cy="190" r="4" class="ink"/><circle cx="165" cy="115" r="4" class="ink"/><text x="240" y="28" class="t" text-anchor="middle">c</text><text x="327" y="120" class="t" text-anchor="start">b</text><text x="240" y="214" class="t" text-anchor="middle">a</text><text x="153" y="120" class="t" text-anchor="end">d</text>
+</svg>

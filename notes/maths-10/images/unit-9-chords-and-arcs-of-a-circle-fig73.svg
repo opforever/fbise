@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -12.6 537.6 235.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The semicircular arch has arc length 44 m. The road is the diameter (accent) below it.">
+<title>The semicircular arch has arc length 44 m. The road is the diameter (accent) below it.</title>
+<desc>Semicircular arch of arc length 44 metres with the straight road along its diameter.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M360,160 A120,120 0 0 0 120,160" fill="none" class="ac" stroke-width="2.5"/><line x1="120" y1="160" x2="360" y2="160" class="ac" stroke-width="2.5"/><circle cx="240" cy="160" r="3" class="ink"/><text x="240" y="32" class="t sm" text-anchor="middle">arc = 44 m</text><text x="240" y="178" class="t sm ac" text-anchor="middle">road (diameter)</text><text x="256" y="120" class="t sm mu" text-anchor="start">r</text><line x1="240" y1="160" x2="300" y2="56.1" class="mu" stroke-width="1"/>
+</svg>

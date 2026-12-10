@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15 604.8 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DDoS attack">
+<title>DDoS attack</title>
+<desc>Attacker controls infected computers that flood a target server.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u6-lq3-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="u6-lq3-arra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="12" y="100" width="100" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="62" y="122" text-anchor="middle" class="t">Attacker</text><text x="62" y="138" text-anchor="middle" class="t sm mu">controls bots</text><rect x="200" y="30" width="120" height="36" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="52.5" text-anchor="middle" class="t">Infected PC 1</text><line x1="113" y1="125" x2="198" y2="48" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#u6-lq3-arr)"/><line x1="321" y1="48" x2="416" y2="107" stroke="currentColor" class="ac" stroke-width="1.5" marker-end="url(#u6-lq3-arra)"/><rect x="200" y="80" width="120" height="36" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="102.5" text-anchor="middle" class="t">Infected PC 2</text><line x1="113" y1="125" x2="198" y2="98" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#u6-lq3-arr)"/><line x1="321" y1="98" x2="416" y2="119" stroke="currentColor" class="ac" stroke-width="1.5" marker-end="url(#u6-lq3-arra)"/><rect x="200" y="130" width="120" height="36" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="152.5" text-anchor="middle" class="t">Infected PC 3</text><line x1="113" y1="125" x2="198" y2="148" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#u6-lq3-arr)"/><line x1="321" y1="148" x2="416" y2="131" stroke="currentColor" class="ac" stroke-width="1.5" marker-end="url(#u6-lq3-arra)"/><rect x="200" y="180" width="120" height="36" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="202.5" text-anchor="middle" class="t">Infected PC 4</text><line x1="113" y1="125" x2="198" y2="198" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#u6-lq3-arr)"/><line x1="321" y1="198" x2="416" y2="143" stroke="currentColor" class="ac" stroke-width="1.5" marker-end="url(#u6-lq3-arra)"/><rect x="418" y="95" width="110" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="473" y="122" text-anchor="middle" class="t">Target server</text><text x="473" y="138" text-anchor="middle" class="t sm mu">overloaded</text><text x="200" y="238" class="t sm mu">Botnet (many infected computers)</text><text x="330" y="30" class="t sm ac">flood of fake requests</text>
+</svg>

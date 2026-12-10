@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12.9 582.4 240.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.17: the three cases of the proof of Theorem 10.7. The angle x at F and the angle 2x at the centre are marked.">
+<title>Figure 10.17: the three cases of the proof of Theorem 10.7. The angle x at F and the angle 2x at the centre are marked.</title>
+<desc>Three circles with centre O, each with a chord CD and a point F on the circle joined to C and D. In panel (a) the line FC passes through O. In panel (b) the line FH through O lies between FC and FD. In panel (c) the line FH through O lies outside the angle CFD. In each panel the angle at F is marked and the angle at O on the same chord is marked.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<circle cx="90" cy="100" r="60" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="60" y1="152" x2="120" y2="48" stroke="currentColor" stroke-width="1.5"/>
+<line x1="60" y1="152" x2="146.4" y2="120.5" stroke="currentColor" stroke-width="1.5"/>
+<line x1="90" y1="100" x2="120" y2="48" class="mu" stroke-width="1"/>
+<line x1="90" y1="100" x2="146.4" y2="120.5" class="mu" stroke-width="1"/>
+<circle cx="90" cy="100" r="3" class="ink"/>
+<circle cx="60" cy="152" r="3" class="ink"/>
+<circle cx="120" cy="48" r="3" class="ink"/>
+<circle cx="146.4" cy="120.5" r="3" class="ink"/>
+<text x="82.2" y="100" class="t" text-anchor="end">O</text>
+<text x="55" y="165.1" class="t" text-anchor="end">F</text>
+<text x="125" y="43.9" class="t" text-anchor="start">C</text>
+<text x="155.8" y="128.4" class="t" text-anchor="start">D</text>
+<text x="90" y="190" class="t" text-anchor="middle">(a)</text>
+<path d="M80.7,144.4 A22,22 0 0 0 71,132.9" fill="none" class="ac" stroke-width="1"/>
+<text x="86" y="134.1" class="t ac" text-anchor="start">x</text>
+<path d="M108.8,106.8 A20,20 0 0 0 100,82.7" fill="none" class="ac" stroke-width="1"/>
+<text x="123.8" y="91.7" class="t ac" text-anchor="start">2x</text>
+<circle cx="260" cy="100" r="60" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="260" y1="160" x2="306" y2="61.4" stroke="currentColor" stroke-width="1.5"/>
+<line x1="260" y1="160" x2="214" y2="61.4" stroke="currentColor" stroke-width="1.5"/>
+<line x1="260" y1="100" x2="306" y2="61.4" class="mu" stroke-width="1"/>
+<line x1="260" y1="100" x2="214" y2="61.4" class="mu" stroke-width="1"/>
+<line x1="260" y1="160" x2="260" y2="40" class="mu" stroke-width="1"/>
+<circle cx="260" cy="40" r="3" class="ink"/>
+<text x="260" y="34.5" class="t" text-anchor="middle">H</text>
+<circle cx="260" cy="100" r="3" class="ink"/>
+<circle cx="260" cy="160" r="3" class="ink"/>
+<circle cx="306" cy="61.4" r="3" class="ink"/>
+<circle cx="214" cy="61.4" r="3" class="ink"/>
+<text x="269" y="104.5" class="t" text-anchor="start">O</text>
+<text x="260" y="174.5" class="t" text-anchor="middle">F</text>
+<text x="313.6" y="59.5" class="t" text-anchor="start">C</text>
+<text x="206.4" y="59.5" class="t" text-anchor="end">D</text>
+<text x="260" y="190" class="t" text-anchor="middle">(b)</text>
+<path d="M269.3,140.1 A22,22 0 0 0 250.7,140.1" fill="none" class="ac" stroke-width="1"/>
+<text x="260" y="130" class="t ac" text-anchor="middle">x</text>
+<path d="M278.4,84.6 A24,24 0 0 0 241.6,84.6" fill="none" class="ac" stroke-width="1"/>
+<circle cx="430" cy="100" r="60" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="378" y1="130" x2="409.5" y2="156.4" stroke="currentColor" stroke-width="1.5"/>
+<line x1="378" y1="130" x2="450.5" y2="156.4" stroke="currentColor" stroke-width="1.5"/>
+<line x1="430" y1="100" x2="409.5" y2="156.4" class="mu" stroke-width="1"/>
+<line x1="430" y1="100" x2="450.5" y2="156.4" class="mu" stroke-width="1"/>
+<line x1="378" y1="130" x2="482" y2="70" class="mu" stroke-width="1"/>
+<circle cx="482" cy="70" r="3" class="ink"/>
+<text x="490.6" y="69.5" class="t" text-anchor="start">H</text>
+<circle cx="430" cy="100" r="3" class="ink"/>
+<circle cx="378" cy="130" r="3" class="ink"/>
+<circle cx="409.5" cy="156.4" r="3" class="ink"/>
+<circle cx="450.5" cy="156.4" r="3" class="ink"/>
+<text x="439" y="104.5" class="t" text-anchor="start">O</text>
+<text x="369.4" y="139.5" class="t" text-anchor="end">F</text>
+<text x="406.1" y="170.3" class="t" text-anchor="end">C</text>
+<text x="453.9" y="170.3" class="t" text-anchor="start">D</text>
+<text x="430" y="190" class="t" text-anchor="middle">(c)</text>
+<path d="M401,149.3 A30,30 0 0 0 406.2,140.3" fill="none" class="ac" stroke-width="1"/>
+<text x="416.1" y="156" class="t ac" text-anchor="start">x</text>
+<path d="M421.1,124.4 A26,26 0 0 0 438.9,124.4" fill="none" class="ac" stroke-width="1"/>
+
+</svg>

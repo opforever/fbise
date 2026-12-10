@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -12.9 537.6 240.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3.23: the unit vectors \hat u=\overrightarrow{OP} and \hat v=\overrightarrow{OQ} ; the angle between them is \alpha-\beta .">
+<title>Figure 3.23: the unit vectors \hat u=\overrightarrow{OP} and \hat v=\overrightarrow{OQ} ; the angle between them is \alpha-\beta .</title>
+<desc>Two unit vectors in the plane at angles alpha and beta from the x-axis; the angle between them is alpha minus beta.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="m11u03-cosab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="m11u03-cosabc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="40" y1="170" x2="300" y2="170" class="mu" stroke="currentColor" stroke-width="1"/><line x1="100" y1="200" x2="100" y2="20" class="mu" stroke="currentColor" stroke-width="1"/><line x1="100" y1="170" x2="144.46261863233696" y2="47.839959297831925" class="ac" stroke="currentColor" stroke-width="2.5" marker-end="url(#m11u03-cosabc)"/><line x1="100" y1="170" x2="217.82001231476448" y2="115.05962597370907" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u03-cosab)"/><path d="M150,170 A50,50 0 0 0 145.3,148.9" fill="none" class="mu" stroke="currentColor" stroke-width="1"/><path d="M172.5,136.2 A80,80 0 0 0 127.4,94.8" fill="none" class="mu" stroke="currentColor" stroke-width="1"/><text x="152.46261863233696" y="49.839959297831925" class="t" text-anchor="start">P(cos α, sin α)</text><text x="225.82001231476448" y="119.05962597370907" class="t" text-anchor="start">Q(cos β, sin β)</text><text x="154" y="164" class="t" text-anchor="start">β</text><text x="198" y="94" class="t" text-anchor="start">α−β</text><text x="92" y="186" class="t" text-anchor="end">O</text><text x="310" y="174" class="t" text-anchor="start">x-axis</text><text x="106" y="24" class="t" text-anchor="start">y-axis</text><text x="126" y="70" class="t" text-anchor="end" font-style="italic">u</text><text x="210" y="146" class="t" text-anchor="start" font-style="italic">v</text>
+</svg>

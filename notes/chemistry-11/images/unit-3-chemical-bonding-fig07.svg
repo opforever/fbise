@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3.3: Bond enthalpy of the hydrogen halides from HF to HI. The bond energy falls as the electronegativity difference falls.">
+<title>Figure 3.3: Bond enthalpy of the hydrogen halides from HF to HI. The bond energy falls as the electronegativity difference falls.</title>
+<desc>Bar chart of bond energies: H–F 562, H–Cl 431, H–Br 366, H–I 299 kJ per mole. The bars decrease from left to right.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="70" y1="200" x2="70" y2="40" stroke="currentColor" stroke-width="1.5"/><line x1="70" y1="200" x2="470" y2="200" stroke="currentColor" stroke-width="1.5"/><line x1="66" y1="200" x2="70" y2="200" stroke="currentColor" stroke-width="1"/><text x="62" y="204" class="t sm" text-anchor="end">0</text><line x1="66" y1="173.333" x2="70" y2="173.333" stroke="currentColor" stroke-width="1"/><text x="62" y="177.333" class="t sm" text-anchor="end">100</text><line x1="66" y1="146.667" x2="70" y2="146.667" stroke="currentColor" stroke-width="1"/><text x="62" y="150.667" class="t sm" text-anchor="end">200</text><line x1="66" y1="120" x2="70" y2="120" stroke="currentColor" stroke-width="1"/><text x="62" y="124" class="t sm" text-anchor="end">300</text><line x1="66" y1="93.3333" x2="70" y2="93.3333" stroke="currentColor" stroke-width="1"/><text x="62" y="97.3333" class="t sm" text-anchor="end">400</text><line x1="66" y1="66.6667" x2="70" y2="66.6667" stroke="currentColor" stroke-width="1"/><text x="62" y="70.6667" class="t sm" text-anchor="end">500</text><line x1="66" y1="40" x2="70" y2="40" stroke="currentColor" stroke-width="1"/><text x="62" y="44" class="t sm" text-anchor="end">600</text><rect x="95" y="50.1333" width="50" height="149.867" class="acf"/><text x="120" y="45.1333" class="t sm" text-anchor="middle">562</text><text x="120" y="217" class="t" text-anchor="middle">H–F</text><rect x="195" y="85.0667" width="50" height="114.933" class="acf"/><text x="220" y="80.0667" class="t sm" text-anchor="middle">431</text><text x="220" y="217" class="t" text-anchor="middle">H–Cl</text><rect x="295" y="102.4" width="50" height="97.6" class="acf"/><text x="320" y="97.4" class="t sm" text-anchor="middle">366</text><text x="320" y="217" class="t" text-anchor="middle">H–Br</text><rect x="395" y="120.267" width="50" height="79.7333" class="acf"/><text x="420" y="115.267" class="t sm" text-anchor="middle">299</text><text x="420" y="217" class="t" text-anchor="middle">H–I</text><text x="70" y="30" class="t sm" text-anchor="start">Bond energy / kJ mol⁻¹</text>
+</svg>

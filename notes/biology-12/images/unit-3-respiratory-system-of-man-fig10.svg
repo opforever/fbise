@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -21.6 604.8 403.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3.4: Human lungs. The right lung has three lobes and the left lung has two.">
+<title>Figure 3.4: Human lungs. The right lung has three lobes and the left lung has two.</title>
+<desc>The two lungs side by side with the trachea and bronchi between them. The right lung is divided into superior, middle and inferior lobes and the left lung into superior and inferior lobes; the hilum and the heart region are labelled.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M250,92 C204,86 168,110 160,170 C152,240 160,300 176,314 C200,326 240,322 250,308 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M161,164 C190,176 224,182 250,186" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M156,236 C190,226 224,216 250,214" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M292,92 C338,86 374,110 382,170 C390,240 382,300 366,314 C342,326 306,322 292,308 L292,262 C312,234 306,200 292,176 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M383,200 C350,196 318,190 296,184" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="264" y="20" width="14" height="86" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M264,106 L236,150 L242,156 L271,124 L300,156 L306,150 L278,106 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="166" cy="130" r="2" class="ink"/><line x1="166" y1="130" x2="146" y2="130" class="mu" stroke-width="1"/><text x="140" y="134" class="t" text-anchor="end">Superior lobe</text><circle cx="160" cy="200" r="2" class="ink"/><line x1="160" y1="200" x2="146" y2="200" class="mu" stroke-width="1"/><text x="140" y="204" class="t" text-anchor="end">Middle lobe</text><circle cx="166" cy="280" r="2" class="ink"/><line x1="166" y1="280" x2="146" y2="280" class="mu" stroke-width="1"/><text x="140" y="284" class="t" text-anchor="end">Inferior lobe</text><circle cx="372" cy="130" r="2" class="ink"/><line x1="372" y1="130" x2="396" y2="130" class="mu" stroke-width="1"/><text x="402" y="134" class="t">Superior lobe</text><circle cx="376" cy="270" r="2" class="ink"/><line x1="376" y1="270" x2="396" y2="270" class="mu" stroke-width="1"/><text x="402" y="274" class="t">Inferior lobe</text><circle cx="300" cy="120" r="2" class="ink"/><line x1="300" y1="120" x2="396" y2="80" class="mu" stroke-width="1"/><text x="402" y="84" class="t">Hilum</text><text x="206" y="44" class="t" text-anchor="middle">Right lung</text><text x="340" y="44" class="t" text-anchor="middle">Left lung</text><line x1="271" y1="250" x2="271" y2="332" class="mu" stroke-width="1"/><circle cx="271" cy="250" r="2" class="ink"/><text x="271" y="348" class="t" text-anchor="middle">Heart and mediastinum (between the lungs)</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.72 582.4 293.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The greenhouse gases in the atmosphere absorb infrared radiation from the Earth and send part of it back, so the heat is trapped near the surface.">
+<title>The greenhouse gases in the atmosphere absorb infrared radiation from the Earth and send part of it back, so the heat is trapped near the surface.</title>
+<desc>The Earth inside a dashed atmosphere. Sunlight enters from the upper left. Infrared radiation leaves the Earth upwards, and some is sent back down by the greenhouse gases in the atmosphere.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u10-long-q5-sun" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p10u10-long-q5-acc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><ellipse cx="180" cy="150" rx="105" ry="100" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 4"/><circle cx="180" cy="150" r="60" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="180" y="155" text-anchor="middle" class="t">Earth</text><line x1="25" y1="40" x2="134" y2="109" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u10-long-q5-sun)"/><text x="18" y="30" class="t">Sunlight</text><line x1="180" y1="86" x2="180" y2="40" class="ac" stroke-width="1.5" marker-end="url(#p10u10-long-q5-acc)"/><text x="170" y="36" text-anchor="end" class="t ac">Infrared out</text><line x1="236" y1="30" x2="216" y2="100" class="ac" stroke-width="1.5" marker-end="url(#p10u10-long-q5-acc)"/><text x="248" y="26" class="t ac">Sent back</text><text x="292" y="86" class="t">Greenhouse gases in the</text><text x="292" y="104" class="t">atmosphere absorb infrared</text><text x="292" y="122" class="t">and re-emit it to the Earth</text>
+</svg>

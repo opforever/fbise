@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.4 582.4 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The graph of y=f(x) encloses A_1=2 above the x -axis from a to b , A_2=3 below it from b to c , and A_3=3.5 above it from c to d .">
+<title>The graph of y=f(x) encloses A_1=2 above the x -axis from a to b , A_2=3 below it from b to c , and A_3=3.5 above it from c to d .</title>
+<desc>Curve y = f(x) forming three shaded regions with the x-axis: A1 = 2 above the axis between a and b, A2 = 3 below the axis between b and c, A3 = 3.5 above the axis between c and d.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="ex-3-6-q3-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<path d="M110,130 L110,50 C150,50 186,70 195,130 Z" class="soft" stroke="currentColor" stroke-width="1.5"/>
+<path d="M195,130 C200,215 325,215 330,130 Z" class="soft" stroke="currentColor" stroke-width="1.5"/>
+<path d="M330,130 C335,40 445,40 450,130 Z" class="soft" stroke="currentColor" stroke-width="1.5"/>
+<line x1="22" y1="130" x2="505" y2="130" stroke="currentColor" stroke-width="1.5" marker-start="url(#ex-3-6-q3-arr)" marker-end="url(#ex-3-6-q3-arr)"/>
+<line x1="60" y1="228" x2="60" y2="14" stroke="currentColor" stroke-width="1.5" marker-end="url(#ex-3-6-q3-arr)"/>
+<text x="68" y="24" class="t">y</text>
+<text x="496" y="152" class="t">x</text>
+<text x="46" y="150" class="t">0</text>
+<text x="105" y="150" class="t">a</text>
+<text x="178" y="150" class="t">b</text>
+<text x="336" y="150" class="t">c</text>
+<text x="444" y="150" class="t">d</text>
+<text x="228" y="40" class="t">y = f(x)</text>
+<text x="116" y="102" class="t">A₁ = 2</text>
+<text x="238" y="170" class="t">A₂ = 3</text>
+<text x="356" y="104" class="t">A₃ = 3.5</text>
+
+</svg>

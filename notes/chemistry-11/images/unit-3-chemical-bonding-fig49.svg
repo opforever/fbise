@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15.9 604.8 296.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3.25: A model of ice. Each oxygen atom is surrounded tetrahedrally by four hydrogen atoms: two joined to it by short covalent bonds and two joined by long hydrogen bonds (dotted, accent) from neighbouring molecules. This open arrangement makes ice less dense than water.">
+<title>Figure 3.25: A model of ice. Each oxygen atom is surrounded tetrahedrally by four hydrogen atoms: two joined to it by short covalent bonds and two joined by long hydrogen bonds (dotted, accent) from neighbouring molecules. This open arrangement makes ice less dense than water.</title>
+<desc>Five oxygen atoms drawn as circles, one in the centre and four around it, with hydrogen atoms between them. Short solid lines are O to H covalent bonds and long dotted lines are hydrogen bonds.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="245" y1="97" x2="189" y2="61" class="ac" stroke-width="1.5" stroke-dasharray="3 3"/><line x1="295" y1="97" x2="351" y2="61" class="ac" stroke-width="1.5" stroke-dasharray="3 3"/><line x1="211" y1="185" x2="261" y2="141" class="ac" stroke-width="1.5" stroke-dasharray="3 3"/><line x1="329" y1="185" x2="279" y2="141" class="ac" stroke-width="1.5" stroke-dasharray="3 3"/><line x1="270" y1="132" x2="250" y2="103" stroke="currentColor" stroke-width="1.5"/><line x1="270" y1="132" x2="290" y2="103" stroke="currentColor" stroke-width="1.5"/><line x1="180" y1="212" x2="205" y2="190" stroke="currentColor" stroke-width="1.5"/><line x1="360" y1="212" x2="335" y2="190" stroke="currentColor" stroke-width="1.5"/><circle cx="250" cy="103" r="8" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="250" y="106.5" class="t sm" text-anchor="middle">H</text><circle cx="290" cy="103" r="8" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="290" y="106.5" class="t sm" text-anchor="middle">H</text><circle cx="205" cy="190" r="8" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="205" y="193.5" class="t sm" text-anchor="middle">H</text><circle cx="335" cy="190" r="8" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="335" y="193.5" class="t sm" text-anchor="middle">H</text><circle cx="180" cy="52" r="11" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="180" y="56.5" class="t" text-anchor="middle">O</text><circle cx="360" cy="52" r="11" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="360" y="56.5" class="t" text-anchor="middle">O</text><circle cx="180" cy="212" r="11" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="180" y="216.5" class="t" text-anchor="middle">O</text><circle cx="360" cy="212" r="11" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="360" y="216.5" class="t" text-anchor="middle">O</text><circle cx="270" cy="132" r="11" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="270" y="136.5" class="t" text-anchor="middle">O</text><text x="270" y="252" class="t sm" text-anchor="middle">short O–H bonds (solid) and long hydrogen bonds (dotted, accent) around each oxygen</text>
+</svg>

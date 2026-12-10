@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -10.32 604.8 192.64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shaded regions are the pages returned.">
+<title>Shaded regions are the pages returned.</title>
+<desc>Three Venn diagrams of circles A and B: AND shades only the overlap, OR shades both circles, NOT shades A without the overlap.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M90,47.1 A44,44 0 0 1 90,120.9 A44,44 0 0 1 90,47.1 Z" class="acf"/><circle cx="66" cy="84" r="44" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="114" cy="84" r="44" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="76" y="30" class="t sm" text-anchor="end">A</text><text x="104" y="30" class="t sm" text-anchor="start">B</text><text x="90" y="158" class="t" text-anchor="middle">A AND B</text><path d="M270,47.1 A44,44 0 1 0 270,120.9 A44,44 0 1 0 270,47.1 Z" class="acf"/><circle cx="246" cy="84" r="44" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="294" cy="84" r="44" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="256" y="30" class="t sm" text-anchor="end">A</text><text x="284" y="30" class="t sm" text-anchor="start">B</text><text x="270" y="158" class="t" text-anchor="middle">A OR B</text><path d="M450,47.1 A44,44 0 1 0 450,120.9 A44,44 0 0 0 450,47.1 Z" class="acf"/><circle cx="426" cy="84" r="44" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="474" cy="84" r="44" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="436" y="30" class="t sm" text-anchor="end">A</text><text x="464" y="30" class="t sm" text-anchor="start">B</text><text x="450" y="158" class="t" text-anchor="middle">A NOT B</text>
+</svg>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.1 582.4 263.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.11: OQ and OR are tangents, RS passes through the centre P . The unknown angles are a=\angle RPQ and b=\angle PSQ .">
+<title>Figure 10.11: OQ and OR are tangents, RS passes through the centre P . The unknown angles are a=\angle RPQ and b=\angle PSQ .</title>
+<desc>A circle with centre P and a point O on the left. Tangents OR above and OQ below touch the circle with right angle marks at R and Q, and the angle at O is marked 45 degrees. A line RS passes through P to S on the circle. The angle RPQ is marked a, and the angle PSQ is marked b.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<circle cx="282.9" cy="125" r="70" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="100" y1="125" x2="256.1" y2="60.3" class="ac" stroke-width="1.5"/>
+<line x1="100" y1="125" x2="256.1" y2="189.7" class="ac" stroke-width="1.5"/>
+<line x1="256.1" y1="60.3" x2="309.7" y2="189.7" stroke="currentColor" stroke-width="1.5"/>
+<line x1="282.9" y1="125" x2="256.1" y2="189.7" stroke="currentColor" stroke-width="1.5"/>
+<line x1="256.1" y1="189.7" x2="309.7" y2="189.7" stroke="currentColor" stroke-width="1.5"/>
+<polyline points="247.8,63.8 251.3,72.1 259.6,68.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<polyline points="247.8,186.2 251.3,177.9 259.6,181.4" fill="none" stroke="currentColor" stroke-width="1"/>
+<path d="M140.7,141.8 A44,44 0 0 0 140.7,108.2" fill="none" class="ac" stroke-width="1"/>
+<text x="162" y="129" class="t sm" text-anchor="start">45°</text>
+<path d="M274.5,104.7 A22,22 0 0 0 274.5,145.3" fill="none" class="mu" stroke-width="1"/>
+<text x="248.9" y="129" class="t ac" text-anchor="end">a</text>
+<path d="M299.8,165.7 A26,26 0 0 0 283.7,189.7" fill="none" class="mu" stroke-width="1"/>
+<text x="276.4" y="171.4" class="t ac" text-anchor="end">b</text>
+<circle cx="100" cy="125" r="3" class="ink"/>
+<circle cx="282.9" cy="125" r="3" class="ink"/>
+<circle cx="256.1" cy="60.3" r="3" class="ink"/>
+<circle cx="256.1" cy="189.7" r="3" class="ink"/>
+<circle cx="309.7" cy="189.7" r="3" class="ink"/>
+<text x="90" y="129.5" class="t" text-anchor="end">O</text>
+<text x="293.9" y="129.5" class="t" text-anchor="start">P</text>
+<text x="256.1" y="52.8" class="t" text-anchor="middle">R</text>
+<text x="251.7" y="206.4" class="t" text-anchor="end">Q</text>
+<text x="318.9" y="201.9" class="t" text-anchor="start">S</text>
+
+</svg>

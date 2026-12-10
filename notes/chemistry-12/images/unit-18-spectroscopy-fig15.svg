@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -8.4 627.2 156.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="An IR spectrophotometer: a heated rod gives IR, a monochromator selects the wavenumber, the sample (e.g. between NaCl plates) absorbs, the detector measures the light left, and a computer plots the spectrum.">
+<title>An IR spectrophotometer: a heated rod gives IR, a monochromator selects the wavenumber, the sample (e.g. between NaCl plates) absorbs, the detector measures the light left, and a computer plots the spectrum.</title>
+<desc>Block diagram: IR source, monochromator, sample chamber, detector and data system</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="lq1-ins-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="10" y="24" width="92" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="56" y="54" class="t" text-anchor="middle">IR source</text><line x1="103" y1="49" x2="121" y2="49" stroke="currentColor" stroke-width="1.5" marker-end="url(#lq1-ins-arr)"/><text x="56" y="92" class="t sm mu" text-anchor="middle">heated rod</text><text x="56" y="106" class="t sm mu" text-anchor="middle">gives IR</text><rect x="122" y="24" width="92" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="168" y="46" class="t" text-anchor="middle">mono-</text><text x="168" y="63" class="t" text-anchor="middle">chromator</text><line x1="215" y1="49" x2="233" y2="49" stroke="currentColor" stroke-width="1.5" marker-end="url(#lq1-ins-arr)"/><text x="168" y="92" class="t sm mu" text-anchor="middle">selects one</text><text x="168" y="106" class="t sm mu" text-anchor="middle">wavenumber</text><rect x="234" y="24" width="92" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="280" y="46" class="t" text-anchor="middle">sample</text><text x="280" y="63" class="t" text-anchor="middle">chamber</text><line x1="327" y1="49" x2="345" y2="49" stroke="currentColor" stroke-width="1.5" marker-end="url(#lq1-ins-arr)"/><text x="280" y="92" class="t sm mu" text-anchor="middle">sample</text><text x="280" y="106" class="t sm mu" text-anchor="middle">absorbs</text><rect x="346" y="24" width="92" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="392" y="54" class="t" text-anchor="middle">detector</text><line x1="439" y1="49" x2="457" y2="49" stroke="currentColor" stroke-width="1.5" marker-end="url(#lq1-ins-arr)"/><text x="392" y="92" class="t sm mu" text-anchor="middle">measures the</text><text x="392" y="106" class="t sm mu" text-anchor="middle">light left</text><rect x="458" y="24" width="92" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="504" y="46" class="t" text-anchor="middle">data</text><text x="504" y="63" class="t" text-anchor="middle">system</text><text x="504" y="92" class="t sm mu" text-anchor="middle">plots the</text><text x="504" y="106" class="t sm mu" text-anchor="middle">spectrum</text><text x="280" y="132" class="t sm mu" text-anchor="middle">(modern instruments send all wavenumbers at once and a computer sorts them)</text>
+</svg>

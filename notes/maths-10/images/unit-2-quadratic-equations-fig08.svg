@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -17.4 582.4 324.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The rink (60 m by 30 m) with a strip of width x added along one side and one end.">
+<title>The rink (60 m by 30 m) with a strip of width x added along one side and one end.</title>
+<desc>A rectangle 60 metres by 30 metres with a strip of width x added along its right side and its bottom edge, making a larger rectangle 60 plus x by 30 plus x.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs></defs><path class="soft" d="M380 60 L430 60 L430 250 L80 250 L80 210 L380 210 Z"/><rect x="80" y="60" width="300" height="150" fill="none" stroke="currentColor" stroke-width="1.5"/><text class="t" x="230" y="140" text-anchor="middle">rink</text><text class="t sm mu" x="230" y="158" text-anchor="middle">area 1800 m²</text><text class="t" x="230" y="52" text-anchor="middle">60 m</text><text class="t" x="70" y="140" text-anchor="end">30 m</text><text class="t ac" x="405" y="140" text-anchor="middle">x</text><text class="t ac" x="230" y="235" text-anchor="middle">x</text><line class="mu" x1="80" y1="268" x2="430" y2="268" stroke-width="1"/><text class="t" x="255" y="284" text-anchor="middle">60 + x</text><line class="mu" x1="446" y1="60" x2="446" y2="250" stroke-width="1"/><text class="t" x="456" y="159">30 + x</text>
+</svg>

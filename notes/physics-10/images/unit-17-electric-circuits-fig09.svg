@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.44 582.4 250.88" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 17.6: A potential divider. The battery V is applied across the whole wire AB of resistance R = R 1 + R 2 ; the output V 2 is taken between the sliding contact C and B.">
+<title>Figure 17.6: A potential divider. The battery V is applied across the whole wire AB of resistance R = R 1 + R 2 ; the output V 2 is taken between the sliding contact C and B.</title>
+<desc>A battery connected across a vertical resistor from A at the top to B at the bottom, with a sliding contact C touching the middle and an output voltage V2 taken between C and B.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u17-div-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><polyline points="80,30 200,30" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="80,190 200,190" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="80,30 80,107" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="67" y1="107" x2="93" y2="107" stroke="currentColor" stroke-width="1.5"/><line x1="73" y1="115" x2="87" y2="115" stroke="currentColor" stroke-width="2.5"/><line x1="80" y1="115" x2="80" y2="123" stroke="currentColor" stroke-width="1.5"/><line x1="67" y1="123" x2="93" y2="123" stroke="currentColor" stroke-width="1.5"/><line x1="73" y1="131" x2="87" y2="131" stroke="currentColor" stroke-width="2.5"/><polyline points="80,131 80,190" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="200,30 200,55.6 192,59.5 208,67.3 192,75 208,82.8 192,90.6 208,98.3 192,106.1 208,113.9 192,121.7 208,129.4 192,137.2 208,145 192,152.7 208,160.5 200,164.4 200,190" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="270" y1="120" x2="212" y2="120" class="ac" stroke-width="1.5" marker-end="url(#p10u17-div-a)"/><line x1="270" y1="120" x2="330" y2="120" stroke="currentColor" stroke-width="1.5"/><line x1="200" y1="190" x2="330" y2="190" stroke="currentColor" stroke-width="1.5"/><circle cx="330" cy="120" r="3" class="ink"/><circle cx="330" cy="190" r="3" class="ink"/><line x1="360" y1="126" x2="360" y2="184" class="ac" stroke-width="1.5" marker-end="url(#p10u17-div-a)" marker-start="url(#p10u17-div-a)"/><text x="372" y="160" class="t ac">V₂ (output)</text><line x1="165" y1="36" x2="165" y2="114" class="mu" stroke-width="1"/><line x1="161" y1="36" x2="169" y2="36" class="mu" stroke-width="1"/><line x1="161" y1="114" x2="169" y2="114" class="mu" stroke-width="1"/><line x1="165" y1="126" x2="165" y2="184" class="mu" stroke-width="1"/><line x1="161" y1="126" x2="169" y2="126" class="mu" stroke-width="1"/><line x1="161" y1="184" x2="169" y2="184" class="mu" stroke-width="1"/><text x="155" y="79" class="t" text-anchor="end">R₁</text><text x="155" y="159" class="t" text-anchor="end">R₂</text><text x="212" y="24" class="t">A</text><text x="212" y="212" class="t">B</text><text x="248" y="112" class="t" text-anchor="middle">C</text><text x="62" y="124" class="t" text-anchor="end">V</text>
+</svg>

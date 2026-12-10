@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -13.8 537.6 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Triangle ABC with \vec c=\overrightarrow{AB} , \vec a=\overrightarrow{BC} , \vec b=\overrightarrow{CA} taken head to tail; a,b,c are the side lengths opposite A,B,C and \alpha,\beta,\gamma the angles.">
+<title>Triangle ABC with \vec c=\overrightarrow{AB} , \vec a=\overrightarrow{BC} , \vec b=\overrightarrow{CA} taken head to tail; a,b,c are the side lengths opposite A,B,C and \alpha,\beta,\gamma the angles.</title>
+<desc>Triangle ABC with side vectors c, a, b drawn head to tail around the triangle and angles alpha, beta, gamma at A, B, C.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="m11u03-r3q7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<line x1="80.0" y1="190.0" x2="400.0" y2="190.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u03-r3q7)"/>
+<line x1="400.0" y1="190.0" x2="230.0" y2="50.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u03-r3q7)"/>
+<line x1="230.0" y1="50.0" x2="80.0" y2="190.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u03-r3q7)"/>
+<text x="72.0" y="204.0" class="t" text-anchor="end">A</text>
+<text x="408.0" y="204.0" class="t" text-anchor="start">B</text>
+<text x="230.0" y="42.0" class="t" text-anchor="middle">C</text>
+<text x="240.0" y="212.0" class="t" text-anchor="middle" font-style="italic">c</text>
+<text x="330.0" y="110.0" class="t" text-anchor="start" font-style="italic">a</text>
+<text x="140.0" y="110.0" class="t" text-anchor="end" font-style="italic">b</text>
+<text x="112.0" y="182.0" class="t sm" text-anchor="start">α</text>
+<text x="360.0" y="182.0" class="t sm" text-anchor="end">β</text>
+<text x="230.0" y="76.0" class="t sm" text-anchor="middle">γ</text>
+
+</svg>

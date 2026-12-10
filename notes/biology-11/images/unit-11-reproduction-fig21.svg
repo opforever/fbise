@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-34.8 -13.8 649.6 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="In vitro fertilization: the stages in order (schematic; the accent marks the step that replaces natural fertilization in the oviduct)">
+<title>In vitro fertilization: the stages in order (schematic; the accent marks the step that replaces natural fertilization in the oviduct)</title>
+<desc>Six boxes in order with arrows: ovaries stimulated with FSH, mature eggs collected, sperms collected, fertilization in a glass dish, embryo develops, embryo transferred into the uterus and implanted in the endometrium.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="b11u11-q6-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="currentColor" stroke="none"/></marker></defs>
+<rect x="20" y="20" width="150" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text class="t" x="95" y="46" text-anchor="middle">1. Ovaries stimulated</text>
+<text class="t" x="95" y="64" text-anchor="middle">with FSH</text>
+<rect x="215" y="20" width="150" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text class="t" x="290" y="46" text-anchor="middle">2. Eggs collected</text>
+<text class="t" x="290" y="64" text-anchor="middle">from the follicles</text>
+<rect x="410" y="20" width="150" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text class="t" x="485" y="46" text-anchor="middle">3. Sperms collected</text>
+<text class="t" x="485" y="64" text-anchor="middle">and prepared</text>
+<path d="M170 50 H213" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u11-q6-arr)"/><path d="M365 50 H408" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u11-q6-arr)"/><path d="M485 80 V128" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u11-q6-arr)"/>
+<rect x="410" y="130" width="150" height="60" rx="8" fill="none" class="ac" stroke-width="2.5"/>
+<text class="t" x="485" y="156" text-anchor="middle">4. Fertilization in a</text>
+<text class="t" x="485" y="174" text-anchor="middle">glass dish</text>
+<rect x="215" y="130" width="150" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text class="t" x="290" y="156" text-anchor="middle">5. Embryo develops</text>
+<text class="t" x="290" y="174" text-anchor="middle">for a few days</text>
+<rect x="20" y="130" width="150" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text class="t" x="95" y="156" text-anchor="middle">6. Embryo placed</text>
+<text class="t" x="95" y="174" text-anchor="middle">into the uterus</text>
+<path d="M410 160 H367" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u11-q6-arr)"/><path d="M215 160 H172" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u11-q6-arr)"/>
+<text class="t sm" x="95" y="212" text-anchor="middle">Embryo implants in the endometrium</text>
+
+</svg>

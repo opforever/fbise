@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -19.8 604.8 369.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Air moving towards the equator or the poles is turned to the right in the Northern Hemisphere and to the left in the Southern Hemisphere.">
+<title>Air moving towards the equator or the poles is turned to the right in the Northern Hemisphere and to the left in the Southern Hemisphere.</title>
+<desc>A globe with curved arrows showing the north-east and south-east trade winds and the westerlies in both hemispheres.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="lq6-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><circle cx="200.0" cy="165.0" r="145" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="74.4" y1="92.5" x2="325.6" y2="92.5" class="mu" stroke-width="1" stroke-dasharray="4 4"/><line x1="127.5" y1="39.4" x2="272.5" y2="39.4" class="mu" stroke-width="1" stroke-dasharray="4 4"/><line x1="74.4" y1="237.5" x2="325.6" y2="237.5" class="mu" stroke-width="1" stroke-dasharray="4 4"/><line x1="127.5" y1="290.6" x2="272.5" y2="290.6" class="mu" stroke-width="1" stroke-dasharray="4 4"/><line x1="55.0" y1="165.0" x2="345.0" y2="165.0" stroke="currentColor" stroke-width="1"/><line x1="274.5" y1="39.4" x2="356.0" y2="39.4" class="mu" stroke-width="1" stroke-dasharray="2 3"/><text x="360.0" y="43.4" class="t sm">60° N: subpolar low (L)</text><line x1="327.6" y1="92.5" x2="356.0" y2="92.5" class="mu" stroke-width="1" stroke-dasharray="2 3"/><text x="360.0" y="96.5" class="t sm">30° N: subtropical high (H)</text><line x1="347.0" y1="165.0" x2="356.0" y2="165.0" class="mu" stroke-width="1" stroke-dasharray="2 3"/><text x="360.0" y="169.0" class="t sm">0°: equatorial low (L), ITCZ</text><line x1="327.6" y1="237.5" x2="356.0" y2="237.5" class="mu" stroke-width="1" stroke-dasharray="2 3"/><text x="360.0" y="241.5" class="t sm">30° S: subtropical high (H)</text><line x1="274.5" y1="290.6" x2="356.0" y2="290.6" class="mu" stroke-width="1" stroke-dasharray="2 3"/><text x="360.0" y="294.6" class="t sm">60° S: subpolar low (L)</text><text x="200.0" y="14.0" class="t sm" text-anchor="middle">polar high (H)</text><text x="200.0" y="326.0" class="t sm" text-anchor="middle">polar high (H)</text><path d="M105,104 Q105,140 65,150" stroke="currentColor" fill="none" stroke-width="1.5" marker-end="url(#lq6-a)"/><path d="M105,226 Q105,190 65,180" stroke="currentColor" fill="none" stroke-width="1.5" marker-end="url(#lq6-a)"/><path d="M115,86 Q115,62 155,54" stroke="currentColor" fill="none" stroke-width="1.5" marker-end="url(#lq6-a)"/><path d="M115,244 Q115,268 155,276" stroke="currentColor" fill="none" stroke-width="1.5" marker-end="url(#lq6-a)"/><path d="M190,104 Q190,140 150,150" stroke="currentColor" fill="none" stroke-width="1.5" marker-end="url(#lq6-a)"/><path d="M190,226 Q190,190 150,180" stroke="currentColor" fill="none" stroke-width="1.5" marker-end="url(#lq6-a)"/><path d="M200,86 Q200,62 240,54" stroke="currentColor" fill="none" stroke-width="1.5" marker-end="url(#lq6-a)"/><path d="M200,244 Q200,268 240,276" stroke="currentColor" fill="none" stroke-width="1.5" marker-end="url(#lq6-a)"/><text x="238.0" y="130.0" class="t sm">NE trade winds</text><text x="238.0" y="208.0" class="t sm">SE trade winds</text><text x="248.0" y="76.0" class="t sm">westerlies</text><text x="248.0" y="260.0" class="t sm">westerlies</text><text x="4.0" y="44.0" class="t sm ac">N: turned right</text><text x="4.0" y="292.0" class="t sm ac">S: turned left</text>
+</svg>

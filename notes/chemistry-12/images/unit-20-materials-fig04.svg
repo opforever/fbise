@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -16.08 627.2 300.16" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Electrolytic refining of copper (Fig 20.9). Copper moves from the impure anode to the pure cathode; silver and gold collect as anode mud.">
+<title>Electrolytic refining of copper (Fig 20.9). Copper moves from the impure anode to the pure cathode; silver and gold collect as anode mud.</title>
+<desc>Tank of copper sulphate solution with a thick impure copper anode connected to the positive terminal and a thin pure copper cathode to the negative; Cu2+ arrows from anode to cathode; anode mud below the anode.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs>
+<marker id="u20-ref-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="u20-ref-a-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker>
+</defs>
+<rect x="142" y="90" width="256" height="138" class="soft"/>
+<line x1="142" y1="90" x2="398" y2="90" class="mu" stroke-width="1"/>
+<path d="M140,60 V230 H400 V60" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="175" y="50" width="26" height="160" class="muf"/>
+<rect x="340" y="50" width="10" height="160" class="acf"/>
+<path d="M160,228 Q188,210 216,228 Z" class="ink"/>
+<path d="M188,50 V30 H259" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<path d="M279,30 H345 V50" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="262" y1="18" x2="262" y2="42" stroke="currentColor" stroke-width="1.5"/>
+<line x1="276" y1="24" x2="276" y2="36" stroke="currentColor" stroke-width="4"/>
+<text x="248" y="24" text-anchor="middle" class="t">+</text>
+<text x="290" y="24" text-anchor="middle" class="t">−</text>
+<line x1="208" y1="125" x2="332" y2="125" class="ac" stroke-width="1.5" marker-end="url(#u20-ref-a-ac)"/>
+<text x="270" y="119" text-anchor="middle" class="t ac">Cu<tspan class="t sm" dy="-5">2+</tspan><tspan dy="5"></tspan></text>
+<line x1="208" y1="165" x2="332" y2="165" class="ac" stroke-width="1.5" marker-end="url(#u20-ref-a-ac)"/>
+<text x="270" y="159" text-anchor="middle" class="t ac">Cu<tspan class="t sm" dy="-5">2+</tspan><tspan dy="5"></tspan></text>
+<text x="12" y="110" class="t">impure (blister)</text>
+<text x="12" y="126" class="t">copper anode</text>
+<line x1="124" y1="120" x2="174" y2="120" class="mu" stroke-width="1"/>
+<text x="412" y="110" class="t">pure copper</text>
+<text x="412" y="126" class="t">cathode</text>
+<line x1="351" y1="118" x2="406" y2="118" class="mu" stroke-width="1"/>
+<text x="12" y="200" class="t">anode mud</text>
+<text x="12" y="216" class="t">(Ag, Au)</text>
+<line x1="84" y1="205" x2="170" y2="224" class="mu" stroke-width="1"/>
+<text x="412" y="194" class="t">CuSO<tspan class="t sm" dy="3.5">4</tspan><tspan dy="-3.5"> + H</tspan><tspan class="t sm" dy="3.5">2</tspan><tspan dy="-3.5">SO</tspan><tspan class="t sm" dy="3.5">4</tspan><tspan dy="-3.5"> (aq)</tspan></text>
+<line x1="370" y1="190" x2="406" y2="190" class="mu" stroke-width="1"/>
+<text x="170" y="256" text-anchor="middle" class="t">anode: Cu → Cu<tspan class="t sm" dy="-5">2+</tspan><tspan dy="5"> + 2e⁻</tspan></text>
+<text x="380" y="256" text-anchor="middle" class="t">cathode: Cu<tspan class="t sm" dy="-5">2+</tspan><tspan dy="5"> + 2e⁻ → Cu</tspan></text>
+
+</svg>

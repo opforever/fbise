@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -16.2 604.8 302.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The four elements of HCI: a user performs tasks through an interface, inside an environment.">
+<title>The four elements of HCI: a user performs tasks through an interface, inside an environment.</title>
+<desc>User connected to the computer system through the interface, with tasks below and the environment around everything</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u1-hci-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="6" y="6" width="528" height="256" rx="12" fill="none" class="mu" stroke-width="1.5" stroke-dasharray="6 4"/><text x="20" y="28" class="t">Environment</text><text x="115" y="28" class="t sm mu">(lighting, noise, space, alone or in a group)</text><circle cx="95" cy="120" r="48" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="95" y="116" class="t" text-anchor="middle">User</text><text x="95" y="132" class="t sm mu" text-anchor="middle">needs, abilities</text><rect x="200" y="88" width="160" height="64" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="280.0" y="117.0" class="t" text-anchor="middle">Interface</text><text x="280.0" y="132.0" class="t" text-anchor="middle">screen, voice, touch</text><rect x="415" y="88" width="110" height="64" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="470.0" y="117.0" class="t" text-anchor="middle">Computer</text><text x="470.0" y="132.0" class="t" text-anchor="middle">system</text><line x1="145" y1="112" x2="197" y2="112" stroke="currentColor" stroke-width="1.5" marker-end="url(#u1-hci-arr)"/><line x1="197" y1="130" x2="145" y2="130" stroke="currentColor" stroke-width="1.5" marker-end="url(#u1-hci-arr)"/><line x1="362" y1="112" x2="412" y2="112" stroke="currentColor" stroke-width="1.5" marker-end="url(#u1-hci-arr)"/><line x1="412" y1="130" x2="362" y2="130" stroke="currentColor" stroke-width="1.5" marker-end="url(#u1-hci-arr)"/><text x="171" y="104" class="t sm mu" text-anchor="middle">input</text><text x="171" y="146" class="t sm mu" text-anchor="middle">output</text><rect x="160" y="190" width="240" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="280.0" y="219.5" class="t" text-anchor="middle">Tasks: search, fill a form, pay</text><line x1="280" y1="188" x2="280" y2="155" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#u1-hci-arr)"/>
+</svg>

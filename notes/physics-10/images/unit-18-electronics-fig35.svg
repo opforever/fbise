@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -10.2 537.6 190.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The given logic circuit: inputs A and B feed gate 1, whose output feeds gate 2, giving X.">
+<title>The given logic circuit: inputs A and B feed gate 1, whose output feeds gate 2, giving X.</title>
+<desc>Inputs A and B enter an AND-shaped gate labelled 1. Its output enters a triangle with a small circle, labelled 2, which gives output X.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M150,40 H195 A45,45 0 0 1 195,130 H150 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="182" y="90" class="t" text-anchor="middle">1</text><line x1="96" y1="60" x2="150" y2="60" stroke="currentColor" stroke-width="1.5"/><line x1="96" y1="110" x2="150" y2="110" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="85" x2="262" y2="85" stroke="currentColor" stroke-width="1.5"/><polygon points="262,62 262,108 300,85" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="272" y="90" class="t" text-anchor="middle">2</text><circle cx="306" cy="85" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="312" y1="85" x2="350" y2="85" stroke="currentColor" stroke-width="1.5"/><text x="72" y="64" class="t">A</text><text x="72" y="114" class="t">B</text><text x="360" y="89" class="t">X</text>
+</svg>

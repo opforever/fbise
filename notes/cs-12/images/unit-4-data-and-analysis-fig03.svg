@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 16.04 627.2 185.92" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fig. 4.3 redrawn: the machine learning model building process. If the model is not good enough, we go back, improve and repeat.">
+<title>Fig. 4.3 redrawn: the machine learning model building process. If the model is not good enough, we go back, improve and repeat.</title>
+<desc>Five boxes in a row: collect data, clean data and feature engineering, build model, evaluate model, deploy model</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="u4-mb-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="u4-mb-arr-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs>
+<rect x="8" y="40" width="96" height="92" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="56" y="60" class="t mu" text-anchor="middle">Step 1</text>
+<text x="56" y="82" class="t sm" text-anchor="middle">Collect data</text>
+<text x="56" y="97" class="t sm" text-anchor="middle">from various</text>
+<text x="56" y="112" class="t sm" text-anchor="middle">sources</text>
+<rect x="118" y="40" width="96" height="92" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="166" y="60" class="t mu" text-anchor="middle">Step 2</text>
+<text x="166" y="82" class="t sm" text-anchor="middle">Clean data,</text>
+<text x="166" y="97" class="t sm" text-anchor="middle">feature</text>
+<text x="166" y="112" class="t sm" text-anchor="middle">engineering</text>
+<rect x="228" y="40" width="96" height="92" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="276" y="60" class="t mu" text-anchor="middle">Step 3</text>
+<text x="276" y="82" class="t sm" text-anchor="middle">Build model:</text>
+<text x="276" y="97" class="t sm" text-anchor="middle">select correct</text>
+<text x="276" y="112" class="t sm" text-anchor="middle">ML algorithm</text>
+<rect x="338" y="40" width="96" height="92" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="386" y="60" class="t mu" text-anchor="middle">Step 4</text>
+<text x="386" y="82" class="t sm" text-anchor="middle">Evaluate</text>
+<text x="386" y="97" class="t sm" text-anchor="middle">(test) the</text>
+<text x="386" y="112" class="t sm" text-anchor="middle">model</text>
+<rect x="448" y="40" width="96" height="92" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="496" y="60" class="t mu" text-anchor="middle">Step 5</text>
+<text x="496" y="82" class="t sm" text-anchor="middle">Deploy the</text>
+<text x="496" y="97" class="t sm" text-anchor="middle">model for</text>
+<text x="496" y="112" class="t sm" text-anchor="middle">real use</text>
+<line x1="104" y1="86" x2="116" y2="86" stroke="currentColor" stroke-width="1.5" marker-end="url(#u4-mb-arr)"/>
+<line x1="214" y1="86" x2="226" y2="86" stroke="currentColor" stroke-width="1.5" marker-end="url(#u4-mb-arr)"/>
+<line x1="324" y1="86" x2="336" y2="86" stroke="currentColor" stroke-width="1.5" marker-end="url(#u4-mb-arr)"/>
+<line x1="434" y1="86" x2="446" y2="86" stroke="currentColor" stroke-width="1.5" marker-end="url(#u4-mb-arr)"/>
+<path d="M 490 132 L 490 162 L 56 162 L 56 136" fill="none" class="ac" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#u4-mb-arr-ac)"/>
+<text x="273" y="182" class="t sm ac" text-anchor="middle">refine and repeat if results are not good enough</text>
+
+</svg>

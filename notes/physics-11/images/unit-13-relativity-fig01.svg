@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -10.5 582.4 196" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 13.1: two persons A and B are seated in a bus and the bus is moving with a velocity v . A sees B at rest; C sees B moving with velocity v .">
+<title>Figure 13.1: two persons A and B are seated in a bus and the bus is moving with a velocity v . A sees B at rest; C sees B moving with velocity v .</title>
+<desc>A bus moving to the right with velocity v, with persons A and B seated inside and person C standing on the ground beside the road</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u13-frame-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u13-frame-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="20" y1="150" x2="500" y2="150" stroke="currentColor" stroke-width="1.5"/><rect x="250" y="70" width="170" height="62" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="275" cy="140" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="395" cy="140" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="320" cy="98" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="320" y1="104" x2="320" y2="118" stroke="currentColor" stroke-width="1.5"/><line x1="312" y1="112" x2="328" y2="112" stroke="currentColor" stroke-width="1.5"/><line x1="320" y1="118" x2="314" y2="132" stroke="currentColor" stroke-width="1.5"/><line x1="320" y1="118" x2="326" y2="132" stroke="currentColor" stroke-width="1.5"/><circle cx="360" cy="98" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="360" y1="104" x2="360" y2="118" stroke="currentColor" stroke-width="1.5"/><line x1="352" y1="112" x2="368" y2="112" stroke="currentColor" stroke-width="1.5"/><line x1="360" y1="118" x2="354" y2="132" stroke="currentColor" stroke-width="1.5"/><line x1="360" y1="118" x2="366" y2="132" stroke="currentColor" stroke-width="1.5"/><text x="308" y="100" class="t" text-anchor="end"><tspan font-style="italic">A</tspan></text><text x="372" y="100" class="t" text-anchor="start"><tspan font-style="italic">B</tspan></text><circle cx="110" cy="112" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="110" y1="118" x2="110" y2="136" stroke="currentColor" stroke-width="1.5"/><line x1="102" y1="126" x2="118" y2="126" stroke="currentColor" stroke-width="1.5"/><line x1="110" y1="136" x2="104" y2="150" stroke="currentColor" stroke-width="1.5"/><line x1="110" y1="136" x2="116" y2="150" stroke="currentColor" stroke-width="1.5"/><text x="124" y="124" class="t" text-anchor="start"><tspan font-style="italic">C</tspan></text><text x="124" y="140" class="t sm mu" text-anchor="start">on the ground</text><line x1="300" y1="40" x2="390" y2="40" class="ac" stroke-width="2.5" marker-end="url(#p11u13-frame-b)"/><text x="345" y="30" class="t ac" text-anchor="middle"><tspan font-style="italic">v</tspan></text>
+</svg>

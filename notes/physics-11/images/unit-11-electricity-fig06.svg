@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -18 560 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.3: The emf source \varepsilon (with internal resistance r ) converts chemical energy into electrical energy and drives current I through the load R . The terminal potential difference is V=\varepsilon-Ir .">
+<title>Figure 11.3: The emf source \varepsilon (with internal resistance r ) converts chemical energy into electrical energy and drives current I through the load R . The terminal potential difference is V=\varepsilon-Ir .</title>
+<desc>A battery drawn inside a dashed box, made of a cell of emf epsilon and an internal resistance r in series, with terminals a, b and c. Wires lead to an external resistor R. The current I flows along the top wire; the terminal voltage between the battery terminals is marked V = epsilon minus Ir.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u11-f113-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u11-f113-mu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><rect x="85" y="40" width="110" height="235" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 4"/><text x="140" y="31" class="t mu" text-anchor="middle">battery</text><polyline points="140,260 140,222" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="126" y1="208" x2="154" y2="208" stroke="currentColor" stroke-width="1.5"/><line x1="132" y1="222" x2="148" y2="222" stroke="currentColor" stroke-width="3.2"/><polyline points="140,208 140,175" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="118" y="210" class="t sm" text-anchor="middle">+</text><text x="118" y="232" class="t sm" text-anchor="middle">−</text><circle cx="140" cy="175" r="3.5" class="ink"/><polyline points="140,175 140,189 132,184.5 148,175.5 132,166.5 148,157.5 132,148.5 148,139.5 132,130.5 148,121.5 132,112.5 148,103.5 132,94.5 148,85.5 140,81 140,95" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="140,95 140,60" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="140,60 400,60 400,95" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="400,95 400,109 392,113.25 408,121.75 392,130.25 408,138.75 392,147.25 408,155.75 392,164.25 408,172.75 392,181.25 408,189.75 392,198.25 408,206.75 400,211 400,225" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="400,225 400,260 140,260" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="140" cy="60" r="3.5" class="ink"/><circle cx="140" cy="260" r="3.5" class="ink"/><circle cx="400" cy="60" r="3.5" class="ink"/><circle cx="400" cy="260" r="3.5" class="ink"/><text x="168" y="222" class="t" text-anchor="start">ε</text><text x="158" y="140" class="t" text-anchor="start">r</text><text x="424" y="165" class="t" text-anchor="start">R</text><text x="124" y="264" class="t" text-anchor="end">a</text><text x="124" y="179" class="t" text-anchor="end">b</text><text x="124" y="64" class="t" text-anchor="end">c</text><text x="400" y="46" class="t" text-anchor="middle">d</text><text x="400" y="282" class="t" text-anchor="middle">e</text><line x1="235" y1="45" x2="300" y2="45" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u11-f113-ink)"/><text x="268" y="36" class="t" text-anchor="middle">I</text><line x1="235" y1="68" x2="235" y2="252" class="mu" stroke-width="1" marker-end="url(#p11u11-f113-mu)" marker-start="url(#p11u11-f113-mu)"/><text x="247" y="170" class="t ac" text-anchor="start">V = ε − Ir</text>
+</svg>

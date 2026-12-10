@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -9 537.6 168" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 15.14: Electric field intensity. A test charge q 0 in the field of a source charge Q feels a force; the arrow marked E shows the direction of the field.">
+<title>Figure 15.14: Electric field intensity. A test charge q 0 in the field of a source charge Q feels a force; the arrow marked E shows the direction of the field.</title>
+<desc>A large source charge Q drawn as a circle with plus signs on the left and a small test charge q zero drawn as a circle with a plus sign on the right, with an arrow marked E pointing away from the test charge.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u15-tc-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ac"/></marker><marker id="p10u15-tc-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><circle cx="90.0" cy="70.0" r="34" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="105.6" y="83.0" class="t" text-anchor="middle">+</text><text x="74.4" y="83.0" class="t" text-anchor="middle">+</text><text x="90.0" y="56.0" class="t" text-anchor="middle">+</text><text x="90.0" y="128.0" class="t" text-anchor="middle">source charge</text><text x="90.0" y="22.0" class="t" font-style="italic" text-anchor="middle">Q</text><circle cx="330.0" cy="70.0" r="9" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="330.0" y="74.0" class="t sm" text-anchor="middle">+</text><line x1="344.0" y1="70.0" x2="420.0" y2="70.0" class="ac" stroke-width="1.5" marker-end="url(#p10u15-tc-a)"/><text x="385.0" y="56.0" class="t ac" font-style="italic" text-anchor="middle">E</text><text x="330.0" y="128.0" class="t" text-anchor="middle">test charge</text><text x="330.0" y="22.0" class="t" font-style="italic" text-anchor="middle">q<tspan dy="3" font-size="11">0</tspan></text>
+</svg>

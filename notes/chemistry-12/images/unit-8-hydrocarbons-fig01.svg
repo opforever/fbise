@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -9.6 604.8 179.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The two Kekulé structures differ only in where the double bonds are drawn. The real molecule is one resonance hybrid, drawn as a hexagon with a circle.">
+<title>The two Kekulé structures differ only in where the double bonds are drawn. The real molecule is one resonance hybrid, drawn as a hexagon with a circle.</title>
+<desc>Two Kekulé structures of benzene with a double-headed arrow between them, and the resonance hybrid drawn as a hexagon with a circle</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u8-kek-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="u8-kek-c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><polygon points="70,34 102.9,53 102.9,91 70,110 37.1,91 37.1,53" stroke-width="1.5" stroke="currentColor" fill="none"/><line x1="73.2" y1="45.7" x2="91.2" y2="56.1" stroke-width="1.5" stroke="currentColor"/><line x1="91.2" y1="87.9" x2="73.2" y2="98.3" stroke-width="1.5" stroke="currentColor"/><line x1="45.6" y1="82.4" x2="45.6" y2="61.6" stroke-width="1.5" stroke="currentColor"/><line x1="122" y1="72" x2="172" y2="72" stroke-width="1.5" stroke="currentColor" marker-end="url(#u8-kek-k)" marker-start="url(#u8-kek-k)"/><polygon points="225,34 257.9,53 257.9,91 225,110 192.1,91 192.1,53" stroke-width="1.5" stroke="currentColor" fill="none"/><line x1="249.4" y1="61.6" x2="249.4" y2="82.4" stroke-width="1.5" stroke="currentColor"/><line x1="221.8" y1="98.3" x2="203.8" y2="87.9" stroke-width="1.5" stroke="currentColor"/><line x1="203.8" y1="56.1" x2="221.8" y2="45.7" stroke-width="1.5" stroke="currentColor"/><text x="70" y="138" class="t sm" text-anchor="middle">Kekulé structure I</text><text x="225" y="138" class="t sm" text-anchor="middle">Kekulé structure II</text><line x1="300" y1="18" x2="300" y2="140" stroke-width="1" class="mu" stroke-dasharray="4 4"/><polygon points="390,34 422.9,53 422.9,91 390,110 357.1,91 357.1,53" stroke-width="1.5" class="ac" fill="none"/><circle cx="390" cy="72" r="21.3" stroke-width="1.5" class="ac" fill="none"/><text x="390" y="134" class="t sm" text-anchor="middle">resonance hybrid</text><text x="390" y="149" class="t sm" text-anchor="middle">(the real molecule)</text><text x="470" y="60" class="t sm mu" text-anchor="start">6 π electrons</text><text x="470" y="76" class="t sm mu" text-anchor="start">spread evenly</text><text x="470" y="92" class="t sm mu" text-anchor="start">over the ring</text>
+</svg>

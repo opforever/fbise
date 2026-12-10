@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -17.4 582.4 324.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Karyotypes of Drosophila and man, drawn from Figures 12.12 and 12.13. The sex chromosomes are the pair that differs between males and females.">
+<title>Karyotypes of Drosophila and man, drawn from Figures 12.12 and 12.13. The sex chromosomes are the pair that differs between males and females.</title>
+<desc>Two rows of chromosomes. Drosophila has three autosome pairs and one sex pair: a female has two X rods, a male has an X rod and a hooked Y. Man has 22 pairs of autosomes and one sex pair: female XX, male XY.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u12-ex-long13-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="20" y="30" class="t">Drosophila (8 chromosomes)</text><text x="20" y="180" class="t">Man (46 chromosomes)</text><rect x="50" y="50" width="7" height="48" class="ink"/><rect x="62" y="50" width="7" height="48" class="ink"/><rect x="120" y="50" width="7" height="48" class="ink"/><rect x="132" y="50" width="7" height="48" class="ink"/><rect x="190" y="50" width="7" height="48" class="ink"/><rect x="202" y="50" width="7" height="48" class="ink"/><text x="96" y="118" class="t sm" text-anchor="middle">3 autosome pairs</text><rect x="290" y="50" width="7" height="48" class="ink"/><rect x="302" y="50" width="7" height="48" class="ink"/><text x="302" y="118" class="t sm" text-anchor="middle">Female XX</text><rect x="370" y="50" width="7" height="48" class="ink"/><path d="M390,50 L390,84 Q390,98 402,98 L410,98" fill="none" stroke="currentColor" stroke-width="2.5"/><text x="392" y="118" class="t sm" text-anchor="middle">Male XY</text><rect x="40" y="196" width="220" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="150.0" y="214.5" class="t" text-anchor="middle">22 pairs of autosomes</text><text x="150.0" y="230.5" class="t" text-anchor="middle">(identical in male and female)</text><rect x="290" y="200" width="7" height="48" class="ink"/><rect x="302" y="200" width="7" height="48" class="ink"/><text x="302" y="268" class="t sm" text-anchor="middle">Female XX</text><rect x="370" y="200" width="7" height="48" class="ink"/><path d="M390,200 L390,234 Q390,248 402,248 L410,248" fill="none" stroke="currentColor" stroke-width="2.5"/><text x="392" y="268" class="t sm" text-anchor="middle">Male XY</text><line x1="20" y1="150" x2="500" y2="150" stroke="currentColor" stroke-width="1" class="mu"/>
+</svg>

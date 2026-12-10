@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -11.4 537.6 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="T is the man on the tower, B its base and W the whale. Figures are sketches and not drawn to scale.">
+<title>T is the man on the tower, B its base and W the whale. Figures are sketches and not drawn to scale.</title>
+<desc>Tower of 100 m with a whale sighted at 7 degrees depression</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polygon points="95.8,36.0 95.8,154.0 358.0,154.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><polyline points="95.8,145.0 104.8,145.0 104.8,154.0" fill="none" stroke="currentColor" stroke-width="1"/><text class="t" x="87.8" y="30.0" text-anchor="end">T</text><text class="t" x="87.8" y="168.0" text-anchor="end">B</text><text class="t" x="366.0" y="168.0" text-anchor="start">W</text><text class="t" x="61.8" y="99.0" text-anchor="middle">100 m</text><text class="t ac" x="226.9" y="174.0" text-anchor="middle">x</text><line x1="95.8" y1="36.0" x2="389.5" y2="36.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" class="mu"/><path d="M129.8,36.0 A34,34 0 0 1 126.8,50.0" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="146.6" y="50.9" text-anchor="middle">7°</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -6.72 582.4 125.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Closed circle at \tfrac{15}{2}=7.5 , ray to the right.">
+<title>Closed circle at \tfrac{15}{2}=7.5 , ray to the right.</title>
+<desc>Number line with a closed circle at 15 over 2 and a thick ray going right.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="12.0" y1="60" x2="505.0" y2="60" stroke="currentColor" stroke-width="1.5"/><polygon class="ink" points="508.0,60 501.0,56 501.0,63"/><polygon class="ink" points="12.0,60 19.0,56 19.0,63"/><line x1="26.0" y1="55" x2="26.0" y2="65" stroke="currentColor" stroke-width="1"/><text class="t sm" x="26.0" y="81" text-anchor="middle">6</text><line x1="119.6" y1="55" x2="119.6" y2="65" stroke="currentColor" stroke-width="1"/><text class="t sm" x="119.6" y="81" text-anchor="middle">7</text><line x1="213.2" y1="55" x2="213.2" y2="65" stroke="currentColor" stroke-width="1"/><text class="t sm" x="213.2" y="81" text-anchor="middle">8</text><line x1="306.8" y1="55" x2="306.8" y2="65" stroke="currentColor" stroke-width="1"/><text class="t sm" x="306.8" y="81" text-anchor="middle">9</text><line x1="400.4" y1="55" x2="400.4" y2="65" stroke="currentColor" stroke-width="1"/><text class="t sm" x="400.4" y="81" text-anchor="middle">10</text><line x1="494.0" y1="55" x2="494.0" y2="65" stroke="currentColor" stroke-width="1"/><text class="t sm" x="494.0" y="81" text-anchor="middle">11</text><line class="ac" x1="166.4" y1="38" x2="498.0" y2="38" stroke-width="2.5"/><polygon class="acf" points="506.0,38 497.0,34 497.0,42"/><line class="mu" x1="166.4" y1="38" x2="166.4" y2="54.5" stroke-width="1"/><circle class="acf" cx="166.4" cy="60" r="4.5"/><text class="t ac" x="166.4" y="102" text-anchor="middle">15/2</text>
+</svg>

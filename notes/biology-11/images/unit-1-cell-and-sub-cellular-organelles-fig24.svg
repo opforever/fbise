@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -13.2 627.2 246.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 1.19: Role of the Golgi complex in a glandular cell. The protein made in the rough ER is modified in the Golgi and leaves the cell in a vesicle.">
+<title>Figure 1.19: Role of the Golgi complex in a glandular cell. The protein made in the rough ER is modified in the Golgi and leaves the cell in a vesicle.</title>
+<desc>Flow chart: rough ER, transport vesicle, cis face of the Golgi, cisternae where the protein is modified, trans face, secretory vesicle and plasma membrane.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u01-gf-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="10" y="16" width="112" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="66" y="42" class="t" text-anchor="middle">Rough ER</text><text x="66" y="57" class="t sm" text-anchor="middle">protein made</text><rect x="150" y="16" width="112" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="206" y="42" class="t" text-anchor="middle">Transport</text><text x="206" y="57" class="t sm" text-anchor="middle">vesicle</text><rect x="290" y="16" width="112" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="346" y="42" class="t" text-anchor="middle">Cis face</text><text x="346" y="57" class="t sm" text-anchor="middle">of Golgi</text><rect x="430" y="16" width="112" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="486" y="42" class="t" text-anchor="middle">Cisternae</text><text x="486" y="57" class="t sm" text-anchor="middle">modify protein</text><line x1="122" y1="44" x2="150" y2="44" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u01-gf-arr)"/><line x1="262" y1="44" x2="290" y2="44" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u01-gf-arr)"/><line x1="402" y1="44" x2="430" y2="44" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u01-gf-arr)"/><rect x="430" y="126" width="112" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="486" y="152" class="t" text-anchor="middle">Trans face</text><text x="486" y="167" class="t sm" text-anchor="middle">of Golgi</text><rect x="290" y="126" width="112" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="346" y="152" class="t" text-anchor="middle">Secretory</text><text x="346" y="167" class="t sm" text-anchor="middle">vesicle</text><rect x="150" y="126" width="112" height="56" rx="8" class="ac" fill="none" stroke-width="1.5"/><text x="206" y="152" class="t" text-anchor="middle">Plasma</text><text x="206" y="167" class="t sm" text-anchor="middle">membrane</text><text x="206" y="204" class="t sm" text-anchor="middle">product released from the cell</text><line x1="486" y1="72" x2="486" y2="124" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u01-gf-arr)"/><line x1="430" y1="154" x2="402" y2="154" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u01-gf-arr)"/><line x1="290" y1="154" x2="262" y2="154" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u01-gf-arr)"/>
+</svg>

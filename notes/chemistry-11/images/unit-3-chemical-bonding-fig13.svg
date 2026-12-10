@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -10.5 604.8 196" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lewis structure and shape of SO₂: two bonding pairs and one lone pair (accent). The shape is bent (V-shaped) with an angle less than 120°.">
+<title>Lewis structure and shape of SO₂: two bonding pairs and one lone pair (accent). The shape is bent (V-shaped) with an angle less than 120°.</title>
+<desc>Left: Lewis structure of SO2 with two double bonds from sulphur to oxygen and one lone pair on sulphur. Right: ball model of a bent molecule with a lone pair drawn above the sulphur atom.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="135" y="18" class="t mu" text-anchor="middle">Lewis structure</text><text x="400" y="18" class="t mu" text-anchor="middle">Shape</text><text x="135" y="96.5" class="t" text-anchor="middle">S</text><text x="89" y="134.5" class="t" text-anchor="middle">O</text><text x="181" y="134.5" class="t" text-anchor="middle">O</text><line x1="128.309" y1="99.6024" x2="97.7286" y2="124.865" stroke="currentColor" stroke-width="1.5"/><line x1="126.271" y1="97.1353" x2="95.6906" y2="122.398" stroke="currentColor" stroke-width="1.5"/><line x1="143.729" y1="97.1353" x2="174.309" y2="122.398" stroke="currentColor" stroke-width="1.5"/><line x1="141.691" y1="99.6024" x2="172.271" y2="124.865" stroke="currentColor" stroke-width="1.5"/><circle cx="75.701" cy="128.459" r="1.7" class="ink"/><circle cx="77.9361" cy="122.461" r="1.7" class="ink"/><circle cx="94.3145" cy="142.288" r="1.7" class="ink"/><circle cx="88.0034" cy="143.351" r="1.7" class="ink"/><circle cx="181.997" cy="143.351" r="1.7" class="ink"/><circle cx="175.685" cy="142.288" r="1.7" class="ink"/><circle cx="192.064" cy="122.461" r="1.7" class="ink"/><circle cx="194.299" cy="128.459" r="1.7" class="ink"/><circle cx="131.8" cy="79" r="1.7" class="ink"/><circle cx="138.2" cy="79" r="1.7" class="ink"/><line x1="390.4" y1="105.2" x2="360.8" y2="127.4" stroke="currentColor" stroke-width="1.5"/><line x1="409.6" y1="105.2" x2="439.2" y2="127.4" stroke="currentColor" stroke-width="1.5"/><path d="M400.0,86.0 C412.6,80.4 412.6,58.0 400.0,58.0 C387.4,58.0 387.4,80.4 400.0,86.0 Z" class="ac" fill="none" stroke-width="1.5"/><circle cx="403" cy="69.2" r="1.8" class="acf"/><circle cx="397" cy="69.2" r="1.8" class="acf"/><circle cx="400" cy="98" r="12" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="400" y="102.5" class="t" text-anchor="middle">S</text><circle cx="352" cy="134" r="11" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="352" y="138.5" class="t" text-anchor="middle">O</text><circle cx="448" cy="134" r="11" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="448" y="138.5" class="t" text-anchor="middle">O</text><path d="M378.0,111.8 A26,26 0 0 0 422.0,111.8" fill="none" class="mu" stroke-width="1"/><text x="400" y="152" class="t sm" text-anchor="middle">less than 120°</text><text x="424" y="70" class="t sm ac" text-anchor="start">lone pair</text>
+</svg>

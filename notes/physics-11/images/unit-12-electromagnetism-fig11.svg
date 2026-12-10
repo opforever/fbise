@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 12.9: When the angle between v and B is other than 0 ∘ , 9 0 ∘ or 18 0 ∘ , the charged particle moves in a helical (spiral) path along the field.">
+<title>Figure 12.9: When the angle between v and B is other than 0 ∘ , 9 0 ∘ or 18 0 ∘ , the charged particle moves in a helical (spiral) path along the field.</title>
+<desc>A positive charge moves to the right in a uniform field B drawn as three horizontal arrows. Its path is a helix: a coil winding forward along the direction of B.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u12-mc-helix-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker><marker id="p11u12-mc-helix-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="40" y1="45" x2="470" y2="45" class="mu" stroke-width="1" marker-end="url(#p11u12-mc-helix-m)"/><line x1="40" y1="205" x2="470" y2="205" class="mu" stroke-width="1" marker-end="url(#p11u12-mc-helix-m)"/><line x1="40" y1="125" x2="470" y2="125" class="mu" stroke-width="1" marker-end="url(#p11u12-mc-helix-m)"/><text x="482" y="129" class="t" text-anchor="start">B</text><polyline points="53.9,129.4 57.5,136.1 61.7,142.5 66.5,148.4 71.9,153.8 77.7,158.3 84.1,162 90.7,164.7 97.5,166.4 104.5,167 111.4,166.5 118.3,164.9 124.9,162.2 131.3,158.6 137.2,154.1 142.6,148.8 147.5,142.9 151.7,136.5 155.3,129.8 158.2,123 160.4,116.3 162,109.7 162.9,103.6 163.2,98.1 163,93.2 162.3,89.2 161.3,86.1 160.1,84.1 158.7,83.1 157.2,83.2 155.8,84.4 154.6,86.7 153.7,90 153.1,94.2 153.1,99.3 153.5,105 154.6,111.2 156.3,117.8 158.6,124.6 161.7,131.4 165.4,138 169.8,144.3 174.8,150 180.3,155.2 186.4,159.5 192.8,162.9 199.5,165.3 206.3,166.7 213.3,167 220.3,166.1 227.1,164.2 233.6,161.3 239.8,157.4 245.6,152.6 250.9,147.1 255.6,141.1 259.6,134.6 263,127.9 265.7,121 267.7,114.3 269.1,107.9 269.8,101.9 270,96.6 269.7,91.9 268.9,88.2 267.8,85.4 266.5,83.7 265.1,83 263.6,83.5 262.3,85 261.1,87.6 260.3,91.2 259.9,95.6 259.9,100.8 260.6,106.7 261.8,113.1 263.7,119.7 266.3,126.5 269.5,133.3 273.4,139.8 278,146 283.2,151.6 288.9,156.5 295,160.6 301.5,163.7 308.3,165.8 315.2,166.9 322.2,166.8 329.1,165.7 335.8,163.5 342.3,160.2 348.4,156.1 354,151.1 359.1,145.4 363.6,139.2 367.5,132.7 370.7,125.9 373.2,119.1 375,112.4 376.2,106.1 376.8,100.3 376.8,95.1 376.3,90.8 375.4,87.3 374.3,84.8 372.9,83.4 371.5,83 370,83.8 368.7,85.6 367.7,88.5 366.9,92.4 366.7,97.1 366.9,102.5 367.7,108.5 369.1,115 371.2,121.7 374,128.5 377.4,135.2 381.5,141.7 386.3,147.7 391.6,153.1" fill="none" class="ac" stroke-width="2.5"/><line x1="282.8" y1="151.3" x2="283.5" y2="151.9" class="ac" stroke-width="1.5" marker-end="url(#p11u12-mc-helix-a)"/><circle cx="52" cy="125" r="8" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="52" y="129" class="t sm" text-anchor="middle">+</text><text x="52" y="160" class="t" text-anchor="middle">+q</text><text x="250" y="238" class="t" text-anchor="middle">helical path</text>
+</svg>

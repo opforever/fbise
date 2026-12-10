@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -10.44 537.6 194.88" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 6.3: an into function. The element 2 of B (accent) is not the image of any element of A.">
+<title>Figure 6.3: an into function. The element 2 of B (accent) is not the image of any element of A.</title>
+<desc>Arrow diagram from A = {a, b, c} to B = {1, 2, 3, 4}: a to 1, b to 4, c to 3. Element 2 receives no arrow.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="m10u06-into-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="m10u06-into-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<text x="169.8" y="32" class="t sm mu" text-anchor="middle">Set A</text>
+<text x="310.2" y="32" class="t sm mu" text-anchor="middle">Set B</text>
+<ellipse cx="169.8" cy="96" rx="22" ry="56" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<ellipse cx="310.2" cy="96" rx="22" ry="56" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="169.8" y="76.5" class="t" text-anchor="middle">a</text>
+<text x="169.8" y="100.5" class="t" text-anchor="middle">b</text>
+<text x="169.8" y="124.5" class="t" text-anchor="middle">c</text>
+<text x="310.2" y="64.5" class="t" text-anchor="middle">1</text>
+<text x="310.2" y="88.5" class="t ac" text-anchor="middle">2</text>
+<text x="310.2" y="112.5" class="t" text-anchor="middle">3</text>
+<text x="310.2" y="136.5" class="t" text-anchor="middle">4</text>
+<line x1="183.8" y1="72" x2="296.2" y2="60" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u06-into-b)"/>
+<line x1="183.8" y1="96" x2="296.2" y2="132" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u06-into-b)"/>
+<line x1="183.8" y1="120" x2="296.2" y2="108" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u06-into-b)"/>
+</svg>

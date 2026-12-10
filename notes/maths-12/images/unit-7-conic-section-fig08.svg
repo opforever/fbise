@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -18 537.6 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The circle (centre O ) touches AB , BC , CD , DA at P , Q , R , S . The equal tangents AP and AS from A are drawn thick.">
+<title>The circle (centre O ) touches AB , BC , CD , DA at P , Q , R , S . The equal tangents AP and AS from A are drawn thick.</title>
+<desc>Quadrilateral ABCD with a circle inside touching the sides AB, BC, CD and DA at P, Q, R and S; the equal tangents AP and AS are drawn thick.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<polygon points="112.1,137.7 268.9,269.2 326.9,168.7 291.8,72.3" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="250" cy="162" r="70" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="250" y1="162" x2="205.0" y2="215.6" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="250" y1="162" x2="226.1" y2="96.2" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="250" y1="162" x2="112.1" y2="137.7" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="112.1" y1="137.7" x2="205.0" y2="215.6" class="ac" stroke-width="2.5"/>
+<line x1="112.1" y1="137.7" x2="226.1" y2="96.2" class="ac" stroke-width="2.5"/>
+<circle cx="250" cy="162" r="3" class="ink"/>
+<text x="256" y="178" class="t">O</text>
+<circle cx="205.0" cy="215.6" r="3.2" class="acf"/>
+<circle cx="310.6" cy="197.0" r="3.2" class="ink"/>
+<circle cx="315.8" cy="138.1" r="3.2" class="ink"/>
+<circle cx="226.1" cy="96.2" r="3.2" class="acf"/>
+<text x="91.4" y="139.9" class="t">A</text>
+<text x="266.7" y="290.0" class="t">B</text>
+<text x="337.9" y="175.1" class="t">C</text>
+<text x="293.6" y="62.8" class="t">D</text>
+<text x="191.0" y="231.3" class="t ac">P</text>
+<text x="317.7" y="209.0" class="t">Q</text>
+<text x="323.9" y="138.3" class="t">R</text>
+<text x="216.3" y="88.1" class="t ac">S</text>
+
+</svg>

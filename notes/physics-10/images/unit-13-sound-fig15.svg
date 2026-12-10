@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.32 582.4 248.64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The sound (dark arrow) goes to the wall and the echo (coloured arrow) returns. Only the longer path takes more than 0.1\,\mathrm{s} .">
+<title>The sound (dark arrow) goes to the wall and the echo (coloured arrow) returns. Only the longer path takes more than 0.1\,\mathrm{s} .</title>
+<desc>Two rows with a person and a wall at 12 metres and at 20 metres, with arrows going to the wall and returning.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<marker id="p10u13-eo-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p10u13-eo-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><circle cx="36" cy="44" r="6" stroke="currentColor" stroke-width="1.5"/><line x1="36" y1="50" x2="36" y2="74" stroke="currentColor" stroke-width="1.5"/><line x1="36" y1="57" x2="28" y2="68" stroke="currentColor" stroke-width="1.5"/><line x1="36" y1="57" x2="44" y2="68" stroke="currentColor" stroke-width="1.5"/><line x1="36" y1="74" x2="30" y2="90" stroke="currentColor" stroke-width="1.5"/><line x1="36" y1="74" x2="42" y2="90" stroke="currentColor" stroke-width="1.5"/><rect x="160" y="20" width="8" height="72" rx="0" fill="none" stroke="currentColor" stroke-width="2.5"/><line x1="52" y1="50" x2="156" y2="50" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u13-eo-a)"/><line x1="156" y1="66" x2="52" y2="66" class="ac" stroke-width="1.5" marker-end="url(#p10u13-eo-b)"/><line x1="36" y1="104" x2="164" y2="104" class="mu" stroke-width="1"/><text x="98.0" y="100" class="t sm mu" text-anchor="middle">12 m</text><text x="184" y="54" class="t sm" text-anchor="start">wall at 12 m: t = 24/340 = 0.071 s</text><text x="184" y="72" class="t sm" text-anchor="start">less than 0.1 s: no separate echo</text><circle cx="36" cy="144" r="6" stroke="currentColor" stroke-width="1.5"/><line x1="36" y1="150" x2="36" y2="174" stroke="currentColor" stroke-width="1.5"/><line x1="36" y1="157" x2="28" y2="168" stroke="currentColor" stroke-width="1.5"/><line x1="36" y1="157" x2="44" y2="168" stroke="currentColor" stroke-width="1.5"/><line x1="36" y1="174" x2="30" y2="190" stroke="currentColor" stroke-width="1.5"/><line x1="36" y1="174" x2="42" y2="190" stroke="currentColor" stroke-width="1.5"/><rect x="240" y="120" width="8" height="72" rx="0" fill="none" stroke="currentColor" stroke-width="2.5"/><line x1="52" y1="150" x2="236" y2="150" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u13-eo-a)"/><line x1="236" y1="166" x2="52" y2="166" class="ac" stroke-width="1.5" marker-end="url(#p10u13-eo-b)"/><line x1="36" y1="204" x2="244" y2="204" class="mu" stroke-width="1"/><text x="138.0" y="200" class="t sm mu" text-anchor="middle">20 m</text><text x="264" y="154" class="t sm" text-anchor="start">wall at 20 m: t = 40/340 = 0.118 s</text><text x="264" y="172" class="t sm ac" text-anchor="start">more than 0.1 s: a clear echo</text>
+</svg>

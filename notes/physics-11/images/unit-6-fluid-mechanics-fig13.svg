@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -14.76 604.8 275.52" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 6.13: Venturi meter. The pressure difference between the wide part (point 1) and the throat (point 2) appears as the height difference h of the liquid in the two vertical tubes.">
+<title>Figure 6.13: Venturi meter. The pressure difference between the wide part (point 1) and the throat (point 2) appears as the height difference h of the liquid in the two vertical tubes.</title>
+<desc>A horizontal pipe that narrows to a throat and widens again. Two vertical tubes rise from the wide part and from the throat. The liquid in the tube over the wide part stands higher than in the tube over the throat by a height h. Flow is left to right with speed v1 and pressure P1 in the wide part and speed v2 and pressure P2 in the throat.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u06-vent-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u06-vent-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><polygon points="30,100 190,100 240,130 330,130 380,100 510,100 510,200 380,200 330,170 240,170 190,200 30,200" class="soft"/><rect x="112" y="46" width="16" height="54" class="soft"/><rect x="277" y="76" width="16" height="54" class="soft"/><path d="M30,100 L112,100" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M128,100 L190,100 L240,130 L277,130" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M293,130 L330,130 L380,100 L510,100" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M30,200 L190,200 L240,170 L330,170 L380,200 L510,200" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="112" y1="28" x2="112" y2="100" stroke="currentColor" stroke-width="1.5"/><line x1="128" y1="28" x2="128" y2="100" stroke="currentColor" stroke-width="1.5"/><line x1="277" y1="28" x2="277" y2="130" stroke="currentColor" stroke-width="1.5"/><line x1="293" y1="28" x2="293" y2="130" stroke="currentColor" stroke-width="1.5"/><line x1="112" y1="46" x2="128" y2="46" class="mu" stroke-width="1"/><line x1="277" y1="76" x2="293" y2="76" class="mu" stroke-width="1"/><line x1="128" y1="46" x2="230" y2="46" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="293" y1="76" x2="230" y2="76" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="215" y1="46" x2="215" y2="76" stroke="currentColor" stroke-width="1.5" marker-start="url(#p11u06-vent-k)" marker-end="url(#p11u06-vent-k)"/><text x="225" y="66" class="t">h</text><line x1="44" y1="150" x2="106" y2="150" class="ac" stroke-width="1.5" marker-end="url(#p11u06-vent-a)"/><line x1="300" y1="150" x2="366" y2="150" class="ac" stroke-width="1.5" marker-end="url(#p11u06-vent-a)"/><circle cx="120" cy="150" r="3" class="ink"/><circle cx="285" cy="150" r="3" class="ink"/><text x="124" y="170" class="t sm">1</text><text x="276" y="166" class="t sm" text-anchor="end">2</text><text x="100" y="226" class="t" text-anchor="middle">A<tspan class="t sm" dy="4">1</tspan><tspan dy="-4">, v</tspan><tspan class="t sm" dy="4">1</tspan><tspan dy="-4">, P</tspan><tspan class="t sm" dy="4">1</tspan></text><text x="285" y="196" class="t" text-anchor="middle">A<tspan class="t sm" dy="4">2</tspan><tspan dy="-4">, v</tspan><tspan class="t sm" dy="4">2</tspan><tspan dy="-4">, P</tspan><tspan class="t sm" dy="4">2</tspan></text>
+</svg>

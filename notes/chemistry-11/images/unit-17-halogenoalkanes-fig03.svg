@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -12.6 627.2 235.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Three preparations of chloroethane. The route from the alcohol (accent) is the best because it gives the alkyl chloride without a mixture of products (with SOCl₂ the by-products are gases that leave).">
+<title>Three preparations of chloroethane. The route from the alcohol (accent) is the best because it gives the alkyl chloride without a mixture of products (with SOCl₂ the by-products are gases that leave).</title>
+<desc>Three starting compounds, ethene, ethane and ethanol, each with an arrow to chloroethane. The arrows are labelled HCl at room temperature, chlorine with ultraviolet light, and thionyl chloride or phosphorus chlorides.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u17-xr" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="currentColor"/></marker><marker id="c11u17-xra" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" class="acf"/></marker></defs>
+<rect x="12" y="44" width="100" height="32" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text class="t" x="62" y="64" text-anchor="middle">ethene</text>
+<rect x="12" y="99" width="100" height="32" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text class="t" x="62" y="119" text-anchor="middle">ethane</text>
+<rect x="12" y="154" width="100" height="32" rx="8" fill="none" class="ac" stroke-width="1.5"/><text class="t ac" x="62" y="174" text-anchor="middle">ethanol</text>
+<rect x="420" y="40" width="128" height="150" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text class="t" x="484" y="112" text-anchor="middle">chloroethane</text><text class="t sm mu" x="484" y="130" text-anchor="middle">CH₃CH₂Cl</text>
+<path d="M112 60 L420 60" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u17-xr)"/>
+<text class="t" x="124" y="50">HCl, room temperature</text><text class="t sm mu" x="124" y="78">addition</text>
+<path d="M112 115 L420 115" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u17-xr)"/>
+<text class="t" x="124" y="105">Cl₂, ultraviolet light</text><text class="t sm mu" x="124" y="133">mixture of products</text>
+<path d="M112 170 L420 170" fill="none" class="ac" stroke-width="1.5" marker-end="url(#c11u17-xra)"/>
+<text class="t ac" x="124" y="160">SOCl₂, PCl₃ or PCl₅</text><text class="t sm ac" x="124" y="188">best method</text>
+
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -14.4 537.6 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Long-sightedness corrected: a convex lens converges the rays from a near object so that the eye lens focuses them on the retina.">
+<title>Long-sightedness corrected: a convex lens converges the rays from a near object so that the eye lens focuses them on the retina.</title>
+<desc>Eye with a convex lens in front; diverging rays from a near object are converged onto the retina</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u14-ppm4h-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><circle cx="340" cy="120" r="90" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M418,50 Q436,120 418,190" fill="none" class="ac" stroke-width="2.5"/><ellipse cx="262" cy="120" rx="10" ry="30" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M170,60 Q184,120 170,180 Q156,120 170,60 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="20" cy="120" r="3" class="ink"/><line x1="20" y1="120" x2="170" y2="70" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u14-ppm4h-b)"/><line x1="20" y1="120" x2="170" y2="120" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u14-ppm4h-b)"/><line x1="20" y1="120" x2="170" y2="170" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u14-ppm4h-b)"/><polyline points="170,70 262,96 418,120" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="170,170 262,144 418,120" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="170" y1="120" x2="418" y2="120" stroke="currentColor" stroke-width="1.5"/><text x="20" y="100" class="t">Near object</text><text x="165" y="40" class="t" text-anchor="middle">Convex lens</text><text x="250" y="40" class="t" text-anchor="middle">Eye lens</text><text x="418" y="214" class="t" text-anchor="middle">Retina</text>
+</svg>

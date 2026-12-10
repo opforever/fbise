@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -11.1 604.8 207.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lewis structure and shape of the carbonate ion: three bonding pairs around carbon, trigonal planar.">
+<title>Lewis structure and shape of the carbonate ion: three bonding pairs around carbon, trigonal planar.</title>
+<desc>Left: Lewis structure of the carbonate ion in square brackets with charge 2 minus, carbon bonded to three oxygen atoms. Right: ball model of a flat triangle of three oxygen atoms around carbon.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="135" y="18" class="t mu" text-anchor="middle">Lewis structure</text><text x="400" y="18" class="t mu" text-anchor="middle">Shape</text><text x="135" y="109.5" class="t" text-anchor="middle">C</text><text x="135" y="63.5" class="t" text-anchor="middle">O</text><text x="93" y="135.5" class="t" text-anchor="middle">O</text><text x="177" y="135.5" class="t" text-anchor="middle">O</text><line x1="135" y1="95" x2="135" y2="69" stroke="currentColor" stroke-width="1.5"/><line x1="126.497" y1="110.264" x2="101.503" y2="125.736" stroke="currentColor" stroke-width="1.5"/><line x1="144.345" y1="108.903" x2="169.34" y2="124.376" stroke="currentColor" stroke-width="1.5"/><line x1="142.66" y1="111.624" x2="167.655" y2="127.097" stroke="currentColor" stroke-width="1.5"/><circle cx="144.658" cy="49.7287" r="1.7" class="ink"/><circle cx="147.858" cy="55.2713" r="1.7" class="ink"/><circle cx="131.8" cy="46" r="1.7" class="ink"/><circle cx="138.2" cy="46" r="1.7" class="ink"/><circle cx="122.142" cy="55.2713" r="1.7" class="ink"/><circle cx="125.342" cy="49.7287" r="1.7" class="ink"/><circle cx="80.0332" cy="127.668" r="1.7" class="ink"/><circle cx="83.0616" cy="122.03" r="1.7" class="ink"/><circle cx="83.6309" cy="140.563" r="1.7" class="ink"/><circle cx="80.2622" cy="135.122" r="1.7" class="ink"/><circle cx="96.5976" cy="143.896" r="1.7" class="ink"/><circle cx="90.2007" cy="144.092" r="1.7" class="ink"/><circle cx="179.799" cy="144.092" r="1.7" class="ink"/><circle cx="173.402" cy="143.896" r="1.7" class="ink"/><circle cx="186.938" cy="122.03" r="1.7" class="ink"/><circle cx="189.967" cy="127.668" r="1.7" class="ink"/><text x="152" y="51" class="t sm" text-anchor="middle">−</text><text x="74" y="123" class="t sm" text-anchor="middle">−</text><path d="M63,33 L57,33 L57,171 L63,171" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M207,33 L213,33 L213,171 L207,171" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="217" y="37" class="t sm" text-anchor="start">2−</text><line x1="400" y1="93" x2="400" y2="64" stroke="currentColor" stroke-width="1.5"/><line x1="389.75" y1="111.239" x2="363.396" y2="127.281" stroke="currentColor" stroke-width="1.5"/><line x1="410.25" y1="111.239" x2="436.604" y2="127.281" stroke="currentColor" stroke-width="1.5"/><circle cx="400" cy="105" r="12" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="400" y="109.5" class="t" text-anchor="middle">C</text><circle cx="400" cy="53" r="11" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="400" y="57.5" class="t" text-anchor="middle">O</text><circle cx="354" cy="133" r="11" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="354" y="137.5" class="t" text-anchor="middle">O</text><circle cx="446" cy="133" r="11" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="446" y="137.5" class="t" text-anchor="middle">O</text><text x="400" y="143" class="t sm" text-anchor="middle">120°</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -14.16 560 264.32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Carotene passes the energy it absorbs to chlorophyll-a, the pigment that converts light energy into chemical energy.">
+<title>Carotene passes the energy it absorbs to chlorophyll-a, the pigment that converts light energy into chemical energy.</title>
+<desc>Flow diagram: light is absorbed by carotenoids, then passed to chlorophyll b and then to chlorophyll-a in the reaction centre, which releases excited electrons to the primary acceptor.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u04-lq3-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><line x1="80" y1="22" x2="80" y2="70" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04-lq3-arr)"/><text x="80" y="16" class="t sm" text-anchor="middle">Light</text><rect x="20" y="72" width="120" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5" class=""/><text x="80.0" y="97.0" class="t" text-anchor="middle">Carotenoids</text><text x="80.0" y="113.0" class="t sm" text-anchor="middle">accessory</text><line x1="140" y1="100" x2="178" y2="100" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04-lq3-arr)"/><rect x="180" y="72" width="120" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5" class=""/><text x="240.0" y="97.0" class="t" text-anchor="middle">Chlorophyll b</text><text x="240.0" y="113.0" class="t sm" text-anchor="middle">accessory</text><line x1="300" y1="100" x2="338" y2="100" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04-lq3-arr)"/><rect x="340" y="72" width="130" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="2.5" class="ac"/><text x="405.0" y="97.0" class="t" text-anchor="middle">Chlorophyll a</text><text x="405.0" y="113.0" class="t sm" text-anchor="middle">reaction centre</text><line x1="405" y1="128" x2="405" y2="178" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04-lq3-arr)"/><text x="414" y="152" class="t sm" text-anchor="start">excited</text><text x="414" y="166" class="t sm" text-anchor="start">electrons</text><rect x="340" y="180" width="130" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5" class=""/><text x="405.0" y="205.0" class="t" text-anchor="middle">Primary acceptor</text><text x="20" y="160" class="t sm" text-anchor="start">Energy passes from the</text><text x="20" y="175" class="t sm" text-anchor="start">accessory pigments to</text><text x="20" y="190" class="t sm" text-anchor="start">chlorophyll-a</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -12.9 537.6 240.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3.12: P divides AB externally in the ratio m:n , so P lies on the line AB beyond B .">
+<title>Figure 3.12: P divides AB externally in the ratio m:n , so P lies on the line AB beyond B .</title>
+<desc>Lines from O to A, B and P, with P on line AB extended beyond B.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="m11u03-ext" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="m11u03-extc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="60" y1="170" x2="380" y2="185" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u03-ext)"/><line x1="60" y1="170" x2="310" y2="110" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u03-ext)"/><line x1="380" y1="185" x2="310" y2="110" stroke="currentColor" stroke-width="1.5"/><line x1="310" y1="110" x2="240" y2="35" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/><line x1="60" y1="170" x2="240" y2="35" class="ac" stroke="currentColor" stroke-width="2.5" marker-end="url(#m11u03-extc)"/><text x="220" y="204" class="t" text-anchor="middle" font-style="italic">a</text><text x="170" y="138" class="t" text-anchor="end" font-style="italic">b</text><text x="130" y="82" class="t" text-anchor="end" font-style="italic">r</text><text x="48" y="186" class="t" text-anchor="end">O</text><text x="392" y="190" class="t" text-anchor="start">A</text><text x="318" y="112" class="t" text-anchor="start">B</text><text x="248" y="33" class="t" text-anchor="start">P</text><text x="368" y="152" class="t" text-anchor="start" font-style="italic">m</text><text x="264" y="86" class="t" text-anchor="start" font-style="italic">n</text>
+</svg>

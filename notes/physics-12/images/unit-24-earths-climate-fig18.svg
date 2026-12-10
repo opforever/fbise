@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -17.16 604.8 320.32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Earth&#x27;s energy budget per 100 units of incoming sunlight. Energy out (31 reflected plus 69 emitted as infrared) equals energy in, so the average temperature stays steady.">
+<title>Earth&#x27;s energy budget per 100 units of incoming sunlight. Energy out (31 reflected plus 69 emitted as infrared) equals energy in, so the average temperature stays steady.</title>
+<desc>Sunlight of 100 units enters from the top; 31 is reflected back to space, 20 is absorbed by the atmosphere and 49 by the surface; the surface emits infrared, the atmosphere sends part of it back down as back radiation, and 69 units leave as infrared.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="fbu-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="fbu-aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="fbu-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><g transform="translate(0,10)"><rect x="0.0" y="45.0" width="540.0" height="140.0" rx="0" class="soft"/><line x1="0.0" y1="45.0" x2="540.0" y2="45.0" class="mu" stroke-width="1" stroke-dasharray="5 4"/><rect x="0.0" y="240.0" width="540.0" height="26.0" rx="0" class="soft"/><line x1="0.0" y1="240.0" x2="540.0" y2="240.0" stroke="currentColor" stroke-width="1.5"/><text x="190.0" y="40.0" class="t sm mu">top of atmosphere</text><text x="110.0" y="176.0" class="t sm mu">atmosphere</text><text x="270.0" y="258.0" class="t sm mu" text-anchor="middle">Earth's surface (land and oceans)</text><circle cx="26.0" cy="20.0" r="11" class="acf"/><path d="M41.0,20.0 L47.0,20.0 M36.6,30.6 L40.8,34.8 M26.0,35.0 L26.0,41.0 M15.4,30.6 L11.2,34.8 M11.0,20.0 L5.0,20.0 M15.4,9.4 L11.2,5.2 M26.0,5.0 L26.0,-1.0 M36.6,9.4 L40.8,5.2" class="ac" fill="none" stroke-width="1.5"/><line x1="60.0" y1="8.0" x2="60.0" y2="236.0" class="ac" stroke-width="2.5" marker-end="url(#fbu-aa)"/><text x="74.0" y="20.0" class="t ac">100 in</text><path d="M60,98 Q100,70 140,12" class="mu" fill="none" stroke-width="1.5" marker-end="url(#fbu-m)"/><text x="148.0" y="22.0" class="t sm">31 reflected (clouds, air, ice)</text><line x1="60.0" y1="110.0" x2="104.0" y2="138.0" class="ac" stroke-width="1.5" marker-end="url(#fbu-aa)"/><text x="110.0" y="142.0" class="t sm">20 absorbed by atmosphere</text><text x="76.0" y="228.0" class="t sm ac">49 absorbed by surface</text><line x1="300.0" y1="238.0" x2="300.0" y2="100.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#fbu-a)"/><text x="308.0" y="214.0" class="t sm">surface emits</text><text x="308.0" y="228.0" class="t sm">infrared</text><line x1="400.0" y1="100.0" x2="400.0" y2="236.0" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 3" marker-end="url(#fbu-a)"/><text x="408.0" y="132.0" class="t sm">back radiation</text><text x="408.0" y="146.0" class="t sm">(greenhouse effect)</text><line x1="470.0" y1="120.0" x2="470.0" y2="8.0" stroke="currentColor" stroke-width="2.5" marker-end="url(#fbu-a)"/><text x="456.0" y="22.0" class="t sm" text-anchor="end">69 out as infrared</text></g>
+</svg>

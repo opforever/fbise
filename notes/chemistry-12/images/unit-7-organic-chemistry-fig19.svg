@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -14.64 627.2 273.28" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The enantiomers of butan-2-ol: (+)-butan-2-ol and (−)-butan-2-ol.">
+<title>The enantiomers of butan-2-ol: (+)-butan-2-ol and (−)-butan-2-ol.</title>
+<desc>Two wedge-dash drawings of butan-2-ol that are mirror images across a dashed mirror line; the central carbon is marked with a star.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="140.0" y1="100.0" x2="140.0" y2="48.0" stroke="currentColor" stroke-width="1.5"/><text x="140.0" y="40.0" class="t" text-anchor="middle">OH</text><line x1="140.0" y1="100.0" x2="88.0" y2="120.0" stroke="currentColor" stroke-width="1.5"/><text x="76.0" y="129.0" class="t" text-anchor="middle">H</text><line x1="147.5" y1="101.5" x2="146.6" y2="103.9" stroke="currentColor" stroke-width="1"/><line x1="154.7" y1="103.8" x2="153.4" y2="107.0" stroke="currentColor" stroke-width="1"/><line x1="161.9" y1="106.0" x2="160.3" y2="110.2" stroke="currentColor" stroke-width="1"/><line x1="169.1" y1="108.3" x2="167.1" y2="113.3" stroke="currentColor" stroke-width="1"/><line x1="176.3" y1="110.6" x2="174.0" y2="116.5" stroke="currentColor" stroke-width="1"/><line x1="183.5" y1="112.8" x2="180.9" y2="119.6" stroke="currentColor" stroke-width="1"/><line x1="190.7" y1="115.1" x2="187.7" y2="122.8" stroke="currentColor" stroke-width="1"/><text x="198.0" y="129.0" class="t" text-anchor="start">CH₃</text><polygon points="140.0,100.0 136.0,156.0 144.0,156.0" class="ink"/><text x="140.0" y="174.0" class="t" text-anchor="middle">C₂H₅</text><text x="150.0" y="92.0" class="t sm mu" text-anchor="start">C</text><line x1="420.0" y1="100.0" x2="420.0" y2="48.0" stroke="currentColor" stroke-width="1.5"/><text x="420.0" y="40.0" class="t" text-anchor="middle">OH</text><line x1="420.0" y1="100.0" x2="472.0" y2="120.0" stroke="currentColor" stroke-width="1.5"/><text x="484.0" y="129.0" class="t" text-anchor="middle">H</text><line x1="413.4" y1="103.9" x2="412.5" y2="101.5" stroke="currentColor" stroke-width="1"/><line x1="406.6" y1="107.0" x2="405.3" y2="103.8" stroke="currentColor" stroke-width="1"/><line x1="399.7" y1="110.2" x2="398.1" y2="106.0" stroke="currentColor" stroke-width="1"/><line x1="392.9" y1="113.3" x2="390.9" y2="108.3" stroke="currentColor" stroke-width="1"/><line x1="386.0" y1="116.5" x2="383.7" y2="110.6" stroke="currentColor" stroke-width="1"/><line x1="379.1" y1="119.6" x2="376.5" y2="112.8" stroke="currentColor" stroke-width="1"/><line x1="372.3" y1="122.8" x2="369.3" y2="115.1" stroke="currentColor" stroke-width="1"/><text x="362.0" y="129.0" class="t" text-anchor="end">CH₃</text><polygon points="420.0,100.0 416.0,156.0 424.0,156.0" class="ink"/><text x="420.0" y="174.0" class="t" text-anchor="middle">C₂H₅</text><text x="430.0" y="92.0" class="t sm mu" text-anchor="start">C</text><text x="160.0" y="88.0" class="t ac" text-anchor="start">*</text><text x="440.0" y="88.0" class="t ac" text-anchor="start">*</text><line x1="280.0" y1="30.0" x2="280.0" y2="190.0" class="mu" stroke-width="1.5" stroke-dasharray="5 4"/><text x="280.0" y="24.0" class="t sm mu" text-anchor="middle">mirror</text><text x="140.0" y="206.0" class="t sm mu" text-anchor="middle">butan-2-ol</text><text x="420.0" y="206.0" class="t sm mu" text-anchor="middle">its mirror image</text><text x="280.0" y="232.0" class="t sm" text-anchor="middle">* chiral carbon: H, OH, CH₃ and C₂H₅ are all different</text>
+</svg>

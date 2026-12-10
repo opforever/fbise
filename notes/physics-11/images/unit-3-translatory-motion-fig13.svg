@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12.6 582.4 235.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The lighter trolley rebounds at 2\,\mathrm{m\,s^{-1}} and the heavier one moves off at 4\,\mathrm{m\,s^{-1}} .">
+<title>The lighter trolley rebounds at 2\,\mathrm{m\,s^{-1}} and the heavier one moves off at 4\,\mathrm{m\,s^{-1}} .</title>
+<desc>Before and after diagram of a 2 kg trolley hitting a 4 kg trolley at rest.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u03-xe-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u03-xe-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p11u03-xe-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><text x="20" y="24" class="t">Before</text><circle cx="130" cy="70" r="22" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="130" y="75" class="t" text-anchor="middle">m₁</text><circle cx="330" cy="70" r="30" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="330" y="75" class="t" text-anchor="middle">m₂</text><line x1="160" y1="70" x2="230" y2="70" class="ac" stroke-width="2.5" marker-end="url(#p11u03-xe-a)"/><text x="195" y="56" class="t ac" text-anchor="middle">6 m/s</text><text x="330" y="118" class="t mu" text-anchor="middle">at rest</text><text x="20" y="138" class="t">After</text><circle cx="130" cy="184" r="22" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="130" y="189" class="t" text-anchor="middle">m₁</text><circle cx="330" cy="184" r="30" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="330" y="189" class="t" text-anchor="middle">m₂</text><line x1="104" y1="184" x2="50" y2="184" class="ac" stroke-width="2.5" marker-end="url(#p11u03-xe-a)"/><text x="77" y="170" class="t ac" text-anchor="middle">2 m/s</text><line x1="366" y1="184" x2="456" y2="184" class="ac" stroke-width="2.5" marker-end="url(#p11u03-xe-a)"/><text x="411" y="170" class="t ac" text-anchor="middle">4 m/s</text>
+</svg>

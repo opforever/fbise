@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -24 604.8 448" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Reference sketch showing where each item falls on the grid. On the exam outline map, draw the same features inside the country outline.">
+<title>Reference sketch showing where each item falls on the grid. On the exam outline map, draw the same features inside the country outline.</title>
+<desc>Latitude and longitude grid with the 30 degrees north and 64 degrees east lines highlighted, the River Ravi and Lahore marked, and Afghanistan labelled to the west and north-west.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<rect x="60" y="20" width="460" height="340" fill="none" stroke="currentColor" stroke-width="1"/>
+<g stroke="currentColor" stroke-width="1" class="mu">
+<line x1="111.1" y1="20" x2="111.1" y2="360"/><line x1="213.3" y1="20" x2="213.3" y2="360"/>
+<line x1="315.6" y1="20" x2="315.6" y2="360"/><line x1="417.8" y1="20" x2="417.8" y2="360"/>
+<line x1="60" y1="87.8" x2="520" y2="87.8"/><line x1="60" y1="156.7" x2="520" y2="156.7"/>
+<line x1="60" y1="225.6" x2="520" y2="225.6"/><line x1="60" y1="294.4" x2="520" y2="294.4"/>
+</g>
+<line x1="162.2" y1="20" x2="162.2" y2="360" class="ac" stroke-width="1.5" stroke-dasharray="6 4"/>
+<line x1="60" y1="191.1" x2="520" y2="191.1" class="ac" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="150" y="376" class="t">64°E</text>
+<text x="18" y="195" class="t">30°N</text>
+<text x="98" y="376" class="t sm">62°E</text><text x="200" y="376" class="t sm">66°E</text>
+<text x="303" y="376" class="t sm">70°E</text><text x="405" y="376" class="t sm">74°E</text>
+<text x="24" y="92" class="t sm">36°N</text><text x="24" y="161" class="t sm">32°N</text>
+<text x="24" y="230" class="t sm">28°N</text><text x="24" y="298" class="t sm">24°N</text>
+<polyline points="458.7,149.8 448.4,153.2 438.2,157.5 430.5,161.0 425.4,163.6 415.2,168.7 399.9,173.9 382.0,178.2 365.4,180.8" fill="none" class="ac" stroke-width="2.5"/>
+<text x="322" y="168" class="t">River Ravi</text>
+<circle cx="426.5" cy="164.4" r="5" class="ink"/>
+<text x="440" y="186" class="t">Lahore</text>
+<circle cx="393.5" cy="127.6" r="3.5" class="ink"/><text x="411" y="146" class="t sm" text-anchor="end">Islamabad</text>
+<circle cx="355.9" cy="122.1" r="3.5" class="ink"/><text x="356" y="112" class="t sm" text-anchor="middle">Peshawar</text>
+<circle cx="238.9" cy="188.0" r="3.5" class="ink"/><text x="245" y="184" class="t sm">Quetta</text>
+<circle cx="239.1" cy="279.7" r="3.5" class="ink"/><text x="245" y="276" class="t sm">Karachi</text>
+<text x="222" y="50" class="t">Afghanistan</text>
+<text x="222" y="66" class="t sm">(west and</text>
+<text x="222" y="80" class="t sm">north-west)</text>
+<text x="68" y="250" class="t">Iran</text>
+<text x="450" y="245" class="t">India</text>
+<text x="440" y="40" class="t">China</text>
+<text x="222" y="340" class="t">Arabian Sea</text>
+
+</svg>

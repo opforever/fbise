@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -13.8 604.8 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Why fats are solid and oils are liquid. Saturated chains are straight and pack closely, so the London (van der Waals) forces between them are strong. A cis double bond puts a kink in the chain, so the molecules cannot pack closely and the forces are weaker.">
+<title>Why fats are solid and oils are liquid. Saturated chains are straight and pack closely, so the London (van der Waals) forces between them are strong. A cis double bond puts a kink in the chain, so the molecules cannot pack closely and the forces are weaker.</title>
+<desc>Zig-zag chain of stearic acid (straight) and of oleic acid with a bend at the cis double bond; beside them, straight chains packed closely labelled solid fat and bent chains loosely packed labelled liquid oil.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polyline points="20.0,50.0 32.1,43.0 44.2,50.0 56.4,43.0 68.5,50.0 80.6,43.0 92.7,50.0 104.9,43.0 117.0,50.0 129.1,43.0 141.2,50.0 153.4,43.0 165.5,50.0 177.6,43.0 189.7,50.0 201.9,43.0 214.0,50.0 226.1,43.0" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="232.1" y="48.0" class="t" text-anchor="start">COOH</text><text x="20.0" y="92.0" class="t sm" text-anchor="start">(a) stearic acid, C₁₇H₃₅COOH: all C–C single bonds</text><polyline points="20.0,196.0 27.0,183.9 41.0,183.9 48.0,171.8 62.0,171.8 69.0,159.6 83.0,159.6 90.0,147.5 104.0,147.5 116.1,154.5 123.1,166.6 137.1,166.6 144.1,178.8 158.1,178.8 165.1,190.9 179.1,190.9 186.1,203.0 200.1,203.0" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="103.8" y1="152.0" x2="112.3" y2="156.9" stroke-width="1.5" class="ac"/><text x="110.1" y="135.5" class="t sm ac" text-anchor="middle">cis C=C (kink)</text><text x="206.1" y="208.0" class="t" text-anchor="start">COOH</text><text x="20.0" y="222.0" class="t sm" text-anchor="start">(b) oleic acid, C₁₇H₃₃COOH: one cis C=C bends the chain</text><polyline points="400.0,30.0 411.3,23.5 422.5,30.0 433.8,23.5 445.0,30.0 456.3,23.5 467.5,30.0 478.8,23.5 490.1,30.0" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="400.0,41.0 411.3,34.5 422.5,41.0 433.8,34.5 445.0,41.0 456.3,34.5 467.5,41.0 478.8,34.5 490.1,41.0" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="400.0,52.0 411.3,45.5 422.5,52.0 433.8,45.5 445.0,52.0 456.3,45.5 467.5,52.0 478.8,45.5 490.1,52.0" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="400.0,63.0 411.3,56.5 422.5,63.0 433.8,56.5 445.0,63.0 456.3,56.5 467.5,63.0 478.8,56.5 490.1,63.0" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="452.0" y="90.0" class="t sm" text-anchor="middle">close packing:</text><text x="452.0" y="104.0" class="t sm mu" text-anchor="middle">solid fat</text><polyline points="420.0,128.0 425.5,118.5 436.5,118.5 442.0,108.9 451.5,114.4 457.0,124.0 468.0,124.0 473.5,133.5" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="420.0,144.0 425.5,134.5 436.5,134.5 442.0,124.9 451.5,130.4 457.0,140.0 468.0,140.0 473.5,149.5" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="420.0,160.0 425.5,150.5 436.5,150.5 442.0,140.9 451.5,146.4 457.0,156.0 468.0,156.0 473.5,165.5" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="462.0" y="180.0" class="t sm" text-anchor="middle">loose packing:</text><text x="462.0" y="194.0" class="t sm mu" text-anchor="middle">liquid oil</text>
+</svg>

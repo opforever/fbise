@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -7.8 582.4 145.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bonds of this example on the ΔEN scale. Mg–Cl (accent) lies just inside the ionic region.">
+<title>Bonds of this example on the ΔEN scale. Mg–Cl (accent) lies just inside the ionic region.</title>
+<desc>Scale of electronegativity difference with regions covalent, polar covalent and ionic and five bonds plotted from 0 to 3.05.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="50" y1="70" x2="500" y2="70" stroke="currentColor" stroke-width="1.5"/><line x1="105.2" y1="32" x2="105.2" y2="70" stroke="currentColor" stroke-width="1" class="mu" stroke-dasharray="4 3"/><line x1="298.4" y1="32" x2="298.4" y2="70" stroke="currentColor" stroke-width="1" class="mu" stroke-dasharray="4 3"/><text x="50" y="88" class="t sm" text-anchor="middle">0</text><text x="105.2" y="88" class="t sm" text-anchor="middle">0.4</text><text x="298.4" y="88" class="t sm" text-anchor="middle">1.8</text><text x="500" y="88" class="t sm mu" text-anchor="end">ΔEN</text><text x="77" y="22" class="t" text-anchor="middle">covalent</text><text x="202" y="22" class="t" text-anchor="middle">polar covalent</text><text x="400" y="22" class="t" text-anchor="middle">ionic</text><circle cx="50" cy="70" r="4" class="mu" fill="currentColor"/><text x="50" y="112" class="t mu" text-anchor="middle">Cl–Cl 0</text><circle cx="182.5" cy="70" r="4" class="mu" fill="currentColor"/><text x="182.5" y="112" class="t mu" text-anchor="middle">H–Cl 0.96</text><circle cx="221.1" cy="70" r="4" class="mu" fill="currentColor"/><text x="221.1" y="56" class="t mu" text-anchor="middle">O–H 1.24</text><circle cx="305.3" cy="70" r="4" class="ac" fill="currentColor"/><text x="305.3" y="112" class="t ac" text-anchor="middle">Mg–Cl 1.85</text><circle cx="471" cy="70" r="4" class="mu" fill="currentColor"/><text x="471" y="56" class="t mu" text-anchor="middle">Na–F 3.05</text>
+</svg>

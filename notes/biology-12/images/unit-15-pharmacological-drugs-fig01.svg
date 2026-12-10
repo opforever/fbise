@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.96 582.4 297.92" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The four steps of drug discovery, in order.">
+<title>The four steps of drug discovery, in order.</title>
+<desc>Four boxes joined by downward arrows: target identification, target validation, hit identification and hit-to-lead optimization, each with a one-line description.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u15-ds-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="30" y="12" width="460" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="46" y="31" class="t" text-anchor="start">1. Target identification</text><text x="46" y="48" class="t sm" text-anchor="start">A new target molecule (usually a protein) in the disease process</text><line x1="260" y1="58" x2="260" y2="75" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u15-ds-a)"/><rect x="30" y="76" width="460" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="46" y="95" class="t" text-anchor="start">2. Target validation</text><text x="46" y="112" class="t sm" text-anchor="start">Experiments confirm that acting on the target gives a therapeutic effect</text><line x1="260" y1="122" x2="260" y2="139" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u15-ds-a)"/><rect x="30" y="140" width="460" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="46" y="159" class="t" text-anchor="start">3. Hit identification</text><text x="46" y="176" class="t sm" text-anchor="start">Screen large libraries of compounds for hits that interact with the target</text><line x1="260" y1="186" x2="260" y2="203" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u15-ds-a)"/><rect x="30" y="204" width="460" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="46" y="223" class="t" text-anchor="start">4. Hit-to-lead optimization</text><text x="46" y="240" class="t sm" text-anchor="start">Refine hits for better potency, selectivity and pharmacokinetics</text>
+</svg>

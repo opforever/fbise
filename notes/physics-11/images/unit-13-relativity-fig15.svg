@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.8 582.4 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Strikes A and B are simultaneous for an observer on the ground at M. The train moves towards B, so its observer sees B first.">
+<title>Strikes A and B are simultaneous for an observer on the ground at M. The train moves towards B, so its observer sees B first.</title>
+<desc>Track with two trees, strike points A and B at the base of each tree, a midpoint M between them, and a train above the track moving to the right with arrow v towards B.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="20" y1="196" x2="500" y2="196" class="mu" stroke-width="1"/><line x1="110" y1="196" x2="110" y2="162" stroke="currentColor" stroke-width="1.5"/><circle cx="110" cy="146" r="16" fill="none" class="mu" stroke-width="1"/><line x1="410" y1="196" x2="410" y2="162" stroke="currentColor" stroke-width="1.5"/><circle cx="410" cy="146" r="16" fill="none" class="mu" stroke-width="1"/><rect x="185" y="164" width="150" height="32" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="200" y1="150" x2="300" y2="150" class="ink" stroke-width="1.5" marker-end="url(#p11u13-long-q3-b)"/><text x="310" y="154" class="t">v</text><circle cx="260" cy="196" r="3" class="ink"/><text x="254" y="218" class="t">M</text><circle cx="110" cy="196" r="4" class="acf"/><circle cx="410" cy="196" r="4" class="acf"/><text x="100" y="218" class="t ac">A</text><text x="400" y="218" class="t ac">B</text><defs><marker id="p11u13-long-q3-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+</svg>

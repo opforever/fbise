@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -11.4 604.8 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Arrangements of flagella in bacteria (the figure in the question is the last one).">
+<title>Arrangements of flagella in bacteria (the figure in the question is the last one).</title>
+<desc>Four rod-shaped bacteria showing monotrichous (one flagellum), amphitrichous (one at each end), lophotrichous (a tuft at one pole) and peritrichous (flagella all over the surface) arrangements.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="42" y="60" width="60" height="30" rx="15" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M102,75.0 q8,-9 16,0 t16,0" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="72.0" y="140" class="t sm" text-anchor="middle">Monotrichous</text><text x="72.0" y="156" class="t sm mu" text-anchor="middle">one flagellum</text><rect x="164" y="60" width="60" height="30" rx="15" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M224,75.0 q7,-8 14,0 t14,0" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M164,75.0 q-7,-8 -14,0 t-14,0" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="194.0" y="140" class="t sm" text-anchor="middle">Amphitrichous</text><text x="194.0" y="156" class="t sm mu" text-anchor="middle">one at each end</text><rect x="286" y="60" width="60" height="30" rx="15" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M346,70.5 q7,-15 14,-5.3999999999999995 t12,-4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M346,75.0 q7,-6 14,0.0 t12,0.0" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M346,79.5 q7,3 14,5.3999999999999995 t12,4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="316.0" y="140" class="t sm" text-anchor="middle">Lophotrichous</text><text x="316.0" y="156" class="t sm mu" text-anchor="middle">tuft at a pole</text><rect x="408" y="60" width="60" height="30" rx="15" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M418.0,60 q-3,-9 3,-16" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M418.0,90 q3,9 -3,16" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M424.5,60 q-3,-9 3,-16" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M424.5,90 q3,9 -3,16" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M431.0,60 q-3,-9 3,-16" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M431.0,90 q3,9 -3,16" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M437.5,60 q-3,-9 3,-16" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M437.5,90 q3,9 -3,16" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M444.0,60 q-3,-9 3,-16" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M444.0,90 q3,9 -3,16" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M450.5,60 q-3,-9 3,-16" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M450.5,90 q3,9 -3,16" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M457.0,60 q-3,-9 3,-16" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M457.0,90 q3,9 -3,16" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M463.5,60 q-3,-9 3,-16" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M463.5,90 q3,9 -3,16" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M468,75.0 q6,-4 12,0" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M408,75.0 q-6,4 -12,0" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="438.0" y="140" class="t sm" text-anchor="middle">Peritrichous</text><text x="438.0" y="156" class="t sm mu" text-anchor="middle">all over the surface</text>
+</svg>

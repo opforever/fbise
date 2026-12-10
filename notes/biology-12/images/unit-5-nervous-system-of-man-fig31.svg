@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -21.6 627.2 403.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 5.21: Spinal cord anatomy (transverse section). White matter surrounds the H-shaped grey matter.">
+<title>Figure 5.21: Spinal cord anatomy (transverse section). White matter surrounds the H-shaped grey matter.</title>
+<desc>Transverse section of the spinal cord showing white matter, H-shaped grey matter with dorsal and ventral horns, central canal, dorsal root with ganglion, ventral root and the spinal nerve</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u05-sc521-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b12u05-sc521-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="b12u05-sc521-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><ellipse cx="240" cy="190" rx="105.8" ry="92.0" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M240.0,173.9 L226.2,173.9 L212.4,121.0 L200.9,111.8 L189.4,121.0 L196.3,160.1 L177.9,173.9 L166.4,194.6 L154.9,215.3 L154.9,238.3 L173.3,245.2 L194.0,238.3 L217.0,222.2 L230.8,210.7 L240.0,210.7 L240.0,210.7 L249.2,210.7 L263.0,222.2 L286.0,238.3 L306.7,245.2 L325.1,238.3 L325.1,215.3 L313.6,194.6 L302.1,173.9 L283.7,160.1 L290.6,121.0 L279.1,111.8 L267.6,121.0 L253.8,173.9 L240.0,173.9 Z" class="muf" stroke-linejoin="round"/><circle cx="240" cy="186.55" r="4.0249999999999995" class="soft" stroke="currentColor" stroke-width="1"/><path d="M279.1,111.80000000000001 L360,72 L430,184" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M325.1,242.9 L390,250 L430,184" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="430" y1="184" x2="490" y2="192" stroke="currentColor" stroke-width="2.5"/><ellipse cx="360" cy="72" rx="16" ry="10" class="soft" stroke="currentColor" stroke-width="1.5" transform="rotate(20 360 72)"/><text x="10" y="24" class="t" text-anchor="start">Dorsal horn</text><line x1="92" y1="20" x2="196" y2="108" class="mu" stroke-width="1"/><text x="10" y="64" class="t" text-anchor="start">White matter</text><line x1="100" y1="62" x2="172" y2="140" class="mu" stroke-width="1"/><text x="10" y="300" class="t" text-anchor="start">Ventral horn</text><line x1="92" y1="294" x2="180" y2="234" class="mu" stroke-width="1"/><text x="10" y="160" class="t" text-anchor="start">Grey matter</text><line x1="92" y1="158" x2="210" y2="188" class="mu" stroke-width="1"/><text x="240" y="336" class="t" text-anchor="middle">Central canal</text><line x1="240" y1="322" x2="244" y2="192" class="mu" stroke-width="1"/><text x="240" y="24" class="t" text-anchor="start">Dorsal root of spinal nerve</text><line x1="303" y1="30" x2="303" y2="99" class="mu" stroke-width="1"/><text x="420" y="74" class="t" text-anchor="start">Dorsal root ganglion</text><line x1="377" y1="70" x2="414" y2="70" class="mu" stroke-width="1"/><text x="496" y="206" class="t" text-anchor="start">Spinal nerve</text><text x="414" y="296" class="t" text-anchor="start">Ventral root of</text><text x="414" y="312" class="t" text-anchor="start">spinal nerve</text><line x1="466" y1="282" x2="400" y2="250" class="mu" stroke-width="1"/>
+</svg>

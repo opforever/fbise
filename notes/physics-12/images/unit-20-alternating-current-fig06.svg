@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -11.1 604.8 207.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fig 20.4: effective circuit of a half-wave rectifier: (a) forward-biased diode as a closed switch, current flows; (b) reverse-biased diode as an open switch, no current.">
+<title>Fig 20.4: effective circuit of a half-wave rectifier: (a) forward-biased diode as a closed switch, current flows; (b) reverse-biased diode as an open switch, no current.</title>
+<desc>Two circuits: on the left the switch is closed and current I flows through R; on the right the switch is open and I = 0</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u20-sw-arr-acf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><circle cx="45" cy="92" r="17" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M36,92 c3,-10 6,-10 9,0 c3,10 6,10 9,0" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="45,75 45,32 100,32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><g transform="translate(100,32) rotate(0)"><path d="M0,0 H17 M43,0 H60" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17" cy="0" r="2.6" class="ink"/><circle cx="43" cy="0" r="2.6" class="ink"/><path d="M17,0 L43,0" fill="none" stroke="currentColor" stroke-width="1.5"/></g><polyline points="160,32 215,32 215,45" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><g transform="translate(215,45) rotate(90)"><path d="M0,0 H29.5 l3,-7 l6,14 l6,-14 l6,14 l6,-14 l6,14 l3,-7 H95" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></g><polyline points="215,140 215,152 45,152 45,109" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="130" y="54" class="t" text-anchor="middle">switch closed</text><text x="229" y="97" class="t">R</text><text x="130" y="178" class="t mu" text-anchor="middle">(a) forward biased</text><circle cx="325" cy="92" r="17" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M316,92 c3,-10 6,-10 9,0 c3,10 6,10 9,0" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="325,75 325,32 380,32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><g transform="translate(380,32) rotate(0)"><path d="M0,0 H17 M43,0 H60" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17" cy="0" r="2.6" class="ink"/><circle cx="43" cy="0" r="2.6" class="ink"/><path d="M17,0 L40,-15" fill="none" stroke="currentColor" stroke-width="1.5"/></g><polyline points="440,32 495,32 495,45" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><g transform="translate(495,45) rotate(90)"><path d="M0,0 H29.5 l3,-7 l6,14 l6,-14 l6,14 l6,-14 l6,14 l3,-7 H95" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></g><polyline points="495,140 495,152 325,152 325,109" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="410" y="54" class="t" text-anchor="middle">switch open</text><text x="509" y="97" class="t">R</text><text x="410" y="178" class="t mu" text-anchor="middle">(b) reverse biased</text><line x1="190" y1="70" x2="190" y2="110" stroke="currentColor" class="ac" stroke-width="1.5" marker-end="url(#u20-sw-arr-acf)"/><text x="182" y="95" class="t ac" text-anchor="end">I</text><text x="398" y="97" class="t mu" text-anchor="middle">I = 0</text>
+</svg>

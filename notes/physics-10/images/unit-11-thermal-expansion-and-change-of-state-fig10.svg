@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.64 582.4 273.28" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.9: Bimetallic strip. (a) The straight strip at room temperature. (b) On heating, the brass layer expands more than the iron layer, so the strip bends towards the contact. Heat is shown in colour.">
+<title>Figure 11.9: Bimetallic strip. (a) The straight strip at room temperature. (b) On heating, the brass layer expands more than the iron layer, so the strip bends towards the contact. Heat is shown in colour.</title>
+<desc>A strip of brass joined to iron, straight when cold and clear of a contact, and curved down to touch the contact when heated</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u11-bim-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="50" y="24" width="10" height="28" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="60" y="30" width="200" height="8" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="60" y="38" width="200" height="8" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="236" y1="80" x2="290" y2="80" stroke="currentColor" stroke-width="2.5"/><text x="300" y="84" class="t">contact</text><text x="70" y="22" class="t">brass</text><text x="70" y="64" class="t">iron</text><text x="340" y="44" class="t">(a) cold</text><rect x="50" y="134" width="10" height="28" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M60,140 Q170,140 262,172 L262,180 Q170,148 60,148 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M60,148 Q170,148 262,180 L262,188 Q170,156 60,156 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="236" y1="190" x2="290" y2="190" stroke="currentColor" stroke-width="2.5"/><line x1="150" y1="232" x2="150" y2="178" class="ac" stroke-width="1.5" marker-end="url(#p10u11-bim-a)"/><text x="162" y="226" class="t ac">heat</text><text x="340" y="154" class="t">(b) heated: strip bends</text>
+</svg>

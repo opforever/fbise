@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-38.8 -25.2 537.6 470.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Three geostationary satellites 120^\circ apart cover the whole equatorial belt (not to scale).">
+<title>Three geostationary satellites 120^\circ apart cover the whole equatorial belt (not to scale).</title>
+<desc>The Earth inside a dashed orbit with three satellites S1, S2, S3 spaced 120 degrees apart, each with tangent lines showing the part of the Earth it can see</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u15-three-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="u15-three-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="230.0" y1="50.0" x2="180.8" y2="193.1" class="mu" stroke-width="1"/><line x1="230.0" y1="50.0" x2="279.2" y2="193.1" class="mu" stroke-width="1"/><line x1="91.4" y1="290.0" x2="240.0" y2="261.0" class="mu" stroke-width="1"/><line x1="91.4" y1="290.0" x2="190.8" y2="175.9" class="mu" stroke-width="1"/><line x1="368.6" y1="290.0" x2="269.2" y2="175.9" class="mu" stroke-width="1"/><line x1="368.6" y1="290.0" x2="220.0" y2="261.0" class="mu" stroke-width="1"/><circle cx="230.0" cy="210.0" r="160.0" fill="none" class="mu" stroke-width="1" stroke-dasharray="5 4"/><circle cx="230.0" cy="210.0" r="52.0" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M283.9,191.5 A57,57 0 0 0 176.1,191.5" fill="none" class="ac" stroke-width="2.5"/><path d="M183.2,169.3 A62,62 0 0 0 241.9,270.9" fill="none" class="ac" stroke-width="2.5"/><path d="M217.2,275.8 A67,67 0 0 0 280.5,166.0" fill="none" class="ac" stroke-width="2.5"/><circle cx="230.0" cy="50.0" r="7" class="ink"/><text x="221.0" y="35.0" class="t">S<tspan dy="3" font-size="11">1</tspan></text><circle cx="91.4" cy="290.0" r="7" class="ink"/><text x="65.1" y="305.0" class="t">S<tspan dy="3" font-size="11">2</tspan></text><circle cx="368.6" cy="290.0" r="7" class="ink"/><text x="376.9" y="305.0" class="t">S<tspan dy="3" font-size="11">3</tspan></text><line x1="230.0" y1="210.0" x2="230.0" y2="58.0" class="mu" stroke-width="1" stroke-dasharray="3 3"/><line x1="230.0" y1="210.0" x2="98.4" y2="286.0" class="mu" stroke-width="1" stroke-dasharray="3 3"/><path d="M230.0,132.0 A78,78 0 0 0 162.5,249.0" fill="none" class="mu" stroke-width="1"/><text x="132.9" y="166.0" class="t sm">120°</text><text x="226.0" y="248.0" class="t sm mu">Earth</text><text x="16" y="392" class="t sm mu">Thick arcs: the part of the equator each satellite can see.</text><text x="16" y="407" class="t sm mu">Together they cover it all.</text>
+</svg>

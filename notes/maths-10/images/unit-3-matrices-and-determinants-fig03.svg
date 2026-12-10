@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -11.4 582.4 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3.3: how AB is built. Row 1 of A with column 1 of B gives the first element, and row 2 of A with column 1 of B gives the second element.">
+<title>Figure 3.3: how AB is built. Row 1 of A with column 1 of B gives the first element, and row 2 of A with column 1 of B gives the second element.</title>
+<desc>Two panels. In each the matrix A with entries 5, 3, 1, minus 2 and the column matrix B with entries 6 and 4 are drawn. In the first panel row 1 of A is outlined and its sum of products 5 times 6 plus 3 times 4 equals 42 is written. In the second panel row 2 is outlined and 1 times 6 plus minus 2 times 4 equals minus 2 is written.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="10" y="34" class="t" font-weight="550">(a)</text><path d="M47,14 H40 V68 H47" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M121,14 H128 V68 H121" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="66" y="36" class="t" text-anchor="middle">5</text><text x="106" y="36" class="t" text-anchor="middle">3</text><text x="66" y="60" class="t" text-anchor="middle">1</text><text x="106" y="60" class="t" text-anchor="middle">−2</text><path d="M183,14 H176 V68 H183" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M209,14 H216 V68 H209" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="196" y="36" class="t" text-anchor="middle">6</text><text x="196" y="60" class="t" text-anchor="middle">4</text><text x="150" y="52" class="t" text-anchor="middle">×</text><rect x="48" y="18" width="72" height="24" rx="4" fill="none" class="ac" stroke-width="1.5"/><rect x="182" y="14" width="28" height="52" rx="4" fill="none" class="mu" stroke-width="1.5"/><text x="240" y="38" class="t sm mu">row 1 of A with column 1 of B</text><text x="240" y="58" class="t ac">5 × 6 + 3 × 4 = 42</text><text x="10" y="128" class="t" font-weight="550">(b)</text><path d="M47,108 H40 V162 H47" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M121,108 H128 V162 H121" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="66" y="130" class="t" text-anchor="middle">5</text><text x="106" y="130" class="t" text-anchor="middle">3</text><text x="66" y="154" class="t" text-anchor="middle">1</text><text x="106" y="154" class="t" text-anchor="middle">−2</text><path d="M183,108 H176 V162 H183" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M209,108 H216 V162 H209" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="196" y="130" class="t" text-anchor="middle">6</text><text x="196" y="154" class="t" text-anchor="middle">4</text><text x="150" y="146" class="t" text-anchor="middle">×</text><rect x="48" y="136" width="72" height="24" rx="4" fill="none" class="ac" stroke-width="1.5"/><rect x="182" y="108" width="28" height="52" rx="4" fill="none" class="mu" stroke-width="1.5"/><text x="240" y="132" class="t sm mu">row 2 of A with column 1 of B</text><text x="240" y="152" class="t ac">1 × 6 + (−2) × 4 = −2</text>
+</svg>

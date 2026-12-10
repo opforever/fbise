@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12.6 582.4 235.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 21.1: The Thomson plum pudding model of the atom. Electrons are embedded in a uniform sphere of positive charge.">
+<title>Figure 21.1: The Thomson plum pudding model of the atom. Electrons are embedded in a uniform sphere of positive charge.</title>
+<desc>A sphere of positive charge with small negative electrons scattered inside it, like raisins in a cake</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="150.0" cy="110.0" r="80" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="110.0" cy="70.0" r="5" class="acf" stroke="currentColor" stroke-width="1"/><circle cx="160.0" cy="60.0" r="5" class="acf" stroke="currentColor" stroke-width="1"/><circle cx="195.0" cy="95.0" r="5" class="acf" stroke="currentColor" stroke-width="1"/><circle cx="120.0" cy="115.0" r="5" class="acf" stroke="currentColor" stroke-width="1"/><circle cx="170.0" cy="135.0" r="5" class="acf" stroke="currentColor" stroke-width="1"/><circle cx="130.0" cy="155.0" r="5" class="acf" stroke="currentColor" stroke-width="1"/><circle cx="205.0" cy="140.0" r="5" class="acf" stroke="currentColor" stroke-width="1"/><circle cx="95.0" cy="125.0" r="5" class="acf" stroke="currentColor" stroke-width="1"/><text x="150.0" y="22.0" class="t" text-anchor="middle" font-weight="550">Thomson plum pudding model</text><line x1="195.0" y1="95.0" x2="300.0" y2="60.0" class="mu" stroke-width="1"/><text x="306.0" y="64.0" class="t">Electron (negative charge)</text><line x1="228.0" y1="115.0" x2="300.0" y2="120.0" class="mu" stroke-width="1"/><text x="306.0" y="124.0" class="t">Sphere of positive charge,</text><text x="306.0" y="142.0" class="t">spread out evenly</text>
+</svg>

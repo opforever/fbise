@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -14.16 604.8 264.32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Absorption (left): an electron jumps up by absorbing a photon. Emission (right): an excited electron falls to a lower level and gives out a photon. Each jump corresponds to one spectral line.">
+<title>Absorption (left): an electron jumps up by absorbing a photon. Emission (right): an excited electron falls to a lower level and gives out a photon. Each jump corresponds to one spectral line.</title>
+<desc>Energy level diagrams. Left: electrons jump up when photons are absorbed. Right: electrons fall down and photons are given out</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u18-lev-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="u18-lev-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="140" y="22" class="t" font-weight="550" text-anchor="middle">absorption (AAS)</text><text x="400" y="22" class="t" font-weight="550" text-anchor="middle">emission (AES)</text><line x1="60" y1="196" x2="220" y2="196" stroke="currentColor" stroke-width="1.5"/><line x1="60" y1="116" x2="220" y2="116" stroke="currentColor" stroke-width="1.5"/><line x1="60" y1="76" x2="220" y2="76" stroke="currentColor" stroke-width="1.5"/><line x1="60" y1="54" x2="220" y2="54" stroke="currentColor" stroke-width="1.5"/><line x1="320" y1="196" x2="480" y2="196" stroke="currentColor" stroke-width="1.5"/><line x1="320" y1="116" x2="480" y2="116" stroke="currentColor" stroke-width="1.5"/><line x1="320" y1="76" x2="480" y2="76" stroke="currentColor" stroke-width="1.5"/><line x1="320" y1="54" x2="480" y2="54" stroke="currentColor" stroke-width="1.5"/><text x="226" y="200" class="t sm">E₁</text><text x="226" y="120" class="t sm">E₂</text><text x="226" y="80" class="t sm">E₃</text><text x="226" y="58" class="t sm">E₄</text><text x="60" y="214" class="t sm mu">ground state</text><text x="320" y="214" class="t sm mu">ground state</text><line x1="120" y1="194" x2="120" y2="119" class="ac" stroke-width="1.5" marker-end="url(#u18-lev-arr)"/><line x1="170" y1="194" x2="170" y2="79" class="ac" stroke-width="1.5" marker-end="url(#u18-lev-arr)"/><path d="M22,150 q5,-8 10,0 t10,0 t10,0 t10,0 t10,0" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#u18-lev-w)"/><text x="18" y="140" class="t sm">photon in</text><line x1="360" y1="78" x2="360" y2="113" class="ac" stroke-width="1.5" marker-end="url(#u18-lev-arr)"/><line x1="400" y1="118" x2="400" y2="193" class="ac" stroke-width="1.5" marker-end="url(#u18-lev-arr)"/><line x1="440" y1="78" x2="440" y2="193" class="ac" stroke-width="1.5" marker-end="url(#u18-lev-arr)"/><path d="M484,150 q5,-8 10,0 t10,0 t10,0 t10,0" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#u18-lev-w)"/><text x="526" y="140" class="t sm" text-anchor="end">photon out</text><text x="270" y="232" class="t sm" text-anchor="middle">each jump: ΔE = hν = hc/λ, so each jump gives one line</text>
+</svg>

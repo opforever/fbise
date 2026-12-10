@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -17.4 627.2 324.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Symmetric (same key) and asymmetric (key pair) cryptography">
+<title>Symmetric (same key) and asymmetric (key pair) cryptography</title>
+<desc>Top row: plaintext is encrypted and decrypted with the same secret key K. Bottom row: plaintext is encrypted with the receiver&#x27;s public key and decrypted with the receiver&#x27;s private key.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u6-crypto-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="12" y="34" class="t" font-weight="550">Symmetric: one shared secret key</text><rect x="12" y="70" width="84" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="54" y="96.5" text-anchor="middle" class="t">Plaintext</text><line x1="97" y1="92" x2="123" y2="92" stroke="currentColor" stroke-width="1.5" marker-end="url(#u6-crypto-arr)"/><rect x="125" y="70" width="80" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="165" y="96.5" text-anchor="middle" class="t">Encrypt</text><line x1="206" y1="92" x2="232" y2="92" stroke="currentColor" stroke-width="1.5" marker-end="url(#u6-crypto-arr)"/><rect x="234" y="70" width="92" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="280" y="96.5" text-anchor="middle" class="t">Ciphertext</text><line x1="327" y1="92" x2="353" y2="92" stroke="currentColor" stroke-width="1.5" marker-end="url(#u6-crypto-arr)"/><rect x="355" y="70" width="80" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="395" y="96.5" text-anchor="middle" class="t">Decrypt</text><line x1="436" y1="92" x2="462" y2="92" stroke="currentColor" stroke-width="1.5" marker-end="url(#u6-crypto-arr)"/><rect x="464" y="70" width="84" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="506" y="96.5" text-anchor="middle" class="t">Plaintext</text><text x="165" y="132" text-anchor="middle" class="t sm ac">secret key K</text><text x="395" y="132" text-anchor="middle" class="t sm ac">same key K</text><text x="12" y="174" class="t" font-weight="550">Asymmetric: a key pair</text><rect x="12" y="210" width="84" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="54" y="236.5" text-anchor="middle" class="t">Plaintext</text><line x1="97" y1="232" x2="123" y2="232" stroke="currentColor" stroke-width="1.5" marker-end="url(#u6-crypto-arr)"/><rect x="125" y="210" width="80" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="165" y="236.5" text-anchor="middle" class="t">Encrypt</text><line x1="206" y1="232" x2="232" y2="232" stroke="currentColor" stroke-width="1.5" marker-end="url(#u6-crypto-arr)"/><rect x="234" y="210" width="92" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="280" y="236.5" text-anchor="middle" class="t">Ciphertext</text><line x1="327" y1="232" x2="353" y2="232" stroke="currentColor" stroke-width="1.5" marker-end="url(#u6-crypto-arr)"/><rect x="355" y="210" width="80" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="395" y="236.5" text-anchor="middle" class="t">Decrypt</text><line x1="436" y1="232" x2="462" y2="232" stroke="currentColor" stroke-width="1.5" marker-end="url(#u6-crypto-arr)"/><rect x="464" y="210" width="84" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="506" y="236.5" text-anchor="middle" class="t">Plaintext</text><text x="165" y="272" text-anchor="middle" class="t sm ac">receiver's public key</text><text x="395" y="272" text-anchor="middle" class="t sm ac">receiver's private key</text>
+</svg>

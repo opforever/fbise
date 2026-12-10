@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -10.92 582.4 203.84" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The four bonds on the electronegativity-difference scale. H–F (accent) lies just inside the polar covalent region.">
+<title>The four bonds on the electronegativity-difference scale. H–F (accent) lies just inside the polar covalent region.</title>
+<desc>A horizontal scale with dashed limits at 0.4 and 1.8 and points for C–H, N–H, H–F and Na–Cl; H–F sits just left of the 1.8 limit.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="40" y1="90" x2="500" y2="90" stroke="currentColor" stroke-width="1.5"/><line x1="113.60000000000001" y1="24" x2="113.60000000000001" y2="96" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="371.2" y1="24" x2="371.2" y2="96" class="mu" stroke-width="1" stroke-dasharray="4 3"/><text x="113.60000000000001" y="18" class="t sm" text-anchor="middle">0.4</text><text x="371.2" y="18" class="t sm" text-anchor="middle">1.8</text><text x="77" y="50" class="t sm mu" text-anchor="middle">nonpolar</text><text x="77" y="64" class="t sm mu" text-anchor="middle">covalent</text><text x="245" y="50" class="t sm mu" text-anchor="middle">polar covalent</text><text x="436" y="50" class="t sm mu" text-anchor="middle">ionic</text><circle cx="104.4" cy="90" r="4" class="ink"/><text x="104.4" y="116" class="t" text-anchor="middle">C–H</text><text x="104.4" y="132" class="t sm" text-anchor="middle">0.35</text><circle cx="194.6" cy="90" r="4" class="ink"/><text x="194.6" y="116" class="t" text-anchor="middle">N–H</text><text x="194.6" y="132" class="t sm" text-anchor="middle">0.84</text><circle cx="367.5" cy="90" r="4" class="acf"/><text x="367.5" y="116" class="t ac" text-anchor="middle">H–F</text><text x="367.5" y="132" class="t sm ac" text-anchor="middle">1.78</text><circle cx="450.3" cy="90" r="4" class="ink"/><text x="450.3" y="116" class="t" text-anchor="middle">Na–Cl</text><text x="450.3" y="132" class="t sm" text-anchor="middle">2.23</text><text x="500" y="170" class="t sm mu" text-anchor="end">electronegativity difference</text>
+</svg>

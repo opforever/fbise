@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -11.4 582.4 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.21: Random motion of gas particles in a container. The collisions with the walls (coloured arrows) push on the walls, and these pushes together are the pressure of the gas.">
+<title>Figure 11.21: Random motion of gas particles in a container. The collisions with the walls (coloured arrows) push on the walls, and these pushes together are the pressure of the gas.</title>
+<desc>A box with gas particles moving in random directions, three of them shown hitting the right-hand wall with coloured arrows, and labels for a gas particle and for the force on the wall from collisions</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u11-gas-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p10u11-gas-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><rect x="150" y="20" width="220" height="150" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="175" cy="60" r="4" class="ink" stroke-width="0"/><line x1="179" y1="64" x2="187" y2="72" class="mu" stroke-width="1.5" marker-end="url(#p10u11-gas-m)"/><circle cx="215" cy="130" r="4" class="ink" stroke-width="0"/><line x1="211" y1="126" x2="203" y2="118" class="mu" stroke-width="1.5" marker-end="url(#p10u11-gas-m)"/><circle cx="250" cy="50" r="4" class="ink" stroke-width="0"/><line x1="246" y1="54" x2="238" y2="62" class="mu" stroke-width="1.5" marker-end="url(#p10u11-gas-m)"/><circle cx="262" cy="105" r="4" class="ink" stroke-width="0"/><line x1="266" y1="101" x2="274" y2="93" class="mu" stroke-width="1.5" marker-end="url(#p10u11-gas-m)"/><circle cx="300" cy="148" r="4" class="ink" stroke-width="0"/><line x1="296" y1="144" x2="288" y2="136" class="mu" stroke-width="1.5" marker-end="url(#p10u11-gas-m)"/><circle cx="200" cy="95" r="4" class="ink" stroke-width="0"/><line x1="205" y1="96" x2="217" y2="98" class="mu" stroke-width="1.5" marker-end="url(#p10u11-gas-m)"/><circle cx="328" cy="50" r="4" class="ink" stroke-width="0"/><line x1="334" y1="50" x2="364" y2="50" class="ac" stroke-width="1.5" marker-end="url(#p10u11-gas-a)"/><circle cx="318" cy="98" r="4" class="ink" stroke-width="0"/><line x1="324" y1="98" x2="364" y2="98" class="ac" stroke-width="1.5" marker-end="url(#p10u11-gas-a)"/><circle cx="336" cy="142" r="4" class="ink" stroke-width="0"/><line x1="342" y1="142" x2="364" y2="142" class="ac" stroke-width="1.5" marker-end="url(#p10u11-gas-a)"/><line x1="144" y1="60" x2="104" y2="60" class="mu" stroke-width="1"/><text x="98" y="64" class="t" text-anchor="end">gas particle</text><line x1="376" y1="98" x2="396" y2="98" class="mu" stroke-width="1"/><text x="402" y="94" class="t">force on the wall</text><text x="402" y="112" class="t">from collisions</text>
+</svg>

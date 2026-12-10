@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -22.32 627.2 416.64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Kidney failure is chronic or acute. The chronic type (accent) is irreversible and can progress to end-stage renal disease and uremia, which is treated by dialysis or a transplant.">
+<title>Kidney failure is chronic or acute. The chronic type (accent) is irreversible and can progress to end-stage renal disease and uremia, which is treated by dialysis or a transplant.</title>
+<desc>Flow chart: kidney failure divides into chronic renal failure with four causes and acute renal failure with five causes; chronic failure leads to end-stage renal disease and uremia, then to dialysis or kidney transplant.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u04-failure-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="120" y="12" width="320" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="280" y="28.5" class="t sm" text-anchor="middle">Kidney failure: decline in kidney function,</text><text x="280" y="43.5" class="t sm" text-anchor="middle">especially the efficiency of filtering</text><line x1="200" y1="54" x2="137" y2="84" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u04-failure-arr)"/><line x1="360" y1="54" x2="422" y2="84" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u04-failure-arr)"/><rect x="12" y="86" width="250" height="128" rx="8" fill="none" class="ac" stroke-width="1.5"/><text x="24" y="116.5" class="t">Chronic renal failure</text><text x="24" y="131.5" class="t sm">Irreversible, gradual, over years</text><text x="24" y="146.5" class="t sm">Bacterial infection of the pelvis</text><text x="24" y="161.5" class="t sm">Nephritis (inflamed glomeruli)</text><text x="24" y="176.5" class="t sm">High blood pressure</text><text x="24" y="191.5" class="t sm">Diabetes mellitus</text><rect x="298" y="86" width="250" height="128" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="310" y="116.5" class="t">Acute renal failure</text><text x="310" y="131.5" class="t sm">Haemorrhage due to trauma</text><text x="310" y="146.5" class="t sm">Vomiting, diarrhoea</text><text x="310" y="161.5" class="t sm">Diuresis (excess urine)</text><text x="310" y="176.5" class="t sm">Obstruction, e.g. a kidney stone</text><text x="310" y="191.5" class="t sm">Severe nephritis</text><line x1="137" y1="216" x2="137" y2="242" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u04-failure-arr)"/><rect x="12" y="244" width="250" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="137" y="270" class="t sm" text-anchor="middle">End-stage renal disease and uremia</text><line x1="137" y1="290" x2="137" y2="314" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u04-failure-arr)"/><rect x="12" y="316" width="250" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="137" y="342" class="t sm" text-anchor="middle">Treated by dialysis or kidney transplant</text>
+</svg>

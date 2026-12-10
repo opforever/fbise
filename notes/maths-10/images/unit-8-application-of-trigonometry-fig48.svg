@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -11.4 537.6 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Given a and \alpha .">
+<title>Given a and \alpha .</title>
+<desc>Right triangle with a=24 cm and alpha=36 degrees 15 minutes</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polygon points="280.3,40.0 199.7,150.0 280.3,150.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><text class="t" x="285.8" y="29.0" text-anchor="middle">A</text><text class="t" x="186.5" y="163.0" text-anchor="middle">B</text><text class="t" x="289.8" y="166.9" text-anchor="middle">C</text><text class="t" x="240.0" y="169.0" text-anchor="middle">24 cm</text><text class="t ac" x="289.3" y="99.0" text-anchor="start">b</text><text class="t ac" x="232.7" y="93.7" text-anchor="end">c</text><path d="M267.3,57.7 A22,22 0 0 0 280.3,62.0" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="257.7" y="113.0" text-anchor="middle">36°15′</text><path d="M221.7,150.0 A22,22 0 0 0 212.7,132.3" fill="none" stroke="currentColor" stroke-width="1" class="ac"/><text class="t sm ac" x="231.8" y="137.7" text-anchor="middle">β</text><polyline points="271.3,150.0 271.3,141.0 280.3,141.0" fill="none" stroke="currentColor" stroke-width="1"/>
+</svg>

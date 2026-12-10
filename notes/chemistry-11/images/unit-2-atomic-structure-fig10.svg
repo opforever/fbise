@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -8.52 582.4 159.04" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="4s and 3d boxes of Fe and \ce{Fe^3+} . The ion has a half-filled 3d sub-shell (accent) and an empty 4s.">
+<title>4s and 3d boxes of Fe and \ce{Fe^3+} . The ion has a half-filled 3d sub-shell (accent) and an empty 4s.</title>
+<desc>Two rows of boxes. Iron has a full 4s box and 3d boxes with one pair and four single arrows. The Fe3+ ion has an empty 4s box and five single arrows in 3d.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u02-fe-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="c11u02-fe-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><text x="87" y="22" class="t sm" text-anchor="middle">4s</text><text x="247" y="22" class="t sm" text-anchor="middle">3d</text><text x="14" y="61" class="t" text-anchor="start">Fe</text><rect x="70" y="34" width="34" height="34" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="81" y1="62" x2="81" y2="41" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u02-fe-k)"/><line x1="93" y1="40" x2="93" y2="61" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u02-fe-k)"/><rect x="150" y="34" width="34" height="34" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="161" y1="62" x2="161" y2="41" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u02-fe-k)"/><line x1="173" y1="40" x2="173" y2="61" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u02-fe-k)"/><rect x="190" y="34" width="34" height="34" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="207" y1="62" x2="207" y2="41" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u02-fe-k)"/><rect x="230" y="34" width="34" height="34" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="247" y1="62" x2="247" y2="41" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u02-fe-k)"/><rect x="270" y="34" width="34" height="34" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="287" y1="62" x2="287" y2="41" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u02-fe-k)"/><rect x="310" y="34" width="34" height="34" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="327" y1="62" x2="327" y2="41" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u02-fe-k)"/><text x="380" y="57" class="t sm mu" text-anchor="start">4 unpaired</text><text x="14" y="121" class="t" text-anchor="start">Fe³⁺</text><rect x="70" y="94" width="34" height="34" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="150" y="94" width="34" height="34" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="167" y1="122" x2="167" y2="101" class="ac" stroke-width="1.5" marker-end="url(#c11u02-fe-a)"/><rect x="190" y="94" width="34" height="34" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="207" y1="122" x2="207" y2="101" class="ac" stroke-width="1.5" marker-end="url(#c11u02-fe-a)"/><rect x="230" y="94" width="34" height="34" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="247" y1="122" x2="247" y2="101" class="ac" stroke-width="1.5" marker-end="url(#c11u02-fe-a)"/><rect x="270" y="94" width="34" height="34" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="287" y1="122" x2="287" y2="101" class="ac" stroke-width="1.5" marker-end="url(#c11u02-fe-a)"/><rect x="310" y="94" width="34" height="34" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="327" y1="122" x2="327" y2="101" class="ac" stroke-width="1.5" marker-end="url(#c11u02-fe-a)"/><text x="380" y="117" class="t sm ac" text-anchor="start">5 unpaired</text>
+</svg>

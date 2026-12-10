@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-23.148 -14.388 432.096 268.576" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The centre O of the arc lies where the right bisectors of the chords XY and YZ meet.">
+<title>The centre O of the arc lies where the right bisectors of the chords XY and YZ meet.</title>
+<desc>An arc through X, Y and Z with the right bisectors of XY and YZ meeting at the centre O below the arc.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M355.8,125.3 A180,180 0 0 0 30,142.4" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="44.2,114.5 171.8,31.6 338.7,99" fill="none" stroke="currentColor" stroke-width="1"/><line x1="108" y1="73" x2="196.9" y2="209.8" class="mu" stroke-width="1" stroke-dasharray="4 3"/><polyline points="113.1,69.8 109.8,64.7 104.8,68" fill="none" stroke="currentColor" stroke-width="1"/><line x1="255.3" y1="65.3" x2="196.9" y2="209.8" class="mu" stroke-width="1" stroke-dasharray="4 3"/><polyline points="260.9,67.6 263.1,62 257.5,59.7" fill="none" stroke="currentColor" stroke-width="1"/><line x1="74" y1="90.4" x2="78.3" y2="97.1" stroke="currentColor" stroke-width="1"/><line x1="137.8" y1="49" x2="142.1" y2="55.7" stroke="currentColor" stroke-width="1"/><line x1="213.2" y1="44" x2="210.2" y2="51.4" stroke="currentColor" stroke-width="1"/><line x1="216.9" y1="45.5" x2="213.9" y2="52.9" stroke="currentColor" stroke-width="1"/><line x1="296.7" y1="77.7" x2="293.7" y2="85.1" stroke="currentColor" stroke-width="1"/><line x1="300.4" y1="79.2" x2="297.4" y2="86.6" stroke="currentColor" stroke-width="1"/><circle cx="44.2" cy="114.5" r="3" class="ink"/><text x="34.7" y="113.5" class="t" text-anchor="end">X</text><circle cx="171.8" cy="31.6" r="3" class="ink"/><text x="171.8" y="25.1" class="t" text-anchor="middle">Y</text><circle cx="338.7" cy="99" r="3" class="ink"/><text x="348.3" y="98" class="t" text-anchor="start">Z</text><circle cx="196.9" cy="209.8" r="3" class="acf"/><text x="196.9" y="226.3" class="t ac" text-anchor="middle">O</text>
+</svg>

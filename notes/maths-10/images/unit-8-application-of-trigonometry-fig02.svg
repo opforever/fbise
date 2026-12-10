@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -16.2 582.4 302.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 8.2: Point P ( x , y ) on the unit circle. The right-angled triangle O C P has hypotenuse O P = 1 , base O C = x and perpendicular P C = y .">
+<title>Figure 8.2: Point P ( x , y ) on the unit circle. The right-angled triangle O C P has hypotenuse O P = 1 , base O C = x and perpendicular P C = y .</title>
+<desc>Unit circle with centre O, point P in the first quadrant at angle theta, foot C on the x-axis, and points A(1,0) and B(0,1).</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="130" y1="135" x2="380" y2="135" stroke="currentColor" class="mu" stroke-width="1"/><line x1="250" y1="15" x2="250" y2="250" stroke="currentColor" class="mu" stroke-width="1"/><circle cx="250" cy="135" r="100" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="250" y1="135" x2="314.27876096865396" y2="58.39555568810219" stroke="currentColor" class="ac" stroke-width="1.5"/><line x1="314.27876096865396" y1="58.39555568810219" x2="314.27876096865396" y2="135" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/><path d="M304.27876096865396,135 L304.27876096865396,125 L314.27876096865396,125" fill="none" stroke="currentColor" class="mu" stroke-width="1"/><path d="M274.0,135.0 A24,24 0 0 0 265.4,116.6" fill="none" stroke="currentColor" class="ac" stroke-width="1.5"/><text x="286" y="127" class="t ac" text-anchor="middle">θ</text><text x="360" y="153" class="t" text-anchor="start">A(1, 0)</text><text x="256" y="11" class="t" text-anchor="start">B(0, 1)</text><text x="324.27876096865396" y="54.39555568810219" class="t" text-anchor="start">P(x, y)</text><text x="242" y="151" class="t" text-anchor="end">O</text><text x="282.139380484327" y="151" class="t" text-anchor="middle">x</text><text x="324.27876096865396" y="100.6977778440511" class="t" text-anchor="start">y</text><text x="272.139380484327" y="86.6977778440511" class="t" text-anchor="end">1</text><text x="320.27876096865396" y="151" class="t" text-anchor="start">C</text>
+</svg>

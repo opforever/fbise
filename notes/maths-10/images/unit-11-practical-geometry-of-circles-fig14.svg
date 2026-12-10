@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -19.8 582.4 369.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.14: the tangents at B and C meet at D with ∠ B D C = 7 0 ∘ because ∠ A P C = 7 0 ∘ .">
+<title>Figure 11.14: the tangents at B and C meet at D with ∠ B D C = 7 0 ∘ because ∠ A P C = 7 0 ∘ .</title>
+<desc>A circle with centre P and vertical diameter AB. A horizontal tangent at B runs left to D. A second tangent from D touches the circle at C on the upper left. The angle APC and the angle at D are both marked 70 degrees.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="m10u11-exang-ac" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs>
+<circle cx="273.8" cy="170" r="99.3" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="273.8" y1="70.7" x2="273.8" y2="269.2" class="mu" stroke-width="1"/>
+<line x1="273.8" y1="170" x2="180.5" y2="136" class="mu" stroke-width="1"/>
+<line x1="132" y1="269.2" x2="199.2" y2="84.7" class="ac" stroke-width="2.5" marker-end="url(#m10u11-exang-ac)"/>
+<line x1="132" y1="269.2" x2="422.7" y2="269.2" class="ac" stroke-width="2.5" marker-end="url(#m10u11-exang-ac)"/>
+<polyline points="273.8,261.2 265.8,261.2 265.8,269.2" fill="none" stroke="currentColor" stroke-width="1"/>
+<polyline points="188,138.7 185.3,146.3 177.8,143.5" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="273.8" cy="170" r="3" class="ink"/>
+<text x="279.8" y="183" class="t" text-anchor="start">P</text>
+<circle cx="273.8" cy="70.7" r="3" class="ink"/>
+<text x="278.8" y="63.7" class="t" text-anchor="start">A</text>
+<circle cx="273.8" cy="269.2" r="3" class="ink"/>
+<text x="280.8" y="284.2" class="t" text-anchor="start">B</text>
+<circle cx="180.5" cy="136" r="3" class="ink"/>
+<text x="173.5" y="129" class="t" text-anchor="end">C</text>
+<circle cx="132" cy="269.2" r="3" class="acf"/>
+<text x="125" y="284.2" class="t" text-anchor="end">D</text>
+<text x="418.7" y="260.2" class="t" text-anchor="middle">X</text>
+<path d="M273.8 140 A30 30 0 0 0 245.6 159.7" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="247.4" y="136.3" class="t sm" text-anchor="middle">70°</text>
+<path d="M184 269.2 A52 52 0 0 0 149.8 220.4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="194.3" y="229.7" class="t sm" text-anchor="middle">70°</text>
+
+</svg>

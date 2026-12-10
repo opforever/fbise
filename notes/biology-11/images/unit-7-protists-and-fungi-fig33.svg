@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -18.96 604.8 353.92" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure: the three locomotion organelles of protists">
+<title>Figure: the three locomotion organelles of protists</title>
+<desc>Three protist cells, each with its locomotion organelle: pseudopodia, cilia and a flagellum.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u07-mcq-long1-loc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="currentColor" stroke="none"/></marker></defs><path d="M 62 58 Q 56 26 96 30 Q 120 28 140 26 Q 164 20 200 30 Q 186 50 170 60 Q 150 80 110 78 Q 66 80 62 58 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="200" y1="30" x2="226" y2="30" stroke="currentColor" stroke-width="1" class="mu"/><text x="232" y="34" class="t">Pseudopodium</text><text x="110" y="100" class="t sm" text-anchor="middle">(a) Amoeboid motion, e.g. Amoeba</text><ellipse cx="110" cy="150" rx="52" ry="28" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="162.0" y1="150.0" x2="171.0" y2="150.0" stroke="currentColor" stroke-width="1.5"/><line x1="160.2" y1="157.2" x2="168.3" y2="161.3" stroke="currentColor" stroke-width="1.5"/><line x1="155.0" y1="164.0" x2="161.2" y2="170.6" stroke="currentColor" stroke-width="1.5"/><line x1="146.8" y1="169.8" x2="151.0" y2="177.7" stroke="currentColor" stroke-width="1.5"/><line x1="136.0" y1="174.2" x2="138.7" y2="182.8" stroke="currentColor" stroke-width="1.5"/><line x1="123.5" y1="177.0" x2="124.7" y2="186.0" stroke="currentColor" stroke-width="1.5"/><line x1="110.0" y1="178.0" x2="110.0" y2="187.0" stroke="currentColor" stroke-width="1.5"/><line x1="96.5" y1="177.0" x2="95.3" y2="186.0" stroke="currentColor" stroke-width="1.5"/><line x1="84.0" y1="174.2" x2="81.3" y2="182.8" stroke="currentColor" stroke-width="1.5"/><line x1="73.2" y1="169.8" x2="69.0" y2="177.7" stroke="currentColor" stroke-width="1.5"/><line x1="65.0" y1="164.0" x2="58.8" y2="170.6" stroke="currentColor" stroke-width="1.5"/><line x1="59.8" y1="157.2" x2="51.7" y2="161.3" stroke="currentColor" stroke-width="1.5"/><line x1="58.0" y1="150.0" x2="49.0" y2="150.0" stroke="currentColor" stroke-width="1.5"/><line x1="59.8" y1="142.8" x2="51.7" y2="138.7" stroke="currentColor" stroke-width="1.5"/><line x1="65.0" y1="136.0" x2="58.8" y2="129.4" stroke="currentColor" stroke-width="1.5"/><line x1="73.2" y1="130.2" x2="69.0" y2="122.3" stroke="currentColor" stroke-width="1.5"/><line x1="84.0" y1="125.8" x2="81.3" y2="117.2" stroke="currentColor" stroke-width="1.5"/><line x1="96.5" y1="123.0" x2="95.3" y2="114.0" stroke="currentColor" stroke-width="1.5"/><line x1="110.0" y1="122.0" x2="110.0" y2="113.0" stroke="currentColor" stroke-width="1.5"/><line x1="123.5" y1="123.0" x2="124.7" y2="114.0" stroke="currentColor" stroke-width="1.5"/><line x1="136.0" y1="125.8" x2="138.7" y2="117.2" stroke="currentColor" stroke-width="1.5"/><line x1="146.8" y1="130.2" x2="151.0" y2="122.3" stroke="currentColor" stroke-width="1.5"/><line x1="155.0" y1="136.0" x2="161.2" y2="129.4" stroke="currentColor" stroke-width="1.5"/><line x1="160.2" y1="142.8" x2="168.3" y2="138.7" stroke="currentColor" stroke-width="1.5"/><line x1="171" y1="150" x2="226" y2="150" stroke="currentColor" stroke-width="1" class="mu"/><text x="232" y="154" class="t">Cilia</text><text x="110" y="200" class="t sm" text-anchor="middle">(b) Ciliary motion, e.g. Paramecium</text><ellipse cx="110" cy="250" rx="52" ry="28" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M 162 250 C 175 236 185 264 200 250 S 220 236 240 250" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="250" x2="258" y2="250" stroke="currentColor" stroke-width="1" class="mu"/><text x="264" y="254" class="t">Flagellum</text><text x="110" y="300" class="t sm" text-anchor="middle">(c) Flagellar motion, e.g. Trypanosoma</text>
+</svg>

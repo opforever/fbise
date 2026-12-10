@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -12 537.6 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 15.2: Structure of an atom. A hydrogen atom has one proton in its nucleus and one electron moving around it.">
+<title>Figure 15.2: Structure of an atom. A hydrogen atom has one proton in its nucleus and one electron moving around it.</title>
+<desc>A hydrogen atom drawn as a small circle marked plus for the proton, with a dashed circular orbit carrying one electron, labelled electron and nucleus.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="130.0" cy="100.0" r="64" class="mu" fill="none" stroke-width="1"/><circle cx="130" cy="100" r="64" class="mu" fill="none" stroke-width="1" stroke-dasharray="3 3"/><circle cx="130.0" cy="100.0" r="13" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="130.0" y="104.0" class="t" text-anchor="middle">+</text><circle cx="171.1" cy="51.0" r="5" class="ink"/><line x1="179.1" y1="51.0" x2="300.0" y2="51.0" class="mu" stroke-width="1"/><text x="306.0" y="55.0" class="t">electron (negative charge)</text><line x1="145.0" y1="100.0" x2="300.0" y2="100.0" class="mu" stroke-width="1"/><text x="306.0" y="104.0" class="t">nucleus: one proton (positive)</text><text x="130.0" y="185.0" class="t mu" text-anchor="middle">hydrogen atom</text>
+</svg>

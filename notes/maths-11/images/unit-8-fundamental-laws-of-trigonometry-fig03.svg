@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -19.2 582.4 358.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The point P&#x27; for 180^\circ-30^\circ=150^\circ is the mirror image of P (for 30^\circ ) in the y -axis: same height, opposite x .">
+<title>The point P&#x27; for 180^\circ-30^\circ=150^\circ is the mirror image of P (for 30^\circ ) in the y -axis: same height, opposite x .</title>
+<desc>Unit circle with the point P at 30 degrees and the point P prime at 150 degrees at the same height on the left. Both make a 30 degree angle with the x-axis. Vertical lines drop from both points to the x-axis, marked cos 30 and minus cos 30.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="m11u08-s3x-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs>
+<line x1="110" y1="165" x2="440" y2="165" class="mu" stroke-width="1" marker-end="url(#m11u08-s3x-a)"/>
+<line x1="280" y1="300" x2="280" y2="22" class="mu" stroke-width="1" marker-end="url(#m11u08-s3x-a)"/>
+<circle cx="280" cy="165" r="120" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="383.9" y1="105" x2="176.1" y2="105" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="383.9" y1="105" x2="383.9" y2="165" class="mu" stroke-width="1"/>
+<line x1="176.1" y1="105" x2="176.1" y2="165" class="mu" stroke-width="1"/>
+<line x1="280" y1="165" x2="383.9" y2="105" stroke="currentColor" stroke-width="1.5"/>
+<line x1="280" y1="165" x2="176.1" y2="105" class="ac" stroke-width="2.5"/>
+<path d="M310,165 A30,30 0 0 0 306,150" fill="none" stroke="currentColor" stroke-width="1"/>
+<path d="M250,165 A30,30 0 0 1 254,150" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="383.9" cy="105" r="3.5" class="ink"/>
+<circle cx="176.1" cy="105" r="3.5" class="acf"/>
+<text x="393.9" y="100" class="t">P (30°)</text>
+<text x="166.1" y="100" class="t ac" text-anchor="end">P′ (150°)</text>
+<text x="316" y="161" class="t sm">30°</text>
+<text x="244" y="161" class="t sm" text-anchor="end">30°</text>
+<text x="290" y="96" class="t mu">same height</text>
+<text x="377.9" y="184" class="t sm" text-anchor="end">cos 30°</text>
+<text x="182.1" y="184" class="t sm">−cos 30°</text>
+<text x="274" y="182" class="t" text-anchor="end">O</text>
+
+</svg>

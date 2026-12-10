@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-34.8 -15.36 649.6 286.72" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 1.33: Exocytosis.">
+<title>Figure 1.33: Exocytosis.</title>
+<desc>A vesicle with wastes forms in the cytoplasm, moves to the cell membrane, fuses with it and releases the wastes outside the cell.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u01-exo-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><path d="M10,100 L298,100 M322,100 L412,100 C412,100 410,116 442,116 C474,116 472,100 472,100 L570,100" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="70" cy="168" r="24" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="62" cy="164" r="2.5" class="ink"/><circle cx="76" cy="160" r="2.5" class="ink"/><circle cx="70" cy="176" r="2.5" class="ink"/><circle cx="82" cy="172" r="2.5" class="ink"/><line x1="100" y1="164" x2="140" y2="150" class="ac" stroke-width="1.5" marker-end="url(#b11u01-exo-arr)"/><circle cx="205" cy="132" r="24" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="197" cy="128" r="2.5" class="ink"/><circle cx="211" cy="124" r="2.5" class="ink"/><circle cx="205" cy="140" r="2.5" class="ink"/><circle cx="217" cy="136" r="2.5" class="ink"/><path d="M319.3,104.1 A22,22 0 1 1 300.7,104.1" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="302" cy="126" r="2.5" class="ink"/><circle cx="316" cy="122" r="2.5" class="ink"/><circle cx="310" cy="136" r="2.5" class="ink"/><circle cx="320" cy="132" r="2.5" class="ink"/><line x1="310" y1="112" x2="310" y2="80" class="ac" stroke-width="1.5" marker-end="url(#b11u01-exo-arr)"/><circle cx="430" cy="80" r="2.5" class="ink"/><circle cx="446" cy="64" r="2.5" class="ink"/><circle cx="456" cy="84" r="2.5" class="ink"/><circle cx="440" cy="96" r="2.5" class="ink"/><line x1="442" y1="76" x2="442" y2="44" class="ac" stroke-width="1.5" marker-end="url(#b11u01-exo-arr)"/><text x="10" y="22" class="t mu">Extracellular fluid</text><text x="10" y="246" class="t mu">Cytoplasm</text><text x="78" y="212" class="t" text-anchor="middle">Newly formed vesicle</text><text x="78" y="228" class="t" text-anchor="middle">with wastes</text><text x="215" y="180" class="t" text-anchor="middle">Vesicle moves</text><text x="215" y="196" class="t" text-anchor="middle">to the membrane</text><text x="330" y="212" class="t" text-anchor="middle">Vesicle fuses with</text><text x="330" y="228" class="t" text-anchor="middle">the cell membrane</text><text x="470" y="152" class="t" text-anchor="middle">Wastes released</text><text x="470" y="168" class="t" text-anchor="middle">outside the cell</text>
+</svg>

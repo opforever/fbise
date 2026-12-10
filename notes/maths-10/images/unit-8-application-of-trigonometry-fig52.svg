@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -11.4 537.6 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The ladder TS leans on the wall TB. Figures are sketches and not drawn to scale.">
+<title>The ladder TS leans on the wall TB. Figures are sketches and not drawn to scale.</title>
+<desc>Ladder of 20 ft leaning on a wall at 75 degrees with the ground</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polygon points="203.1,36.0 203.1,154.0 276.9,154.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><polyline points="203.1,145.0 212.1,145.0 212.1,154.0" fill="none" stroke="currentColor" stroke-width="1"/><text class="t" x="195.1" y="30.0" text-anchor="end">T</text><text class="t" x="195.1" y="168.0" text-anchor="end">B</text><text class="t" x="284.9" y="168.0" text-anchor="start">S</text><text class="t ac" x="240.0" y="174.0" text-anchor="middle">x</text><text class="t" x="269.0" y="87.0" text-anchor="middle">20 ft</text><path d="M246.9,154.0 A30,30 0 0 1 261.0,128.6" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="234.9" y="134.7" text-anchor="middle">75°</text>
+</svg>

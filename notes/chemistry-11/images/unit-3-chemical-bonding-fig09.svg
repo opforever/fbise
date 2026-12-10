@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3.4 (b): Bond enthalpy of the halogens from F₂ to I₂. The bond energy of Cl₂ is the highest; F₂ is lower than Cl₂ (accent).">
+<title>Figure 3.4 (b): Bond enthalpy of the halogens from F₂ to I₂. The bond energy of Cl₂ is the highest; F₂ is lower than Cl₂ (accent).</title>
+<desc>Bar chart of bond energies: F–F 158, Cl–Cl 242, Br–Br 193, I–I 151 kJ per mole. Chlorine is the highest; fluorine is lower than chlorine.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="70" y1="200" x2="70" y2="40" stroke="currentColor" stroke-width="1.5"/><line x1="70" y1="200" x2="470" y2="200" stroke="currentColor" stroke-width="1.5"/><line x1="66" y1="200" x2="70" y2="200" stroke="currentColor" stroke-width="1"/><text x="62" y="204" class="t sm" text-anchor="end">0</text><line x1="66" y1="146.667" x2="70" y2="146.667" stroke="currentColor" stroke-width="1"/><text x="62" y="150.667" class="t sm" text-anchor="end">100</text><line x1="66" y1="93.3333" x2="70" y2="93.3333" stroke="currentColor" stroke-width="1"/><text x="62" y="97.3333" class="t sm" text-anchor="end">200</text><line x1="66" y1="40" x2="70" y2="40" stroke="currentColor" stroke-width="1"/><text x="62" y="44" class="t sm" text-anchor="end">300</text><rect x="95" y="115.733" width="50" height="84.2667" class="acf"/><text x="120" y="110.733" class="t sm" text-anchor="middle">158</text><text x="120" y="217" class="t" text-anchor="middle">F–F</text><rect x="195" y="70.9333" width="50" height="129.067" class="muf"/><text x="220" y="65.9333" class="t sm" text-anchor="middle">242</text><text x="220" y="217" class="t" text-anchor="middle">Cl–Cl</text><rect x="295" y="97.0667" width="50" height="102.933" class="muf"/><text x="320" y="92.0667" class="t sm" text-anchor="middle">193</text><text x="320" y="217" class="t" text-anchor="middle">Br–Br</text><rect x="395" y="119.467" width="50" height="80.5333" class="muf"/><text x="420" y="114.467" class="t sm" text-anchor="middle">151</text><text x="420" y="217" class="t" text-anchor="middle">I–I</text><text x="70" y="30" class="t sm" text-anchor="start">Bond energy / kJ mol⁻¹</text>
+</svg>

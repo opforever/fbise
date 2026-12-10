@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -14.16 627.2 264.32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The four clinical trial phases. The bars show that the number of participants grows from phase to phase (the bar lengths are schematic).">
+<title>The four clinical trial phases. The bars show that the number of participants grows from phase to phase (the bar lengths are schematic).</title>
+<desc>Four horizontal bars of increasing length labelled Phase 1 to Phase 4, each followed by the number of participants and the purpose of that phase.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="12" y="35" class="t" text-anchor="start">Phase 1</text><rect x="76" y="14" width="44" height="32" rx="0" class="soft"/><text x="130" y="27" class="t sm" text-anchor="start">20 to 100 healthy volunteers</text><text x="130" y="42" class="t sm mu" text-anchor="start">safety, dosage, pharmacokinetics</text><text x="12" y="93" class="t" text-anchor="start">Phase 2</text><rect x="76" y="72" width="88" height="32" rx="0" class="soft"/><text x="174" y="85" class="t sm" text-anchor="start">100 to 500 patients</text><text x="174" y="100" class="t sm mu" text-anchor="start">efficacy and further safety assessment</text><text x="12" y="151" class="t" text-anchor="start">Phase 3</text><rect x="76" y="130" width="150" height="32" rx="0" class="soft"/><text x="236" y="143" class="t sm" text-anchor="start">1000 to 3000 participants, monitor side effects</text><text x="236" y="158" class="t sm mu" text-anchor="start">confirms efficacy, compares with standard treatment</text><text x="12" y="209" class="t" text-anchor="start">Phase 4</text><rect x="76" y="188" width="200" height="32" rx="0" class="soft"/><text x="286" y="201" class="t sm" text-anchor="start">After marketing: the general population</text><text x="286" y="216" class="t sm mu" text-anchor="start">post-marketing surveillance of drug side effects</text>
+</svg>

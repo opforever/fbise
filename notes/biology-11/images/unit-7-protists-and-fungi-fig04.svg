@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -19.2 582.4 358.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.2(a): Giardia , a zooflagellate, with two nuclei, an adhesive disc and four pairs of flagella (anterior, posterior, ventral and caudal).">
+<title>Figure 7.2(a): Giardia , a zooflagellate, with two nuclei, an adhesive disc and four pairs of flagella (anterior, posterior, ventral and caudal).</title>
+<desc>Labelled drawing of Giardia: a pear-shaped cell with two nuclei, basal bodies, adhesive disc, median body, axostyle and anterior, posterior, ventral and caudal flagella.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u07-giardia-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><path d="M260,60 C200,60 190,110 205,150 C220,200 245,235 260,255 C275,235 300,200 315,150 C330,110 320,60 260,60 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="232" cy="88" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="232" cy="88" r="2.5" class="ink"/><circle cx="288" cy="88" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="288" cy="88" r="2.5" class="ink"/><circle cx="256" cy="106" r="2" class="ink"/><circle cx="264" cy="106" r="2" class="ink"/><ellipse cx="260" cy="138" rx="40" ry="22" fill="none" class="" stroke="currentColor" stroke-width="1"/><path d="M245,168 q15,8 30,0" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="257" y1="190" x2="257" y2="245" stroke="currentColor" stroke-width="1.5"/><line x1="263" y1="190" x2="263" y2="245" stroke="currentColor" stroke-width="1.5"/><path d="M245,62 C235,35 215,28 205,15" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M255,60 C255,35 245,22 240,12" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M212,168 C195,183 190,205 195,225" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M217,178 C205,195 205,215 210,230" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M305,168 C318,188 322,210 315,235" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M300,178 C310,195 312,215 306,238" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M258,255 C250,275 262,290 255,302" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M262,255 C270,275 258,290 265,302" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="170" y="30" class="t" text-anchor="end">Anterior flagella</text><line x1="174" y1="27" x2="208" y2="20" class="mu" stroke-width="1"/><text x="170" y="82" class="t" text-anchor="end">Nucleus</text><line x1="174" y1="80" x2="223" y2="89" class="mu" stroke-width="1"/><text x="170" y="118" class="t" text-anchor="end">Nucleolus</text><line x1="174" y1="115" x2="231" y2="90" class="mu" stroke-width="1"/><text x="170" y="170" class="t" text-anchor="end">Median body</text><line x1="174" y1="167" x2="247" y2="168" class="mu" stroke-width="1"/><text x="170" y="220" class="t" text-anchor="end">Posterior flagella</text><line x1="174" y1="217" x2="192" y2="218" class="mu" stroke-width="1"/><text x="350" y="110" class="t" text-anchor="start">Basal bodies</text><line x1="346" y1="107" x2="266" y2="106" class="mu" stroke-width="1"/><text x="350" y="142" class="t" text-anchor="start">Adhesive disc</text><line x1="346" y1="139" x2="302" y2="138" class="mu" stroke-width="1"/><text x="350" y="205" class="t" text-anchor="start">Axostyle</text><line x1="346" y1="202" x2="265" y2="202" class="mu" stroke-width="1"/><text x="350" y="240" class="t" text-anchor="start">Ventral flagella</text><line x1="346" y1="237" x2="316" y2="235" class="mu" stroke-width="1"/><text x="350" y="290" class="t" text-anchor="start">Caudal flagella</text><line x1="346" y1="287" x2="268" y2="285" class="mu" stroke-width="1"/>
+</svg>

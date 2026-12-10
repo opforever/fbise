@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -18 627.2 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Trace with parts A to F marked.">
+<title>Trace with parts A to F marked.</title>
+<desc>ECG trace of two beats with six parts marked A to F</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u02-ex-ecg-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b12u02-ex-ecg-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><path d="M30,170 L60,170 L64.0,162.2 L68.0,155.9 L72.0,152.5 L76.0,152.5 L80.0,155.9 L84.0,162.2 L88.0,170.0 L105.0,170.0 L109.0,178.0 L117.0,92.0 L126.0,186.0 L130.0,170.0 L148.0,170.0 L152.9,159.7 L157.8,150.7 L162.7,144.0 L167.6,140.5 L172.4,140.5 L177.3,144.0 L182.2,150.7 L187.1,159.7 L192.0,170.0 L196.0,170.0 L204.4,166.5 L208.8,164.3 L213.2,164.3 L217.6,166.5 L222.0,170.0 L224.0,170.0 L284.0,170.0 L288.0,162.2 L292.0,155.9 L296.0,152.5 L300.0,152.5 L304.0,155.9 L308.0,162.2 L312.0,170.0 L329.0,170.0 L333.0,178.0 L341.0,92.0 L350.0,186.0 L354.0,170.0 L372.0,170.0 L376.9,159.7 L381.8,150.7 L386.7,144.0 L391.6,140.5 L396.4,140.5 L401.3,144.0 L406.2,150.7 L411.1,159.7 L416.0,170.0 L420.0,170.0 L428.4,166.5 L432.8,164.3 L437.2,164.3 L441.6,166.5 L446.0,170.0 L448.0,170.0 L480,170" fill="none" class="ac" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><text x="74" y="144" class="t" text-anchor="middle">A</text><text x="117" y="84" class="t" text-anchor="middle">B</text><text x="170" y="130" class="t" text-anchor="middle">C</text><line x1="60" y1="214" x2="105" y2="214" stroke="currentColor" stroke-width="1.5"/><line x1="60" y1="209" x2="60" y2="219" stroke="currentColor" stroke-width="1.5"/><line x1="105" y1="209" x2="105" y2="219" stroke="currentColor" stroke-width="1.5"/><text x="82.5" y="236" class="t" text-anchor="middle">D</text><line x1="130" y1="244" x2="148" y2="244" stroke="currentColor" stroke-width="1.5"/><line x1="130" y1="239" x2="130" y2="249" stroke="currentColor" stroke-width="1.5"/><line x1="148" y1="239" x2="148" y2="249" stroke="currentColor" stroke-width="1.5"/><text x="139" y="266" class="t" text-anchor="middle">E</text><line x1="117" y1="58" x2="341" y2="58" stroke="currentColor" stroke-width="1.5"/><line x1="117" y1="53" x2="117" y2="63" stroke="currentColor" stroke-width="1.5"/><line x1="341" y1="53" x2="341" y2="63" stroke="currentColor" stroke-width="1.5"/><text x="229.0" y="48" class="t" text-anchor="middle">F</text><line x1="30" y1="34" x2="86" y2="34" stroke="currentColor" stroke-width="1.5"/><line x1="30" y1="29" x2="30" y2="39" stroke="currentColor" stroke-width="1.5"/><line x1="86" y1="29" x2="86" y2="39" stroke="currentColor" stroke-width="1.5"/><text x="94" y="38.5" class="t">0.2 s</text>
+</svg>

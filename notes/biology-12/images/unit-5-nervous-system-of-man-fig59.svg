@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -24 604.8 448" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sites where pain medicines act along the pain pathway">
+<title>Sites where pain medicines act along the pain pathway</title>
+<desc>Flow diagram of the pain pathway: tissue damage releases prostaglandins, which stimulate pain receptors; the sensory neuron carries the impulse to the spinal cord, then to the thalamus and cortex. Labels show where each group of medicines acts.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u05-f11-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="20" y="14" width="210" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="125" y="39" class="t" text-anchor="middle">Tissue damage or injury</text><rect x="20" y="76" width="210" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="125" y="101" class="t" text-anchor="middle">Prostaglandins released</text><rect x="20" y="138" width="210" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="125" y="163" class="t" text-anchor="middle">Pain receptors (nociceptors)</text><rect x="20" y="200" width="210" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="125" y="225" class="t" text-anchor="middle">Sensory neuron</text><rect x="20" y="262" width="210" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="125" y="287" class="t" text-anchor="middle">Spinal cord (dorsal horn)</text><rect x="20" y="324" width="210" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="125" y="349" class="t" text-anchor="middle">Thalamus and cerebral cortex</text><line x1="125" y1="54" x2="125" y2="76" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u05-f11-arr)"/><line x1="125" y1="116" x2="125" y2="138" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u05-f11-arr)"/><line x1="125" y1="178" x2="125" y2="200" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u05-f11-arr)"/><line x1="125" y1="240" x2="125" y2="262" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u05-f11-arr)"/><line x1="125" y1="302" x2="125" y2="324" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u05-f11-arr)"/><line x1="232" y1="96" x2="258" y2="96" class="mu" stroke-width="1"/><text x="262" y="100" class="t" text-anchor="start">NSAIDs inhibit COX</text><text x="262" y="118" class="t" text-anchor="start">Corticosteroids reduce inflammation</text><line x1="232" y1="220" x2="258" y2="220" class="mu" stroke-width="1"/><text x="262" y="224" class="t" text-anchor="start">Local anaesthetics block sodium</text><text x="262" y="242" class="t" text-anchor="start">channels in the nerve</text><line x1="232" y1="282" x2="258" y2="282" class="mu" stroke-width="1"/><text x="262" y="286" class="t" text-anchor="start">Opioids bind receptors and block</text><text x="262" y="304" class="t" text-anchor="start">pain signals in spinal cord and brain</text><line x1="232" y1="344" x2="258" y2="344" class="mu" stroke-width="1"/><text x="262" y="348" class="t" text-anchor="start">Paracetamol acts on the pain centre</text><text x="262" y="368" class="t" text-anchor="start">Antidepressants, anticonvulsants</text><text x="262" y="386" class="t" text-anchor="start">adjust neurotransmitters</text>
+</svg>

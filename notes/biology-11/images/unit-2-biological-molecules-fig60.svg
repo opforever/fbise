@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -15.9 560 296.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The central dogma: the gene is transcribed into mRNA in the nucleus, and the mRNA is translated on the ribosome in the cytoplasm into a polypeptide.">
+<title>The central dogma: the gene is transcribed into mRNA in the nucleus, and the mRNA is translated on the ribosome in the cytoplasm into a polypeptide.</title>
+<desc>Flow diagram. A gene box in the nucleus has an arrow labelled transcription to an mRNA box. The mRNA leaves the nucleus into the cytoplasm and a ribosome box with tRNA bringing amino acids is reached by translation. An arrow labelled peptide bonds leads down to a polypeptide box.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u02-ex-long-q21-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="6" y="26" width="256" height="112" rx="10" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" class="mu"/><text x="16" y="20" class="t sm mu">Nucleus</text><rect x="20" y="60" width="110" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="75" y="80" class="t" text-anchor="middle">Gene (DNA)</text><text x="75" y="96" class="t sm mu" text-anchor="middle">base sequence</text><line x1="132" y1="83" x2="168" y2="83" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u02-ex-long-q21-arr)"/><text x="150" y="52" class="t sm" text-anchor="middle">transcription</text><rect x="170" y="60" width="80" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="210" y="88" class="t" text-anchor="middle">mRNA</text><line x1="252" y1="83" x2="306" y2="83" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u02-ex-long-q21-arr)"/><text x="279" y="76" class="t sm" text-anchor="middle">exits</text><text x="296" y="20" class="t sm mu">Cytoplasm</text><rect x="308" y="60" width="182" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="399" y="80" class="t" text-anchor="middle">Ribosome</text><text x="399" y="96" class="t sm mu" text-anchor="middle">tRNA brings amino acids</text><line x1="399" y1="108" x2="399" y2="146" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u02-ex-long-q21-arr)"/><text x="408" y="130" class="t sm">translation</text><rect x="308" y="150" width="182" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="399" y="174" class="t sm" text-anchor="middle">Polypeptide, then protein</text><text x="20" y="222" class="t sm mu">Transcription: DNA to mRNA in the nucleus.</text><text x="20" y="238" class="t sm mu">Translation: mRNA codons read on the ribosome, one amino acid per codon.</text><text x="20" y="254" class="t sm mu">Peptide bonds join the amino acids into the chain.</text>
+</svg>

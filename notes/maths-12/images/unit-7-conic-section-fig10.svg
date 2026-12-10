@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-88.8 -15 537.6 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The book&#x27;s figure: the tangent AP has length 5.">
+<title>The book&#x27;s figure: the tangent AP has length 5.</title>
+<desc>Circle with centre O, point A on the circle, tangent from A to the outside point P of length 5, and the radius OA.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<circle cx="160" cy="170" r="65" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="160" cy="170" r="3" class="ink"/>
+<line x1="160" y1="170" x2="122.7" y2="116.8" stroke="currentColor" stroke-width="1.5"/>
+<line x1="122.7" y1="116.8" x2="237.4" y2="36.5" class="ac" stroke-width="1.5"/>
+<line x1="160" y1="170" x2="237.4" y2="36.5" class="mu" stroke-width="1" stroke-dasharray="5 4"/>
+<polyline points="130.9,111.1 136.6,119.3 128.4,125.0" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="122.7" cy="116.8" r="3.5" class="ink"/>
+<circle cx="237.4" cy="36.5" r="3.5" class="acf"/>
+<text x="30" y="112" class="t">A(2, 2√3)</text>
+<text x="246" y="34" class="t">P(a, b)</text>
+<text x="170" y="190" class="t">O(0, 0)</text>
+<text x="176" y="66" class="t ac">5</text>
+
+</svg>

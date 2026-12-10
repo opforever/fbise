@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -12.84 604.8 239.68" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Timeline of the events of biological warfare named in the chapter, from ancient times to 2001.">
+<title>Timeline of the events of biological warfare named in the chapter, from ancient times to 2001.</title>
+<desc>Timeline with eight dots: 590 BC ergot in water supplies, 1347 plague bodies at Caffa, 16th century colonisers spread smallpox, 1763 smallpox blankets, World War I anthrax and glanders, World War II plague cholera and anthrax, Cold War smallpox and tularemia, 2001 anthrax letters in the USA.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u14-hist-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><path d="M20,107 L525,107" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-hist-arr)"/><circle cx="62" cy="107" r="4" class="ink"/><line x1="62" y1="102" x2="62" y2="80" class="mu" stroke-width="1"/><text x="62" y="38" class="t" text-anchor="middle">590 BC</text><text x="62" y="56" class="t sm" text-anchor="middle">Ergot in</text><text x="62" y="70" class="t sm" text-anchor="middle">water supplies</text><circle cx="122" cy="107" r="4" class="ink"/><line x1="122" y1="111" x2="122" y2="134" class="mu" stroke-width="1"/><text x="122" y="152" class="t" text-anchor="middle">1347</text><text x="122" y="170" class="t sm" text-anchor="middle">Plague bodies</text><text x="122" y="184" class="t sm" text-anchor="middle">at Caffa</text><circle cx="182" cy="107" r="4" class="ink"/><line x1="182" y1="102" x2="182" y2="80" class="mu" stroke-width="1"/><text x="182" y="38" class="t" text-anchor="middle">16th century</text><text x="182" y="56" class="t sm" text-anchor="middle">Colonisers spread</text><text x="182" y="70" class="t sm" text-anchor="middle">smallpox</text><circle cx="242" cy="107" r="4" class="ink"/><line x1="242" y1="111" x2="242" y2="134" class="mu" stroke-width="1"/><text x="242" y="152" class="t" text-anchor="middle">1763</text><text x="242" y="170" class="t sm" text-anchor="middle">Smallpox</text><text x="242" y="184" class="t sm" text-anchor="middle">blankets</text><circle cx="302" cy="107" r="4" class="ink"/><line x1="302" y1="102" x2="302" y2="80" class="mu" stroke-width="1"/><text x="302" y="38" class="t" text-anchor="middle">World War I</text><text x="302" y="56" class="t sm" text-anchor="middle">Anthrax and</text><text x="302" y="70" class="t sm" text-anchor="middle">glanders</text><circle cx="362" cy="107" r="4" class="ink"/><line x1="362" y1="111" x2="362" y2="134" class="mu" stroke-width="1"/><text x="362" y="152" class="t" text-anchor="middle">World War II</text><text x="362" y="170" class="t sm" text-anchor="middle">Plague, cholera,</text><text x="362" y="184" class="t sm" text-anchor="middle">anthrax</text><circle cx="422" cy="107" r="4" class="ink"/><line x1="422" y1="102" x2="422" y2="80" class="mu" stroke-width="1"/><text x="422" y="38" class="t" text-anchor="middle">Cold War</text><text x="422" y="56" class="t sm" text-anchor="middle">Smallpox and</text><text x="422" y="70" class="t sm" text-anchor="middle">tularemia</text><circle cx="482" cy="107" r="4" class="ink"/><line x1="482" y1="111" x2="482" y2="134" class="mu" stroke-width="1"/><text x="482" y="152" class="t" text-anchor="middle">2001</text><text x="482" y="170" class="t sm" text-anchor="middle">Anthrax letters</text><text x="482" y="184" class="t sm" text-anchor="middle">in the USA</text>
+</svg>

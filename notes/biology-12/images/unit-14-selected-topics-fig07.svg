@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -11.4 604.8 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The five main principles of biodefense.">
+<title>The five main principles of biodefense.</title>
+<desc>A box, biodefense, branching to five boxes: surveillance and detection, prevention, preparedness, research and development, and biosafety and biosecurity.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u14-bio-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="200" y="10" width="140" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270.0" y="31.0" class="t" text-anchor="middle">Biodefense</text><path d="M270,44 L270,60 L58,60 L58,78" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-bio-arr)"/><rect x="8" y="80" width="100" height="96" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="58.0" y="108.0" class="t" text-anchor="middle">Surveillance</text><text x="58.0" y="124.0" class="t" text-anchor="middle">and detection</text><text x="58.0" y="140.0" class="t sm" text-anchor="middle">Monitor disease</text><text x="58.0" y="156.0" class="t sm" text-anchor="middle">Biosensors</text><path d="M270,44 L270,60 L164,60 L164,78" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-bio-arr)"/><rect x="114" y="80" width="100" height="96" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="164.0" y="116.0" class="t" text-anchor="middle">Prevention</text><text x="164.0" y="132.0" class="t sm" text-anchor="middle">Vaccines</text><text x="164.0" y="148.0" class="t sm" text-anchor="middle">Quarantine</text><path d="M270,44 L270,60 L270,60 L270,78" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-bio-arr)"/><rect x="220" y="80" width="100" height="96" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270.0" y="116.0" class="t" text-anchor="middle">Preparedness</text><text x="270.0" y="132.0" class="t sm" text-anchor="middle">Response plans</text><text x="270.0" y="148.0" class="t sm" text-anchor="middle">Training</text><path d="M270,44 L270,60 L376,60 L376,78" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-bio-arr)"/><rect x="326" y="80" width="100" height="96" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="376.0" y="108.0" class="t" text-anchor="middle">Research and</text><text x="376.0" y="124.0" class="t" text-anchor="middle">development</text><text x="376.0" y="140.0" class="t sm" text-anchor="middle">Drugs, vaccines</text><text x="376.0" y="156.0" class="t sm" text-anchor="middle">Diagnostic tools</text><path d="M270,44 L270,60 L482,60 L482,78" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-bio-arr)"/><rect x="432" y="80" width="100" height="96" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="482.0" y="108.0" class="t" text-anchor="middle">Biosafety and</text><text x="482.0" y="124.0" class="t" text-anchor="middle">biosecurity</text><text x="482.0" y="140.0" class="t sm" text-anchor="middle">Safe lab rules</text><text x="482.0" y="156.0" class="t sm" text-anchor="middle">Oversight</text>
+</svg>

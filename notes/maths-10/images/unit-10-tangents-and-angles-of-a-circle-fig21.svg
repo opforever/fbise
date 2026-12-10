@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12.9 582.4 240.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.21: AB is a diameter and P is any point of the circle, so \angle APB=90^\circ .">
+<title>Figure 10.21: AB is a diameter and P is any point of the circle, so \angle APB=90^\circ .</title>
+<desc>A circle with a horizontal diameter AB through the centre O. A point P on the upper arc is joined to A and B and a right angle mark is shown at P. The radius OP is drawn lightly and the base angles of the two small triangles are marked alpha at A and beta at B.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<circle cx="260" cy="115" r="90" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="170" y1="115" x2="350" y2="115" stroke="currentColor" stroke-width="1.5"/>
+<line x1="170" y1="115" x2="215" y2="37.1" stroke="currentColor" stroke-width="1.5"/>
+<line x1="350" y1="115" x2="215" y2="37.1" stroke="currentColor" stroke-width="1.5"/>
+<line x1="260" y1="115" x2="215" y2="37.1" class="mu" stroke-width="1"/>
+<polyline points="210.5,44.9 218.3,49.4 222.8,41.6" fill="none" class="ac" stroke-width="1"/>
+<path d="M192,115 A22,22 0 0 0 181,95.9" fill="none" class="mu" stroke-width="1"/>
+<text x="201.2" y="101" class="t" text-anchor="start">α</text>
+<path d="M330.9,104 A22,22 0 0 0 328,115" fill="none" class="mu" stroke-width="1"/>
+<text x="315.2" y="109.7" class="t" text-anchor="end">β</text>
+<circle cx="260" cy="115" r="3" class="ink"/>
+<circle cx="170" cy="115" r="3" class="ink"/>
+<circle cx="350" cy="115" r="3" class="ink"/>
+<circle cx="215" cy="37.1" r="3" class="ink"/>
+<text x="160" y="119.5" class="t" text-anchor="end">A</text>
+<text x="360" y="119.5" class="t" text-anchor="start">B</text>
+<text x="209" y="31.2" class="t" text-anchor="end">P</text>
+<text x="260" y="132.5" class="t" text-anchor="middle">O</text>
+
+</svg>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -10.2 582.4 190.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The domain and range of a sequence. Each positive integer n (below) is sent by the function to exactly one term a n (above).">
+<title>The domain and range of a sequence. Each positive integer n (below) is sent by the function to exactly one term a n (above).</title>
+<desc>Each positive integer n in the domain, 1, 2, 3 up to n, has an arrow pointing up to the term a1, a2, a3 up to a n in the range.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="m11u04-sequence-arr" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" class="acf"/></marker></defs>
+<text x="40" y="52" class="t" text-anchor="middle" font-style="italic">a<tspan font-size="11" dy="3">1</tspan></text>
+<text x="120" y="52" class="t" text-anchor="middle" font-style="italic">a<tspan font-size="11" dy="3">2</tspan></text>
+<text x="200" y="52" class="t" text-anchor="middle" font-style="italic">a<tspan font-size="11" dy="3">3</tspan></text>
+<text x="280" y="52" class="t" text-anchor="middle">. . .</text>
+<text x="360" y="52" class="t" text-anchor="middle" font-style="italic">a<tspan font-size="11" dy="3">n</tspan></text>
+<text x="40" y="142" class="t" text-anchor="middle">1</text>
+<text x="120" y="142" class="t" text-anchor="middle">2</text>
+<text x="200" y="142" class="t" text-anchor="middle">3</text>
+<text x="280" y="142" class="t" text-anchor="middle">. . .</text>
+<text x="360" y="142" class="t" text-anchor="middle" font-style="italic">n</text>
+<line x1="40" y1="124" x2="40" y2="66" class="ac" stroke-width="1.5" marker-end="url(#m11u04-sequence-arr)"/>
+<line x1="120" y1="124" x2="120" y2="66" class="ac" stroke-width="1.5" marker-end="url(#m11u04-sequence-arr)"/>
+<line x1="200" y1="124" x2="200" y2="66" class="ac" stroke-width="1.5" marker-end="url(#m11u04-sequence-arr)"/>
+<line x1="360" y1="124" x2="360" y2="66" class="ac" stroke-width="1.5" marker-end="url(#m11u04-sequence-arr)"/>
+<text x="404" y="52" class="t mu">elements in range</text>
+<text x="404" y="142" class="t mu">elements in domain</text>
+
+</svg>

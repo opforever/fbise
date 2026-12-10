@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -14.4 604.8 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Action of monoclonal antibodies on a virus (compare Figure 9.17)">
+<title>Action of monoclonal antibodies on a virus (compare Figure 9.17)</title>
+<desc>Left: several Y-shaped monoclonal antibodies bind to the surface of a virus. Right: the virus with the antibodies bound is shown as harmless.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<marker id="b12u09-q13-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><circle cx="120" cy="110" r="30" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="150" y1="110" x2="159" y2="110" stroke="currentColor" stroke-width="1.5"/><line x1="141" y1="131" x2="148" y2="138" stroke="currentColor" stroke-width="1.5"/><line x1="120" y1="140" x2="120" y2="149" stroke="currentColor" stroke-width="1.5"/><line x1="99" y1="131" x2="92" y2="138" stroke="currentColor" stroke-width="1.5"/><line x1="90" y1="110" x2="81" y2="110" stroke="currentColor" stroke-width="1.5"/><line x1="99" y1="89" x2="92" y2="82" stroke="currentColor" stroke-width="1.5"/><line x1="120" y1="80" x2="120" y2="71" stroke="currentColor" stroke-width="1.5"/><line x1="141" y1="89" x2="148" y2="82" stroke="currentColor" stroke-width="1.5"/><g transform="translate(175.4 142.0) rotate(120.0)"><path d="M0 10 L0 0 L-7 -9 M0 0 L7 -9" fill="none" class="ac" stroke-width="1.5"/></g><g transform="translate(64.6 142.0) rotate(-120.0)"><path d="M0 10 L0 0 L-7 -9 M0 0 L7 -9" fill="none" class="ac" stroke-width="1.5"/></g><g transform="translate(64.6 78.0) rotate(-60.0)"><path d="M0 10 L0 0 L-7 -9 M0 0 L7 -9" fill="none" class="ac" stroke-width="1.5"/></g><g transform="translate(175.4 78.0) rotate(60.0)"><path d="M0 10 L0 0 L-7 -9 M0 0 L7 -9" fill="none" class="ac" stroke-width="1.5"/></g><line x1="200" y1="110" x2="300" y2="110" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-q13-arr)"/><circle cx="400" cy="110" r="30" class="soft" stroke="currentColor" stroke-width="1.5"/><g transform="translate(455.4 142.0) rotate(120.0)"><path d="M0 10 L0 0 L-7 -9 M0 0 L7 -9" fill="none" class="ac" stroke-width="1.5"/></g><g transform="translate(344.6 142.0) rotate(-120.0)"><path d="M0 10 L0 0 L-7 -9 M0 0 L7 -9" fill="none" class="ac" stroke-width="1.5"/></g><g transform="translate(344.6 78.0) rotate(-60.0)"><path d="M0 10 L0 0 L-7 -9 M0 0 L7 -9" fill="none" class="ac" stroke-width="1.5"/></g><g transform="translate(455.4 78.0) rotate(60.0)"><path d="M0 10 L0 0 L-7 -9 M0 0 L7 -9" fill="none" class="ac" stroke-width="1.5"/></g><text x="120" y="224" class="t sm" text-anchor="middle">1 mAbs bind the target antigen</text><text x="400" y="224" class="t sm" text-anchor="middle">2 Bound mAbs make the virus harmless</text>
+</svg>

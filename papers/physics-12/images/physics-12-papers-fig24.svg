@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -14.04 627.2 262.08" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Geiger-Muller tube and counter.">
+<title>Geiger-Muller tube and counter.</title>
+<desc>GM tube with window, central anode wire, gas filling, resistor, supply and counter.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u22-pgm-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="90" y="66" width="300" height="84" rx="14" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="90" y1="72" x2="90" y2="144" stroke="currentColor" stroke-width="2.5"/><text x="78" y="52" class="t sm">thin mica window</text><line x1="100" y1="108" x2="436" y2="108" stroke="currentColor" stroke-width="1.5"/><circle cx="436" cy="108" r="3" class="ink"/><text x="206" y="58" class="t">metal tube: cathode (−)</text><text x="318" y="100" class="t sm" text-anchor="middle">central wire: anode (+)</text><text x="240" y="136" class="t sm" text-anchor="middle">argon at low pressure + quenching gas</text><path d="M16.0,108.0 L18.0,111.8 L20.0,110.4 L22.0,105.6 L24.0,104.2 L26.0,108.0 L28.0,111.8 L30.0,110.4 L32.0,105.6 L34.0,104.2 L36.0,108.0 L38.0,111.8 L40.0,110.4 L42.0,105.6 L44.0,104.2 L46.0,108.0 L48.0,111.8 L50.0,110.4 L52.0,105.6 L54.0,104.2 L56.0,108.0 L58.0,111.8 L60.0,110.4 L62.0,105.6 L64.0,104.2 L66.0,108.0 L68.0,111.8 L70.0,110.4 L72.0,105.6 L74.0,104.2 L76.0,108.0 L78.0,111.8 L80.0,110.4 L82.0,105.6 L84.0,104.2" fill="none" class="ac" stroke-width="1.5" /><text x="14" y="96" class="t sm ac">radiation</text><text x="122" y="126" class="t sm">+</text><text x="136" y="100" class="t sm">−</text><text x="156" y="126" class="t sm">+</text><text x="170" y="100" class="t sm">−</text><text x="190" y="126" class="t sm">+</text><text x="204" y="100" class="t sm">−</text><line x1="436" y1="108" x2="470" y2="108" stroke="currentColor" stroke-width="1.5"/><path d="M470,108 L470,118 L462,123 L478,131 L462,139 L478,147 L462,155 L470,160 L470,196" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="484" y="146" class="t">R</text><line x1="470" y1="196" x2="330" y2="196" stroke="currentColor" stroke-width="1.5"/><line x1="330" y1="184" x2="330" y2="208" stroke="currentColor" stroke-width="1.5"/><line x1="322" y1="190" x2="322" y2="202" stroke="currentColor" stroke-width="3"/><line x1="322" y1="196" x2="240" y2="196" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="196" x2="240" y2="150" stroke="currentColor" stroke-width="1.5"/><text x="326" y="226" class="t sm" text-anchor="middle">about 400 V supply</text><rect x="486" y="56" width="66" height="34" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="519" y="78" class="t sm" text-anchor="middle">counter</text><line x1="470" y1="108" x2="519" y2="108" stroke="currentColor" stroke-width="1"/><line x1="519" y1="108" x2="519" y2="94" stroke="currentColor" stroke-width="1" marker-end="url(#u22-pgm-a)"/>
+</svg>

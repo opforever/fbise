@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.6 582.4 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.26: rhombus PQRS with the diagonals PR and QS (accent). M and N are their midpoints.">
+<title>Figure 7.26: rhombus PQRS with the diagonals PR and QS (accent). M and N are their midpoints.</title>
+<desc>Rhombus PQRS with both diagonals drawn, crossing at the middle.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs></defs>
+<line x1="70" y1="210" x2="270" y2="210" stroke="currentColor" stroke-width="1.5"/><line x1="270" y1="210" x2="390" y2="50" stroke="currentColor" stroke-width="1.5"/><line x1="390" y1="50" x2="190" y2="50" stroke="currentColor" stroke-width="1.5"/><line x1="190" y1="50" x2="70" y2="210" stroke="currentColor" stroke-width="1.5"/><line x1="70" y1="210" x2="390" y2="50" class="ac" stroke-width="1.5"/><line x1="270" y1="210" x2="190" y2="50" class="ac" stroke-width="1.5"/><circle cx="70" cy="210" r="3.5" class="ink"/><circle cx="270" cy="210" r="3.5" class="ink"/><circle cx="390" cy="50" r="3.5" class="ink"/><circle cx="190" cy="50" r="3.5" class="ink"/><circle cx="230" cy="130" r="3.5" class="acf"/><text x="52" y="226" class="t" text-anchor="start">P</text><text x="274" y="228" class="t" text-anchor="start">Q</text><text x="400" y="46" class="t" text-anchor="start">R</text><text x="180" y="44" class="t" text-anchor="end">S</text><text x="230" y="250" class="t sm mu" text-anchor="middle">the diagonals meet at their common midpoint M = N</text>
+
+</svg>

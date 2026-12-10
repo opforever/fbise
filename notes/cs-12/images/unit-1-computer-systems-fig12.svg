@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -19.8 582.4 369.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The CIA triad.">
+<title>The CIA triad.</title>
+<desc>Triangle with confidentiality at the top, integrity at bottom left and availability at bottom right</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polygon points="260,40 140,250 380,250" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="260" cy="40" r="6" class="acf"/><circle cx="140" cy="250" r="6" class="acf"/><circle cx="380" cy="250" r="6" class="acf"/><text x="260" y="22" class="t" text-anchor="middle">Confidentiality</text><text x="330" y="60" class="t sm mu">only authorised users</text><text x="330" y="74" class="t sm mu">can see data (encryption)</text><text x="140" y="275" class="t" text-anchor="middle">Integrity</text><text x="140" y="292" class="t sm mu" text-anchor="middle">data is not altered</text><text x="140" y="306" class="t sm mu" text-anchor="middle">(digital signature)</text><text x="380" y="275" class="t" text-anchor="middle">Availability</text><text x="380" y="292" class="t sm mu" text-anchor="middle">works when needed</text><text x="380" y="306" class="t sm mu" text-anchor="middle">(backup servers)</text>
+</svg>

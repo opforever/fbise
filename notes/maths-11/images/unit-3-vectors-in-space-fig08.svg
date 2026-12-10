@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -13.2 537.6 246.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3.8: polygon law, the closing vector I E is a + b + c + d + e .">
+<title>Figure 3.8: polygon law, the closing vector I E is a + b + c + d + e .</title>
+<desc>Five vectors drawn head to tail from I to E, with the resultant IE drawn from I to E.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="m11u03-poly" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="m11u03-polyc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="50" y1="190" x2="150" y2="196" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u03-poly)"/><line x1="150" y1="196" x2="240" y2="160" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u03-poly)"/><line x1="240" y1="160" x2="300" y2="110" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u03-poly)"/><line x1="300" y1="110" x2="310" y2="60" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u03-poly)"/><line x1="310" y1="60" x2="240" y2="20" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u03-poly)"/><line x1="50" y1="190" x2="240" y2="20" class="ac" stroke="currentColor" stroke-width="2.5" marker-end="url(#m11u03-polyc)"/><text x="100" y="186" class="t" text-anchor="middle" font-style="italic">a</text><text x="206" y="190" class="t" text-anchor="start" font-style="italic">b</text><text x="276" y="152" class="t" text-anchor="start" font-style="italic">c</text><text x="318" y="92" class="t" text-anchor="start" font-style="italic">d</text><text x="264" y="28" class="t" text-anchor="start" font-style="italic">e</text><text x="100" y="96" class="t" text-anchor="middle" font-style="italic">a+b+c+d+e</text><text x="40" y="204" class="t" text-anchor="end">I</text><text x="158" y="210" class="t" text-anchor="start">A</text><text x="248" y="160" class="t" text-anchor="start">B</text><text x="308" y="110" class="t" text-anchor="start">C</text><text x="318" y="60" class="t" text-anchor="start">D</text><text x="248" y="12" class="t" text-anchor="start">E</text>
+</svg>

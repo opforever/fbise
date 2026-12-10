@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -14.4 604.8 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A frozen pond: floating ice insulates the liquid water below, where organisms survive.">
+<title>A frozen pond: floating ice insulates the liquid water below, where organisms survive.</title>
+<desc>Cross-section of a pond with a layer of ice on the surface above liquid water, labelled as insulating.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="30" y="60" width="300" height="150" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="30" y="60" width="300" height="34" fill="none" class="ac" stroke-width="2.5"/><circle cx="42" cy="70" r="3" class="ink"/><circle cx="63" cy="70" r="3" class="ink"/><circle cx="84" cy="70" r="3" class="ink"/><circle cx="105" cy="70" r="3" class="ink"/><circle cx="126" cy="70" r="3" class="ink"/><circle cx="147" cy="70" r="3" class="ink"/><circle cx="168" cy="70" r="3" class="ink"/><circle cx="189" cy="70" r="3" class="ink"/><circle cx="210" cy="70" r="3" class="ink"/><circle cx="231" cy="70" r="3" class="ink"/><circle cx="252" cy="70" r="3" class="ink"/><circle cx="273" cy="70" r="3" class="ink"/><circle cx="294" cy="70" r="3" class="ink"/><circle cx="315" cy="70" r="3" class="ink"/><circle cx="52" cy="84" r="3" class="ink"/><circle cx="73" cy="84" r="3" class="ink"/><circle cx="94" cy="84" r="3" class="ink"/><circle cx="115" cy="84" r="3" class="ink"/><circle cx="136" cy="84" r="3" class="ink"/><circle cx="157" cy="84" r="3" class="ink"/><circle cx="178" cy="84" r="3" class="ink"/><circle cx="199" cy="84" r="3" class="ink"/><circle cx="220" cy="84" r="3" class="ink"/><circle cx="241" cy="84" r="3" class="ink"/><circle cx="262" cy="84" r="3" class="ink"/><circle cx="283" cy="84" r="3" class="ink"/><circle cx="304" cy="84" r="3" class="ink"/><circle cx="325" cy="84" r="3" class="ink"/><text x="180" y="40" class="t" text-anchor="middle">Freezing air above the pond</text><text x="180" y="150" class="t" text-anchor="middle">Liquid water below the ice</text><text x="180" y="168" class="t sm mu" text-anchor="middle">organisms survive here</text><line x1="330" y1="77" x2="360" y2="77" class="mu" stroke-width="1"/><text x="366" y="74" class="t">Ice floats on the surface</text><text x="366" y="90" class="t sm mu">lattice of hydrogen bonds</text><line x1="330" y1="150" x2="360" y2="150" class="mu" stroke-width="1"/><text x="366" y="147" class="t">Ice is an insulating layer</text><text x="366" y="163" class="t sm mu">water below stays liquid</text>
+</svg>

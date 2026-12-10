@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -13.8 604.8 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 14.18: Image formation by a projector. The mirror and the condenser lens send a bright parallel beam through the slide; the projection lens throws a large, sharp, inverted image of the slide on the screen.">
+<title>Figure 14.18: Image formation by a projector. The mirror and the condenser lens send a bright parallel beam through the slide; the projection lens throws a large, sharp, inverted image of the slide on the screen.</title>
+<desc>A bulb with a concave mirror behind it, a condenser lens making a parallel beam, a slide, a projection lens and a screen on which an enlarged inverted image forms.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u14-pjpr-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="20" y1="108" x2="520" y2="108" class="mu" stroke-width="1"/><path d="M44 74 A40 40 0 0 0 44 142" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="44" y="64" class="t sm" text-anchor="middle">mirror</text><circle cx="78" cy="108" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="78" y="136" class="t sm" text-anchor="middle">bulb</text><path d="M130 68 Q142 108 130 148 Q118 108 130 68 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="130" y="56" class="t sm" text-anchor="middle">condenser</text><line x1="200" y1="92" x2="200" y2="124" stroke="currentColor" stroke-width="2.5"/><text x="196" y="158" class="t sm" text-anchor="middle">slide</text><path d="M260 64 Q274 108 260 152 Q246 108 260 64 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="260" y="52" class="t sm" text-anchor="middle">projection lens</text><line x1="490" y1="28" x2="490" y2="188" stroke="currentColor" stroke-width="2.5"/><text x="490" y="206" class="t sm" text-anchor="middle">screen</text><line x1="88" y1="105" x2="130" y2="78" stroke="currentColor" stroke-width="1.5"/><line x1="88" y1="111" x2="130" y2="138" stroke="currentColor" stroke-width="1.5"/><line x1="130" y1="78" x2="200" y2="78" stroke="currentColor" stroke-width="1.5"/><line x1="130" y1="138" x2="200" y2="138" stroke="currentColor" stroke-width="1.5"/><line x1="200" y1="78" x2="260" y2="78" stroke="currentColor" stroke-width="1.5"/><line x1="200" y1="92" x2="490" y2="169.3" stroke="currentColor" stroke-width="1.5"/><line x1="200" y1="124" x2="490" y2="46.7" stroke="currentColor" stroke-width="1.5"/><line x1="490" y1="46.7" x2="490" y2="169.3" class="ac" stroke-width="1.5" marker-end="url(#p10u14-pjpr-ac)"/>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15.6 537.6 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.5 (c): Unit cell with sides a , b , c and angles α , β , γ .">
+<title>Figure 7.5 (c): Unit cell with sides a , b , c and angles α , β , γ .</title>
+<desc>Oblique box with edges labelled a, b and c and the three angles marked at one corner</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="70" y1="220" x2="130" y2="175" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="130" y1="175" x2="130" y2="35" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="130" y1="175" x2="280" y2="175" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="70" y1="220" x2="220" y2="220" stroke="currentColor" stroke-width="1.5"/><line x1="70" y1="220" x2="70" y2="80" stroke="currentColor" stroke-width="1.5"/><line x1="70" y1="80" x2="220" y2="80" stroke="currentColor" stroke-width="1.5"/><line x1="70" y1="80" x2="130" y2="35" stroke="currentColor" stroke-width="1.5"/><line x1="220" y1="220" x2="280" y2="175" stroke="currentColor" stroke-width="1.5"/><line x1="220" y1="220" x2="220" y2="80" stroke="currentColor" stroke-width="1.5"/><line x1="130" y1="35" x2="280" y2="35" stroke="currentColor" stroke-width="1.5"/><line x1="220" y1="80" x2="280" y2="35" stroke="currentColor" stroke-width="1.5"/><line x1="280" y1="175" x2="280" y2="35" stroke="currentColor" stroke-width="1.5"/><path d="M98,220 A28,28 0 0 0 92.4,203.2" fill="none" class="ac" stroke-width="1"/><path d="M118,220 A48,48 0 0 0 70,172" fill="none" class="ac" stroke-width="1"/><path d="M126,178 A70,70 0 0 0 70,150" fill="none" class="ac" stroke-width="1"/><text x="101.7" y="214.2" class="t ac" font-style="italic">γ</text><text x="86.2" y="168.6" class="t ac" font-style="italic">β</text><text x="102.3" y="146.1" class="t ac" font-style="italic">α</text><text x="145" y="238" class="t" text-anchor="middle" font-style="italic">a</text><text x="88" y="192" class="t" text-anchor="middle" font-style="italic">b</text><text x="56" y="152" class="t" text-anchor="middle" font-style="italic">c</text><text x="300" y="90" class="t">Edges: a, b, c</text><text x="300" y="110" class="t ac">α between b and c</text><text x="300" y="130" class="t ac">β between a and c</text><text x="300" y="150" class="t ac">γ between a and b</text>
+</svg>

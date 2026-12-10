@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -9 627.2 168" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The four basic steps of making a GM crop, with the example of an insect-resistant (Bt) crop.">
+<title>The four basic steps of making a GM crop, with the example of an insect-resistant (Bt) crop.</title>
+<desc>Flow chart of the four steps of genetic engineering with an example under each step</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs>
+<marker id="u22-ge-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" class="ink"/>
+</marker>
+</defs>
+<rect x="12" y="12" width="122" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="73" y="38" class="t" text-anchor="middle">1 Identify a</text>
+<text x="73" y="56" class="t" text-anchor="middle">desired trait</text>
+<rect x="150" y="12" width="122" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="211" y="38" class="t" text-anchor="middle">2 Identify and</text>
+<text x="211" y="56" class="t" text-anchor="middle">isolate the gene</text>
+<rect x="288" y="12" width="122" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="349" y="38" class="t" text-anchor="middle">3 Insert gene</text>
+<text x="349" y="56" class="t" text-anchor="middle">into plant cells</text>
+<rect x="426" y="12" width="122" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="487" y="38" class="t" text-anchor="middle">4 Grow and</text>
+<text x="487" y="56" class="t" text-anchor="middle">test the plant</text>
+<line x1="134" y1="42" x2="149" y2="42" stroke="currentColor" stroke-width="1.5" marker-end="url(#u22-ge-arr)"/>
+<line x1="272" y1="42" x2="287" y2="42" stroke="currentColor" stroke-width="1.5" marker-end="url(#u22-ge-arr)"/>
+<line x1="410" y1="42" x2="425" y2="42" stroke="currentColor" stroke-width="1.5" marker-end="url(#u22-ge-arr)"/>
+<text x="73" y="94" class="t sm ac" text-anchor="middle">e.g. insect</text>
+<text x="73" y="108" class="t sm ac" text-anchor="middle">resistance</text>
+<text x="211" y="94" class="t sm ac" text-anchor="middle">e.g. Bt toxin gene</text>
+<text x="211" y="108" class="t sm ac" text-anchor="middle">from a bacterium</text>
+<text x="349" y="94" class="t sm ac" text-anchor="middle">Agrobacterium or</text>
+<text x="349" y="108" class="t sm ac" text-anchor="middle">gene gun</text>
+<text x="487" y="94" class="t sm ac" text-anchor="middle">trait present, safe</text>
+<text x="487" y="108" class="t sm ac" text-anchor="middle">to eat and grow</text>
+<text x="280" y="138" class="t sm mu" text-anchor="middle">cut with restriction enzymes, join with DNA ligase, select transformed cells, regrow whole plants</text>
+
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.56 582.4 253.12" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 9.1 (c): The source moves to the right and the listener is at rest. Each wavefront is centred on the point where it was emitted, so the wavefronts are crowded in front of the source (listener A) and spread out behind it (listener B).">
+<title>Figure 9.1 (c): The source moves to the right and the listener is at rest. Each wavefront is centred on the point where it was emitted, so the wavefronts are crowded in front of the source (listener A) and spread out behind it (listener B).</title>
+<desc>Circular wavefronts whose centres are shifted to the left of the moving source, close together on the right and far apart on the left</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p9u09-d3-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p9u09-d3-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><circle cx="280" cy="100" r="22" fill="none" class="mu" stroke-width="1"/><circle cx="270" cy="100" r="44" fill="none" class="mu" stroke-width="1"/><circle cx="260" cy="100" r="66" fill="none" class="mu" stroke-width="1"/><circle cx="250" cy="100" r="88" fill="none" class="mu" stroke-width="1"/><circle cx="290" cy="100" r="7" class="ink"/><line x1="302" y1="100" x2="352" y2="100" class="ac" stroke-width="1.5" marker-end="url(#p9u09-d3-a)"/><text x="358" y="104" class="t ac">v<tspan font-size="11" dy="3">s</tspan></text><text x="282" y="90" class="t" text-anchor="end">S</text><rect x="444" y="86" width="30" height="40" rx="4" class="soft" stroke-width="1.5" stroke="currentColor"/><text x="459" y="111" class="t" text-anchor="middle">A</text><text x="459" y="144" class="t sm mu" text-anchor="middle">listener A</text><rect x="38" y="86" width="30" height="40" rx="4" class="soft" stroke-width="1.5" stroke="currentColor"/><text x="53" y="111" class="t" text-anchor="middle">B</text><text x="53" y="144" class="t sm mu" text-anchor="middle">listener B</text><text x="396" y="198" class="t sm mu" text-anchor="middle">crowded in front: λ′ < λ</text><text x="150" y="198" class="t sm mu" text-anchor="middle">spread out behind: λ′ > λ</text>
+</svg>

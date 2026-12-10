@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -14.4 627.2 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The part of the nitrogen cycle done by bacteria, drawn from the book&#x27;s description.">
+<title>The part of the nitrogen cycle done by bacteria, drawn from the book&#x27;s description.</title>
+<desc>Nitrogen cycle with bacteria. Nitrogenous waste is changed to ammonia by saprotrophic bacteria; ammonia is changed to nitrate by nitrifying bacteria (Nitrosomonas and Nitrobacter); denitrifying bacteria change nitrate to nitrogen gas; Rhizobium in root nodules changes nitrogen gas to ammonium.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u06-nit-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="12.0" y="60" width="136" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="80" y="81.0" class="t" text-anchor="middle">Nitrogenous waste</text><rect x="195.0" y="60" width="150" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270" y="81.0" class="t" text-anchor="middle">Ammonia, ammonium</text><rect x="420.0" y="60" width="100" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="470" y="81.0" class="t" text-anchor="middle">Nitrate</text><rect x="170.0" y="190" width="200" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270" y="211.0" class="t" text-anchor="middle">Nitrogen gas in the air</text><line x1="148" y1="77" x2="198" y2="77" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u06-nit-a)"/><text x="172" y="34" class="t sm" text-anchor="middle">Saprotrophic</text><text x="172" y="48" class="t sm" text-anchor="middle">bacteria</text><line x1="340" y1="77" x2="418" y2="77" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u06-nit-a)"/><text x="379" y="22" class="t sm" text-anchor="middle">Nitrification</text><text x="379" y="36" class="t sm" text-anchor="middle">(Nitrosomonas,</text><text x="379" y="50" class="t sm" text-anchor="middle">Nitrobacter)</text><line x1="270" y1="190" x2="270" y2="96" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u06-nit-a)"/><text x="280" y="150" class="t sm">Nitrogen fixation</text><text x="280" y="164" class="t sm">(Rhizobium in</text><text x="280" y="178" class="t sm">root nodules)</text><line x1="470" y1="96" x2="370" y2="190" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u06-nit-a)"/><text x="446" y="160" class="t sm">Denitrification</text><text x="446" y="174" class="t sm">(denitrifying</text><text x="446" y="188" class="t sm">bacteria)</text>
+</svg>

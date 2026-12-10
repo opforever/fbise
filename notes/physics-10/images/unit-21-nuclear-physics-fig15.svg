@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.72 582.4 293.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 21.15 (as a flow chart): ionizing radiation ionizes water in the cell, the reactive hydroxyl radicals attack DNA, and the damage leads either to cell death or to a mutation.">
+<title>Figure 21.15 (as a flow chart): ionizing radiation ionizes water in the cell, the reactive hydroxyl radicals attack DNA, and the damage leads either to cell death or to a mutation.</title>
+<desc>Flow chart from ionizing radiation to ionized water to a hydroxyl radical to DNA damage, which leads to cell death or to a mutation that may cause cancer</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u21-dc-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="12.0" y="10.0" width="128.0" height="56.0" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="76.0" y="34.0" class="t" text-anchor="middle">Ionizing radiation</text><text x="76.0" y="50.0" class="t" text-anchor="middle">enters the cell</text><rect x="160.0" y="10.0" width="128.0" height="56.0" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="224.0" y="34.0" class="t" text-anchor="middle">Water molecule is</text><text x="224.0" y="50.0" class="t" text-anchor="middle">ionized: H2O+</text><rect x="308.0" y="10.0" width="128.0" height="56.0" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="372.0" y="34.0" class="t" text-anchor="middle">Reactive hydroxyl</text><text x="372.0" y="50.0" class="t" text-anchor="middle">radical (OH) forms</text><line x1="143.0" y1="38.0" x2="156.0" y2="38.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u21-dc-k)"/><line x1="291.0" y1="38.0" x2="304.0" y2="38.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u21-dc-k)"/><line x1="372.0" y1="69.0" x2="372.0" y2="98.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u21-dc-k)"/><rect x="292.0" y="102.0" width="176.0" height="60.0" fill="none" class="ac" stroke-width="1.5" rx="8"/><text x="380.0" y="120.0" class="t" text-anchor="middle">DNA is damaged:</text><text x="380.0" y="136.0" class="t" text-anchor="middle">strand breaks, and the</text><text x="380.0" y="152.0" class="t" text-anchor="middle">double-strand break</text><rect x="40.0" y="106.0" width="200.0" height="52.0" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="140.0" y="128.0" class="t" text-anchor="middle">Too severe to repair:</text><text x="140.0" y="144.0" class="t" text-anchor="middle">the cell dies</text><line x1="289.0" y1="132.0" x2="244.0" y2="132.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u21-dc-k)"/><rect x="222.0" y="196.0" width="268.0" height="52.0" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="356.0" y="218.0" class="t" text-anchor="middle">Not fatal but DNA is altered:</text><text x="356.0" y="234.0" class="t" text-anchor="middle">a mutation, possibly cancer</text><line x1="380.0" y1="165.0" x2="380.0" y2="192.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u21-dc-k)"/>
+</svg>

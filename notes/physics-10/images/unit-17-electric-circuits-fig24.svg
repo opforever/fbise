@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -13.2 537.6 246.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The two bulbs are in parallel across the battery.">
+<title>The two bulbs are in parallel across the battery.</title>
+<desc>A battery connected across two bulbs in parallel, one rated 30 W and one rated 60 W.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="60" y1="30" x2="60" y2="92" stroke="currentColor" stroke-width="1.5"/><line x1="48" y1="96" x2="72" y2="96" stroke="currentColor" stroke-width="2.5"/><line x1="54" y1="104" x2="66" y2="104" stroke="currentColor" stroke-width="2.5"/><line x1="60" y1="104" x2="60" y2="190" stroke="currentColor" stroke-width="1.5"/><text x="80" y="100" class="t">+</text><text x="26" y="104" class="t" font-style="italic">V</text><line x1="60" y1="30" x2="300" y2="30" stroke="currentColor" stroke-width="1.5"/><line x1="60" y1="190" x2="300" y2="190" stroke="currentColor" stroke-width="1.5"/><line x1="180" y1="30" x2="180" y2="94" stroke="currentColor" stroke-width="1.5"/><circle cx="180" cy="110" r="16" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="168.8" y1="98.8" x2="191.2" y2="121.2" stroke="currentColor" stroke-width="1.5"/><line x1="168.8" y1="121.2" x2="191.2" y2="98.8" stroke="currentColor" stroke-width="1.5"/><line x1="180" y1="126" x2="180" y2="190" stroke="currentColor" stroke-width="1.5"/><line x1="300" y1="30" x2="300" y2="94" stroke="currentColor" stroke-width="1.5"/><circle cx="300" cy="110" r="16" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="288.8" y1="98.8" x2="311.2" y2="121.2" stroke="currentColor" stroke-width="1.5"/><line x1="288.8" y1="121.2" x2="311.2" y2="98.8" stroke="currentColor" stroke-width="1.5"/><line x1="300" y1="126" x2="300" y2="190" stroke="currentColor" stroke-width="1.5"/><circle cx="180" cy="30" r="2.5" class="ink"/><circle cx="180" cy="190" r="2.5" class="ink"/><text x="200" y="114" class="t">30 W</text><text x="320" y="114" class="t">60 W</text>
+</svg>

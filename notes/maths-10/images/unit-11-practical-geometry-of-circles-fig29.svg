@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-19.2 -13.806 358.4 257.712" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The centre O of the arc DEF is the meeting point of the right bisectors of DE and EF .">
+<title>The centre O of the arc DEF is the meeting point of the right bisectors of DE and EF .</title>
+<desc>Chords DE of 3.5 cm and EF of 4.2 cm with an angle of 60 degrees at E, their right bisectors meeting at the centre O of arc DEF.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M182.7,31 A85.1,85.1 0 1 0 235.6,168.5" fill="none" class="ac" stroke-width="2.5"/><polyline points="235.6,168.5 103.3,168.5 182.7,31" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="235.6" y1="168.5" x2="182.7" y2="31" stroke="currentColor" stroke-width="1"/><line x1="169.4" y1="168.5" x2="169.4" y2="115" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="169.4" y1="142.1" x2="169.4" y2="115" class="mu" stroke-width="1" stroke-dasharray="4 3"/><polyline points="163.4,168.5 163.4,174.5 169.4,174.5" fill="none" stroke="currentColor" stroke-width="1"/><line x1="143" y1="99.8" x2="169.4" y2="115" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="165.9" y1="113" x2="169.4" y2="115" class="mu" stroke-width="1" stroke-dasharray="4 3"/><polyline points="146,94.6 140.8,91.6 137.8,96.8" fill="none" stroke="currentColor" stroke-width="1"/><path d="M123.3,168.5 A20,20 0 0 0 113.3,151.2" fill="none" class="ac" stroke-width="1.5"/><text x="131.5" y="159" class="t sm ac" text-anchor="start">60°</text><text x="195.9" y="163" class="t sm mu" text-anchor="middle">3.5 cm</text><text x="168.9" y="74.6" class="t sm mu" text-anchor="start">4.2 cm</text><circle cx="235.6" cy="168.5" r="3" class="ink"/><text x="245.9" y="176.8" class="t" text-anchor="start">D</text><circle cx="103.3" cy="168.5" r="3" class="ink"/><text x="93" y="176.8" class="t" text-anchor="end">E</text><circle cx="182.7" cy="31" r="3" class="ink"/><text x="186.4" y="25.2" class="t" text-anchor="middle">F</text><circle cx="169.4" cy="115" r="3" class="acf"/><text x="175.4" y="129.9" class="t ac" text-anchor="start">O</text>
+</svg>

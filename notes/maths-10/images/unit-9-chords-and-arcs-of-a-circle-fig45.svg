@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15 537.6 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The chords are on opposite sides of the centre, so the distance between them is the sum OM+ON .">
+<title>The chords are on opposite sides of the centre, so the distance between them is the sum OM+ON .</title>
+<desc>Circle of radius 13 cm with a chord of 24 cm above the centre and a parallel chord of 12 cm below it.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="240" cy="125" r="104" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="240" cy="125" r="3" class="ink"/><text x="248" y="139" class="t" text-anchor="start">O</text><line x1="144" y1="85" x2="336" y2="85" class="ac" stroke-width="2.5"/><polyline points="240,91 246,91 246,85" fill="none" stroke="currentColor" stroke-width="1"/><text x="136" y="89" class="t" text-anchor="end">A</text><text x="344" y="89" class="t" text-anchor="start">B</text><text x="246" y="80" class="t" text-anchor="start">M</text><line x1="240" y1="125" x2="144" y2="85" class="mu" stroke-width="1"/><text x="192" y="100" class="t sm mu" text-anchor="middle">24</text><line x1="192" y1="217.3" x2="288" y2="217.3" class="ac" stroke-width="2.5"/><polyline points="240,211.3 246,211.3 246,217.3" fill="none" stroke="currentColor" stroke-width="1"/><text x="184" y="221.3" class="t" text-anchor="end">C</text><text x="296" y="221.3" class="t" text-anchor="start">D</text><text x="246" y="232.3" class="t" text-anchor="start">N</text><line x1="240" y1="125" x2="192" y2="217.3" class="mu" stroke-width="1"/><text x="216" y="211.3" class="t sm mu" text-anchor="middle">12</text><line x1="240" y1="85" x2="240" y2="217.3" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+</svg>

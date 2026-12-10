@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15.6 537.6 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The minor arc \widehat{PQ} (accent) has central angle 100^\circ ; the major arc \widehat{PAQ} has central angle 360^\circ-100^\circ=260^\circ .">
+<title>The minor arc \widehat{PQ} (accent) has central angle 100^\circ ; the major arc \widehat{PAQ} has central angle 360^\circ-100^\circ=260^\circ .</title>
+<desc>Circle of radius 7 cm with centre O, radii OP, OQ and OA, and a central angle of 100 degrees between OP and OQ.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="240" cy="130" r="100" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="130" x2="240" y2="30" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="130" x2="141.5" y2="147.4" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="130" x2="338.5" y2="147.4" stroke="currentColor" stroke-width="1.5"/><path d="M240,30 A100,100 0 0 0 141.5,147.4" fill="none" class="ac" stroke-width="2.5"/><circle cx="240" cy="130" r="3" class="ink"/><text x="240" y="19" class="t" text-anchor="middle">P</text><text x="133.6" y="154" class="t" text-anchor="end">Q</text><text x="346.4" y="154" class="t" text-anchor="start">A</text><text x="248" y="146" class="t" text-anchor="start">O</text><path d="M240,106 A24,24 0 0 0 216.4,134.2" fill="none" class="mu" stroke-width="1"/><text x="196" y="100" class="t sm" text-anchor="end">100°</text><text x="246" y="82" class="t sm mu" text-anchor="start">7 cm</text>
+</svg>

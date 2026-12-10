@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -12 604.8 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Own diagram: a linear chain of amino acids folds into the compact, three-dimensional (globular) enzyme, which carries the active site.">
+<title>Own diagram: a linear chain of amino acids folds into the compact, three-dimensional (globular) enzyme, which carries the active site.</title>
+<desc>A chain of six amino acid beads is shown folding into a rounded globular enzyme that has a small notch labelled active site.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u03-str-m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="14" y="22" class="t" text-anchor="start">Amino acid chain</text><circle cx="30" cy="70" r="7" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="68" cy="70" r="7" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="106" cy="70" r="7" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="144" cy="70" r="7" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="182" cy="70" r="7" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="220" cy="70" r="7" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M37,70 L53,70" stroke="currentColor" fill="none" stroke-width="1.5"/><path d="M75,70 L91,70" stroke="currentColor" fill="none" stroke-width="1.5"/><path d="M113,70 L129,70" stroke="currentColor" fill="none" stroke-width="1.5"/><path d="M151,70 L167,70" stroke="currentColor" fill="none" stroke-width="1.5"/><path d="M189,70 L205,70" stroke="currentColor" fill="none" stroke-width="1.5"/><path d="M262,70 L322,70" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u03-str-m1)"/><text x="292" y="56" class="t sm" text-anchor="middle">folds</text><g transform="translate(-40,0)"><path d="M360,130 C340,90 360,50 410,50 C450,40 495,60 495,100 C505,140 470,170 430,168 C390,175 370,160 360,130 Z" class="soft" fill="none" stroke="currentColor" stroke-width="1.5" /><path d="M425,150 L440,132 L455,150 Z" class="ac" fill="none" stroke-width="1.5"/></g><path d="M418,142 L458,142" class="mu" fill="none" stroke-width="1"/><text x="464" y="146" class="t ac" text-anchor="start">Active site</text><text x="14" y="190" class="t sm" text-anchor="start">Linear chain of amino acids (primary structure)</text><text x="290" y="190" class="t sm" text-anchor="start">Three-dimensional enzyme</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -16.2 537.6 302.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 6.3: The direct route A to B (accent) and the three-step route A to C to D to B give the same total enthalpy change.">
+<title>Figure 6.3: The direct route A to B (accent) and the three-step route A to C to D to B give the same total enthalpy change.</title>
+<desc>A rectangle with four labelled corners. A is at the top left and is the initial state, B is at the top right and is the final state. A long arrow with enthalpy change delta H runs directly from A to B along the top. The other route goes down from A to C with delta H one, across from C to D with delta H two, and up from D to B with delta H three.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u06-hess-i" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="c11u06-hess-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><text x="80" y="75" class="t" text-anchor="middle">A</text><text x="400" y="75" class="t" text-anchor="middle">B</text><text x="80" y="215" class="t" text-anchor="middle">C</text><text x="400" y="215" class="t" text-anchor="middle">D</text><text x="80" y="46" class="t sm" text-anchor="middle">initial state</text><text x="400" y="46" class="t sm" text-anchor="middle">final state</text><line x1="100" y1="70" x2="378" y2="70" class="ac" stroke-width="1.5" marker-end="url(#c11u06-hess-a)"/><text x="240" y="58" class="t ac" text-anchor="middle">ΔH</text><line x1="80" y1="88" x2="80" y2="190" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u06-hess-i)"/><text x="66" y="144" class="t" text-anchor="end">ΔH₁</text><line x1="100" y1="210" x2="378" y2="210" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u06-hess-i)"/><text x="240" y="232" class="t" text-anchor="middle">ΔH₂</text><line x1="400" y1="192" x2="400" y2="90" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u06-hess-i)"/><text x="414" y="144" class="t">ΔH₃</text><text x="240" y="258" class="t" text-anchor="middle">ΔH = ΔH₁ + ΔH₂ + ΔH₃</text>
+</svg>

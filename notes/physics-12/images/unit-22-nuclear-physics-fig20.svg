@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -13.68 627.2 255.36" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fusion of deuterium and tritium.">
+<title>Fusion of deuterium and tritium.</title>
+<desc>Deuterium and tritium fuse into helium-4 and a neutron, releasing 17.6 MeV.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u22-l5-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><circle cx="58" cy="58" r="10" class="muf" stroke="currentColor" stroke-width="1"/><circle cx="77" cy="58" r="10" class="soft" stroke="currentColor" stroke-width="1"/><text x="67" y="34" class="t sm" text-anchor="middle">deuterium ²H</text><text x="67" y="86" class="t sm mu" text-anchor="middle">1 p, 1 n</text><circle cx="58" cy="150" r="10" class="muf" stroke="currentColor" stroke-width="1"/><circle cx="77" cy="150" r="10" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="67.5" cy="166" r="10" class="soft" stroke="currentColor" stroke-width="1"/><text x="67" y="128" class="t sm" text-anchor="middle">tritium ³H</text><text x="67" y="196" class="t sm mu" text-anchor="middle">1 p, 2 n</text><line x1="92" y1="64" x2="196" y2="96" stroke="currentColor" stroke-width="1.5" marker-end="url(#u22-l5-a)"/><line x1="92" y1="150" x2="196" y2="114" stroke="currentColor" stroke-width="1.5" marker-end="url(#u22-l5-a)"/><circle cx="224.8" cy="88.0" r="10" class="muf" stroke="currentColor" stroke-width="1"/><circle cx="243.2" cy="88.0" r="10" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="252.5" cy="104.0" r="10" class="muf" stroke="currentColor" stroke-width="1"/><circle cx="243.2" cy="120.0" r="10" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="234.0" cy="104.0" r="10" class="muf" stroke="currentColor" stroke-width="1"/><text x="234" y="150" class="t sm mu" text-anchor="middle">nuclei fuse</text><line x1="264" y1="94" x2="362" y2="62" stroke="currentColor" stroke-width="1.5" marker-end="url(#u22-l5-a)"/><line x1="264" y1="114" x2="372" y2="150" stroke="currentColor" stroke-width="1.5" marker-end="url(#u22-l5-a)"/><circle cx="386" cy="48" r="10" class="muf" stroke="currentColor" stroke-width="1"/><circle cx="405" cy="48" r="10" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="386" cy="67" r="10" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="405" cy="67" r="10" class="muf" stroke="currentColor" stroke-width="1"/><text x="424" y="62" class="t sm">helium-4 (3.5 MeV)</text><circle cx="388" cy="154" r="10" class="soft" stroke="currentColor" stroke-width="1"/><text x="406" y="158" class="t sm">neutron (14.1 MeV)</text><text x="280" y="216" class="t ac" text-anchor="middle">²H + ³H → ⁴He + n + 17.6 MeV</text>
+</svg>

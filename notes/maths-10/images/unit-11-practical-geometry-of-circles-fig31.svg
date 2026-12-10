@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -31.2 582.4 582.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The centre of the path is where the right bisectors of the chords PQ and QR meet.">
+<title>The centre of the path is where the right bisectors of the chords PQ and QR meet.</title>
+<desc>A circular path of diameter 50 m with three points P, Q and R, the right bisectors of PQ and QR meeting at the centre where the pine tree is planted.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="260" cy="260" r="230" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="60.8,145 448.4,128.1 299.9,486.5 60.8,145" fill="none" stroke="currentColor" stroke-width="1"/><line x1="254.6" y1="136.5" x2="260" y2="260" class="mu" stroke-width="1" stroke-dasharray="4 3"/><polyline points="260.6,136.3 260.3,130.3 254.3,130.5" fill="none" stroke="currentColor" stroke-width="1"/><line x1="374.2" y1="307.3" x2="260" y2="260" class="mu" stroke-width="1" stroke-dasharray="4 3"/><polyline points="371.9,312.8 377.4,315.1 379.7,309.6" fill="none" stroke="currentColor" stroke-width="1"/><line x1="30" y1="260" x2="490" y2="260" class="mu" stroke-width="1" stroke-dasharray="2 3"/><circle cx="60.8" cy="145" r="3" class="ink"/><text x="51.3" y="144" class="t" text-anchor="end">P</text><circle cx="448.4" cy="128.1" r="3" class="ink"/><text x="457.4" y="126.3" class="t" text-anchor="start">Q</text><circle cx="299.9" cy="486.5" r="3" class="ink"/><text x="301.8" y="501.8" class="t" text-anchor="middle">R</text><circle cx="260" cy="260" r="3" class="acf"/><text x="251.3" y="269.5" class="t ac" text-anchor="end">pine tree</text><text x="76" y="255.5" class="t sm mu" text-anchor="middle">50 m</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -16.8 582.4 313.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 12.13: Magnetic field lines for a current-carrying straight wire. They are concentric circles round the wire; the direction follows the right-hand rule.">
+<title>Figure 12.13: Magnetic field lines for a current-carrying straight wire. They are concentric circles round the wire; the direction follows the right-hand rule.</title>
+<desc>A vertical wire with the current I upward. Three concentric ellipses seen in perspective surround it; arrows show the field direction anticlockwise when seen from above.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u12-ps-wire-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u12-ps-wire-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><path d="M190,160 A70,20 0 0,1 330,160" fill="none" class="mu" stroke-width="1.5"/><path d="M140,160 A120,34 0 0,1 380,160" fill="none" class="mu" stroke-width="1.5"/><path d="M90,160 A170,48 0 0,1 430,160" fill="none" class="mu" stroke-width="1.5"/><line x1="260" y1="20" x2="260" y2="262" stroke="currentColor" stroke-width="2.5"/><line x1="260" y1="80" x2="260" y2="34" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u12-ps-wire-k)"/><text x="274" y="46" class="t" text-anchor="start">I</text><path d="M190,160 A70,20 0 0,0 330,160" fill="none" class="mu" stroke-width="1.5"/><path d="M140,160 A120,34 0 0,0 380,160" fill="none" class="mu" stroke-width="1.5"/><path d="M90,160 A170,48 0 0,0 430,160" fill="none" class="mu" stroke-width="1.5"/><line x1="299.5" y1="176.5" x2="300.5" y2="176.3" class="ac" stroke-width="1.5" marker-end="url(#p11u12-ps-wire-a)"/><line x1="220.5" y1="143.5" x2="219.5" y2="143.7" class="ac" stroke-width="1.5" marker-end="url(#p11u12-ps-wire-a)"/><text x="436" y="168" class="t" text-anchor="start">B</text>
+</svg>

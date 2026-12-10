@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -22.92 582.4 427.84" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The dotted circle on OP as diameter cuts the given circle at A and B . PA and PB are the required tangents.">
+<title>The dotted circle on OP as diameter cuts the given circle at A and B . PA and PB are the required tangents.</title>
+<desc>A circle with centre O of radius 3 cm and a point P at the right, 7 cm from O. A dotted circle centred at Q, the mid-point of OP, passes through O and P and cuts the given circle at A and B. The two tangents PA and PB are drawn in the accent colour with arrowheads beyond the points of contact. Radii OA and OB carry right angle marks.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="m10u11-ppMB-ac" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs>
+<circle cx="176" cy="191" r="126" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="323" cy="191" r="147" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="176" y1="191" x2="470" y2="191" class="mu" stroke-width="1"/>
+<line x1="176" y1="191" x2="230" y2="77.2" class="mu" stroke-width="1"/>
+<line x1="176" y1="191" x2="230" y2="304.8" class="mu" stroke-width="1"/>
+<path d="M334.8 101.6 A182.3 182.3 0 0 0 309 66.4" fill="none" class="mu" stroke-width="1"/>
+<path d="M309 315.6 A182.3 182.3 0 0 0 334.8 280.4" fill="none" class="mu" stroke-width="1"/>
+<path d="M337 66.4 A182.3 182.3 0 0 0 311.2 101.6" fill="none" class="mu" stroke-width="1"/>
+<path d="M311.2 280.4 A182.3 182.3 0 0 0 337 315.6" fill="none" class="mu" stroke-width="1"/>
+<line x1="323" y1="68.5" x2="323" y2="313.5" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="470" y1="191" x2="177.2" y2="52.1" class="ac" stroke-width="2.5" marker-end="url(#m10u11-ppMB-ac)"/>
+<line x1="470" y1="191" x2="177.2" y2="329.9" class="ac" stroke-width="2.5" marker-end="url(#m10u11-ppMB-ac)"/>
+<polyline points="226.6,84.4 233.8,87.8 237.2,80.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<polyline points="226.6,297.6 233.8,294.2 237.2,301.4" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="176" cy="191" r="3" class="ink"/>
+<text x="167" y="195" class="t" text-anchor="end">O</text>
+<circle cx="470" cy="191" r="3" class="ink"/>
+<text x="479" y="195" class="t" text-anchor="start">P</text>
+<circle cx="323" cy="191" r="3" class="ink"/>
+<text x="324.8" y="204" class="t" text-anchor="middle">Q</text>
+<circle cx="230" cy="77.2" r="3" class="acf"/>
+<text x="243.5" y="76.7" class="t" text-anchor="start">A</text>
+<circle cx="230" cy="304.8" r="3" class="acf"/>
+<text x="243.5" y="313.3" class="t" text-anchor="start">B</text>
+<text x="197.1" y="113.5" class="t sm" text-anchor="end">3 cm</text>
+
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -18.96 604.8 353.92" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Geometry of Young&#x27;s experiment (not to scale: in reality L is thousands of times larger than d ). BC is the extra distance travelled by the wave from S 2 .">
+<title>Geometry of Young&#x27;s experiment (not to scale: in reality L is thousands of times larger than d ). BC is the extra distance travelled by the wave from S 2 .</title>
+<desc>Slits S1 (A) and S2 (B) a distance d apart; rays to point P on the screen at height y above O; AC perpendicular to BP; BC equals d sin theta.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="yd-geo-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><clipPath id="yd-geo-clip"><rect x="0" y="0" width="540" height="316"/></clipPath></defs><g clip-path="url(#yd-geo-clip)"><line x1="100" y1="20" x2="100" y2="94" stroke="currentColor" stroke-width="4"/><line x1="100" y1="106" x2="100" y2="194" stroke="currentColor" stroke-width="4"/><line x1="100" y1="206" x2="100" y2="280" stroke="currentColor" stroke-width="4"/><line x1="480" y1="20" x2="480" y2="280" stroke="currentColor" stroke-width="2.5"/><line x1="100" y1="100" x2="480" y2="50" stroke="currentColor" stroke-width="1.5"/><line x1="100" y1="200" x2="480" y2="50" stroke="currentColor" stroke-width="1.5"/><line x1="100" y1="150" x2="480" y2="50" class="mu" stroke-width="1" stroke-dasharray="6 4"/><line x1="100" y1="150" x2="480" y2="150" class="mu" stroke-width="1" stroke-dasharray="6 4"/><line x1="100" y1="100" x2="134.2" y2="186.5" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3"/><polyline points="127.6,189.1 125.1,182.6 131.6,180" fill="none" stroke="currentColor" stroke-width="1"/><line x1="100" y1="200" x2="134.2" y2="186.5" class="ac" stroke-width="2.5"/><path d="M144.5,138.3 A46,46 0 0,1 146,150" fill="none" stroke="currentColor" stroke-width="1"/><text x="152" y="142" class="t">θ</text><path d="M100,164 A64,64 0 0,0 116.2,161.9" fill="none" stroke="currentColor" stroke-width="1"/><text x="104" y="179" class="t sm">θ</text><circle cx="100" cy="100" r="3" class="ink"/><text x="84" y="94" class="t">A</text><circle cx="100" cy="200" r="3" class="ink"/><text x="84" y="216" class="t">B</text><circle cx="134.2" cy="186.5" r="3" class="ink"/><text x="140.2" y="202.5" class="t">C</text><text x="36" y="98" class="t">S₁</text><text x="36" y="212" class="t">S₂</text><line x1="76" y1="100" x2="76" y2="200" stroke="currentColor" stroke-width="1" marker-start="url(#yd-geo-a)" marker-end="url(#yd-geo-a)"/><text x="62" y="155" class="t">d</text><text x="488" y="48" class="t">P</text><text x="488" y="158" class="t">O</text><line x1="504" y1="150" x2="504" y2="50" stroke="currentColor" stroke-width="1" marker-start="url(#yd-geo-a)" marker-end="url(#yd-geo-a)"/><text x="512" y="104" class="t">y</text><line x1="100" y1="292" x2="480" y2="292" stroke="currentColor" stroke-width="1" marker-start="url(#yd-geo-a)" marker-end="url(#yd-geo-a)"/><text x="290" y="310" class="t" text-anchor="middle">L</text><text x="128" y="238" class="t ac">BC = d sin θ</text><text x="128" y="252" class="t sm">(path difference)</text><line x1="126" y1="228" x2="119.1" y2="197.3" class="mu" stroke-width="1"/><text x="452" y="272" class="t sm" text-anchor="end">screen</text></g>
+</svg>

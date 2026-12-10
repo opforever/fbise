@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -10.56 582.4 197.12" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.28: Droughts and extreme rainfall. Global warming increases evaporation. A dry area becomes drier, and a wet area, with more moisture in the air, gets more intense rain.">
+<title>Figure 10.28: Droughts and extreme rainfall. Global warming increases evaporation. A dry area becomes drier, and a wet area, with more moisture in the air, gets more intense rain.</title>
+<desc>Two rows of boxes joined by arrows. The first row goes from dry area to drier through more evaporation. The second row goes from wet area to wetter with more rain through more evaporation and more moisture in the air.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u10-dw-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="20" y="20" width="110" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="390" y="20" width="110" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="75" y="47" class="t" text-anchor="middle">dry area</text><text x="445" y="47" class="t" text-anchor="middle">drier</text><line x1="134" y1="50" x2="386" y2="50" class="ac" stroke-width="1.5" marker-end="url(#p10u10-dw-a)"/><text x="260" y="43" class="t sm" text-anchor="middle">global warming: more evaporation</text><rect x="20" y="102" width="110" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="390" y="102" width="110" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="75" y="129" class="t" text-anchor="middle">wet area</text><text x="445" y="129" class="t" text-anchor="middle">wetter, more rain</text><line x1="134" y1="132" x2="386" y2="132" class="ac" stroke-width="1.5" marker-end="url(#p10u10-dw-a)"/><text x="260" y="112" class="t sm" text-anchor="middle">global warming: more evaporation</text><text x="260" y="125" class="t sm" text-anchor="middle">and more moisture in the air</text>
+</svg>

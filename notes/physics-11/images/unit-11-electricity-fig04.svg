@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -12 604.8 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.2 (b): The charge covers a distance s in the direction of the field; the force on it is F = q E .">
+<title>Figure 11.2 (b): The charge covers a distance s in the direction of the field; the force on it is F = q E .</title>
+<desc>Two plates with a field arrow E pointing right. A charge q with force F = qE is shown at two positions a distance s apart.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u11-f112b-mu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker><marker id="p11u11-f112b-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p11u11-f112b-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><line x1="70" y1="20" x2="70" y2="150" stroke="currentColor" stroke-width="2.5"/><line x1="470" y1="20" x2="470" y2="150" stroke="currentColor" stroke-width="2.5"/><text x="56" y="90" class="t sm" text-anchor="middle">+</text><text x="486" y="90" class="t sm" text-anchor="middle">−</text><line x1="230" y1="40" x2="330" y2="40" class="mu" stroke-width="1" marker-end="url(#p11u11-f112b-mu)"/><text x="280" y="32" class="t" text-anchor="middle">E</text><circle cx="130" cy="90" r="8" class="acf"/><circle cx="370" cy="90" r="8" class="acf"/><line x1="142" y1="90" x2="205" y2="90" class="ac" stroke-width="1.5" marker-end="url(#p11u11-f112b-ac)"/><text x="176" y="80" class="t ac" text-anchor="middle">F = qE</text><line x1="382" y1="90" x2="445" y2="90" class="ac" stroke-width="1.5" marker-end="url(#p11u11-f112b-ac)"/><text x="130" y="72" class="t" text-anchor="middle">q</text><text x="370" y="72" class="t" text-anchor="middle">q</text><line x1="130" y1="102" x2="130" y2="162" class="mu" stroke-width="1" stroke-dasharray="3 3"/><line x1="370" y1="102" x2="370" y2="162" class="mu" stroke-width="1" stroke-dasharray="3 3"/><line x1="130" y1="156" x2="370" y2="156" stroke="currentColor" stroke-width="1" marker-end="url(#p11u11-f112b-ink)" marker-start="url(#p11u11-f112b-ink)"/><text x="250" y="182" class="t" text-anchor="middle">s</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -17.4 582.4 324.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.29: Structure of the Earth. From outside to inside: crust, mantle, outer core and inner core. The thin crust and the uppermost mantle together form the lithosphere.">
+<title>Figure 10.29: Structure of the Earth. From outside to inside: crust, mantle, outer core and inner core. The thin crust and the uppermost mantle together form the lithosphere.</title>
+<desc>Concentric circles for the Earth. The outermost thin ring is the crust, then the thick mantle, then the outer core and a small solid inner core at the centre, each with a leader line to its name.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="150" cy="135" r="125" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="150" cy="135" r="108" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="150" cy="135" r="64" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="150" cy="135" r="30" class="soft" stroke-width="0"/><circle cx="150" cy="135" r="30" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="207.1" y1="34" x2="300" y2="34" class="mu" stroke-width="1"/><text x="308" y="38" class="t">crust</text><line x1="198.5" y1="64" x2="300" y2="64" class="mu" stroke-width="1"/><text x="308" y="68" class="t">mantle (the thickest layer)</text><line x1="191.0" y1="112" x2="300" y2="112" class="mu" stroke-width="1"/><text x="308" y="116" class="t">outer core (molten)</text><line x1="163.3" y1="142" x2="300" y2="142" class="mu" stroke-width="1"/><text x="308" y="146" class="t">inner core (solid)</text><text x="150" y="282" class="t sm" text-anchor="middle">layers not drawn to scale</text>
+</svg>

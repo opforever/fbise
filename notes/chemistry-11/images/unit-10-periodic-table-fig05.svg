@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -7.8 604.8 145.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The bond type scale from ΔEN. The bonds worked above fall at 0.35 (C-H, non-polar covalent), 1.78 (H-F, polar covalent), 2.13 ( MgO , ionic) and 2.23 ( NaCl , ionic).">
+<title>The bond type scale from ΔEN. The bonds worked above fall at 0.35 (C-H, non-polar covalent), 1.78 (H-F, polar covalent), 2.13 ( MgO , ionic) and 2.23 ( NaCl , ionic).</title>
+<desc>Horizontal scale of electronegativity difference from 0 to 2.5 with regions covalent, polar covalent and ionic, and four bonds plotted on it.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="40" y1="70" x2="500" y2="70" stroke="currentColor" stroke-width="1.5"/><line x1="113.6" y1="30" x2="113.6" y2="70" stroke="currentColor" stroke-width="1" class="mu" stroke-dasharray="4 3"/><line x1="371.2" y1="30" x2="371.2" y2="70" stroke="currentColor" stroke-width="1" class="mu" stroke-dasharray="4 3"/><text x="40.0" y="90" class="t sm" text-anchor="middle">0</text><text x="113.6" y="90" class="t sm" text-anchor="middle">0.4</text><text x="371.2" y="90" class="t sm" text-anchor="middle">1.8</text><text x="500" y="52" class="t sm mu" text-anchor="end">ΔEN</text><text x="76.8" y="22" class="t" text-anchor="middle">covalent (below 0.4)</text><text x="242.4" y="22" class="t" text-anchor="middle">polar covalent (0.4 to 1.8)</text><text x="435.6" y="22" class="t" text-anchor="middle">ionic (above 1.8)</text><circle cx="104.4" cy="70" r="4" class="mu" fill="currentColor"/><text x="104.4" y="116" class="t mu" text-anchor="middle">C–H 0.35</text><circle cx="367.5" cy="70" r="4" class="ac" fill="currentColor"/><text x="367.5" y="116" class="t ac" text-anchor="middle">H–F 1.78</text><circle cx="431.9" cy="70" r="4" class="ac" fill="currentColor"/><text x="431.9" y="50" class="t ac" text-anchor="middle">MgO 2.13</text><circle cx="450.3" cy="70" r="4" class="ac" fill="currentColor"/><text x="450.3" y="116" class="t ac" text-anchor="middle">NaCl 2.23</text>
+</svg>

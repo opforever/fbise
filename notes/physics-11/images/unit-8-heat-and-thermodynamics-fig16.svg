@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -9.72 582.4 181.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 8.19: From order to disorder. The molecules of ice are held in an ordered arrangement; in water they move randomly. Melting increases the entropy, \Delta S&gt;0 .">
+<title>Figure 8.19: From order to disorder. The molecules of ice are held in an ordered arrangement; in water they move randomly. Melting increases the entropy, \Delta S&gt;0 .</title>
+<desc>A regular array of dots for ice on the left and scattered dots with arrows for water on the right, joined by an arrow labelled delta S greater than zero</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u08-en-aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><text x="75" y="22" class="t" text-anchor="middle">Order</text><text x="440" y="22" class="t" text-anchor="middle">Disorder</text><circle cx="30" cy="50" r="4.5" class="ink "/><circle cx="46" cy="50" r="4.5" class="ink "/><circle cx="62" cy="50" r="4.5" class="ink "/><circle cx="78" cy="50" r="4.5" class="ink "/><circle cx="94" cy="50" r="4.5" class="ink "/><circle cx="38" cy="66" r="4.5" class="ink "/><circle cx="54" cy="66" r="4.5" class="ink "/><circle cx="70" cy="66" r="4.5" class="ink "/><circle cx="86" cy="66" r="4.5" class="ink "/><circle cx="102" cy="66" r="4.5" class="ink "/><circle cx="30" cy="82" r="4.5" class="ink "/><circle cx="46" cy="82" r="4.5" class="ink "/><circle cx="62" cy="82" r="4.5" class="ink "/><circle cx="78" cy="82" r="4.5" class="ink "/><circle cx="94" cy="82" r="4.5" class="ink "/><circle cx="38" cy="98" r="4.5" class="ink "/><circle cx="54" cy="98" r="4.5" class="ink "/><circle cx="70" cy="98" r="4.5" class="ink "/><circle cx="86" cy="98" r="4.5" class="ink "/><circle cx="102" cy="98" r="4.5" class="ink "/><circle cx="30" cy="114" r="4.5" class="ink "/><circle cx="46" cy="114" r="4.5" class="ink "/><circle cx="62" cy="114" r="4.5" class="ink "/><circle cx="78" cy="114" r="4.5" class="ink "/><circle cx="94" cy="114" r="4.5" class="ink "/><line x1="165" y1="80" x2="330" y2="80" class="ac" stroke-width="1.5" marker-end="url(#p11u08-en-aa)"/><text x="247" y="70" class="t ac" text-anchor="middle">ΔS > 0</text><circle cx="360" cy="48" r="4.5" class="ink "/><line x1="360" y1="48" x2="350" y2="56" class="mu" stroke-width="1"/><circle cx="398" cy="62" r="4.5" class="ink "/><line x1="398" y1="62" x2="406" y2="72" class="mu" stroke-width="1"/><circle cx="430" cy="45" r="4.5" class="ink "/><line x1="430" y1="45" x2="442" y2="39" class="mu" stroke-width="1"/><circle cx="470" cy="58" r="4.5" class="ink "/><line x1="470" y1="58" x2="458" y2="50" class="mu" stroke-width="1"/><circle cx="375" cy="92" r="4.5" class="ink "/><line x1="375" y1="92" x2="363" y2="84" class="mu" stroke-width="1"/><circle cx="415" cy="100" r="4.5" class="ink "/><line x1="415" y1="100" x2="405" y2="108" class="mu" stroke-width="1"/><circle cx="455" cy="92" r="4.5" class="ink "/><line x1="455" y1="92" x2="467" y2="86" class="mu" stroke-width="1"/><circle cx="490" cy="70" r="4.5" class="ink "/><line x1="490" y1="70" x2="502" y2="64" class="mu" stroke-width="1"/><circle cx="385" cy="125" r="4.5" class="ink "/><line x1="385" y1="125" x2="397" y2="119" class="mu" stroke-width="1"/><circle cx="430" cy="125" r="4.5" class="ink "/><line x1="430" y1="125" x2="418" y2="117" class="mu" stroke-width="1"/><circle cx="470" cy="115" r="4.5" class="ink "/><line x1="470" y1="115" x2="480" y2="119" class="mu" stroke-width="1"/><circle cx="500" cy="100" r="4.5" class="ink "/><line x1="500" y1="100" x2="508" y2="110" class="mu" stroke-width="1"/><text x="75" y="150" class="t" text-anchor="middle">Ice</text><text x="440" y="150" class="t" text-anchor="middle">Water</text>
+</svg>

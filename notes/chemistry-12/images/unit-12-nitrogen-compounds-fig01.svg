@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -15 627.2 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The lone pair on nitrogen accepts a proton. The amine (pyramidal) becomes an alkylammonium ion (tetrahedral).">
+<title>The lone pair on nitrogen accepts a proton. The amine (pyramidal) becomes an alkylammonium ion (tetrahedral).</title>
+<desc>Pyramidal amine RNH2 with its lone pair, and the tetrahedral RNH3+ ion formed after adding a proton</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="u12-shape-ra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<ellipse cx="140" cy="70" rx="17" ry="32" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="134" cy="66" r="2.6" class="ink"/>
+<circle cx="146" cy="66" r="2.6" class="ink"/>
+<text x="140" y="132" class="t" text-anchor="middle">N</text>
+<line x1="131" y1="134" x2="86" y2="168" stroke="currentColor" stroke-width="1.5"/>
+<text x="76" y="184" class="t" text-anchor="middle">R</text>
+<line x1="149" y1="134" x2="196" y2="168" stroke="currentColor" stroke-width="1.5"/>
+<text x="206" y="184" class="t" text-anchor="middle">H</text>
+<line x1="140" y1="140" x2="150" y2="192" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="154" y="210" class="t" text-anchor="middle">H</text>
+<text x="166" y="50" class="t sm ac">lone pair</text>
+<text x="166" y="64" class="t sm mu">(sp³ orbital)</text>
+<text x="140" y="236" class="t sm mu" text-anchor="middle">amine: trigonal pyramidal</text>
+<line x1="250" y1="130" x2="312" y2="130" stroke="currentColor" stroke-width="1.5" marker-end="url(#u12-shape-ra)"/>
+<text x="281" y="118" class="t sm" text-anchor="middle">+ H⁺</text>
+<text x="420" y="132" class="t" text-anchor="middle">N</text>
+<line x1="420" y1="118" x2="420" y2="80" stroke="currentColor" stroke-width="1.5"/>
+<text x="420" y="72" class="t" text-anchor="middle">H</text>
+<line x1="411" y1="134" x2="366" y2="168" stroke="currentColor" stroke-width="1.5"/>
+<text x="356" y="184" class="t" text-anchor="middle">R</text>
+<line x1="429" y1="134" x2="476" y2="168" stroke="currentColor" stroke-width="1.5"/>
+<text x="486" y="184" class="t" text-anchor="middle">H</text>
+<line x1="420" y1="140" x2="430" y2="192" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="434" y="210" class="t" text-anchor="middle">H</text>
+<text x="444" y="128" class="t ac">+</text>
+<text x="452" y="80" class="t sm ac">new N–H bond</text>
+<text x="420" y="236" class="t sm mu" text-anchor="middle">alkylammonium ion: tetrahedral</text>
+
+</svg>

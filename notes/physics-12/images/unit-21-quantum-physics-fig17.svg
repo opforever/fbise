@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.7 582.4 274.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Excitation by absorbing a photon and de-excitation by emitting a photon; hf=E_3-E_1 in both cases.">
+<title>Excitation by absorbing a photon and de-excitation by emitting a photon; hf=E_3-E_1 in both cases.</title>
+<desc>Energy level diagrams showing absorption and emission of a photon</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u21-lq-el-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="u21-lq-el-arrac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="22" y1="222" x2="22" y2="50" stroke="currentColor" stroke-width="1" marker-end="url(#u21-lq-el-arr)"/><text x="14" y="40" class="t sm">energy</text><line x1="80" y1="205" x2="232" y2="205" stroke="currentColor" stroke-width="1.5"/><text x="72" y="210" class="t" text-anchor="end">E₁</text><line x1="80" y1="125" x2="232" y2="125" stroke="currentColor" stroke-width="1.5"/><text x="72" y="130" class="t" text-anchor="end">E₂</text><line x1="80" y1="82" x2="232" y2="82" stroke="currentColor" stroke-width="1.5"/><text x="72" y="87" class="t" text-anchor="end">E₃</text><line x1="330" y1="205" x2="482" y2="205" stroke="currentColor" stroke-width="1.5"/><text x="322" y="210" class="t" text-anchor="end">E₁</text><line x1="330" y1="125" x2="482" y2="125" stroke="currentColor" stroke-width="1.5"/><text x="322" y="130" class="t" text-anchor="end">E₂</text><line x1="330" y1="82" x2="482" y2="82" stroke="currentColor" stroke-width="1.5"/><text x="322" y="87" class="t" text-anchor="end">E₃</text><text x="156" y="234" class="t sm mu" text-anchor="middle">ground state</text><text x="406" y="234" class="t sm mu" text-anchor="middle">ground state</text><text x="156" y="32" class="t" font-weight="550" text-anchor="middle">excitation (absorption)</text><text x="406" y="32" class="t" font-weight="550" text-anchor="middle">de-excitation (emission)</text><line x1="206" y1="202" x2="206" y2="86" class="ac" stroke-width="1.5" marker-end="url(#u21-lq-el-arrac)"/><path d="M92.0,160.0 L94.0,162.3 L96.0,163.8 L98.0,158.6 L100.0,155.1 L102.0,157.3 L104.0,162.7 L106.0,164.9 L108.0,161.4 L110.0,156.2 L112.0,155.5 L114.0,160.0 L116.0,164.5 L118.0,163.8 L120.0,158.6 L122.0,155.1 L124.0,157.3 L126.0,162.7 L128.0,164.9 L130.0,161.4 L132.0,156.2 L134.0,155.5 L136.0,160.0 L138.0,164.5 L140.0,163.8 L142.0,158.6 L144.0,155.1 L146.0,157.3 L148.0,162.7 L150.0,164.9 L152.0,161.4 L154.0,156.2 L156.0,155.5 L158.0,160.0 L160.0,164.5 L162.0,163.8 L164.0,158.6 L166.0,155.1 L168.0,157.3 L170.0,162.7 L172.0,164.9 L174.0,161.4 L176.0,156.2 L178.0,155.5 L180.0,160.0 L182.0,164.5 L184.0,163.8 L186.0,158.6 L188.0,157.5 L190.0,160.0 L200.0,160.0" fill="none" class="ac" stroke-width="1.5" marker-end="url(#u21-lq-el-arrac)"/><text x="96" y="184" class="t sm">photon absorbed</text><text x="96" y="145" class="t sm">hf = E₃ − E₁</text><line x1="366" y1="86" x2="366" y2="202" class="ac" stroke-width="1.5" marker-end="url(#u21-lq-el-arrac)"/><path d="M372.0,160.0 L374.0,162.3 L376.0,163.8 L378.0,158.6 L380.0,155.1 L382.0,157.3 L384.0,162.7 L386.0,164.9 L388.0,161.4 L390.0,156.2 L392.0,155.5 L394.0,160.0 L396.0,164.5 L398.0,163.8 L400.0,158.6 L402.0,155.1 L404.0,157.3 L406.0,162.7 L408.0,164.9 L410.0,161.4 L412.0,156.2 L414.0,155.5 L416.0,160.0 L418.0,164.5 L420.0,163.8 L422.0,158.6 L424.0,155.1 L426.0,157.3 L428.0,162.7 L430.0,164.9 L432.0,161.4 L434.0,156.2 L436.0,155.5 L438.0,160.0 L440.0,164.5 L442.0,163.8 L444.0,158.6 L446.0,155.1 L448.0,157.3 L450.0,162.7 L452.0,164.9 L454.0,161.4 L456.0,156.2 L458.0,157.7 L460.0,160.0 L470.0,160.0" fill="none" class="ac" stroke-width="1.5" marker-end="url(#u21-lq-el-arrac)"/><text x="378" y="184" class="t sm">photon emitted</text><text x="378" y="145" class="t sm">hf = E₃ − E₁</text>
+</svg>

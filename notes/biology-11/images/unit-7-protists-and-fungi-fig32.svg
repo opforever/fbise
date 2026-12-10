@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -19.8 627.2 369.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Decomposition by fungi: enzymes break down dead organic matter, and the products return nutrients to the soil, release carbon dioxide and form humus. Drawn from the roles listed in the book.">
+<title>Decomposition by fungi: enzymes break down dead organic matter, and the products return nutrients to the soil, release carbon dioxide and form humus. Drawn from the roles listed in the book.</title>
+<desc>Flow chart: dead organic matter, fungi secrete enzymes and absorb molecules, then nutrients return to the soil and are taken up by plants, carbon dioxide is released, and humus forms.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u07-decomp-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="160" y="20" width="240" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="280.0" y="37.0" class="t" text-anchor="middle">Dead organic matter</text><text x="280.0" y="52.0" class="t" text-anchor="middle">(fallen leaves, wood)</text><rect x="160" y="100" width="240" height="40" rx="8" fill="none" class="ac" stroke-width="2.5"/><text x="280.0" y="117.0" class="t" text-anchor="middle">Fungi secrete enzymes and</text><text x="280.0" y="132.0" class="t" text-anchor="middle">absorb the simple molecules</text><path d="M280,62 L280,98" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u07-decomp-a)"/><rect x="20" y="190" width="140" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="90.0" y="209.0" class="t" text-anchor="middle">Nutrients return</text><text x="90.0" y="224.0" class="t" text-anchor="middle">to the soil</text><rect x="210" y="190" width="140" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="280.0" y="209.0" class="t" text-anchor="middle">Carbon dioxide is</text><text x="280.0" y="224.0" class="t" text-anchor="middle">released</text><rect x="400" y="190" width="140" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="470.0" y="209.0" class="t" text-anchor="middle">Humus forms,</text><text x="470.0" y="224.0" class="t" text-anchor="middle">enriching soil</text><path d="M230,142 L100,188" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u07-decomp-a)"/><path d="M280,142 L280,188" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u07-decomp-a)"/><path d="M330,142 L470,188" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u07-decomp-a)"/><rect x="20" y="270" width="140" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="90.0" y="289.0" class="t" text-anchor="middle">Plants take up</text><text x="90.0" y="304.0" class="t" text-anchor="middle">nutrients and grow</text><path d="M90,236 L90,268" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u07-decomp-a)"/>
+</svg>

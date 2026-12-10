@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15.72 604.8 293.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The four subdivisions of tracheophytes. The groups drawn in accent (Psilopsida, Lycopsida, Sphenopsida and the ferns, Filicinae) are the pteridophytes; Gymnospermae and Angiospermae together are the Spermatophyta.">
+<title>The four subdivisions of tracheophytes. The groups drawn in accent (Psilopsida, Lycopsida, Sphenopsida and the ferns, Filicinae) are the pteridophytes; Gymnospermae and Angiospermae together are the Spermatophyta.</title>
+<desc>Tree: Tracheophytes divide into Psilopsida (whisk ferns), Lycopsida (club mosses), Sphenopsida (horsetails) and Pteropsida. Pteropsida divides into Filicinae (ferns), Gymnospermae and Angiospermae. A bracket marks gymnosperms and angiosperms as Spermatophyta.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u08-pter-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="190" y="12" width="160" height="30" rx="4" class="ac" fill="none" stroke-width="1.5"/><text x="270" y="31.5" class="t" text-anchor="middle">Tracheophytes</text><line x1="270" y1="42" x2="270" y2="60" stroke="currentColor" stroke-width="1.5"/><line x1="71" y1="60" x2="461" y2="60" stroke="currentColor" stroke-width="1.5"/><line x1="71" y1="60" x2="71" y2="82" stroke="currentColor" stroke-width="1.5"/><rect x="12" y="82" width="118" height="34" rx="4" class="ac" fill="none" stroke-width="1.5"/><text x="71" y="96" class="t sm" text-anchor="middle">Psilopsida</text><text x="71" y="109" class="t sm" text-anchor="middle">(whisk ferns)</text><line x1="201" y1="60" x2="201" y2="82" stroke="currentColor" stroke-width="1.5"/><rect x="142" y="82" width="118" height="34" rx="4" class="ac" fill="none" stroke-width="1.5"/><text x="201" y="96" class="t sm" text-anchor="middle">Lycopsida</text><text x="201" y="109" class="t sm" text-anchor="middle">(club mosses)</text><line x1="331" y1="60" x2="331" y2="82" stroke="currentColor" stroke-width="1.5"/><rect x="272" y="82" width="118" height="34" rx="4" class="ac" fill="none" stroke-width="1.5"/><text x="331" y="96" class="t sm" text-anchor="middle">Sphenopsida</text><text x="331" y="109" class="t sm" text-anchor="middle">(horsetails)</text><line x1="461" y1="60" x2="461" y2="82" stroke="currentColor" stroke-width="1.5"/><rect x="402" y="82" width="118" height="34" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="461" y="103" class="t sm" text-anchor="middle">Pteropsida</text><line x1="461" y1="116" x2="461" y2="134" stroke="currentColor" stroke-width="1.5"/><line x1="201" y1="134" x2="461" y2="134" stroke="currentColor" stroke-width="1.5"/><line x1="201" y1="134" x2="201" y2="150" stroke="currentColor" stroke-width="1.5"/><rect x="142" y="150" width="118" height="34" rx="4" class="ac" fill="none" stroke-width="1.5"/><text x="201" y="164" class="t sm" text-anchor="middle">Filicinae</text><text x="201" y="177" class="t sm" text-anchor="middle">(ferns)</text><line x1="331" y1="134" x2="331" y2="150" stroke="currentColor" stroke-width="1.5"/><rect x="272" y="150" width="118" height="34" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="331" y="171" class="t sm" text-anchor="middle">Gymnospermae</text><line x1="461" y1="134" x2="461" y2="150" stroke="currentColor" stroke-width="1.5"/><rect x="402" y="150" width="118" height="34" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="461" y="171" class="t sm" text-anchor="middle">Angiospermae</text><path d="M272,196 L272,202 L520,202 L520,196" stroke="currentColor" fill="none" stroke-width="1"/><text x="396" y="220" class="t sm" text-anchor="middle">Spermatophyta (seed producing plants)</text><text x="12" y="252" class="t sm mu" text-anchor="start">accent boxes: pteridophytes (seedless vascular plants)</text>
+</svg>

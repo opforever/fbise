@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12 582.4 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 13.3: Deforestation and urbanization contribute to climate change. A forest absorbs CO X 2 ; when it is cut and burnt, the sink is lost and stored CO X 2 is released.">
+<title>Figure 13.3: Deforestation and urbanization contribute to climate change. A forest absorbs CO X 2 ; when it is cut and burnt, the sink is lost and stored CO X 2 is released.</title>
+<desc>Two panels. In the forest panel, arrows carry carbon dioxide into the crowns of three trees. In the deforested panel, only stumps remain and arrows carry carbon dioxide upwards into the air.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u13-ds-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><text x="125" y="22" class="t" text-anchor="middle">forest: a carbon sink</text><text x="395" y="22" class="t" text-anchor="middle">deforested land: the sink is lost</text><line x1="55" y1="150" x2="55" y2="110" stroke="currentColor" stroke-width="2.5"/><circle cx="55" cy="98" r="20" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="55" y1="46" x2="55" y2="78" class="ac" stroke-width="1.5" marker-end="url(#b12u13-ds-a)"/><line x1="125" y1="150" x2="125" y2="110" stroke="currentColor" stroke-width="2.5"/><circle cx="125" cy="98" r="20" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="125" y1="46" x2="125" y2="78" class="ac" stroke-width="1.5" marker-end="url(#b12u13-ds-a)"/><line x1="195" y1="150" x2="195" y2="110" stroke="currentColor" stroke-width="2.5"/><circle cx="195" cy="98" r="20" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="195" y1="46" x2="195" y2="78" class="ac" stroke-width="1.5" marker-end="url(#b12u13-ds-a)"/><line x1="20" y1="150" x2="230" y2="150" class="mu" stroke-width="1"/><text x="125" y="172" class="t sm" text-anchor="middle">trees take in CO₂ for photosynthesis</text><text x="125" y="188" class="t sm mu" text-anchor="middle">CO₂ falls in the air</text><rect x="317" y="138" width="16" height="12" rx="0" stroke="currentColor" fill="none" stroke-width="1.5"/><line x1="325" y1="126" x2="325" y2="80" class="ac" stroke-width="1.5" marker-end="url(#b12u13-ds-a)"/><rect x="387" y="138" width="16" height="12" rx="0" stroke="currentColor" fill="none" stroke-width="1.5"/><line x1="395" y1="126" x2="395" y2="80" class="ac" stroke-width="1.5" marker-end="url(#b12u13-ds-a)"/><rect x="457" y="138" width="16" height="12" rx="0" stroke="currentColor" fill="none" stroke-width="1.5"/><line x1="465" y1="126" x2="465" y2="80" class="ac" stroke-width="1.5" marker-end="url(#b12u13-ds-a)"/><line x1="290" y1="150" x2="500" y2="150" class="mu" stroke-width="1"/><text x="395" y="172" class="t sm" text-anchor="middle">no trees to absorb CO₂; burning</text><text x="395" y="188" class="t sm" text-anchor="middle">releases the CO₂ stored in them</text>
+</svg>

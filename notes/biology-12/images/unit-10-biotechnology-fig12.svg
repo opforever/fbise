@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -17.4 582.4 324.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Insulin is made as pre-pro-insulin and shortened in two steps. The 23 signal amino acids (accent) are removed first, then enzymes form the two chains of active insulin. Bar length is proportional to the number of amino acids.">
+<title>Insulin is made as pre-pro-insulin and shortened in two steps. The 23 signal amino acids (accent) are removed first, then enzymes form the two chains of active insulin. Bar length is proportional to the number of amino acids.</title>
+<desc>Three bars of decreasing length. Pre-pro-insulin has 109 amino acids, of which the first 23 are the signal. Pro-insulin has 86. Active insulin has chain alpha with 21 and chain beta with 30 amino acids joined by two disulfide bonds.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u10-s08-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="12" y="18" class="t" text-anchor="start">Pre-pro-insulin: 109 amino acids</text><rect x="12" y="26" width="436" height="26" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="12" y="26" width="92" height="26" rx="0" class="ac" fill="none" stroke-width="1.5"/><text x="58" y="44" class="t" text-anchor="middle">23</text><text x="276" y="44" class="t" text-anchor="middle">86</text><text x="58" y="70" class="t sm mu" text-anchor="middle">signal</text><line x1="60" y1="76" x2="60" y2="106" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u10-s08-a)"/><text x="74" y="95" class="t sm" text-anchor="start">23 signal amino acids removed (109 − 23 = 86)</text><text x="12" y="126" class="t" text-anchor="start">Pro-insulin (inactive): 86 amino acids</text><rect x="12" y="134" width="344" height="26" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="184" y="152" class="t" text-anchor="middle">86</text><line x1="60" y1="166" x2="60" y2="196" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u10-s08-a)"/><text x="74" y="185" class="t sm" text-anchor="start">proteolytic enzymes convert pro-insulin to active insulin</text><text x="12" y="216" class="t" text-anchor="start">Active insulin: 51 amino acids (21 + 30)</text><rect x="12" y="224" width="84" height="22" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="54" y="240" class="t sm" text-anchor="middle">chain α  21</text><rect x="12" y="254" width="120" height="22" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="72" y="270" class="t sm" text-anchor="middle">chain β  30</text><line x1="36" y1="246" x2="36" y2="254" stroke="currentColor" stroke-width="1.5"/><line x1="72" y1="246" x2="72" y2="254" stroke="currentColor" stroke-width="1.5"/><text x="150" y="246" class="t sm" text-anchor="start">disulfide bonds join the two chains</text>
+</svg>

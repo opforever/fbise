@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -18 604.8 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 2.10: Valves in veins. When blood flows towards the heart the cusps lie against the wall (valve open); if blood tries to flow back the cusps meet and close the vein (valve closed).">
+<title>Figure 2.10: Valves in veins. When blood flows towards the heart the cusps lie against the wall (valve open); if blood tries to flow back the cusps meet and close the vein (valve closed).</title>
+<desc>Two views of a vein: the valve open with blood flowing upward to the heart and the valve closed with its cusps meeting and stopping backflow</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u02-f210-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b12u02-f210-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><g transform="translate(20,0)"><rect x="48" y="30" width="12" height="230" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="140" y="30" width="12" height="230" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M60,170 Q62,140 70,118 M140,170 Q138,140 130,118" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><line x1="100" y1="250" x2="100" y2="52" class="ac" stroke-width="2.5" marker-end="url(#b12u02-f210-b)"/></g><g transform="translate(280,0)"><rect x="48" y="30" width="12" height="230" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="140" y="30" width="12" height="230" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M60,170 Q64,146 96,136 M140,170 Q136,146 104,136" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><line x1="100" y1="40" x2="100" y2="114" class="ac" stroke-width="2.5" marker-end="url(#b12u02-f210-b)"/><path d="M92,122 L108,106 M108,122 L92,106" fill="none" stroke="currentColor" stroke-width="1.5"/></g><text x="120" y="18" class="t" text-anchor="middle">Valve open</text><text x="380" y="18" class="t" text-anchor="middle">Valve closed</text><text x="120" y="282" class="t sm" text-anchor="middle">Blood flows towards the heart</text><text x="380" y="282" class="t sm" text-anchor="middle">Backflow is stopped</text><text x="200" y="234.5" class="t">Vein wall</text><line x1="195" y1="234" x2="172" y2="230" class="mu" stroke-width="1"/><text x="454" y="180.5" class="t">Valve cusps</text><line x1="449" y1="180" x2="414" y2="178" class="mu" stroke-width="1"/>
+</svg>

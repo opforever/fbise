@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -13.8 537.6 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The room is modelled as a box. The three accent arrows are the estimated linear dimensions.">
+<title>The room is modelled as a box. The three accent arrows are the estimated linear dimensions.</title>
+<desc>A box with its length 8 m, width 6 m and height 3 m marked.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u01-room-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><polygon points="70,90 250,90 320,45 140,45" class="soft"/><rect x="70" y="90" width="180" height="80" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="250" y1="90" x2="320" y2="45" stroke="currentColor" stroke-width="1.5"/><line x1="250" y1="170" x2="320" y2="125" stroke="currentColor" stroke-width="1.5"/><line x1="140" y1="45" x2="320" y2="45" stroke="currentColor" stroke-width="1.5"/><line x1="320" y1="45" x2="320" y2="125" stroke="currentColor" stroke-width="1.5"/><line x1="70" y1="90" x2="140" y2="45" stroke="currentColor" stroke-width="1.5"/><line x1="70" y1="170" x2="140" y2="125" class="mu" stroke-width="1" stroke-dasharray="4 4"/><line x1="140" y1="125" x2="320" y2="125" class="mu" stroke-width="1" stroke-dasharray="4 4"/><line x1="140" y1="125" x2="140" y2="45" class="mu" stroke-width="1" stroke-dasharray="4 4"/><line x1="70" y1="192" x2="250" y2="192" class="ac" stroke-width="1.5" marker-end="url(#p11u01-room-a)" marker-start="url(#p11u01-room-a)"/><text x="160" y="214" class="t ac" text-anchor="middle">8 m</text><line x1="48" y1="90" x2="48" y2="170" class="ac" stroke-width="1.5" marker-end="url(#p11u01-room-a)" marker-start="url(#p11u01-room-a)"/><text x="40" y="134" class="t ac" text-anchor="end">3 m</text><line x1="266" y1="170" x2="336" y2="125" class="ac" stroke-width="1.5" marker-end="url(#p11u01-room-a)" marker-start="url(#p11u01-room-a)"/><text x="346" y="152" class="t ac">6 m</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15 604.8 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The four delivery methods of biological agents and how each reaches people.">
+<title>The four delivery methods of biological agents and how each reaches people.</title>
+<desc>A biological agent box with four arrows to aerosols, food and water contamination, infected vectors and direct contact, each followed by how people are infected.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u14-del-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="8" y="92" width="100" height="66" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="58.0" y="121.0" class="t" text-anchor="middle">Biological</text><text x="58.0" y="137.0" class="t" text-anchor="middle">agent</text><rect x="150" y="10" width="170" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="235.0" y="36.0" class="t" text-anchor="middle">Aerosols</text><line x1="108" y1="125" x2="148" y2="32" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-del-arr)"/><line x1="320" y1="32" x2="358" y2="32" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-del-arr)"/><text x="364" y="36" class="t sm" text-anchor="start">Inhaled as tiny droplets</text><rect x="150" y="72" width="170" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="235.0" y="90.0" class="t" text-anchor="middle">Food and water</text><text x="235.0" y="106.0" class="t" text-anchor="middle">contamination</text><line x1="108" y1="125" x2="148" y2="94" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-del-arr)"/><line x1="320" y1="94" x2="358" y2="94" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-del-arr)"/><text x="364" y="98" class="t sm" text-anchor="start">Eaten or drunk by people</text><rect x="150" y="134" width="170" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="235.0" y="160.0" class="t" text-anchor="middle">Infected vectors</text><line x1="108" y1="125" x2="148" y2="156" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-del-arr)"/><line x1="320" y1="156" x2="358" y2="156" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-del-arr)"/><text x="364" y="160" class="t sm" text-anchor="start">Insects such as fleas bite</text><rect x="150" y="196" width="170" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="235.0" y="222.0" class="t" text-anchor="middle">Direct contact</text><line x1="108" y1="125" x2="148" y2="218" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-del-arr)"/><line x1="320" y1="218" x2="358" y2="218" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-del-arr)"/><text x="364" y="222" class="t sm" text-anchor="start">Touching patients or surfaces</text>
+</svg>

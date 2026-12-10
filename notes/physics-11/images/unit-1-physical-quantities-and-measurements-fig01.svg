@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12.6 582.4 235.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Estimating the energy needed by an adult man to climb the stairs from the ground floor to the first floor: mass about 70 kg , height gained about 3 m (Example 1.1).">
+<title>Estimating the energy needed by an adult man to climb the stairs from the ground floor to the first floor: mass about 70 kg , height gained about 3 m (Example 1.1).</title>
+<desc>A man of mass about 70 kilograms beside a staircase rising about 3 metres between two floors.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u01-est-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><circle cx="70" cy="62" r="11" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="70" y1="73" x2="70" y2="128" stroke="currentColor" stroke-width="1.5"/><line x1="70" y1="86" x2="52" y2="112" stroke="currentColor" stroke-width="1.5"/><line x1="70" y1="86" x2="88" y2="112" stroke="currentColor" stroke-width="1.5"/><line x1="70" y1="128" x2="56" y2="176" stroke="currentColor" stroke-width="1.5"/><line x1="70" y1="128" x2="84" y2="176" stroke="currentColor" stroke-width="1.5"/><line x1="30" y1="176" x2="490" y2="176" stroke="currentColor" stroke-width="1.5"/><polyline points="190,176 190,152 230,152 230,128 270,128 270,104 310,104 310,80 350,80 350,56 390,56 390,32 420,32 420,176" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="450" y1="176" x2="450" y2="32" class="ac" stroke-width="1.5" marker-start="url(#p11u01-est-a)" marker-end="url(#p11u01-est-a)"/><line x1="420" y1="32" x2="446" y2="32" class="mu" stroke-width="1"/><text x="458" y="108" class="t ac">3 m</text><text x="30" y="198" class="t sm">adult man, m ≈ 70 kg</text><text x="200" y="198" class="t sm">stairs from ground floor to 1st floor</text>
+</svg>

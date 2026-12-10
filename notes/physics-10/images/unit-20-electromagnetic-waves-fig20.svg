@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.12 582.4 282.24" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 20.19: A solar sail. Photons from the Sun strike the reflective sail and are reflected; the momentum they transfer gives the sail a thrust away from the Sun, along the sail normal.">
+<title>Figure 20.19: A solar sail. Photons from the Sun strike the reflective sail and are reflected; the momentum they transfer gives the sail a thrust away from the Sun, along the sail normal.</title>
+<desc>The Sun on the left sends incident photons onto an inclined sail, reflected photons leave towards the lower left, and an arrow shows the thrust on the sail pointing up and to the right along the sail normal</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u20-ss-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p10u20-ss-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><circle cx="40" cy="170" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="40" y="150" class="t" text-anchor="middle">Sun</text><line x1="70" y1="167" x2="304" y2="133" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u20-ss-a)"/><text x="80" y="150" class="t sm" text-anchor="start">incident photons</text><line x1="253" y1="54" x2="367" y2="206" stroke="currentColor" stroke-width="2.5"/><text x="380" y="206" class="t" text-anchor="start">sail</text><line x1="310" y1="130" x2="254" y2="172" class="mu" stroke-width="1" stroke-dasharray="4 3"/><text x="246" y="184" class="t sm" text-anchor="end">sail normal</text><line x1="310" y1="130" x2="264" y2="228" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u20-ss-a)"/><text x="262" y="236" class="t sm" text-anchor="end">reflected photons</text><line x1="312" y1="128" x2="400" y2="62" class="ac" stroke-width="2.5" marker-end="url(#p10u20-ss-b)"/><text x="408" y="60" class="t ac" text-anchor="start">direction of thrust</text>
+</svg>

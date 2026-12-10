@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -11.4 627.2 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The lower the \mathrm{p}K_b , the stronger the base: ethylamine &gt; ammonia &gt; phenylamine.">
+<title>The lower the \mathrm{p}K_b , the stronger the base: ethylamine &gt; ammonia &gt; phenylamine.</title>
+<desc>Number line of pKb from 2 to 10 with ethylamine at 3.27, ammonia at 4.75 and phenylamine at 9.36</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="u12-pkb-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="u12-pkb-arr-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs>
+<line x1="50" y1="110" x2="520" y2="110" stroke="currentColor" stroke-width="1.5"/>
+<line x1="50.0" y1="105" x2="50.0" y2="115" stroke="currentColor" stroke-width="1"/>
+<text x="50.0" y="130" class="t sm mu" text-anchor="middle">2</text>
+<line x1="108.8" y1="105" x2="108.8" y2="115" stroke="currentColor" stroke-width="1"/>
+<text x="108.8" y="130" class="t sm mu" text-anchor="middle">3</text>
+<line x1="167.5" y1="105" x2="167.5" y2="115" stroke="currentColor" stroke-width="1"/>
+<text x="167.5" y="130" class="t sm mu" text-anchor="middle">4</text>
+<line x1="226.2" y1="105" x2="226.2" y2="115" stroke="currentColor" stroke-width="1"/>
+<text x="226.2" y="130" class="t sm mu" text-anchor="middle">5</text>
+<line x1="285.0" y1="105" x2="285.0" y2="115" stroke="currentColor" stroke-width="1"/>
+<text x="285.0" y="130" class="t sm mu" text-anchor="middle">6</text>
+<line x1="343.8" y1="105" x2="343.8" y2="115" stroke="currentColor" stroke-width="1"/>
+<text x="343.8" y="130" class="t sm mu" text-anchor="middle">7</text>
+<line x1="402.5" y1="105" x2="402.5" y2="115" stroke="currentColor" stroke-width="1"/>
+<text x="402.5" y="130" class="t sm mu" text-anchor="middle">8</text>
+<line x1="461.2" y1="105" x2="461.2" y2="115" stroke="currentColor" stroke-width="1"/>
+<text x="461.2" y="130" class="t sm mu" text-anchor="middle">9</text>
+<line x1="520.0" y1="105" x2="520.0" y2="115" stroke="currentColor" stroke-width="1"/>
+<text x="520.0" y="130" class="t sm mu" text-anchor="middle">10</text>
+<circle cx="124.6" cy="110" r="5" fill="currentColor"/>
+<line x1="124.6" y1="102" x2="124.6" y2="84" class="mu" stroke-width="1"/>
+<text x="124.6" y="78" class="t" text-anchor="middle">ethylamine</text>
+<circle cx="211.6" cy="110" r="5" fill="currentColor"/>
+<line x1="211.6" y1="136" x2="211.6" y2="144" class="mu" stroke-width="1"/>
+<text x="211.6" y="160" class="t" text-anchor="middle">ammonia</text>
+<circle cx="482.4" cy="110" r="5" fill="currentColor"/>
+<line x1="482.4" y1="102" x2="482.4" y2="84" class="mu" stroke-width="1"/>
+<text x="482.4" y="78" class="t" text-anchor="middle">phenylamine</text>
+<line x1="260" y1="26" x2="60" y2="26" class="ac" stroke-width="1.5" marker-end="url(#u12-pkb-arr-ac)"/>
+<text x="64" y="44" class="t sm ac">stronger base</text>
+<line x1="300" y1="26" x2="510" y2="26" stroke="currentColor" stroke-width="1.5" marker-end="url(#u12-pkb-arr)"/>
+<text x="506" y="44" class="t sm" text-anchor="end">weaker base</text>
+
+</svg>

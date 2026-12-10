@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -19.374 582.4 361.648" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The rope (accent) is made of two straight pieces, which are direct common tangents, and two arcs, one on each pulley.">
+<title>The rope (accent) is made of two straight pieces, which are direct common tangents, and two arcs, one on each pulley.</title>
+<desc>Two pulleys of radii 7 inches and 14 inches with centres 28 inches apart, and the rope going round both along the two direct common tangents.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="95.7" cy="161.4" r="65.7" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="358.6" cy="161.4" r="131.4" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M79.3,97.8 A65.7,65.7 0 0 0 79.3,225.1" fill="none" class="ac" stroke-width="2.5"/><path d="M325.7,288.7 A131.4,131.4 0 1 0 325.7,34.2" fill="none" class="ac" stroke-width="2.5"/><line x1="79.3" y1="97.8" x2="325.7" y2="34.2" class="ac" stroke-width="2.5"/><line x1="79.3" y1="225.1" x2="325.7" y2="288.7" class="ac" stroke-width="2.5"/><line x1="95.7" y1="161.4" x2="358.6" y2="161.4" class="mu" stroke-width="1" stroke-dasharray="4 3"/><circle cx="95.7" cy="161.4" r="3" class="ink"/><circle cx="358.6" cy="161.4" r="3" class="ink"/><text x="87.2" y="174.4" class="t" text-anchor="end">A</text><text x="367.1" y="174.4" class="t" text-anchor="start">B</text><text x="194.3" y="156.9" class="t sm mu" text-anchor="middle">28 in</text><line x1="95.7" y1="161.4" x2="38.8" y2="128.6" stroke="currentColor" stroke-width="1"/><text x="30.1" y="128.1" class="t sm mu" text-anchor="end">7 in</text><line x1="358.6" y1="161.4" x2="424.3" y2="47.6" stroke="currentColor" stroke-width="1"/><text x="429.3" y="43.4" class="t sm mu" text-anchor="start">14 in</text>
+</svg>

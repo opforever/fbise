@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -13.32 537.6 248.64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 16.6: Stability order of carbocations: primary &lt; secondary &lt; tertiary. R is an alkyl group; more alkyl groups push more electron density towards the positive carbon.">
+<title>Figure 16.6: Stability order of carbocations: primary &lt; secondary &lt; tertiary. R is an alkyl group; more alkyl groups push more electron density towards the positive carbon.</title>
+<desc>Three carbocations drawn side by side with one, two and three alkyl groups, and an arrow showing stability increasing from primary to tertiary.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u16-cat-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="75" y="105" class="t" text-anchor="middle">C</text><text x="85" y="96" class="t sm" text-anchor="middle">+</text><line x1="75" y1="91" x2="75" y2="69" stroke="currentColor" stroke-width="1.5"/><text x="75" y="64" class="t" text-anchor="middle">R</text><line x1="68.3" y1="106" x2="47.7" y2="124" stroke="currentColor" stroke-width="1.5"/><text x="41" y="135" class="t" text-anchor="middle">H</text><line x1="81.7" y1="106" x2="102.3" y2="124" stroke="currentColor" stroke-width="1.5"/><text x="109" y="135" class="t" text-anchor="middle">H</text><text x="120" y="104" class="t" text-anchor="middle"><</text><text x="220" y="105" class="t" text-anchor="middle">C</text><text x="230" y="96" class="t sm" text-anchor="middle">+</text><line x1="220" y1="91" x2="220" y2="69" stroke="currentColor" stroke-width="1.5"/><text x="220" y="64" class="t" text-anchor="middle">R</text><line x1="213.3" y1="106" x2="192.7" y2="124" stroke="currentColor" stroke-width="1.5"/><text x="186" y="135" class="t" text-anchor="middle">R</text><line x1="226.7" y1="106" x2="247.3" y2="124" stroke="currentColor" stroke-width="1.5"/><text x="254" y="135" class="t" text-anchor="middle">H</text><text x="265" y="104" class="t" text-anchor="middle"><</text><text x="360" y="105" class="t" text-anchor="middle">C</text><text x="370" y="96" class="t sm" text-anchor="middle">+</text><line x1="360" y1="91" x2="360" y2="69" stroke="currentColor" stroke-width="1.5"/><text x="360" y="64" class="t" text-anchor="middle">R</text><line x1="353.3" y1="106" x2="332.7" y2="124" stroke="currentColor" stroke-width="1.5"/><text x="326" y="135" class="t" text-anchor="middle">R</text><line x1="366.7" y1="106" x2="387.3" y2="124" stroke="currentColor" stroke-width="1.5"/><text x="394" y="135" class="t" text-anchor="middle">R</text><text x="75" y="166" class="t" text-anchor="middle">primary (1°)</text><text x="220" y="166" class="t" text-anchor="middle">secondary (2°)</text><text x="360" y="166" class="t" text-anchor="middle">tertiary (3°)</text><line x1="40" y1="190" x2="430" y2="190" class="ac" stroke-width="1.5" marker-end="url(#c11u16-cat-arr)"/><text x="235" y="208" class="t ac" text-anchor="middle">stability increases</text>
+</svg>

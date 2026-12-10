@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -17.4 560 324.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Prokaryotic cell (left) and eukaryotic cell (right) (after Fig. 1.30).">
+<title>Prokaryotic cell (left) and eukaryotic cell (right) (after Fig. 1.30).</title>
+<desc>Left: a rod shaped prokaryotic cell with a nucleoid, ribosomes and a flagellum. Right: a eukaryotic cell with a nucleus, mitochondria and membrane bound organelles.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u01-long-q25-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="120" y="24" class="th" text-anchor="middle">Prokaryotic cell</text><text x="370" y="24" class="th" text-anchor="middle">Eukaryotic cell</text><ellipse cx="120" cy="150" rx="92" ry="58" class="soft" stroke="currentColor" stroke-width="2.5"/><ellipse cx="120" cy="150" rx="84" ry="50" class="none" stroke="currentColor" stroke-width="1.5"/><circle cx="102" cy="150" r="16" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="90" cy="136" r="2" fill="currentColor" stroke="currentColor" stroke-width="1"/><circle cx="120" cy="128" r="2" fill="currentColor" stroke="currentColor" stroke-width="1"/><circle cx="140" cy="160" r="2" fill="currentColor" stroke="currentColor" stroke-width="1"/><circle cx="150" cy="138" r="2" fill="currentColor" stroke="currentColor" stroke-width="1"/><circle cx="112" cy="170" r="2" fill="currentColor" stroke="currentColor" stroke-width="1"/><circle cx="84" cy="166" r="2" fill="currentColor" stroke="currentColor" stroke-width="1"/><path d="M206,140 C222,120 236,160 252,128 S272,110 280,96" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="82" y1="118" x2="4" y2="254" class="mu" stroke-width="1"/><text x="8" y="258" class="t">Nucleoid (naked DNA)</text><circle cx="82" cy="118" r="2" class="ink"/><line x1="120" y1="206" x2="4" y2="280" class="mu" stroke-width="1"/><text x="8" y="284" class="t">Ribosomes (70S)</text><circle cx="120" cy="206" r="2" class="ink"/><circle cx="370" cy="150" r="92" class="soft" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="340" cy="130" r="30" class="soft" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="340" cy="130" r="10" fill="currentColor" stroke="currentColor" stroke-width="1"/><ellipse cx="398" cy="116" rx="16" ry="8" class="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="398" cy="182" rx="16" ry="8" class="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="308" cy="186" rx="14" ry="7" class="none" stroke="currentColor" stroke-width="1.5"/><path d="M380,150 C392,140 400,160 414,146" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M320,186 C330,176 340,196 350,184 S360,176 372,192" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="380" cy="124" r="2" fill="currentColor" stroke="currentColor" stroke-width="1"/><circle cx="388" cy="166" r="2" fill="currentColor" stroke="currentColor" stroke-width="1"/><circle cx="414" cy="170" r="2" fill="currentColor" stroke="currentColor" stroke-width="1"/><circle cx="360" cy="104" r="2" fill="currentColor" stroke="currentColor" stroke-width="1"/><circle cx="308" cy="142" r="2" fill="currentColor" stroke="currentColor" stroke-width="1"/><text x="250" y="262" class="t sm">Eukaryote: nucleus, mitochondria, ER</text><text x="250" y="278" class="t sm">and Golgi are membrane-bound; 80S ribosomes</text>
+</svg>

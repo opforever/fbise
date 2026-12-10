@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.36 582.4 286.72" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 16.6: Electromotive force. Inside the source the charge is pushed from low to high potential (work is done on it); in the bulb it moves from high to low potential and loses energy.">
+<title>Figure 16.6: Electromotive force. Inside the source the charge is pushed from low to high potential (work is done on it); in the bulb it moves from high to low potential and loses energy.</title>
+<desc>A battery on the left joined to a bulb on the right. Dark arrow shows positive charge moving through the bulb, coloured arrow inside the battery shows the source doing work on the charge.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<marker id="p10u16-emf-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p10u16-emf-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><rect x="100" y="76" width="40" height="104" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="120" y="96" class="t" text-anchor="middle">+</text><text x="120" y="166" class="t" text-anchor="middle">−</text><line x1="120" y1="76" x2="120" y2="44" stroke="currentColor" stroke-width="1.5"/><line x1="120" y1="44" x2="420" y2="44" stroke="currentColor" stroke-width="1.5"/><line x1="420" y1="44" x2="420" y2="111" stroke="currentColor" stroke-width="1.5"/><circle cx="420" cy="125" r="14" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="410" y1="115" x2="430" y2="135" stroke="currentColor" stroke-width="1.5"/><line x1="410" y1="135" x2="430" y2="115" stroke="currentColor" stroke-width="1.5"/><line x1="420" y1="139" x2="420" y2="212" stroke="currentColor" stroke-width="1.5"/><line x1="420" y1="212" x2="120" y2="212" stroke="currentColor" stroke-width="1.5"/><line x1="120" y1="212" x2="120" y2="180" stroke="currentColor" stroke-width="1.5"/><line x1="250" y1="64" x2="330" y2="64" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u16-emf-a)"/><line x1="172" y1="166" x2="172" y2="90" class="ac" stroke-width="1.5" marker-end="url(#p10u16-emf-b)"/><text x="260" y="22" class="t" text-anchor="middle">positive charges move through the bulb and lose energy</text><text x="184" y="132" class="t ac" text-anchor="start">work W done by the source on q</text><text x="92" y="70" class="t sm" text-anchor="end">high potential</text><text x="92" y="196" class="t sm" text-anchor="end">low potential</text><text x="450" y="129" class="t" text-anchor="start">bulb</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -17.16 604.8 320.32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Transplant rejection by T cells and B cells">
+<title>Transplant rejection by T cells and B cells</title>
+<desc>Flow chart: recipient helper T cells contact the graft MHC antigens; three routes follow: cytotoxic T cells attack the graft, helper T cells release lymphokines that recruit macrophages and T cells, and helper T cells activate B cells to make antibodies that cause complement damage or phagocytosis. All routes lead to destruction of the graft tissue.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<marker id="b12u09-q11-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><rect x="110" y="10" width="320" height="46" rx="8" fill="none" stroke-width="1.5" stroke="currentColor"/><text x="270.0" y="28.0" class="t sm" text-anchor="middle">Recipient helper T cells contact the graft MHC antigens</text><text x="270.0" y="46.0" class="t sm" text-anchor="middle">(contact probably mediated by graft dendritic cells)</text><line x1="270" y1="56" x2="90" y2="100" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-q11-arr)"/><line x1="270" y1="56" x2="270" y2="100" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-q11-arr)"/><line x1="270" y1="56" x2="450" y2="100" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-q11-arr)"/><rect x="10" y="100" width="160" height="110" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="90" y="118" class="t sm" text-anchor="middle">Antigen-specific helper T</text><text x="90" y="134" class="t sm" text-anchor="middle">cells activate and multiply</text><text x="90" y="150" class="t sm" text-anchor="middle">cytotoxic T cells that</text><text x="90" y="166" class="t sm" text-anchor="middle">attack the graft tissue</text><rect x="190" y="100" width="160" height="110" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270" y="118" class="t sm" text-anchor="middle">Responsive helper T cells</text><text x="270" y="134" class="t sm" text-anchor="middle">move to the graft and release</text><text x="270" y="150" class="t sm" text-anchor="middle">lymphokines that recruit</text><text x="270" y="166" class="t sm" text-anchor="middle">monocytes, macrophages and</text><text x="270" y="182" class="t sm" text-anchor="middle">T cells to destroy tissue</text><rect x="370" y="100" width="160" height="110" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="450" y="118" class="t sm" text-anchor="middle">Helper T cells activate</text><text x="450" y="134" class="t sm" text-anchor="middle">a B cell clone: antibodies</text><text x="450" y="150" class="t sm" text-anchor="middle">to the graft's MHC</text><text x="450" y="166" class="t sm" text-anchor="middle">antigens cause complement</text><text x="450" y="182" class="t sm" text-anchor="middle">damage or phagocytosis</text><line x1="90" y1="210" x2="200" y2="236" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-q11-arr)"/><line x1="270" y1="210" x2="270" y2="236" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-q11-arr)"/><line x1="450" y1="210" x2="340" y2="236" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-q11-arr)"/><rect x="110" y="236" width="320" height="40" rx="8" fill="none" stroke-width="1.5" class="ac"/><text x="270.0" y="260.0" class="t sm" text-anchor="middle">Graft tissue is destroyed: transplant rejection</text>
+</svg>

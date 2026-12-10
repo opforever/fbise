@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15 604.8 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Structure of an endospore inside the mother cell: the layers protect the core.">
+<title>Structure of an endospore inside the mother cell: the layers protect the core.</title>
+<desc>A mother cell with an endospore inside it. The spore has, from outside to inside, a spore coat, outer membrane, cortex, spore wall, inner membrane and a core with DNA.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="20" y="60" width="270" height="130" rx="55" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="75" y="130" class="t sm" text-anchor="middle">mother</text><text x="75" y="144" class="t sm" text-anchor="middle">cell</text><ellipse cx="205" cy="125" rx="62" ry="50" fill="none" stroke="currentColor" stroke-width="2.5"/><ellipse cx="205" cy="125" rx="55" ry="43" fill="none" stroke="currentColor" stroke-width="1"/><ellipse cx="205" cy="125" rx="49" ry="37" class="muf" stroke="currentColor" stroke-width="1"/><ellipse cx="205" cy="125" rx="38" ry="28" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="205" cy="125" rx="33" ry="23" fill="none" stroke="currentColor" stroke-width="1"/><ellipse cx="205" cy="125" rx="28" ry="18" class="soft" stroke="currentColor" stroke-width="1"/><path d="M191,125 l5,-7 l5,7 l5,-7 l5,7 l5,-7 l4,7" fill="none" class="ac" stroke-width="1.5"/><line x1="249" y1="89" x2="340" y2="58" stroke="currentColor" stroke-width="1"/><text x="346" y="62" class="t sm">Spore coat</text><line x1="245" y1="97" x2="340" y2="84" stroke="currentColor" stroke-width="1"/><text x="346" y="88" class="t sm">Outer membrane</text><line x1="241" y1="105" x2="340" y2="110" stroke="currentColor" stroke-width="1"/><text x="346" y="114" class="t sm">Cortex</text><line x1="232" y1="115" x2="340" y2="136" stroke="currentColor" stroke-width="1"/><text x="346" y="140" class="t sm">Spore wall</text><line x1="227" y1="131" x2="340" y2="162" stroke="currentColor" stroke-width="1"/><text x="346" y="166" class="t sm">Inner membrane</text><line x1="215" y1="139" x2="340" y2="188" stroke="currentColor" stroke-width="1"/><text x="346" y="192" class="t sm">Core (DNA, ribosomes, little water)</text>
+</svg>

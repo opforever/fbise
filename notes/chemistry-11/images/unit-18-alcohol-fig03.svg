@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Oxidation of alcohols with \ce{K2Cr2O7/H2SO4} : a primary alcohol is oxidised twice, a secondary alcohol once, and a tertiary alcohol not at all.">
+<title>Oxidation of alcohols with \ce{K2Cr2O7/H2SO4} : a primary alcohol is oxidised twice, a secondary alcohol once, and a tertiary alcohol not at all.</title>
+<desc>Three rows. Primary alcohol RCH2OH to aldehyde RCHO to carboxylic acid RCOOH. Secondary alcohol R2CHOH to ketone R2C=O with no further oxidation. Tertiary alcohol R3COH not oxidised.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u18-ox-a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="currentColor"/></marker></defs>
+<text class="t" x="12" y="22" font-weight="550">Primary alcohol</text>
+<rect x="12" y="32" width="96" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text class="t" x="60" y="52" text-anchor="middle">RCH₂OH</text>
+<path d="M108 47 L196 47" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u18-ox-a)"/>
+<text class="t sm mu" x="152" y="40" text-anchor="middle">[O]</text>
+<rect x="200" y="32" width="96" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text class="t" x="248" y="52" text-anchor="middle">RCHO</text>
+<path d="M296 47 L384 47" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u18-ox-a)"/>
+<text class="t sm mu" x="340" y="40" text-anchor="middle">[O]</text>
+<rect x="388" y="32" width="96" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text class="t" x="436" y="52" text-anchor="middle">RCOOH</text>
+<text class="t sm mu" x="60" y="80" text-anchor="middle">alcohol</text>
+<text class="t sm mu" x="248" y="80" text-anchor="middle">aldehyde</text>
+<text class="t sm mu" x="436" y="80" text-anchor="middle">carboxylic acid</text>
+<text class="t" x="12" y="116" font-weight="550">Secondary alcohol</text>
+<rect x="12" y="126" width="96" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text class="t" x="60" y="146" text-anchor="middle">R₂CHOH</text>
+<path d="M108 141 L196 141" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u18-ox-a)"/>
+<text class="t sm mu" x="152" y="134" text-anchor="middle">[O]</text>
+<rect x="200" y="126" width="96" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text class="t" x="248" y="146" text-anchor="middle">R₂C=O</text>
+<text class="t ac" x="308" y="146">no further oxidation</text>
+<text class="t sm mu" x="60" y="174" text-anchor="middle">alcohol</text>
+<text class="t sm mu" x="248" y="174" text-anchor="middle">ketone</text>
+<text class="t" x="12" y="208" font-weight="550">Tertiary alcohol</text>
+<rect x="12" y="218" width="96" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text class="t" x="60" y="238" text-anchor="middle">R₃COH</text>
+<text class="t ac" x="124" y="238">not oxidised</text>
+
+</svg>

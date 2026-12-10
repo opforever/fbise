@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -19.2 627.2 358.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3.3: Alveoli. A bronchiole divides into terminal and respiratory bronchioles and ends in a cluster of alveoli wrapped in capillary beds (dashed).">
+<title>Figure 3.3: Alveoli. A bronchiole divides into terminal and respiratory bronchioles and ends in a cluster of alveoli wrapped in capillary beds (dashed).</title>
+<desc>A bronchiole branching down into a cluster of ten alveoli, with a pulmonary artery branch and a pulmonary vein branch beside it and dashed capillary beds around some of the alveoli.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<g transform="translate(130,0)"><rect x="114" y="8" width="22" height="58" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="118" y="66" width="14" height="40" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="120" y="106" width="10" height="38" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M170,8 L170,170" class="mu" fill="none" stroke-width="1"/><path d="M192,8 L192,84 C192,100 204,110 214,120" class="mu" fill="none" stroke-width="1"/><line x1="125" y1="144" x2="125" y2="168" stroke="currentColor" stroke-width="1.5"/><circle cx="95" cy="196" r="22" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="141" cy="186" r="22" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="187" cy="198" r="22" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="72" cy="242" r="22" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="118" cy="236" r="22" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="164" cy="244" r="22" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="210" cy="242" r="22" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="100" cy="284" r="22" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="148" cy="284" r="22" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="196" cy="284" r="22" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="95" cy="196" r="26" fill="none" class="ac" stroke-width="1" stroke-dasharray="5 3"/><circle cx="141" cy="186" r="26" fill="none" class="ac" stroke-width="1" stroke-dasharray="5 3"/><circle cx="187" cy="198" r="26" fill="none" class="ac" stroke-width="1" stroke-dasharray="5 3"/><circle cx="72" cy="242" r="26" fill="none" class="ac" stroke-width="1" stroke-dasharray="5 3"/><circle cx="210" cy="242" r="26" fill="none" class="ac" stroke-width="1" stroke-dasharray="5 3"/><circle cx="196" cy="284" r="26" fill="none" class="ac" stroke-width="1" stroke-dasharray="5 3"/></g><circle cx="244" cy="36" r="2" class="ink"/><line x1="244" y1="36" x2="190" y2="36" class="mu" stroke-width="1"/><text x="184" y="40" class="t" text-anchor="end">Bronchiole</text><circle cx="248" cy="86" r="2" class="ink"/><line x1="248" y1="86" x2="190" y2="86" class="mu" stroke-width="1"/><text x="184" y="90" class="t" text-anchor="end">Terminal bronchiole</text><circle cx="250" cy="126" r="2" class="ink"/><line x1="250" y1="126" x2="190" y2="126" class="mu" stroke-width="1"/><text x="184" y="130" class="t" text-anchor="end">Respiratory bronchiole</text><circle cx="322" cy="40" r="2" class="ink"/><line x1="322" y1="40" x2="392" y2="20" class="mu" stroke-width="1"/><text x="398" y="24" class="t">Branch of pulmonary vein</text><circle cx="300" cy="130" r="2" class="ink"/><line x1="300" y1="130" x2="392" y2="150" class="mu" stroke-width="1"/><text x="398" y="154" class="t">Branch of pulmonary artery</text><circle cx="366" cy="242" r="2" class="ink"/><line x1="366" y1="242" x2="392" y2="214" class="mu" stroke-width="1"/><text x="398" y="218" class="t">Capillary beds</text><circle cx="362" cy="284" r="2" class="ink"/><line x1="362" y1="284" x2="392" y2="290" class="mu" stroke-width="1"/><text x="398" y="294" class="t">Alveoli</text>
+</svg>

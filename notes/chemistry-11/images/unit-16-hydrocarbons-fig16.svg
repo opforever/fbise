@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.96 582.4 297.92" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 16.12: The four stereoisomers of 2,3-dichloropentane in Fischer projection. I and II are enantiomers and III and IV are enantiomers; any structure of the first pair is a diastereomer of any structure of the second pair.">
+<title>Figure 16.12: The four stereoisomers of 2,3-dichloropentane in Fischer projection. I and II are enantiomers and III and IV are enantiomers; any structure of the first pair is a diastereomer of any structure of the second pair.</title>
+<desc>Four Fischer projections of 2,3-dichloropentane arranged as two mirror image pairs.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="125" y1="20" x2="125" y2="205" class="mu" stroke-width="1" stroke-dasharray="4 4"/><text x="125" y="14" class="t sm mu" text-anchor="middle">mirror</text><text x="65" y="29" class="t" text-anchor="middle">CH₃</text><line x1="65" y1="31" x2="65" y2="135" stroke="currentColor" stroke-width="1.5"/><text x="65" y="151" class="t" text-anchor="middle">C₂H₅</text><line x1="37" y1="62" x2="93" y2="62" stroke="currentColor" stroke-width="1.5"/><text x="23" y="66" class="t" text-anchor="middle">Cl</text><text x="107" y="66" class="t" text-anchor="middle">H</text><line x1="37" y1="112" x2="93" y2="112" stroke="currentColor" stroke-width="1.5"/><text x="23" y="116" class="t" text-anchor="middle">H</text><text x="107" y="116" class="t" text-anchor="middle">Cl</text><text x="185" y="29" class="t" text-anchor="middle">CH₃</text><line x1="185" y1="31" x2="185" y2="135" stroke="currentColor" stroke-width="1.5"/><text x="185" y="151" class="t" text-anchor="middle">C₂H₅</text><line x1="157" y1="62" x2="213" y2="62" stroke="currentColor" stroke-width="1.5"/><text x="143" y="66" class="t" text-anchor="middle">H</text><text x="227" y="66" class="t" text-anchor="middle">Cl</text><line x1="157" y1="112" x2="213" y2="112" stroke="currentColor" stroke-width="1.5"/><text x="143" y="116" class="t" text-anchor="middle">Cl</text><text x="227" y="116" class="t" text-anchor="middle">H</text><text x="65" y="222" class="t" text-anchor="middle">I</text><text x="185" y="222" class="t" text-anchor="middle">II</text><line x1="395" y1="20" x2="395" y2="205" class="mu" stroke-width="1" stroke-dasharray="4 4"/><text x="395" y="14" class="t sm mu" text-anchor="middle">mirror</text><text x="335" y="29" class="t" text-anchor="middle">CH₃</text><line x1="335" y1="31" x2="335" y2="135" stroke="currentColor" stroke-width="1.5"/><text x="335" y="151" class="t" text-anchor="middle">C₂H₅</text><line x1="307" y1="62" x2="363" y2="62" stroke="currentColor" stroke-width="1.5"/><text x="293" y="66" class="t" text-anchor="middle">H</text><text x="377" y="66" class="t" text-anchor="middle">Cl</text><line x1="307" y1="112" x2="363" y2="112" stroke="currentColor" stroke-width="1.5"/><text x="293" y="116" class="t" text-anchor="middle">H</text><text x="377" y="116" class="t" text-anchor="middle">Cl</text><text x="455" y="29" class="t" text-anchor="middle">CH₃</text><line x1="455" y1="31" x2="455" y2="135" stroke="currentColor" stroke-width="1.5"/><text x="455" y="151" class="t" text-anchor="middle">C₂H₅</text><line x1="427" y1="62" x2="483" y2="62" stroke="currentColor" stroke-width="1.5"/><text x="413" y="66" class="t" text-anchor="middle">Cl</text><text x="497" y="66" class="t" text-anchor="middle">H</text><line x1="427" y1="112" x2="483" y2="112" stroke="currentColor" stroke-width="1.5"/><text x="413" y="116" class="t" text-anchor="middle">Cl</text><text x="497" y="116" class="t" text-anchor="middle">H</text><text x="335" y="222" class="t" text-anchor="middle">III</text><text x="455" y="222" class="t" text-anchor="middle">IV</text><line x1="40" y1="238" x2="210" y2="238" class="mu" stroke-width="1"/><text x="125" y="256" class="t sm mu" text-anchor="middle">enantiomers</text><line x1="310" y1="238" x2="480" y2="238" class="mu" stroke-width="1"/><text x="395" y="256" class="t sm mu" text-anchor="middle">enantiomers</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -14.4 627.2 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.16: main steps of the life cycle of a mushroom. Haploid hyphae fuse their cytoplasm to give a dikaryotic stage (n + n), the nuclei fuse to a diploid zygote (2n), and meiosis gives haploid spores.">
+<title>Figure 7.16: main steps of the life cycle of a mushroom. Haploid hyphae fuse their cytoplasm to give a dikaryotic stage (n + n), the nuclei fuse to a diploid zygote (2n), and meiosis gives haploid spores.</title>
+<desc>Cycle diagram: haploid hyphae, cytoplasmic fusion, dikaryotic stage, nuclear fusion, diploid zygote, meiosis, spores, germination back to haploid hyphae.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u07-mcyc-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="30" y="30" width="170" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="115.0" y="54.5" class="t" text-anchor="middle">Haploid hyphae (n)</text><rect x="350" y="30" width="180" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="440.0" y="54.5" class="t" text-anchor="middle">Dikaryotic stage (n+n)</text><rect x="350" y="170" width="180" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="440.0" y="194.5" class="t" text-anchor="middle">Diploid zygote (2n)</text><rect x="30" y="170" width="170" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="115.0" y="194.5" class="t" text-anchor="middle">Spores (n)</text><path d="M202,50 L348,50" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u07-mcyc-a)"/><path d="M440,72 L440,168" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u07-mcyc-a)"/><path d="M348,190 L202,190" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u07-mcyc-a)"/><path d="M115,168 L115,72" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u07-mcyc-a)"/><text x="275" y="42" class="t sm" text-anchor="middle">cytoplasmic fusion</text><text x="448" y="124" class="t sm" text-anchor="start">nuclear fusion</text><text x="275" y="182" class="t sm" text-anchor="middle">meiosis</text><text x="123" y="124" class="t sm" text-anchor="start">germination</text>
+</svg>

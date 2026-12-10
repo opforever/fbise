@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -11.76 604.8 219.52" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The three steps for estimating the radius of a star.">
+<title>The three steps for estimating the radius of a star.</title>
+<desc>Flow chart from peak wavelength and flux to temperature, luminosity and radius</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="u23-lq3-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<rect x="10" y="20" width="130" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="10" y="132" width="130" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="205" y="20" width="140" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="205" y="132" width="140" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="395" y="76" width="138" height="48" rx="8" fill="none" class="ac" stroke-width="1.5"/>
+<text x="75" y="40" class="t sm" text-anchor="middle">measure peak</text>
+<text x="75" y="56" class="t sm" text-anchor="middle">wavelength λ<tspan baseline-shift="sub" font-size="11">max</tspan></text>
+<text x="75" y="152" class="t sm" text-anchor="middle">measure flux F</text>
+<text x="75" y="168" class="t sm" text-anchor="middle">and distance d</text>
+<text x="275" y="39" class="t sm mu" text-anchor="middle">1. Wien's law</text>
+<text x="275" y="58" class="t" text-anchor="middle">T = b / λ<tspan baseline-shift="sub" font-size="11">max</tspan></text>
+<text x="275" y="151" class="t sm mu" text-anchor="middle">2. inverse square law</text>
+<text x="275" y="170" class="t" text-anchor="middle">L = 4πd²F</text>
+<text x="464" y="95" class="t sm mu" text-anchor="middle">3. Stefan-Boltzmann</text>
+<text x="464" y="114" class="t ac" text-anchor="middle">r = √(L / 4πσT⁴)</text>
+<line x1="140" y1="44" x2="203" y2="44" stroke="currentColor" stroke-width="1.5" marker-end="url(#u23-lq3-arr)"/>
+<line x1="140" y1="156" x2="203" y2="156" stroke="currentColor" stroke-width="1.5" marker-end="url(#u23-lq3-arr)"/>
+<line x1="345" y1="44" x2="393" y2="90" stroke="currentColor" stroke-width="1.5" marker-end="url(#u23-lq3-arr)"/>
+<line x1="345" y1="156" x2="393" y2="110" stroke="currentColor" stroke-width="1.5" marker-end="url(#u23-lq3-arr)"/>
+<text x="376" y="58" class="t">T</text>
+<text x="376" y="150" class="t">L</text>
+
+
+</svg>

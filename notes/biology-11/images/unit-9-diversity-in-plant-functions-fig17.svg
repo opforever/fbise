@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -16.56 604.8 309.12" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The set-up of the STEAM activity (a simple drawing of the book&#x27;s Figures 9.10 to 9.12): a celery stem stands in coloured water and the dye rises in the xylem, which shows up as dots in a cross section.">
+<title>The set-up of the STEAM activity (a simple drawing of the book&#x27;s Figures 9.10 to 9.12): a celery stem stands in coloured water and the dye rises in the xylem, which shows up as dots in a cross section.</title>
+<desc>A jar of coloured water with a celery stem standing in it and dye lines rising in the stem, and a cross section of the stem with a ring of dyed xylem vessels.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u09-steam-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b11u09-steam-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><path d="M70,150 L70,236 L190,236 L190,150" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="71" y="176" width="118" height="59" rx="0" class="soft" stroke="currentColor" stroke-width="0"/><line x1="70" y1="176" x2="190" y2="176" class="mu" stroke-width="1"/><rect x="112" y="40" width="26" height="196" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="118" y1="176" x2="118" y2="70" class="ac" stroke-width="2.5"/><line x1="132" y1="176" x2="132" y2="60" class="ac" stroke-width="2.5"/><path d="M125,40 C110,24 96,20 90,10" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M125,40 C140,24 154,20 160,10" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="190" y1="206" x2="214" y2="206" class="mu" stroke-width="1"/><text x="220" y="210" class="t" text-anchor="start">Coloured water</text><line x1="138" y1="110" x2="214" y2="110" class="mu" stroke-width="1"/><text x="220" y="114" class="t" text-anchor="start">Celery stem</text><line x1="132" y1="80" x2="214" y2="80" class="mu" stroke-width="1"/><text x="220" y="84" class="t" text-anchor="start">Dye in xylem</text><g transform='translate(52,0)'><path d="M380,40 C430,34 470,50 478,100 C486,150 450,196 390,200 C335,204 296,170 296,120 C296,70 330,46 380,40 Z" class="soft" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="456.4" cy="122.0" r="6" class="acf" stroke="currentColor" stroke-width="1"/><circle cx="443.3" cy="158.9" r="6" class="acf" stroke="currentColor" stroke-width="1"/><circle cx="409.1" cy="181.6" r="6" class="acf" stroke="currentColor" stroke-width="1"/><circle cx="366.9" cy="181.6" r="6" class="acf" stroke="currentColor" stroke-width="1"/><circle cx="332.7" cy="158.9" r="6" class="acf" stroke="currentColor" stroke-width="1"/><circle cx="319.6" cy="122.0" r="6" class="acf" stroke="currentColor" stroke-width="1"/><circle cx="332.7" cy="85.1" r="6" class="acf" stroke="currentColor" stroke-width="1"/><circle cx="366.9" cy="62.4" r="6" class="acf" stroke="currentColor" stroke-width="1"/><circle cx="409.1" cy="62.4" r="6" class="acf" stroke="currentColor" stroke-width="1"/><circle cx="443.3" cy="85.1" r="6" class="acf" stroke="currentColor" stroke-width="1"/><line x1="388" y1="185" x2="388" y2="206" class="mu" stroke-width="1"/><text x="388" y="220" class="t" text-anchor="middle">Dyed xylem vessel</text></g><text x="440" y="262" class="t" text-anchor="middle">Cross section of the celery stem</text><text x="130" y="262" class="t" text-anchor="middle">Celery stem in coloured water</text>
+</svg>

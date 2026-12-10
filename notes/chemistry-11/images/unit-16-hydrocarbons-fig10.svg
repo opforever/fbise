@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12 582.4 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Working backwards: take away the oxygen atoms of the two carbonyl compounds and join their carbons by a double bond (accent).">
+<title>Working backwards: take away the oxygen atoms of the two carbonyl compounds and join their carbons by a double bond (accent).</title>
+<desc>Propanone and ethanal at the top with an arrow down labelled remove both oxygen atoms, join carbon to carbon, ending at 2-methylbut-2-ene.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u16-xoz" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="currentColor"/></marker></defs>
+<text class="t" x="150" y="40" text-anchor="middle">(CH₃)₂C=O</text>
+<text class="t sm mu" x="150" y="58" text-anchor="middle">propanone</text>
+<text class="t" x="260" y="40" text-anchor="middle">+</text>
+<text class="t" x="370" y="40" text-anchor="middle">CH₃CH=O</text>
+<text class="t sm mu" x="370" y="58" text-anchor="middle">ethanal</text>
+<path d="M260 76 L260 130" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u16-xoz)"/>
+<text class="t sm mu" x="274" y="108">remove both O atoms,</text>
+<text class="t sm mu" x="274" y="122">join C to C</text>
+<text class="t ac" x="260" y="160" text-anchor="middle">(CH₃)₂C=CH–CH₃</text>
+<text class="t sm mu" x="260" y="180" text-anchor="middle">2-methylbut-2-ene</text>
+
+</svg>

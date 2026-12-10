@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -10.56 604.8 197.12" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The two levels of respiration. External respiration brings oxygen into the body and removes carbon dioxide; internal respiration uses the oxygen in the cells and produces the carbon dioxide.">
+<title>The two levels of respiration. External respiration brings oxygen into the body and removes carbon dioxide; internal respiration uses the oxygen in the cells and produces the carbon dioxide.</title>
+<desc>Four boxes in a row: air, lungs, blood and body cells, with arrows for oxygen going in and carbon dioxide going out. A bracket under air, lungs and blood is labelled external respiration and a bracket under body cells is labelled internal respiration.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u03-lev-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b12u03-lev-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="20" y="40" width="110" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="75" y="71" class="t" text-anchor="middle">Air</text><rect x="150" y="40" width="110" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="205" y="71" class="t" text-anchor="middle">Lungs</text><rect x="280" y="40" width="110" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="335" y="71" class="t" text-anchor="middle">Blood</text><rect x="410" y="40" width="110" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="465" y="71" class="t" text-anchor="middle">Body cells</text><line x1="132" y1="56" x2="148" y2="56" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u03-lev-a)"/><line x1="148" y1="76" x2="132" y2="76" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u03-lev-a)"/><line x1="262" y1="56" x2="278" y2="56" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u03-lev-a)"/><line x1="278" y1="76" x2="262" y2="76" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u03-lev-a)"/><line x1="392" y1="56" x2="408" y2="56" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u03-lev-a)"/><line x1="408" y1="76" x2="392" y2="76" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u03-lev-a)"/><text x="20" y="24" class="t sm">O₂ moves inward (top arrows), CO₂ moves outward (bottom arrows)</text><path d="M20,104 L20,112 L390,112 L390,104" fill="none" stroke="currentColor" stroke-width="1"/><text x="205" y="132" class="t" text-anchor="middle">External respiration (organismic level)</text><text x="205" y="148" class="t sm" text-anchor="middle">inhaling O₂ and exhaling CO₂</text><path d="M410,104 L410,112 L520,112 L520,104" fill="none" class="ac" stroke-width="1.5"/><text x="465" y="132" class="t ac" text-anchor="middle">Internal respiration</text><text x="465" y="148" class="t sm" text-anchor="middle">(cellular level)</text><text x="465" y="164" class="t sm" text-anchor="middle">a catabolic process</text>
+</svg>

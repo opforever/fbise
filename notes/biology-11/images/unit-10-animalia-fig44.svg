@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -18 537.6 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placenta, with maternal blood, villi, umbilical cord and fetus.">
+<title>Placenta, with maternal blood, villi, umbilical cord and fetus.</title>
+<desc>The placenta: maternal blood surrounds the chorionic villi, fetal vessels run through the villi and the umbilical cord, and nutrients and oxygen pass to the fetus while carbon dioxide and urea pass back to the mother.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u10-ex-l3c-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="30" y="50" width="150" height="220" class="soft" stroke="currentColor" stroke-width="0"/><path d="M180,80 L140,80 L140,87 L180,87" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M180,110 L140,110 L140,117 L180,117" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M180,140 L140,140 L140,147 L180,147" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M180,170 L140,170 L140,177 L180,177" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M180,200 L140,200 L140,207 L180,207" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M180,230 L140,230 L140,237 L180,237" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="180" y="50" width="60" height="220" fill="none" stroke="currentColor" stroke-width="1"/><path d="M240,150 C270,150 280,140 300,140" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M240,170 C270,170 280,180 300,180" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="350" cy="160" r="40" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="280" y="198" class="t sm" text-anchor="middle">Umbilical cord</text><text x="350" y="224" class="t" text-anchor="middle">Fetus</text><text x="210" y="36" class="t" text-anchor="middle">Placenta</text><line x1="60" y1="120" x2="128" y2="120" class="ac" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u10-ex-l3c-arr)"/><text x="94" y="106" class="t sm" text-anchor="middle">O2, food</text><line x1="128" y1="204" x2="60" y2="204" class="ac" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u10-ex-l3c-arr)"/><text x="94" y="224" class="t sm" text-anchor="middle">CO2, urea</text><text x="105" y="292" class="t" text-anchor="middle">Maternal blood</text><text x="210" y="292" class="t" text-anchor="middle">Fetal vessels</text>
+</svg>

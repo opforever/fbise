@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.4 582.4 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram of a transformer: the alternating current in the primary coil sets up a changing field in the iron core, which induces an e.m.f. in the secondary coil.">
+<title>Diagram of a transformer: the alternating current in the primary coil sets up a changing field in the iron core, which induces an e.m.f. in the secondary coil.</title>
+<desc>A rectangular laminated iron core with the primary coil (more turns) on the left limb joined to an a.c. source and the secondary coil (fewer turns) on the right limb joined to a lamp.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M150,50 H370 V200 H150 Z M198,98 H322 V152 H198 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="174" cy="101" rx="32" ry="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="174" cy="109" rx="32" ry="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="174" cy="117" rx="32" ry="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="174" cy="125" rx="32" ry="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="174" cy="133" rx="32" ry="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="174" cy="141" rx="32" ry="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="174" cy="149" rx="32" ry="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M142,101 H90 V111" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M142,149 H90 V139" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="90" cy="125" r="14" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M83,125 q4,-8 7,0 t7,0" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="346" cy="113" rx="32" ry="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="346" cy="121" rx="32" ry="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="346" cy="129" rx="32" ry="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="346" cy="137" rx="32" ry="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M378,113 H430 V111" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M378,137 H430 V139" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="430" cy="125" r="14" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="424" y1="119" x2="436" y2="131" stroke="currentColor" stroke-width="1"/><line x1="424" y1="131" x2="436" y2="119" stroke="currentColor" stroke-width="1"/><text x="20" y="26" class="t sm">primary coil</text><text x="20" y="42" class="t sm">N<tspan class="t sm" dy="4">p</tspan><tspan dy="-4"> turns, </tspan>V<tspan class="t sm" dy="4">p</tspan><tspan dy="-4">, </tspan>I<tspan class="t sm" dy="4">p</tspan></text><text x="500" y="26" class="t sm" text-anchor="end">secondary coil</text><text x="500" y="42" class="t sm" text-anchor="end">N<tspan class="t sm" dy="4">s</tspan><tspan dy="-4"> turns, </tspan>V<tspan class="t sm" dy="4">s</tspan><tspan dy="-4">, </tspan>I<tspan class="t sm" dy="4">s</tspan></text><text x="260" y="126" class="t sm mu" text-anchor="middle">iron core</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -19.8 604.8 369.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Distribution of F2 grain colours in wheat, drawn from the ratio in Table 12.5 of the book. The tallest bar, light red, is the most common class.">
+<title>Distribution of F2 grain colours in wheat, drawn from the ratio in Table 12.5 of the book. The tallest bar, light red, is the most common class.</title>
+<desc>Column chart of seven bars with heights 1, 6, 15, 20, 15, 6 and 1 out of 64 for dark red, moderately dark red, red, light red, pink, light pink and white. The tallest bar is light red.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u12-ex-long7-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><line x1="70" y1="270" x2="520" y2="270" stroke="currentColor" stroke-width="1.5"/><line x1="70" y1="50" x2="70" y2="270" stroke="currentColor" stroke-width="1.5"/><rect x="88" y="261.5" width="36" height="8.5" class="muf" stroke="currentColor" stroke-width="1"/><text x="106" y="253.5" class="t sm" text-anchor="middle">1/64</text><text x="106" y="288" class="t sm" text-anchor="middle">Dark</text><text x="106" y="302" class="t sm" text-anchor="middle">red</text><rect x="150" y="219.0" width="36" height="51.0" class="muf" stroke="currentColor" stroke-width="1"/><text x="168" y="211.0" class="t sm" text-anchor="middle">6/64</text><text x="168" y="288" class="t sm" text-anchor="middle">Moderately</text><text x="168" y="302" class="t sm" text-anchor="middle">dark red</text><rect x="212" y="142.5" width="36" height="127.5" class="muf" stroke="currentColor" stroke-width="1"/><text x="230" y="134.5" class="t sm" text-anchor="middle">15/64</text><text x="230" y="288" class="t sm" text-anchor="middle">Red</text><rect x="274" y="100.0" width="36" height="170.0" class="acf" stroke="currentColor" stroke-width="1"/><text x="292" y="92.0" class="t sm" text-anchor="middle">20/64</text><text x="292" y="288" class="t sm" text-anchor="middle">Light</text><text x="292" y="302" class="t sm" text-anchor="middle">red</text><rect x="336" y="142.5" width="36" height="127.5" class="muf" stroke="currentColor" stroke-width="1"/><text x="354" y="134.5" class="t sm" text-anchor="middle">15/64</text><text x="354" y="288" class="t sm" text-anchor="middle">Pink</text><rect x="398" y="219.0" width="36" height="51.0" class="muf" stroke="currentColor" stroke-width="1"/><text x="416" y="211.0" class="t sm" text-anchor="middle">6/64</text><text x="416" y="288" class="t sm" text-anchor="middle">Light</text><text x="416" y="302" class="t sm" text-anchor="middle">pink</text><rect x="460" y="261.5" width="36" height="8.5" class="muf" stroke="currentColor" stroke-width="1"/><text x="478" y="253.5" class="t sm" text-anchor="middle">1/64</text><text x="478" y="288" class="t sm" text-anchor="middle">White</text><text x="6" y="60" class="t sm">Proportion</text><text x="6" y="74" class="t sm">of F2 grains</text><text x="295" y="328" class="t sm" text-anchor="middle">Phenotype (number of pigment alleles A, B and C: 6 to 0)</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -17.52 604.8 327.04" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 4.14: Site of oxidation of pyruvate: conversion of pyruvate to acetyl CoA, the junction between glycolysis and the citric acid cycle.">
+<title>Figure 4.14: Site of oxidation of pyruvate: conversion of pyruvate to acetyl CoA, the junction between glycolysis and the citric acid cycle.</title>
+<desc>A transport protein in the double membrane carries pyruvate from the cytosol into the mitochondrial matrix. In the matrix pyruvate loses CO2, NAD plus becomes NADH and coenzyme A is added to give acetyl-CoA.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u04-ar-b1807" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b11u04-ac-b1807" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="b11u04-mu-b1807" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><rect x="10" y="24" width="200" height="236" class="soft"/><rect x="330" y="24" width="200" height="236" class="soft"/><rect x="210" y="24" width="120" height="236" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="110" y="16" class="t sm mu" text-anchor="middle">cytosol</text><text x="430" y="16" class="t sm mu" text-anchor="middle">mitochondrial matrix</text><text x="270" y="16" class="t sm mu" text-anchor="middle">double membrane</text><rect x="30" y="56" width="90" height="34" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="75.0" y="78.0" class="t" text-anchor="middle">pyruvate</text><line x1="120" y1="73" x2="220" y2="73" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04-ar-b1807)"/><rect x="222" y="52" width="36" height="44" fill="none" stroke="currentColor" stroke-width="1.5" rx="4"/><text x="240" y="112" class="t sm" text-anchor="middle">transport</text><text x="240" y="126" class="t sm" text-anchor="middle">protein</text><line x1="258" y1="73" x2="348" y2="73" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04-ar-b1807)"/><rect x="350" y="56" width="90" height="34" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="395.0" y="78.0" class="t" text-anchor="middle">pyruvate</text><line x1="395" y1="90" x2="395" y2="198" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04-ar-b1807)"/><text x="403" y="122" class="t sm" text-anchor="start">CO₂ out</text><text x="403" y="142" class="t sm" text-anchor="start">NAD⁺ → NADH + H⁺</text><text x="403" y="162" class="t sm" text-anchor="start">+ coenzyme A</text><rect x="345" y="200" width="100" height="36" fill="none" class="ac" stroke-width="1.5" rx="8"/><text x="395.0" y="223.0" class="t" text-anchor="middle">acetyl-CoA</text><text x="270" y="282" class="t sm" text-anchor="middle">pyruvate dehydrogenase complex</text>
+</svg>

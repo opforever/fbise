@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -5.04 582.4 94.08" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 4.3: the solution set of x ≥ 6 .">
+<title>Figure 4.3: the solution set of x ≥ 6 .</title>
+<desc>Number line from 5 to 11 with a closed circle at 6 and a ray to the right.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="m10u04-e2-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="m10u04-e2-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3.4" markerHeight="3.4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="12" y1="52" x2="508" y2="52" stroke="currentColor" stroke-width="1.5" marker-start="url(#m10u04-e2-a)" marker-end="url(#m10u04-e2-a)"/><line x1="36" y1="48" x2="36" y2="56" stroke="currentColor" stroke-width="1"/><text x="36" y="72" class="t sm" text-anchor="middle">5</text><line x1="110.67" y1="48" x2="110.67" y2="56" stroke="currentColor" stroke-width="1"/><text x="110.67" y="72" class="t sm" text-anchor="middle">6</text><line x1="185.33" y1="48" x2="185.33" y2="56" stroke="currentColor" stroke-width="1"/><text x="185.33" y="72" class="t sm" text-anchor="middle">7</text><line x1="260" y1="48" x2="260" y2="56" stroke="currentColor" stroke-width="1"/><text x="260" y="72" class="t sm" text-anchor="middle">8</text><line x1="334.67" y1="48" x2="334.67" y2="56" stroke="currentColor" stroke-width="1"/><text x="334.67" y="72" class="t sm" text-anchor="middle">9</text><line x1="409.33" y1="48" x2="409.33" y2="56" stroke="currentColor" stroke-width="1"/><text x="409.33" y="72" class="t sm" text-anchor="middle">10</text><line x1="484" y1="48" x2="484" y2="56" stroke="currentColor" stroke-width="1"/><text x="484" y="72" class="t sm" text-anchor="middle">11</text><line x1="110.67" y1="52" x2="508" y2="52" class="ac" stroke-width="2.5" marker-end="url(#m10u04-e2-b)"/><circle cx="110.67" cy="52" r="4.5" class="acf"/><text x="297.33" y="24" class="t ac" text-anchor="middle">x≥6</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -19.2 537.6 358.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Surveillance and detection in a loop: detection starts the response, and monitoring continues afterwards.">
+<title>Surveillance and detection in a loop: detection starts the response, and monitoring continues afterwards.</title>
+<desc>Four stages in a loop: surveillance, detection, identification and response, with a return arrow from response to surveillance.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u14-long-q8-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="50" y="16" width="340" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="220.0" y="38.0" class="t" text-anchor="middle">Surveillance</text><text x="220.0" y="56.0" class="t sm" text-anchor="middle">monitor outbreaks and unusual patterns</text><rect x="50" y="94" width="340" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="2.5" class="ac"/><text x="220.0" y="116.0" class="t" text-anchor="middle">Detection</text><text x="220.0" y="134.0" class="t sm" text-anchor="middle">biosensors detect agents in the environment</text><rect x="50" y="172" width="340" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="220.0" y="194.0" class="t" text-anchor="middle">Identification</text><text x="220.0" y="212.0" class="t sm" text-anchor="middle">pinpoint the pathogen causing the threat</text><rect x="50" y="250" width="340" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="220.0" y="272.0" class="t" text-anchor="middle">Response</text><text x="220.0" y="290.0" class="t sm" text-anchor="middle">quarantine, vaccination, sanitation, containment</text><line x1="220" y1="70" x2="220" y2="92" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-long-q8-arr)"/><line x1="220" y1="148" x2="220" y2="170" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-long-q8-arr)"/><line x1="220" y1="226" x2="220" y2="248" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-long-q8-arr)"/><path d="M390,276 H440 V42 H392" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-long-q8-arr)"/>
+</svg>

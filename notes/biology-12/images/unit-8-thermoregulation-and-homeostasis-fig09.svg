@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -28.2 604.8 526.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 8.5: Negative feedback flowsheet. The dashed arrow is the return to homeostasis.">
+<title>Figure 8.5: Negative feedback flowsheet. The dashed arrow is the return to homeostasis.</title>
+<desc>Flow chart: stimulus, receptors sending input, control centre giving output, effectors, response that alters the controlled condition, with a dashed arrow returning to the start.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u08-flow-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b12u08-flow-ara" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="20" y="14" width="230" height="70" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="32" y="34" class="t" text-anchor="start">Stimulus</text><text x="32" y="51" class="t sm" text-anchor="start">Some stimulus disrupts</text><text x="32" y="65" class="t sm" text-anchor="start">homeostasis by increasing or</text><text x="32" y="79" class="t sm" text-anchor="start">decreasing a controlled condition</text><rect x="20" y="112" width="230" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="32" y="132" class="t" text-anchor="start">Receptors</text><text x="32" y="149" class="t sm" text-anchor="start">Monitor the controlled condition</text><text x="32" y="163" class="t sm" text-anchor="start">and send input</text><rect x="20" y="210" width="230" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="32" y="230" class="t" text-anchor="start">Control centre</text><text x="32" y="247" class="t sm" text-anchor="start">Receives the input and provides</text><text x="32" y="261" class="t sm" text-anchor="start">output</text><rect x="20" y="308" width="230" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="32" y="328" class="t" text-anchor="start">Effectors</text><text x="32" y="345" class="t sm" text-anchor="start">Bring about a change</text><text x="32" y="359" class="t sm" text-anchor="start"></text><rect x="20" y="406" width="230" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="32" y="426" class="t" text-anchor="start">Response</text><text x="32" y="443" class="t sm" text-anchor="start">Alters the controlled condition</text><text x="32" y="457" class="t sm" text-anchor="start"></text><line x1="135" y1="84" x2="135" y2="112" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u08-flow-ar)"/><line x1="135" y1="168" x2="135" y2="210" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u08-flow-ar)"/><line x1="135" y1="266" x2="135" y2="308" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u08-flow-ar)"/><line x1="135" y1="364" x2="135" y2="406" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u08-flow-ar)"/><text x="143" y="100" class="t sm" text-anchor="start">Controlled condition</text><text x="143" y="184" class="t sm" text-anchor="start">Input: nerve impulses</text><text x="143" y="198" class="t sm" text-anchor="start">or chemical signals</text><text x="143" y="282" class="t sm" text-anchor="start">Output: nerve impulses</text><text x="143" y="296" class="t sm" text-anchor="start">or chemical signals</text><path d="M250,434 H282 V49 H252" fill="none" class="ac" stroke-width="1.5" marker-end="url(#b12u08-flow-ara)" stroke-dasharray="4 4"/><text x="300" y="200" class="t sm" text-anchor="start">There is a return to homeostasis</text><text x="300" y="215" class="t sm" text-anchor="start">when the response brings the</text><text x="300" y="230" class="t sm" text-anchor="start">controlled condition back to</text><text x="300" y="245" class="t sm" text-anchor="start">normal.</text>
+</svg>

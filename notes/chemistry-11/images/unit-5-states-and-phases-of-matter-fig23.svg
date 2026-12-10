@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12.48 582.4 232.96" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The molecule inside a liquid is pulled equally in all directions, but a molecule at the surface has no neighbours above it and feels a net pull inward.">
+<title>The molecule inside a liquid is pulled equally in all directions, but a molecule at the surface has no neighbours above it and feels a net pull inward.</title>
+<desc>A liquid with two molecules. The molecule inside has six equal arrows around it. The molecule at the surface has arrows only sideways and downward, and a longer arrow showing the net inward pull.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="pp25D-q2vOR-c11u05-st-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="pp25D-q2vOR-c11u05-st-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="20" y="70" width="480" height="110" class="soft"/><line x1="20" y1="70" x2="500" y2="70" stroke="currentColor" stroke-width="1.5"/><circle cx="130" cy="140" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="141.0" y1="140.0" x2="164.0" y2="140.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#pp25D-q2vOR-c11u05-st-a)"/><line x1="135.5" y1="149.5" x2="147.0" y2="169.4" stroke="currentColor" stroke-width="1.5" marker-end="url(#pp25D-q2vOR-c11u05-st-a)"/><line x1="124.5" y1="149.5" x2="113.0" y2="169.4" stroke="currentColor" stroke-width="1.5" marker-end="url(#pp25D-q2vOR-c11u05-st-a)"/><line x1="119.0" y1="140.0" x2="96.0" y2="140.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#pp25D-q2vOR-c11u05-st-a)"/><line x1="124.5" y1="130.5" x2="113.0" y2="110.6" stroke="currentColor" stroke-width="1.5" marker-end="url(#pp25D-q2vOR-c11u05-st-a)"/><line x1="135.5" y1="130.5" x2="147.0" y2="110.6" stroke="currentColor" stroke-width="1.5" marker-end="url(#pp25D-q2vOR-c11u05-st-a)"/><text x="130" y="196" class="t sm" text-anchor="middle">inside: pulled equally in all directions</text><circle cx="370" cy="70" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="381.0" y1="70.0" x2="404.0" y2="70.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#pp25D-q2vOR-c11u05-st-a)"/><line x1="375.5" y1="79.5" x2="387.0" y2="99.4" stroke="currentColor" stroke-width="1.5" marker-end="url(#pp25D-q2vOR-c11u05-st-a)"/><line x1="364.5" y1="79.5" x2="353.0" y2="99.4" stroke="currentColor" stroke-width="1.5" marker-end="url(#pp25D-q2vOR-c11u05-st-a)"/><line x1="359.0" y1="70.0" x2="336.0" y2="70.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#pp25D-q2vOR-c11u05-st-a)"/><line x1="440" y1="70" x2="440" y2="128" class="ac" stroke-width="1.5" marker-end="url(#pp25D-q2vOR-c11u05-st-b)"/><text x="448" y="100" class="t ac">net inward pull</text><text x="370" y="196" class="t sm" text-anchor="middle">at the surface: no molecules above</text><text x="30" y="60" class="t mu">air</text>
+</svg>

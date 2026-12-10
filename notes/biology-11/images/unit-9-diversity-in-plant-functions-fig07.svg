@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -8.4 604.8 156.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The water potential gradient from the soil to the atmosphere. Water moves in the direction of falling water potential.">
+<title>The water potential gradient from the soil to the atmosphere. Water moves in the direction of falling water potential.</title>
+<desc>A row of five boxes, soil, root, stem, leaf and atmosphere, joined by arrows, with water potential falling from left to right.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u09-grad-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b11u09-grad-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="12" y="40" width="84" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="54" y="61" class="t" text-anchor="middle">Soil</text><line x1="99" y1="57" x2="117" y2="57" class="ac" stroke-width="1.5" marker-end="url(#b11u09-grad-a)"/><rect x="120" y="40" width="84" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="162" y="61" class="t" text-anchor="middle">Root</text><line x1="207" y1="57" x2="225" y2="57" class="ac" stroke-width="1.5" marker-end="url(#b11u09-grad-a)"/><rect x="228" y="40" width="84" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270" y="61" class="t" text-anchor="middle">Stem</text><line x1="315" y1="57" x2="333" y2="57" class="ac" stroke-width="1.5" marker-end="url(#b11u09-grad-a)"/><rect x="336" y="40" width="84" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="378" y="61" class="t" text-anchor="middle">Leaf</text><line x1="423" y1="57" x2="441" y2="57" class="ac" stroke-width="1.5" marker-end="url(#b11u09-grad-a)"/><rect x="444" y="40" width="84" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="486" y="61" class="t" text-anchor="middle">Atmosphere</text><text x="12" y="24" class="t mu" text-anchor="start">Higher Ψw</text><text x="528" y="24" class="t mu" text-anchor="end">Lower Ψw (more negative)</text><line x1="12" y1="102" x2="528" y2="102" class="" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u09-grad-k)"/><text x="270" y="126" class="t" text-anchor="middle">Water moves from high to low Ψw</text>
+</svg>

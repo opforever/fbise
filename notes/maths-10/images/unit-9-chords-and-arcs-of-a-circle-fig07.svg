@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 9.7: equal chords A B and C D have equal perpendicular distances O E and O F from the centre.">
+<title>Figure 9.7: equal chords A B and C D have equal perpendicular distances O E and O F from the centre.</title>
+<desc>A circle with centre O and two chords AB and CD of equal length marked with double ticks. The perpendiculars OE and OF to the chords are marked with right angles and single ticks. Dashed radii OA and OC are drawn.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<circle cx="260" cy="125" r="95" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="178" y1="173" x2="342" y2="173" stroke="currentColor" stroke-width="1.5"/>
+<line x1="168.1" y1="149" x2="284" y2="33.1" stroke="currentColor" stroke-width="1.5"/>
+<line x1="260" y1="125" x2="260" y2="173" class="ac" stroke-width="2.5"/>
+<line x1="260" y1="125" x2="226.1" y2="91.1" class="ac" stroke-width="2.5"/>
+<line x1="210" y1="168" x2="210" y2="178" stroke="currentColor" stroke-width="1.5"/>
+<line x1="215" y1="168" x2="215" y2="178" stroke="currentColor" stroke-width="1.5"/>
+<line x1="187.1" y1="122.9" x2="194.2" y2="130" stroke="currentColor" stroke-width="1.5"/>
+<line x1="190.7" y1="119.4" x2="197.7" y2="126.4" stroke="currentColor" stroke-width="1.5"/>
+<line x1="260" y1="125" x2="178" y2="173" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="260" y1="125" x2="168.1" y2="149" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<polyline points="260,164 269,164 269,173" fill="none" stroke="currentColor" stroke-width="1"/>
+<polyline points="232.4,97.4 238.8,91.1 232.4,84.7" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="178" cy="173" r="3" class="ink"/>
+<circle cx="342" cy="173" r="3" class="ink"/>
+<circle cx="168.1" cy="149" r="3" class="ink"/>
+<circle cx="284" cy="33.1" r="3" class="ink"/>
+<circle cx="260" cy="173" r="3" class="ink"/>
+<circle cx="226.1" cy="91.1" r="3" class="ink"/>
+<circle cx="260" cy="125" r="3" class="ink"/>
+<text x="170.3" y="185.1" class="t" text-anchor="end">A</text>
+<text x="349.7" y="185.1" class="t" text-anchor="start">B</text>
+<text x="158.8" y="157.3" class="t" text-anchor="end">C</text>
+<text x="287.8" y="23.1" class="t" text-anchor="middle">D</text>
+<text x="269" y="190" class="t" text-anchor="start">E</text>
+<text x="226.1" y="83.1" class="t" text-anchor="middle">F</text>
+<text x="270" y="128" class="t" text-anchor="start">O</text>
+
+</svg>

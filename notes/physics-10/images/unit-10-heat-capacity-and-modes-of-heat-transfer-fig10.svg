@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -16.56 604.8 309.12" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.10: Formation of a convection current. Water heated at the bottom rises through the middle of the beaker carrying the dye, spreads out at the top and sinks down the sides.">
+<title>Figure 10.10: Formation of a convection current. Water heated at the bottom rises through the middle of the beaker carrying the dye, spreads out at the top and sinks down the sides.</title>
+<desc>A beaker of water heated by a flame under its centre, with a crystal at the bottom centre. Arrows show water rising up the middle, moving outward at the top, sinking down both sides and returning along the bottom.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u10-kmno4-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="151" y="74" width="238" height="146" class="soft" stroke-width="0" stroke-width="0"/><line x1="150" y1="50" x2="150" y2="220" stroke="currentColor" stroke-width="1.5"/><line x1="390" y1="50" x2="390" y2="220" stroke="currentColor" stroke-width="1.5"/><line x1="150" y1="220" x2="390" y2="220" stroke="currentColor" stroke-width="1.5"/><circle cx="270" cy="208" r="4" class="ink"/><text x="250" y="240" class="t sm mu" text-anchor="end">crystal of potassium permanganate</text><path d="M270,246 C262,236 266,230 270,222 C276,230 278,236 270,246" class="ac" fill="none" stroke-width="1.5"/><path d="M270,200 L270,110" class="ac" fill="none" stroke-width="1.5" marker-end="url(#p10u10-kmno4-ac)"/><path d="M270,100 L270,94 Q270,80 284,80 L332,80" class="ac" fill="none" stroke-width="1.5" marker-end="url(#p10u10-kmno4-ac)"/><path d="M342,80 L352,80 Q366,80 366,94 L366,164" class="ac" fill="none" stroke-width="1.5" marker-end="url(#p10u10-kmno4-ac)"/><path d="M366,174 L366,186 Q366,200 352,200 L304,200" class="ac" fill="none" stroke-width="1.5" marker-end="url(#p10u10-kmno4-ac)"/><path d="M270,200 L270,110" class="ac" fill="none" stroke-width="1.5" marker-end="url(#p10u10-kmno4-ac)"/><path d="M270,100 L270,94 Q270,80 256,80 L208,80" class="ac" fill="none" stroke-width="1.5" marker-end="url(#p10u10-kmno4-ac)"/><path d="M198,80 L188,80 Q174,80 174,94 L174,164" class="ac" fill="none" stroke-width="1.5" marker-end="url(#p10u10-kmno4-ac)"/><path d="M174,174 L174,186 Q174,200 188,200 L236,200" class="ac" fill="none" stroke-width="1.5" marker-end="url(#p10u10-kmno4-ac)"/><text x="144" y="140" class="t sm" text-anchor="end">cold water sinks</text><text x="396" y="140" class="t sm">cold water sinks</text><text x="270" y="40" class="t ac" text-anchor="middle">hot water rises in the middle</text>
+</svg>

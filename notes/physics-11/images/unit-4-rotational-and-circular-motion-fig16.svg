@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15 604.8 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 4.12: moment of inertia. A single mass m at distance r from the axis has I=mr^{2} ; a rigid object is divided into small masses m_1,m_2,\dots,m_n at distances r_1,r_2,\dots,r_n and I=\sum m_ir_i^{2} .">
+<title>Figure 4.12: moment of inertia. A single mass m at distance r from the axis has I=mr^{2} ; a rigid object is divided into small masses m_1,m_2,\dots,m_n at distances r_1,r_2,\dots,r_n and I=\sum m_ir_i^{2} .</title>
+<desc>A single mass at distance r from a vertical axis and a rigid plate divided into small masses at distances r1, r2 from the axis</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u04-mi-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="110" y="22" class="t" text-anchor="middle">single mass</text><line x1="110" y1="34" x2="110" y2="226" class="mu" stroke-width="1" stroke-dasharray="5 4"/><text x="122" y="40" class="t mu">axis</text><line x1="110" y1="130" x2="230" y2="130" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u04-mi-a)"/><text x="168" y="148" class="t" font-style="italic">r</text><circle cx="236" cy="130" r="9" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="236" y="114" class="t" text-anchor="middle" font-style="italic">m</text><text x="110" y="212" class="t ac" text-anchor="middle">I = mr²</text><text x="400" y="22" class="t" text-anchor="middle">rigid object</text><ellipse cx="400" cy="140" rx="120" ry="34" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="400" y1="34" x2="400" y2="226" class="mu" stroke-width="1" stroke-dasharray="5 4"/><line x1="400" y1="140" x2="334" y2="150" stroke="currentColor" stroke-width="1" marker-end="url(#p11u04-mi-a)"/><circle cx="336" cy="150" r="4" class="ink"/><text x="322" y="136" class="t" font-style="italic">m<tspan dy="3" font-size="11">n</tspan></text><line x1="400" y1="140" x2="486" y2="128" stroke="currentColor" stroke-width="1" marker-end="url(#p11u04-mi-a)"/><circle cx="488" cy="128" r="4" class="ink"/><text x="478" y="146" class="t" font-style="italic">m<tspan dy="3" font-size="11">1</tspan></text><line x1="400" y1="140" x2="438" y2="155" stroke="currentColor" stroke-width="1" marker-end="url(#p11u04-mi-a)"/><circle cx="440" cy="156" r="4" class="ink"/><text x="446" y="166" class="t" font-style="italic">m<tspan dy="3" font-size="11">2</tspan></text><text x="440" y="122" class="t" font-style="italic">r<tspan dy="3" font-size="11">1</tspan></text><text x="404" y="164" class="t" font-style="italic">r<tspan dy="3" font-size="11">2</tspan></text><text x="400" y="212" class="t ac" text-anchor="middle">I = Σ m<tspan dy="3" font-size="11">i</tspan>r<tspan dy="3" font-size="11">i</tspan><tspan dy="-3">²</tspan></text>
+</svg>

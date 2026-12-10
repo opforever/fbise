@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -18.6 582.4 347.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figures 7.8 and 7.9: the body of a multicellular alga is a branched or leaf-like thallus anchored by a holdfast (Figure 7.8 shows the brown alga Laminaria , Figure 7.9 a red alga). Drawn as a general plan; the book shows photographs.">
+<title>Figures 7.8 and 7.9: the body of a multicellular alga is a branched or leaf-like thallus anchored by a holdfast (Figure 7.8 shows the brown alga Laminaria , Figure 7.9 a red alga). Drawn as a general plan; the book shows photographs.</title>
+<desc>Drawing of a seaweed: a stalk with leaf-like blades growing up from a holdfast attached to a rock.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u07-thallus-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="110" y="268" width="260" height="22" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M240,268 L222,252 M240,268 L240,250 M240,268 L258,252 M240,268 L212,262 M240,268 L268,262" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M240,252 C238,200 242,150 240,90" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M240,235 C220,209 185,211 168,225 C185,245 215,243 240,235 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M240,205 C260,179 295,181 312,195 C295,215 265,213 240,205 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M240,175 C220,149 185,151 168,165 C185,185 215,183 240,175 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M240,145 C260,119 295,121 312,135 C295,155 265,153 240,145 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M240,115 C220,89 185,91 168,105 C185,125 215,123 240,115 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M240,90 C230,70 232,55 240,40 C248,55 250,70 240,90 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="330" y="95" class="t ac" text-anchor="start">Thallus</text><line x1="326" y1="92" x2="300" y2="140" class="mu" stroke-width="1"/><text x="330" y="210" class="t" text-anchor="start">Stalk</text><line x1="326" y1="207" x2="244" y2="207" class="mu" stroke-width="1"/><text x="190" y="250" class="t ac" text-anchor="end">Holdfast</text><line x1="194" y1="247" x2="222" y2="254" class="mu" stroke-width="1"/><text x="380" y="282" class="t" text-anchor="start">Rock or other surface</text><line x1="376" y1="279" x2="368" y2="279" class="mu" stroke-width="1"/>
+</svg>

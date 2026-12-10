@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -22.8 604.8 425.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Born–Haber cycle for KBr (to scale, 1 px = 3.3 kJ). The accent arrow is the lattice energy, found by difference.">
+<title>Born–Haber cycle for KBr (to scale, 1 px = 3.3 kJ). The accent arrow is the lattice energy, found by difference.</title>
+<desc>A Born-Haber energy level diagram for potassium bromide. Arrows rise for sublimation of 89 kJ, ionization of 419 kJ and atomization of bromine of 112 kJ, then fall 325 kJ for electron affinity to K+ and Br- gas ions. A long accent arrow falls 688.8 kJ for the lattice energy to solid KBr, which lies 393.8 kJ below the start, shown by the formation arrow at the left.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<marker id="c11u06-kbr-i" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="c11u06-kbr-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><line x1="30" y1="226.0" x2="120" y2="226.0" stroke="currentColor" stroke-width="2.5"/><line x1="120" y1="199.3" x2="210" y2="199.3" stroke="currentColor" stroke-width="2.5"/><line x1="210" y1="73.6" x2="300" y2="73.6" stroke="currentColor" stroke-width="2.5"/><line x1="300" y1="40.0" x2="390" y2="40.0" stroke="currentColor" stroke-width="2.5"/><line x1="390" y1="137.5" x2="480" y2="137.5" stroke="currentColor" stroke-width="2.5"/><line x1="30" y1="344.1" x2="520" y2="344.1" stroke="currentColor" stroke-width="2.5"/><line x1="120" y1="226.0" x2="120" y2="202.3" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u06-kbr-i)"/><line x1="210" y1="199.3" x2="210" y2="76.6" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u06-kbr-i)"/><line x1="300" y1="73.6" x2="300" y2="43.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u06-kbr-i)"/><line x1="390" y1="40.0" x2="390" y2="134.5" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u06-kbr-i)"/><line x1="480" y1="137.5" x2="480" y2="341.1" class="ac" stroke-width="1.5" marker-end="url(#c11u06-kbr-a)"/><line x1="36" y1="226.0" x2="36" y2="341.1" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u06-kbr-i)"/><text x="84" y="244" class="t sm" text-anchor="middle">K(s)</text><text x="84" y="256" class="t sm" text-anchor="middle">+ ½Br₂(l)</text><text x="165" y="172" class="t sm" text-anchor="middle">K(g)</text><text x="165" y="184" class="t sm" text-anchor="middle">+ ½Br₂(l)</text><text x="255" y="49" class="t sm" text-anchor="middle">K⁺(g) + e⁻</text><text x="255" y="61" class="t sm" text-anchor="middle">+ ½Br₂(l)</text><text x="345" y="16" class="t sm" text-anchor="middle">K⁺(g) + e⁻</text><text x="345" y="28" class="t sm" text-anchor="middle">+ Br(g)</text><text x="435" y="113" class="t sm" text-anchor="middle">K⁺(g)</text><text x="435" y="125" class="t sm" text-anchor="middle">+ Br⁻(g)</text><text x="270" y="364.1" class="t" text-anchor="middle">KBr(s)</text><text x="128" y="214" class="t sm">sublimation</text><text x="128" y="226" class="t sm">+89 kJ</text><text x="218" y="135" class="t sm">ionization</text><text x="218" y="147" class="t sm">+419 kJ</text><text x="308" y="58" class="t sm">atomization</text><text x="308" y="70" class="t sm">+112 kJ</text><text x="398" y="62" class="t sm">electron affinity</text><text x="398" y="74" class="t sm">−325 kJ</text><text x="472" y="240" class="t sm ac" text-anchor="end">lattice energy</text><text x="472" y="252" class="t sm ac" text-anchor="end">−688.8 kJ</text><text x="44" y="290" class="t sm">formation</text><text x="44" y="302" class="t sm">−393.8 kJ</text>
+</svg>

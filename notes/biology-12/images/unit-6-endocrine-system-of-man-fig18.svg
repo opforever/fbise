@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -14.4 627.2 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The two kinds of feedback loop. In negative feedback the hormone reverses the change (accent) and the level returns to the set point. In positive feedback the hormone makes the change grow until an endpoint is reached.">
+<title>The two kinds of feedback loop. In negative feedback the hormone reverses the change (accent) and the level returns to the set point. In positive feedback the hormone makes the change grow until an endpoint is reached.</title>
+<desc>Two three-box loops with clockwise arrows. Negative feedback: level moves away from the set point, gland detects it and alters hormone release, hormone reverses the change, set point restored. Positive feedback: a change begins, hormone is released, the change grows stronger, until an endpoint.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u06-fb-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="12" y="20" class="t" text-anchor="start"><tspan font-weight="550">Negative feedback</tspan></text><text x="302" y="20" class="t" text-anchor="start"><tspan font-weight="550">Positive feedback</tspan></text><rect x="80" y="36" width="110" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="135" y="55.5" class="t sm" text-anchor="middle">Level moves away</text><text x="135" y="70.5" class="t sm" text-anchor="middle">from set point</text><rect x="148" y="168" width="110" height="58" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="203" y="186" class="t sm" text-anchor="middle">Gland detects</text><text x="203" y="201" class="t sm" text-anchor="middle">the change and</text><text x="203" y="216" class="t sm" text-anchor="middle">alters hormone</text><rect x="12" y="168" width="110" height="58" rx="8" fill="none" class="ac" stroke-width="1.5"/><text x="67" y="186" class="t sm" text-anchor="middle">Hormone</text><text x="67" y="201" class="t sm" text-anchor="middle">reverses</text><text x="67" y="216" class="t sm" text-anchor="middle">the change</text><line x1="165" y1="84" x2="190" y2="166" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-fb-arr)"/><line x1="146" y1="197" x2="124" y2="197" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-fb-arr)"/><line x1="67" y1="166" x2="100" y2="84" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-fb-arr)"/><text x="135" y="128" class="t sm" text-anchor="middle">set point</text><text x="135" y="142" class="t sm" text-anchor="middle">restored</text><rect x="370" y="36" width="110" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="425" y="55.5" class="t sm" text-anchor="middle">A change</text><text x="425" y="70.5" class="t sm" text-anchor="middle">begins</text><rect x="438" y="168" width="110" height="58" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="493" y="193.5" class="t sm" text-anchor="middle">Hormone is</text><text x="493" y="208.5" class="t sm" text-anchor="middle">released</text><rect x="302" y="168" width="110" height="58" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="357" y="186" class="t sm" text-anchor="middle">The change</text><text x="357" y="201" class="t sm" text-anchor="middle">grows</text><text x="357" y="216" class="t sm" text-anchor="middle">stronger</text><line x1="455" y1="84" x2="480" y2="166" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-fb-arr)"/><line x1="436" y1="197" x2="414" y2="197" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-fb-arr)"/><line x1="357" y1="166" x2="390" y2="84" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-fb-arr)"/><text x="425" y="128" class="t sm" text-anchor="middle">until an</text><text x="425" y="142" class="t sm" text-anchor="middle">endpoint</text>
+</svg>

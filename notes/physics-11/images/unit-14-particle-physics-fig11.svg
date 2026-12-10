@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -16.2 582.4 302.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 14.9: Composition of the anti-proton and the anti-neutron (lower row), compared with the proton and the neutron.">
+<title>Figure 14.9: Composition of the anti-proton and the anti-neutron (lower row), compared with the proton and the neutron.</title>
+<desc>Four circles: proton with quarks u u d, neutron with d d u, antiproton with anti-quarks u-bar u-bar d-bar and antineutron with d-bar d-bar u-bar.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="130" cy="70" r="46" fill="none" class="mu" stroke-width="1"/><circle cx="116" cy="58" r="12" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="116" y="62" class="t" text-anchor="middle">u</text><circle cx="144" cy="58" r="12" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="144" y="62" class="t" text-anchor="middle">u</text><circle cx="130" cy="86" r="12" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="130" y="90" class="t" text-anchor="middle">d</text><text x="130" y="132" class="t" text-anchor="middle">Proton</text><circle cx="390" cy="70" r="46" fill="none" class="mu" stroke-width="1"/><circle cx="376" cy="58" r="12" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="376" y="62" class="t" text-anchor="middle">d</text><circle cx="404" cy="58" r="12" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="404" y="62" class="t" text-anchor="middle">d</text><circle cx="390" cy="86" r="12" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="390" y="90" class="t" text-anchor="middle">u</text><text x="390" y="132" class="t" text-anchor="middle">Neutron</text><circle cx="130" cy="190" r="46" fill="none" class="ac" stroke-width="1"/><circle cx="116" cy="178" r="12" class="soft ac" stroke-width="1.5"/><text x="116" y="182" class="t ac" text-anchor="middle">ū</text><circle cx="144" cy="178" r="12" class="soft ac" stroke-width="1.5"/><text x="144" y="182" class="t ac" text-anchor="middle">ū</text><circle cx="130" cy="206" r="12" class="soft ac" stroke-width="1.5"/><text x="130" y="210" class="t ac" text-anchor="middle">d̄</text><text x="130" y="252" class="t ac" text-anchor="middle">Antiproton</text><circle cx="390" cy="190" r="46" fill="none" class="ac" stroke-width="1"/><circle cx="376" cy="178" r="12" class="soft ac" stroke-width="1.5"/><text x="376" y="182" class="t ac" text-anchor="middle">d̄</text><circle cx="404" cy="178" r="12" class="soft ac" stroke-width="1.5"/><text x="404" y="182" class="t ac" text-anchor="middle">d̄</text><circle cx="390" cy="206" r="12" class="soft ac" stroke-width="1.5"/><text x="390" y="210" class="t ac" text-anchor="middle">ū</text><text x="390" y="252" class="t ac" text-anchor="middle">Antineutron</text>
+</svg>

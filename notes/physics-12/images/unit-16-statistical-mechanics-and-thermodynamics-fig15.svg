@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -16.8 582.4 313.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ten fermions must stack up the energy levels two at a time. Ten bosons cooled close to absolute zero can all drop into the lowest state together, forming a Bose-Einstein condensate.">
+<title>Ten fermions must stack up the energy levels two at a time. Ten bosons cooled close to absolute zero can all drop into the lowest state together, forming a Bose-Einstein condensate.</title>
+<desc>Two energy-level ladders. The left one, fermions, has five levels each holding one up arrow and one down arrow. The right one, bosons close to absolute zero, has all ten particles drawn as dots on the lowest level.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="u16-lq7b-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<text x="40" y="30" class="t" font-weight="550">Fermions (for example electrons)</text>
+<text x="40" y="48" class="t sm mu">obey the Pauli exclusion principle</text>
+<text x="300" y="30" class="t" font-weight="550">Bosons close to absolute zero</text>
+<text x="300" y="48" class="t sm mu">no exclusion: they can share a state</text>
+<line x1="40" y1="228" x2="40" y2="74" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq7b-a)"/><text x="26" y="76" class="t">E</text><line x1="60" y1="214" x2="210" y2="214" class="mu" stroke-width="1.5"/><line x1="60" y1="184" x2="210" y2="184" class="mu" stroke-width="1.5"/><line x1="60" y1="154" x2="210" y2="154" class="mu" stroke-width="1.5"/><line x1="60" y1="124" x2="210" y2="124" class="mu" stroke-width="1.5"/><line x1="60" y1="94" x2="210" y2="94" class="mu" stroke-width="1.5"/><line x1="300" y1="228" x2="300" y2="74" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq7b-a)"/><text x="286" y="76" class="t">E</text><line x1="320" y1="214" x2="470" y2="214" class="mu" stroke-width="1.5"/><line x1="320" y1="184" x2="470" y2="184" class="mu" stroke-width="1.5"/><line x1="320" y1="154" x2="470" y2="154" class="mu" stroke-width="1.5"/><line x1="320" y1="124" x2="470" y2="124" class="mu" stroke-width="1.5"/><line x1="320" y1="94" x2="470" y2="94" class="mu" stroke-width="1.5"/><line x1="127" y1="212" x2="127" y2="196" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq7b-a)"/><line x1="139" y1="196" x2="139" y2="212" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq7b-a)"/><line x1="127" y1="182" x2="127" y2="166" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq7b-a)"/><line x1="139" y1="166" x2="139" y2="182" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq7b-a)"/><line x1="127" y1="152" x2="127" y2="136" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq7b-a)"/><line x1="139" y1="136" x2="139" y2="152" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq7b-a)"/><line x1="127" y1="122" x2="127" y2="106" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq7b-a)"/><line x1="139" y1="106" x2="139" y2="122" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq7b-a)"/><line x1="127" y1="92" x2="127" y2="76" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq7b-a)"/><line x1="139" y1="76" x2="139" y2="92" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq7b-a)"/><path d="M325.5,207a5.5,5.5 0 1,0 11,0a5.5,5.5 0 1,0 -11,0M339.5,207a5.5,5.5 0 1,0 11,0a5.5,5.5 0 1,0 -11,0M353.5,207a5.5,5.5 0 1,0 11,0a5.5,5.5 0 1,0 -11,0M367.5,207a5.5,5.5 0 1,0 11,0a5.5,5.5 0 1,0 -11,0M381.5,207a5.5,5.5 0 1,0 11,0a5.5,5.5 0 1,0 -11,0M395.5,207a5.5,5.5 0 1,0 11,0a5.5,5.5 0 1,0 -11,0M409.5,207a5.5,5.5 0 1,0 11,0a5.5,5.5 0 1,0 -11,0M423.5,207a5.5,5.5 0 1,0 11,0a5.5,5.5 0 1,0 -11,0M437.5,207a5.5,5.5 0 1,0 11,0a5.5,5.5 0 1,0 -11,0M451.5,207a5.5,5.5 0 1,0 11,0a5.5,5.5 0 1,0 -11,0" class="acf"/>
+<text x="44" y="252" class="t sm">at most 2 per level: they stack up</text>
+<text x="44" y="268" class="t sm mu">(degenerate matter)</text>
+<text x="300" y="252" class="t sm">all 10 in the lowest state</text>
+<text x="300" y="268" class="t sm mu">(Bose-Einstein condensate)</text>
+
+</svg>

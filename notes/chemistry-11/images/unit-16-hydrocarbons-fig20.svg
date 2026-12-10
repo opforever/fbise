@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12 582.4 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Geometric isomers of pent-2-ene. The groups that decide the name (CH₃ and C₂H₅, accent) are on the same side in the cis isomer and on opposite sides in the trans isomer.">
+<title>Geometric isomers of pent-2-ene. The groups that decide the name (CH₃ and C₂H₅, accent) are on the same side in the cis isomer and on opposite sides in the trans isomer.</title>
+<desc>Two drawings of a double bond. In the cis drawing CH3 and C2H5 both point up. In the trans drawing CH3 points up on the left and C2H5 points down on the right.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="110" y1="97" x2="150" y2="97" stroke="currentColor" stroke-width="1.5"/><line x1="110" y1="103" x2="150" y2="103" stroke="currentColor" stroke-width="1.5"/><line x1="110" y1="100" x2="90" y2="70" stroke="currentColor" stroke-width="1.5"/><line x1="110" y1="100" x2="90" y2="130" stroke="currentColor" stroke-width="1.5"/><line x1="150" y1="100" x2="170" y2="70" stroke="currentColor" stroke-width="1.5"/><line x1="150" y1="100" x2="170" y2="130" stroke="currentColor" stroke-width="1.5"/><text class="t ac" x="84" y="70" text-anchor="end">CH₃</text><text class="t" x="84" y="134" text-anchor="end">H</text><text class="t ac" x="176" y="70">C₂H₅</text><text class="t" x="176" y="134">H</text><line x1="370" y1="97" x2="410" y2="97" stroke="currentColor" stroke-width="1.5"/><line x1="370" y1="103" x2="410" y2="103" stroke="currentColor" stroke-width="1.5"/><line x1="370" y1="100" x2="350" y2="70" stroke="currentColor" stroke-width="1.5"/><line x1="370" y1="100" x2="350" y2="130" stroke="currentColor" stroke-width="1.5"/><line x1="410" y1="100" x2="430" y2="70" stroke="currentColor" stroke-width="1.5"/><line x1="410" y1="100" x2="430" y2="130" stroke="currentColor" stroke-width="1.5"/><text class="t ac" x="344" y="70" text-anchor="end">CH₃</text><text class="t" x="344" y="134" text-anchor="end">H</text><text class="t" x="436" y="70">H</text><text class="t ac" x="436" y="134">C₂H₅</text>
+<text class="t" x="130" y="176" text-anchor="middle" font-weight="550">cis-pent-2-ene</text>
+<text class="t" x="390" y="176" text-anchor="middle" font-weight="550">trans-pent-2-ene</text>
+<text class="t sm mu" x="130" y="194" text-anchor="middle">alkyl groups on the same side</text>
+<text class="t sm mu" x="390" y="194" text-anchor="middle">alkyl groups on opposite sides</text>
+</svg>

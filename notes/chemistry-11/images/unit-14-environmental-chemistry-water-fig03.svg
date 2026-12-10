@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15 604.8 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Raw water treatment at a municipal plant: groundwater is dosed, coagulated, filtered and chlorinated before it is stored. Simplified from the book&#x27;s plant diagram.">
+<title>Raw water treatment at a municipal plant: groundwater is dosed, coagulated, filtered and chlorinated before it is stored. Simplified from the book&#x27;s plant diagram.</title>
+<desc>Flow diagram. Groundwater intake pumps feed coagulation (sulphuric acid, ferric sulphate and polymer added), then 16 multimedia filters, then chlorination (NaOCl, and lime to raise pH to 7.8), then booster pumps to the storage tank. A dashed backwash line runs from the filters to a lamella clarifier and a filter press.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u14-raw-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="40" y="100" width="64" height="54" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="72" y="178" class="t" text-anchor="middle">Groundwater</text><text x="72" y="194" class="t" text-anchor="middle">intake pumps</text><path d="M104,127 L140,127" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u14-raw-arr)"/><rect x="140" y="100" width="110" height="54" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="195.0" y="131.0" class="t" text-anchor="middle">Coagulation</text><path d="M250,127 L290,127" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u14-raw-arr)"/><rect x="290" y="100" width="100" height="54" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="340.0" y="124.0" class="t sm" text-anchor="middle">16 multimedia</text><text x="340.0" y="138.0" class="t sm" text-anchor="middle">filters</text><path d="M390,127 L420,127" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u14-raw-arr)"/><rect x="420" y="100" width="100" height="54" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="470.0" y="131.0" class="t" text-anchor="middle">Chlorination</text><text x="195" y="30" class="t sm" text-anchor="middle">Sulphuric acid to lower pH</text><text x="195" y="45" class="t sm" text-anchor="middle">Ferric sulphate (coagulant)</text><text x="195" y="60" class="t sm" text-anchor="middle">Polymer addition</text><path d="M195,68 L195,98" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#c11u14-raw-arr)"/><text x="470" y="30" class="t sm" text-anchor="middle">NaOCl (chlorine source)</text><text x="470" y="45" class="t sm" text-anchor="middle">Lime to raise pH to 7.8</text><path d="M470,56 L470,98" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#c11u14-raw-arr)"/><path d="M470,154 L470,184" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u14-raw-arr)"/><text x="470" y="200" class="t sm" text-anchor="middle">Booster pumps convey</text><text x="470" y="214" class="t sm" text-anchor="middle">water to storage tank</text><path d="M340,154 L340,186" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#c11u14-raw-arr)"/><rect x="280" y="186" width="120" height="34" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="340.0" y="207.0" class="t sm" text-anchor="middle">Lamella clarifier</text><path d="M280,203 L244,203" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#c11u14-raw-arr)"/><rect x="124" y="186" width="120" height="34" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="184.0" y="207.0" class="t sm" text-anchor="middle">Filter press</text><text x="300" y="240" class="t sm" text-anchor="middle">Backwash water dewatering</text>
+</svg>

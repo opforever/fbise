@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Osmotic adjustment in a halophyte cell: salt ions are stored in the vacuole, and compatible solutes are kept in the cytoplasm.">
+<title>Osmotic adjustment in a halophyte cell: salt ions are stored in the vacuole, and compatible solutes are kept in the cytoplasm.</title>
+<desc>Plant cell with a large vacuole storing sodium and chloride ions, and a cytoplasm labelled with glycine and sorbitol as compatible solutes. An arrow shows salt entering from the soil.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u09-l12-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="110" y="30" width="230" height="170" rx="18" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="225" y="22" class="t sm" text-anchor="middle">cell wall and membrane</text><ellipse cx="225" cy="118" rx="80" ry="56" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="225" y="116" class="t" text-anchor="middle">vacuole</text><text x="225" y="134" class="t sm" text-anchor="middle">Na⁺ and Cl⁻ stored</text><text x="225" y="218" class="t sm" text-anchor="middle">cytoplasm: glycine, sorbitol</text><text x="225" y="232" class="t sm" text-anchor="middle">(compatible solutes)</text><line x1="10" y1="80" x2="108" y2="80" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u09-l12-arr)"/><text x="10" y="70" class="t sm">salt from soil</text><line x1="340" y1="110" x2="356" y2="100" class="mu" stroke-width="1"/><text x="360" y="96" class="t sm">ions are kept</text><text x="360" y="110" class="t sm">out of the cytoplasm</text><line x1="340" y1="214" x2="356" y2="212" class="mu" stroke-width="1"/><text x="360" y="216" class="t sm">organic solutes</text><text x="360" y="230" class="t sm">balance water potential</text>
+</svg>

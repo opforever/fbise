@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.7: the small circle (centre C , radius 1 cm ) touches the large circle (centre A , radius 3.5 cm ) internally at B . The distance of the centres is A C = A B − C B = 2.5 cm .">
+<title>Figure 10.7: the small circle (centre C , radius 1 cm ) touches the large circle (centre A , radius 3.5 cm ) internally at B . The distance of the centres is A C = A B − C B = 2.5 cm .</title>
+<desc>A large circle with centre A and a small circle inside it with centre C touching the large circle at B on the right. The line AB passes through C. AC is marked 2.5 cm.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<circle cx="240" cy="125" r="91" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="305" cy="125" r="26" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="240" y1="125" x2="331" y2="125" class="ac" stroke-width="1.5"/>
+<circle cx="240" cy="125" r="3" class="ink"/>
+<circle cx="331" cy="125" r="3" class="ink"/>
+<circle cx="305" cy="125" r="3" class="ink"/>
+<text x="240" y="115.5" class="t" text-anchor="middle">A</text>
+<text x="305" y="144.5" class="t" text-anchor="middle">C</text>
+<text x="341" y="129.5" class="t" text-anchor="start">B</text>
+<text x="258" y="143" class="t sm" text-anchor="middle">2.5 cm</text>
+
+</svg>

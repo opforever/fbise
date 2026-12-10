@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -10.8 582.4 201.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 18.18: AND gate. (a) switch depiction; (b) circuit symbol.">
+<title>Figure 18.18: AND gate. (a) switch depiction; (b) circuit symbol.</title>
+<desc>(a) A battery, two switches A and B in series and a lamp. (b) The AND gate symbol with inputs A and B and output X = A dot B.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="20" y="168" class="t" font-weight="550">(a) switch circuit</text><text x="300" y="168" class="t" font-weight="550">(b) circuit symbol</text><polyline points="30,88 30,45 70,45" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="70" cy="45" r="2.5" class="ink"/><circle cx="100" cy="45" r="2.5" class="ink"/><line x1="70" y1="45" x2="98" y2="32" stroke="currentColor" stroke-width="1.5"/><polyline points="100,45 130,45" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="130" cy="45" r="2.5" class="ink"/><circle cx="160" cy="45" r="2.5" class="ink"/><line x1="130" y1="45" x2="158" y2="32" stroke="currentColor" stroke-width="1.5"/><polyline points="160,45 200,45 200,83" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="200" cy="95" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="191.5" y1="86.5" x2="208.5" y2="103.5" stroke="currentColor" stroke-width="1.5"/><line x1="191.5" y1="103.5" x2="208.5" y2="86.5" stroke="currentColor" stroke-width="1.5"/><polyline points="200,107 200,145 30,145 30,98" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="17" y1="92" x2="43" y2="92" stroke="currentColor" stroke-width="1.5"/><line x1="23" y1="98" x2="37" y2="98" stroke="currentColor" stroke-width="2.5"/><text x="49" y="89" class="t sm">+</text><text x="49" y="109" class="t sm">−</text><text x="85" y="26" class="t" text-anchor="middle">A</text><text x="145" y="26" class="t" text-anchor="middle">B</text><text x="180" y="100" class="t sm mu" text-anchor="end">lamp</text><path d="M380,62 H418 A22,22 0 0 1 418,106 H380 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="358" y1="75.2" x2="380" y2="75.2" stroke="currentColor" stroke-width="1.5"/><line x1="358" y1="92.8" x2="380" y2="92.8" stroke="currentColor" stroke-width="1.5"/><line x1="440" y1="84" x2="462" y2="84" stroke="currentColor" stroke-width="1.5"/><text x="352" y="79.2" class="t" text-anchor="end">A</text><text x="352" y="96.8" class="t" text-anchor="end">B</text><text x="470" y="88" class="t">X = A·B</text>
+</svg>

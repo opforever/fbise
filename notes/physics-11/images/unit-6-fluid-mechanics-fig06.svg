@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -16.2 582.4 302.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 6.7: Fluid flowing through a tube of varying cross-sectional area. In the same short time \Delta t the fluid moves \Delta x_1=v_1\Delta t at the narrow end and \Delta x_2=v_2\Delta t at the wide end.">
+<title>Figure 6.7: Fluid flowing through a tube of varying cross-sectional area. In the same short time \Delta t the fluid moves \Delta x_1=v_1\Delta t at the narrow end and \Delta x_2=v_2\Delta t at the wide end.</title>
+<desc>A tube that is narrow with cross-sectional area A1 at the lower left and wider with area A2 at the upper right. A shaded slab of fluid of length delta x1 moves with speed v1 at the narrow end, and a slab of length delta x2 moves with speed v2 at the wide end.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u06-cont-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="60" y="184" width="70" height="40" class="soft"/><rect x="390" y="54" width="60" height="70" class="soft"/><path d="M40,184 L170,184 C230,184 230,54 290,54 L470,54" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M40,224 L170,224 C230,224 230,124 290,124 L470,124" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="40" y1="184" x2="40" y2="224" stroke="currentColor" stroke-width="1.5"/><line x1="470" y1="54" x2="470" y2="124" stroke="currentColor" stroke-width="1.5"/><line x1="80" y1="166" x2="140" y2="166" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u06-cont-k)"/><text x="110" y="158" class="t" text-anchor="middle">v<tspan class="t sm" dy="4">1</tspan></text><line x1="340" y1="36" x2="400" y2="36" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u06-cont-k)"/><text x="370" y="28" class="t" text-anchor="middle">v<tspan class="t sm" dy="4">2</tspan></text><line x1="60" y1="238" x2="130" y2="238" class="mu" stroke-width="1"/><line x1="60" y1="242" x2="130" y2="242" stroke="currentColor" stroke-width="1.5" marker-start="url(#p11u06-cont-k)" marker-end="url(#p11u06-cont-k)"/><text x="95" y="260" class="t" text-anchor="middle">Δx<tspan class="t sm" dy="4">1</tspan></text><line x1="390" y1="142" x2="450" y2="142" stroke="currentColor" stroke-width="1.5" marker-start="url(#p11u06-cont-k)" marker-end="url(#p11u06-cont-k)"/><text x="420" y="160" class="t" text-anchor="middle">Δx<tspan class="t sm" dy="4">2</tspan></text><text x="30" y="212" class="t" text-anchor="end">A<tspan class="t sm" dy="4">1</tspan></text><text x="480" y="92" class="t">A<tspan class="t sm" dy="4">2</tspan></text>
+</svg>

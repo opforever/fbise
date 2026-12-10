@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -17.4 582.4 324.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 6.12: A tank filled with water with an orifice near the bottom. The top surface of the water comes down with almost zero speed v_1 , while the water leaves the orifice with speed v_2 . The depth of the orifice below the surface is h=h_1-h_2 .">
+<title>Figure 6.12: A tank filled with water with an orifice near the bottom. The top surface of the water comes down with almost zero speed v_1 , while the water leaves the orifice with speed v_2 . The depth of the orifice below the surface is h=h_1-h_2 .</title>
+<desc>A tank of water with its top surface at height h1 above the base and a small orifice at height h2. Water leaves the orifice sideways with speed v2 and the surface moves down with a very small speed v1. The depth of the orifice below the surface is h1 minus h2.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u06-tank-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="130" y="70" width="170" height="200" class="soft"/><path d="M130,50 L130,270 L300,270 L300,248 M300,230 L300,50" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="130" y1="70" x2="300" y2="70" class="mu" stroke-width="1" stroke-dasharray="4 3"/><path d="M300,239 Q350,236 392,276" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u06-tank-k)"/><line x1="215" y1="46" x2="215" y2="68" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u06-tank-k)"/><text x="225" y="56" class="t">v<tspan class="t sm" dy="4">1</tspan></text><text x="330" y="224" class="t">v<tspan class="t sm" dy="4">2</tspan></text><line x1="80" y1="70" x2="130" y2="70" class="mu" stroke-width="1"/><line x1="80" y1="239" x2="130" y2="239" class="mu" stroke-width="1"/><line x1="40" y1="270" x2="130" y2="270" class="mu" stroke-width="1"/><line x1="100" y1="70" x2="100" y2="239" stroke="currentColor" stroke-width="1.5" marker-start="url(#p11u06-tank-k)" marker-end="url(#p11u06-tank-k)"/><text x="92" y="160" class="t" text-anchor="end">h</text><line x1="100" y1="239" x2="100" y2="270" stroke="currentColor" stroke-width="1.5" marker-start="url(#p11u06-tank-k)" marker-end="url(#p11u06-tank-k)"/><text x="92" y="260" class="t" text-anchor="end">h<tspan class="t sm" dy="4">2</tspan></text><line x1="56" y1="70" x2="56" y2="270" stroke="currentColor" stroke-width="1.5" marker-start="url(#p11u06-tank-k)" marker-end="url(#p11u06-tank-k)"/><text x="48" y="174" class="t" text-anchor="end">h<tspan class="t sm" dy="4">1</tspan></text><text x="215" y="200" class="t" text-anchor="middle">Water</text>
+</svg>

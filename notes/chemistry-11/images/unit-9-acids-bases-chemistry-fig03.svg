@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -11.4 604.8 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure for Example 9.1: the nitrogen lone pair of NH X 3 (Lewis base) is donated to boron in BF X 3 (Lewis acid), forming a coordinate covalent bond.">
+<title>Figure for Example 9.1: the nitrogen lone pair of NH X 3 (Lewis base) is donated to boron in BF X 3 (Lewis acid), forming a coordinate covalent bond.</title>
+<desc>Lewis structures of NH3 with a lone pair on nitrogen and BF3 with six electrons on boron. A curved arrow from the nitrogen lone pair points to boron. The product H3N to BF3 has a new coordinate bond between N and B.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u09-lewis2-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="94" y="94" class="t" text-anchor="middle">N</text><text x="94" y="40" class="t" text-anchor="middle">H</text><path d="M94,48 L94,80" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="94" y="156" class="t" text-anchor="middle">H</text><path d="M94,108 L94,142" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="46" y="94" class="t" text-anchor="middle">H</text><path d="M56,90 L82,90" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="112" cy="84" r="2.5" class="ink"/><circle cx="112" cy="96" r="2.5" class="ink"/><text x="170" y="94" class="t" text-anchor="middle">+</text><text x="226" y="94" class="t" text-anchor="middle">B</text><text x="226" y="40" class="t" text-anchor="middle">F</text><path d="M226,48 L226,80" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="226" y="156" class="t" text-anchor="middle">F</text><path d="M226,108 L226,142" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="276" y="94" class="t" text-anchor="middle">F</text><path d="M236,90 L264,90" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M114,78 Q168,40 214,80" fill="none" class="ac" stroke-width="1.5" marker-end="url(#c11u09-lewis2-arr)"/><path d="M296,90 L330,90" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u09-lewis2-arr)"/><text x="394" y="94" class="t" text-anchor="middle">N</text><text x="394" y="40" class="t" text-anchor="middle">H</text><path d="M394,48 L394,80" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="394" y="156" class="t" text-anchor="middle">H</text><path d="M394,108 L394,142" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="358" y="94" class="t" text-anchor="middle">H</text><path d="M368,90 L382,90" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M406,90 L452,90" fill="none" class="ac" stroke-width="2.5"/><text x="464" y="94" class="t" text-anchor="middle">B</text><text x="464" y="40" class="t" text-anchor="middle">F</text><path d="M464,48 L464,80" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="464" y="156" class="t" text-anchor="middle">F</text><path d="M464,108 L464,142" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="512" y="94" class="t" text-anchor="middle">F</text><path d="M474,90 L500,90" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="430" y="76" class="t sm ac" text-anchor="middle">coordinate</text><text x="430" y="122" class="t sm ac" text-anchor="middle">bond</text>
+</svg>

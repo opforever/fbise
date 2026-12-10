@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -12 604.8 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3.10: Pneumonia. In pneumonia the alveoli contain fluid and blood cells and their walls are thickened by oedema (accent); the healthy alveoli are clear.">
+<title>Figure 3.10: Pneumonia. In pneumonia the alveoli contain fluid and blood cells and their walls are thickened by oedema (accent); the healthy alveoli are clear.</title>
+<desc>Two clusters of alveoli attached to a bronchiole. The pneumonia cluster has thick outlines and dots inside several alveoli; the healthy cluster has thin clear alveoli.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M286,30 L286,70 M294,30 L294,70" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="290" y1="70" x2="290" y2="82" stroke="currentColor" stroke-width="1.5"/><circle cx="270" cy="100" r="20" class="soft ac" stroke-width="2.5"/><circle cx="264" cy="96" r="3" class="acf"/><circle cx="275" cy="103" r="3" class="acf"/><circle cx="268" cy="108" r="3" class="acf"/><circle cx="310" cy="100" r="20" class="soft ac" stroke-width="2.5"/><circle cx="250" cy="134" r="20" class="soft ac" stroke-width="2.5"/><circle cx="244" cy="130" r="3" class="acf"/><circle cx="255" cy="137" r="3" class="acf"/><circle cx="248" cy="142" r="3" class="acf"/><circle cx="290" cy="134" r="20" class="soft ac" stroke-width="2.5"/><circle cx="284" cy="130" r="3" class="acf"/><circle cx="295" cy="137" r="3" class="acf"/><circle cx="288" cy="142" r="3" class="acf"/><circle cx="330" cy="134" r="20" class="soft ac" stroke-width="2.5"/><circle cx="270" cy="168" r="20" class="soft ac" stroke-width="2.5"/><circle cx="264" cy="164" r="3" class="acf"/><circle cx="275" cy="171" r="3" class="acf"/><circle cx="268" cy="176" r="3" class="acf"/><circle cx="310" cy="168" r="20" class="soft ac" stroke-width="2.5"/><circle cx="304" cy="164" r="3" class="acf"/><circle cx="315" cy="171" r="3" class="acf"/><circle cx="308" cy="176" r="3" class="acf"/><path d="M466,30 L466,70 M474,30 L474,70" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="470" y1="70" x2="470" y2="82" stroke="currentColor" stroke-width="1.5"/><circle cx="450" cy="100" r="20" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="490" cy="100" r="20" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="430" cy="134" r="20" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="470" cy="134" r="20" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="510" cy="134" r="20" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="450" cy="168" r="20" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="490" cy="168" r="20" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="290" y="16" class="t" text-anchor="middle">Pneumonia</text><text x="470" y="16" class="t" text-anchor="middle">Healthy</text><circle cx="250" cy="100" r="2" class="ink"/><line x1="250" y1="100" x2="214" y2="84" class="mu" stroke-width="1"/><text x="208" y="88" class="t" text-anchor="end">Fluid and blood cells</text><text x="208" y="100" class="t" text-anchor="end">in alveoli</text><circle cx="250" cy="134" r="2" class="ink"/><line x1="250" y1="134" x2="214" y2="150" class="mu" stroke-width="1"/><text x="208" y="154" class="t" text-anchor="end">Alveolar walls</text><text x="208" y="166" class="t" text-anchor="end">thickened by oedema</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -17.52 582.4 327.04" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Kinds of cellular respiration: glycolysis is common to all; in the absence of oxygen the pyruvate is fermented, and in its presence it enters the aerobic stages.">
+<title>Kinds of cellular respiration: glycolysis is common to all; in the absence of oxygen the pyruvate is fermented, and in its presence it enters the aerobic stages.</title>
+<desc>Flow diagram: glucose to glycolysis, then splitting into anaerobic fermentation (lactic acid or ethanol with CO2, 2 ATP) and aerobic respiration (CO2 and water, 36 or 38 ATP).</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u04-lq11-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="150" y="14" width="220" height="36" rx="8" fill="none" stroke="currentColor" stroke-width="1.5" class=""/><text x="260.0" y="37.0" class="t" text-anchor="middle">Glucose (C₆H₁₂O₆)</text><line x1="260" y1="50" x2="260" y2="76" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04-lq11-arr)"/><rect x="150" y="78" width="220" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5" class=""/><text x="260.0" y="98.0" class="t" text-anchor="middle">Glycolysis (cytoplasm)</text><text x="260.0" y="114.0" class="t sm" text-anchor="middle">2 pyruvate, 2 ATP, 2 NADH</text><line x1="200" y1="124" x2="110" y2="160" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04-lq11-arr)"/><line x1="320" y1="124" x2="410" y2="160" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04-lq11-arr)"/><text x="40" y="146" class="t sm" text-anchor="start">No oxygen</text><text x="505" y="146" class="t sm" text-anchor="end">Oxygen present</text><rect x="10" y="162" width="200" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="2.5" class="ac"/><text x="110.0" y="182.0" class="t" text-anchor="middle">Anaerobic respiration</text><text x="110.0" y="198.0" class="t sm" text-anchor="middle">fermentation, 2 ATP only</text><rect x="310" y="162" width="200" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5" class=""/><text x="410.0" y="182.0" class="t" text-anchor="middle">Aerobic respiration</text><text x="410.0" y="198.0" class="t sm" text-anchor="middle">link reaction, Krebs, ETC</text><line x1="110" y1="208" x2="60" y2="242" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04-lq11-arr)"/><line x1="110" y1="208" x2="170" y2="242" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04-lq11-arr)"/><rect x="10" y="242" width="100" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="1.5" class=""/><text x="60.0" y="265.0" class="t sm" text-anchor="middle">Lactic acid</text><rect x="120" y="242" width="110" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="1.5" class=""/><text x="175.0" y="265.0" class="t sm" text-anchor="middle">Ethanol, CO₂</text><line x1="410" y1="208" x2="410" y2="242" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04-lq11-arr)"/><rect x="310" y="242" width="200" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="1.5" class=""/><text x="410.0" y="257.0" class="t" text-anchor="middle">CO₂ and H₂O</text><text x="410.0" y="273.0" class="t sm" text-anchor="middle">36 ATP (eukaryotes), 38 (prokaryotes)</text>
+</svg>

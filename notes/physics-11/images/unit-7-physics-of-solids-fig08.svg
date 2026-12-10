@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -17.4 627.2 324.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A body centred cubic (BCC) unit cell. The eight corner atoms (dark) each belong to eight cells; the centre atom (coloured) belongs to this cell alone. Hidden edges are dashed.">
+<title>A body centred cubic (BCC) unit cell. The eight corner atoms (dark) each belong to eight cells; the centre atom (coloured) belongs to this cell alone. Hidden edges are dashed.</title>
+<desc>A cube with an atom at each of its eight corners and one atom at its centre</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs></defs><g fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="120,100 260,100 260,240 120,240"/><polyline points="120,100 180,50 320,50 260,100"/><polyline points="320,50 320,190 260,240"/></g><g fill="none" class="mu" stroke-width="1" stroke-dasharray="4 3"><polyline points="180,50 180,190 320,190"/><line x1="180" y1="190" x2="120" y2="240"/></g><g class="ink"><circle cx="120" cy="100" r="6"/><circle cx="260" cy="100" r="6"/><circle cx="260" cy="240" r="6"/><circle cx="120" cy="240" r="6"/><circle cx="180" cy="50" r="6"/><circle cx="320" cy="50" r="6"/><circle cx="320" cy="190" r="6"/><circle cx="180" cy="190" r="6"/></g><circle cx="220" cy="145" r="9" class="acf"/><line x1="326" y1="50" x2="352" y2="50" class="mu" stroke-width="1"/><text x="358" y="54" class="t">corner atom, shared by 8 cells</text><line x1="229" y1="145" x2="352" y2="145" class="mu" stroke-width="1"/><text x="358" y="149" class="t ac">body-centre atom, wholly inside</text><text x="358" y="236" class="t sm">atoms per cell = 8 × 1/8 + 1 = 2</text>
+</svg>

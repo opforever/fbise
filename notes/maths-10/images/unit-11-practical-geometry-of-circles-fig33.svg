@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-22.65 -25.824 422.8 482.048" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The path of the boat is the circle (accent) whose centre is the pivot O and whose radius is the length OB of the swing arm.">
+<title>The path of the boat is the circle (accent) whose centre is the pivot O and whose radius is the length OB of the swing arm.</title>
+<desc>A boat swing hanging from a pivot O at the top of an A-frame, with the full circle of radius OB drawn through the boat as the path.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="188.8" cy="188.8" r="158.8" fill="none" class="ac" stroke-width="2.5"/><line x1="60.2" y1="400.4" x2="188.8" y2="188.8" stroke="currentColor" stroke-width="1.5"/><line x1="317.3" y1="400.4" x2="188.8" y2="188.8" stroke="currentColor" stroke-width="1.5"/><line x1="41.3" y1="400.4" x2="336.2" y2="400.4" stroke="currentColor" stroke-width="1.5"/><line x1="188.8" y1="188.8" x2="188.8" y2="347.5" stroke="currentColor" stroke-width="1"/><path d="M168.2,334.4 A22.7,22.7 0 0 0 209.3,334.4" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="188.8" cy="188.8" r="3" class="ink"/><text x="188.8" y="179.3" class="t" text-anchor="middle">pivot O</text><text x="188.8" y="368" class="t" text-anchor="middle">boat</text><text x="180.8" y="272.6" class="t mu" text-anchor="end">r</text>
+</svg>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -15.96 627.2 297.92" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="One receptor, two outcomes: pain relief (the medical use) and euphoria (the cause of abuse and addiction).">
+<title>One receptor, two outcomes: pain relief (the medical use) and euphoria (the cause of abuse and addiction).</title>
+<desc>Flow chart: an opiate binds and activates the mu receptor, which leads to pain relief in the pain pathway and to dopamine release and euphoria in the reward centre</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs>
+<marker id="u21-op-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" class="ink"/>
+</marker>
+</defs>
+<rect x="12" y="96" width="112" height="64" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="68" y="124" class="t" text-anchor="middle">Opiate</text>
+<text x="68" y="142" class="t sm" text-anchor="middle">(mimics endorphin)</text>
+<line x1="124" y1="128" x2="150" y2="128" stroke="currentColor" stroke-width="1.5" marker-end="url(#u21-op-arr)"/>
+<rect x="152" y="96" width="112" height="64" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="208" y="120" class="t" text-anchor="middle">binds and</text>
+<text x="208" y="136" class="t" text-anchor="middle">activates</text>
+<text x="208" y="152" class="t" text-anchor="middle">μ receptor</text>
+<line x1="264" y1="118" x2="298" y2="66" stroke="currentColor" stroke-width="1.5" marker-end="url(#u21-op-arr)"/>
+<line x1="264" y1="138" x2="298" y2="198" stroke="currentColor" stroke-width="1.5" marker-end="url(#u21-op-arr)"/>
+<rect x="300" y="12" width="248" height="100" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="312" y="32" class="t">Pain pathway (spinal cord, brain)</text>
+<text x="312" y="52" class="t sm">Ca²⁺ channels close: less pain</text>
+<text x="312" y="66" class="t sm">transmitter (substance P) released</text>
+<text x="312" y="80" class="t sm">K⁺ channels open: next neuron fires less</text>
+<text x="312" y="102" class="t ac">Result: pain relief (analgesia)</text>
+<rect x="300" y="152" width="248" height="100" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="312" y="172" class="t">Reward centre of the brain</text>
+<text x="312" y="192" class="t sm">brake (GABA) on dopamine neurons</text>
+<text x="312" y="206" class="t sm">is removed: more dopamine released</text>
+<text x="312" y="220" class="t sm">repeated use: tolerance, dependence</text>
+<text x="312" y="242" class="t ac">Result: euphoria, risk of addiction</text>
+
+</svg>

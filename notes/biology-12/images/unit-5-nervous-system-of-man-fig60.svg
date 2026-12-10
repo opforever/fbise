@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -13.2 537.6 246.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The structure in the question: a swollen ending (left) joined by a narrow process to a banded cell (right). The parts to name are A, B, C and D.">
+<title>The structure in the question: a swollen ending (left) joined by a narrow process to a banded cell (right). The parts to name are A, B, C and D.</title>
+<desc>Drawing of a swollen nerve ending with small dots inside and curved membranes, a narrow process running to a banded cell on the right, with leader lines A, B, C and D</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M50,82 C50,58 74,44 104,48 C134,52 150,70 154,96 L300,100 L300,116 L154,120 C150,146 134,164 104,168 C74,172 50,158 50,134 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M150,70 C164,92 164,124 150,146" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M60,76 C46,100 46,120 60,142" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="82" cy="80" r="4" class="ink"/><circle cx="106" cy="70" r="4" class="ink"/><circle cx="100" cy="104" r="4" class="ink"/><circle cx="80" cy="118" r="4" class="ink"/><circle cx="112" cy="138" r="4" class="ink"/><circle cx="126" cy="106" r="4" class="ink"/><circle cx="130" cy="86" r="4" class="ink"/><rect x="300" y="98" width="140" height="20" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="330" y1="98" x2="330" y2="118" stroke="currentColor" stroke-width="1"/><line x1="360" y1="98" x2="360" y2="118" stroke="currentColor" stroke-width="1"/><line x1="390" y1="98" x2="390" y2="118" stroke="currentColor" stroke-width="1"/><line x1="420" y1="98" x2="420" y2="118" stroke="currentColor" stroke-width="1"/><text x="20" y="22" class="t" text-anchor="start">A</text><line x1="34" y1="18" x2="84" y2="56" class="mu" stroke-width="1"/><text x="340" y="34" class="t" text-anchor="start">B</text><line x1="336" y1="30" x2="236" y2="98" class="mu" stroke-width="1"/><text x="458" y="112" class="t" text-anchor="end">C</text><line x1="440" y1="108" x2="448" y2="108" class="mu" stroke-width="1"/><text x="20" y="196" class="t" text-anchor="start">D</text><line x1="34" y1="190" x2="56" y2="150" class="mu" stroke-width="1"/>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15 604.8 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rubens tube: a standing sound wave in the gas-filled tube makes the flames tall where the pressure swings most and short where it hardly changes. Neighbouring tall flames are \lambda/2 apart.">
+<title>Rubens tube: a standing sound wave in the gas-filled tube makes the flames tall where the pressure swings most and short where it hardly changes. Neighbouring tall flames are \lambda/2 apart.</title>
+<desc>Horizontal metal tube with a row of flames of varying height, a loudspeaker and frequency generator at one end and a gas cylinder at the other</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="lq10a-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="lq10a-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="70" y="130" width="350" height="26" rx="4" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M413,129V90.9M408,129V94.4M403,129V99.5M398,129V106.1M393,129V113.6M388,129V121.9M383,129V123.6M378,129V115.3M373,129V107.5M368,129V100.7M363,129V95.3M358,129V91.4M353,129V89.3M348,129V89.2M343,129V90.9M338,129V94.4M333,129V99.5M328,129V106.1M323,129V113.6M318,129V121.9M313,129V123.6M308,129V115.3M303,129V107.5M298,129V100.7M293,129V95.3M288,129V91.4M283,129V89.3M278,129V89.2M273,129V90.9M268,129V94.4M263,129V99.5M258,129V106.1M253,129V113.6M248,129V121.9M243,129V123.6M238,129V115.3M233,129V107.5M228,129V100.7M223,129V95.3M218,129V91.4M213,129V89.3M208,129V89.2M203,129V90.9M198,129V94.4M193,129V99.5M188,129V106.1M183,129V113.6M178,129V121.9M173,129V123.6M168,129V115.3M163,129V107.5M158,129V100.7M153,129V95.3M148,129V91.4M143,129V89.3M138,129V89.2M133,129V90.9M128,129V94.4M123,129V99.5M118,129V106.1M113,129V113.6M108,129V121.9M103,129V123.6M98,129V115.3M93,129V107.5M88,129V100.7M83,129V95.3M78,129V91.4" fill="none" class="ac" stroke-width="2.5" stroke-linecap="round"/><path d="M420,126 L438,114 L438,172 L420,160 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="438" y="132" width="12" height="22" class="ink"/><text x="456.0" y="122.0" class="t sm">loudspeaker</text><rect x="396" y="202" width="132" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="462.0" y="221.0" class="t sm" text-anchor="middle">frequency generator</text><path d="M450,144 L490,144 L490,202" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="16" y="170" width="32" height="64" rx="10" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="56.0" y="222.0" class="t sm">gas</text><path d="M32,170 L32,143 L70,143" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="76.0" y="176.0" class="t sm mu">metal tube with a row of holes</text><line x1="280.0" y1="58.0" x2="350.0" y2="58.0" class="mu" stroke-width="1" marker-end="url(#lq10a-k)" marker-start="url(#lq10a-k)"/><text x="315.0" y="50.0" class="t" text-anchor="middle">λ/2</text><text x="208.0" y="24.0" class="t sm" text-anchor="middle">high flame: large pressure swing</text><line x1="208.0" y1="31.0" x2="208.0" y2="82.0" class="mu" stroke-width="1"/><text x="315.0" y="180.0" class="t sm mu" text-anchor="middle">low flame</text><line x1="315.0" y1="168.0" x2="315.0" y2="120.0" class="mu" stroke-width="1" stroke-dasharray="2 3"/>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.4 582.4 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Boats at X and Y, plane at Z, and U the point on the sea directly below the plane. The dashed line through Z is horizontal.">
+<title>Boats at X and Y, plane at Z, and U the point on the sea directly below the plane. The dashed line through Z is horizontal.</title>
+<desc>Triangle XYZ with the perpendicular ZU of 1500 m, angles 25 degrees at X and 50 degrees at Y.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="20" y1="65.0" x2="462.7869" y2="65.0" stroke="currentColor" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="30" y1="200" x2="432.7869" y2="200" stroke="currentColor" stroke-width="1.5"/><line x1="30" y1="200" x2="319.5084" y2="65.0" stroke="currentColor" stroke-width="1.5"/><line x1="432.7869" y1="200" x2="319.5084" y2="65.0" stroke="currentColor" stroke-width="1.5"/><line x1="319.5084" y1="200" x2="319.5084" y2="65.0" stroke="currentColor" class="mu" stroke-width="1.5"/><path d="M309.5084,200 L309.5084,190 L319.5084,190" fill="none" stroke="currentColor" class="mu" stroke-width="1"/><text x="319.5084" y="55.0" class="t" text-anchor="middle">Z</text><text x="26" y="216" class="t" text-anchor="end">X</text><text x="319.5084" y="216" class="t" text-anchor="middle">U</text><text x="436.7869" y="216" class="t" text-anchor="start">Y</text><text x="311.5084" y="136.0" class="t" text-anchor="end">1500 m</text><text x="273.5084" y="79.0" class="t sm" text-anchor="end">25°</text><text x="363.5084" y="79.0" class="t sm" text-anchor="start">50°</text><text x="82" y="192" class="t sm" text-anchor="start">25°</text><text x="402.7869" y="192" class="t sm" text-anchor="end">50°</text>
+</svg>

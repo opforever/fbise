@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12.9 582.4 240.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.2: the tangent P Q at B . A B is the shortest segment from A to P Q , so A B ⊥ P Q .">
+<title>Figure 10.2: the tangent P Q at B . A B is the shortest segment from A to P Q , so A B ⊥ P Q .</title>
+<desc>A circle with centre A, a vertical radius AB to the point of contact B, and the horizontal tangent PQ through B with a right angle at B. A longer segment AC from A to another point C of the tangent is drawn lightly.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<circle cx="260" cy="95" r="80" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="110" y1="175" x2="410" y2="175" class="ac" stroke-width="1.5"/>
+<line x1="260" y1="95" x2="260" y2="175" stroke="currentColor" stroke-width="1.5"/>
+<line x1="260" y1="95" x2="350" y2="175" class="mu" stroke-width="1"/>
+<polyline points="260,166 269,166 269,175" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="260" cy="95" r="3" class="ink"/>
+<circle cx="260" cy="175" r="3" class="ink"/>
+<circle cx="350" cy="175" r="3" class="ink"/>
+<text x="251.5" y="91" class="t" text-anchor="end">A</text>
+<text x="260" y="193.5" class="t" text-anchor="middle">B</text>
+<text x="350" y="193.5" class="t" text-anchor="middle">C</text>
+<text x="100" y="180" class="t" text-anchor="end">P</text>
+<text x="420" y="180" class="t" text-anchor="start">Q</text>
+<text x="276" y="138" class="t mu" text-anchor="start">r</text>
+
+</svg>

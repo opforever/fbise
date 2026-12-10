@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15 537.6 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 2.21: Lymphatic system of man (schematic)">
+<title>Figure 2.21: Lymphatic system of man (schematic)</title>
+<desc>Flow diagram of the lymphatic system from the tissue spaces through the lymph capillaries, vessels, nodes and trunks to the thoracic duct and the right lymphatic duct, which empty into the subclavian veins.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u02-lymph-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="8" y="26" width="104" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="60" y="46" class="t" text-anchor="middle">Interstitial</text><text x="60" y="62" class="t" text-anchor="middle">fluid</text><rect x="125" y="26" width="104" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="177" y="46" class="t" text-anchor="middle">Lymph</text><text x="177" y="62" class="t" text-anchor="middle">capillaries</text><rect x="242" y="26" width="104" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="294" y="46" class="t" text-anchor="middle">Lymph</text><text x="294" y="62" class="t" text-anchor="middle">vessels</text><rect x="359" y="26" width="104" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="411" y="46" class="t" text-anchor="middle">Lymph</text><text x="411" y="62" class="t" text-anchor="middle">nodes</text><line x1="112" y1="50" x2="125" y2="50" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u02-lymph-arr)"/><line x1="229" y1="50" x2="242" y2="50" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u02-lymph-arr)"/><line x1="346" y1="50" x2="359" y2="50" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u02-lymph-arr)"/><line x1="411" y1="76" x2="411" y2="120" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u02-lymph-arr)"/><rect x="359" y="122" width="104" height="58" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="411" y="156" class="t" text-anchor="middle">Lymph trunks</text><rect x="242" y="122" width="104" height="58" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="294" y="143" class="t" text-anchor="middle">Thoracic duct</text><text x="294" y="158" class="t" text-anchor="middle">and right</text><text x="294" y="173" class="t" text-anchor="middle">lymphatic duct</text><rect x="125" y="122" width="104" height="58" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="177" y="147" class="t" text-anchor="middle">Subclavian</text><text x="177" y="163" class="t" text-anchor="middle">veins</text><rect x="8" y="122" width="104" height="58" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="60" y="147" class="t" text-anchor="middle">Blood in the</text><text x="60" y="163" class="t" text-anchor="middle">heart</text><line x1="359" y1="151" x2="350" y2="151" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u02-lymph-arr)"/><line x1="242" y1="151" x2="229" y2="151" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u02-lymph-arr)"/><line x1="125" y1="151" x2="112" y2="151" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u02-lymph-arr)"/><text x="8" y="214" class="t sm">Spleen, thymus, tonsils and Peyer patches are lymphoid tissue</text><text x="8" y="230" class="t sm">that contains lymphocytes and macrophages.</text>
+</svg>

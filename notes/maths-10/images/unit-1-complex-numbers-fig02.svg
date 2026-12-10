@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -17.4 582.4 324.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Parallelogram law: OP and OQ are the adjacent sides and the diagonal OR is z_1+z_2 .">
+<title>Parallelogram law: OP and OQ are the adjacent sides and the diagonal OR is z_1+z_2 .</title>
+<desc>Parallelogram OPRQ in the complex plane. Arrows from O to P (z1) and to Q (z2). The diagonal from O to R is z1 plus z2.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="m10u01-add-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker>
+<marker id="m10u01-add-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs>
+<path d="M28,240 H494" fill="none" class="mu" stroke-width="1"/>
+<path d="M60,280 V12" fill="none" class="mu" stroke-width="1"/>
+<text x="494" y="258" class="t sm mu" text-anchor="end">Real axis</text>
+<text x="68" y="24" class="t sm mu">Imaginary axis</text>
+<path d="M300,190 L400,40 M160,90 L400,40" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="60" y1="240" x2="298" y2="191" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u01-add-a)"/>
+<line x1="60" y1="240" x2="158" y2="91" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u01-add-a)"/>
+<line x1="60" y1="240" x2="398" y2="42" class="ac" stroke-width="2.5" marker-end="url(#m10u01-add-b)"/>
+<circle cx="300" cy="190" r="3" class="ink"/><circle cx="160" cy="90" r="3" class="ink"/><circle cx="400" cy="40" r="3" class="acf"/>
+<text x="310" y="204" class="t">P(z₁)</text>
+<text x="150" y="82" class="t" text-anchor="end">Q(z₂)</text>
+<text x="410" y="38" class="t ac">R(z₁ + z₂)</text>
+<text x="48" y="256" class="t" text-anchor="end">O</text>
+
+</svg>

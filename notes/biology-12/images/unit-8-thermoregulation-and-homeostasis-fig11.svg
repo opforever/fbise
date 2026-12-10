@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -11.4 627.2 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A negative feedback loop for blood calcium (worked example).">
+<title>A negative feedback loop for blood calcium (worked example).</title>
+<desc>Four boxes: blood calcium falls, parathyroid gland cells sense it, parathyroid hormone is released, calcium absorption by intestines and kidneys increases, with a dashed arrow back to the start.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u08-ca-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b12u08-ca-ara" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="10" y="14" width="120" height="82" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="20" y="34" class="t" text-anchor="start">Stimulus</text><text x="20" y="54" class="t sm" text-anchor="start">Blood calcium</text><text x="20" y="68" class="t sm" text-anchor="start">falls</text><rect x="150" y="14" width="120" height="82" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="160" y="34" class="t" text-anchor="start">Receptor</text><text x="160" y="54" class="t sm" text-anchor="start">Cells of the</text><text x="160" y="68" class="t sm" text-anchor="start">parathyroid gland</text><text x="160" y="82" class="t sm" text-anchor="start">sense the fall</text><rect x="290" y="14" width="120" height="82" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="300" y="34" class="t" text-anchor="start">Response</text><text x="300" y="54" class="t sm" text-anchor="start">Parathyroid gland</text><text x="300" y="68" class="t sm" text-anchor="start">releases parathyroid</text><text x="300" y="82" class="t sm" text-anchor="start">hormone (PTH)</text><rect x="430" y="14" width="120" height="82" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="440" y="34" class="t" text-anchor="start">Effect</text><text x="440" y="54" class="t sm" text-anchor="start">More calcium is</text><text x="440" y="68" class="t sm" text-anchor="start">absorbed through</text><text x="440" y="82" class="t sm" text-anchor="start">intestines, kidneys</text><line x1="130" y1="55" x2="150" y2="55" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u08-ca-ar)"/><line x1="270" y1="55" x2="290" y2="55" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u08-ca-ar)"/><line x1="410" y1="55" x2="430" y2="55" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u08-ca-ar)"/><path d="M490,96 V140 H70 V102" fill="none" class="ac" stroke-width="1.5" marker-end="url(#b12u08-ca-ara)" stroke-dasharray="4 4"/><text x="280" y="168" class="t sm" text-anchor="middle">Blood calcium rises again: the stimulus ends</text>
+</svg>

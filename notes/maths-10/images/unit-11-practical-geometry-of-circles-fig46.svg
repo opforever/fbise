@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.128 -23.136 581.056 431.872" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The common tangent (accent) at the point of contact C is perpendicular to AB .">
+<title>The common tangent (accent) at the point of contact C is perpendicular to AB .</title>
+<desc>Two circles of radii 2.6 cm and 3.6 cm touching externally at C, with the common tangent through C perpendicular to AB.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="126.2" cy="192.8" r="96.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="355.6" cy="192.8" r="133.2" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="126.2" y1="192.8" x2="355.6" y2="192.8" stroke="currentColor" stroke-width="1.5"/><line x1="222.4" y1="355.6" x2="222.4" y2="30" class="ac" stroke-width="2.5"/><polyline points="215.4,192.8 215.4,185.8 222.4,185.8" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="126.2" cy="192.8" r="3" class="ink"/><circle cx="355.6" cy="192.8" r="3" class="ink"/><text x="118.4" y="205.1" class="t" text-anchor="end">A</text><text x="363.4" y="205.1" class="t" text-anchor="start">B</text><circle cx="222.4" cy="192.8" r="3" class="ink"/><text x="213.9" y="205.8" class="t" text-anchor="end">C</text>
+</svg>

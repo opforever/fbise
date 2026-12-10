@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -19.56 604.8 365.12" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 6.5: Endospore. A vegetative cell makes a spore by sporulation; the spore turns into a germinated cell by germination and grows into a vegetative cell again.">
+<title>Figure 6.5: Endospore. A vegetative cell makes a spore by sporulation; the spore turns into a germinated cell by germination and grows into a vegetative cell again.</title>
+<desc>A vegetative cell forms a spore (sporulation). The spore has, from outside to inside, a spore coat, outer membrane, cortex, spore wall, inner membrane and core. The spore germinates into a germinated cell which grows into a vegetative cell again.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u06-spore-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><ellipse cx="270" cy="88" rx="42" ry="58" fill="none" stroke="currentColor" stroke-width="2.5"/><ellipse cx="270" cy="88" rx="36" ry="52" class="soft" stroke="currentColor" stroke-width="1"/><ellipse cx="270" cy="88" rx="27" ry="43" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="270" cy="88" rx="20" ry="36" fill="none" stroke="currentColor" stroke-width="1"/><path d="M257.4,88.0 L263.0,79.6 L270.0,83.8 L277.0,78.2 L282.6,86.6 L277.0,95.0 L270.0,90.8 L263.0,96.4 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="270" y1="30" x2="270" y2="18" class="mu" stroke-width="1"/><text x="270" y="12" class="t" text-anchor="middle">Spore coat</text><line x1="239" y1="64" x2="205" y2="52" class="mu" stroke-width="1"/><text x="199" y="56" class="t" text-anchor="end">Cortex</text><line x1="243" y1="91" x2="205" y2="86" class="mu" stroke-width="1"/><text x="199" y="90" class="t" text-anchor="end">Spore wall</text><line x1="250" y1="118" x2="205" y2="120" class="mu" stroke-width="1"/><text x="199" y="124" class="t" text-anchor="end">Inner membrane</text><line x1="304" y1="62" x2="335" y2="52" class="mu" stroke-width="1"/><text x="341" y="56" class="t">Outer membrane</text><line x1="275" y1="88" x2="335" y2="86" class="mu" stroke-width="1"/><text x="341" y="90" class="t">Core</text><text x="270" y="172" class="t" text-anchor="middle">Spore</text><rect x="48" y="228" width="104" height="68" rx="30" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="55" y="235" width="90" height="54" rx="24" fill="none" stroke="currentColor" stroke-width="1"/><path d="M83.8,262.0 L91.0,251.2 L100.0,256.6 L109.0,249.4 L116.2,260.2 L109.0,271.0 L100.0,265.6 L91.0,272.8 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="388" y="228" width="104" height="68" rx="30" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="395" y="235" width="90" height="54" rx="24" fill="none" stroke="currentColor" stroke-width="1"/><path d="M423.8,262.0 L431.0,251.2 L440.0,256.6 L449.0,249.4 L456.2,260.2 L449.0,271.0 L440.0,265.6 L431.0,272.8 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="100" y="314" class="t" text-anchor="middle">Vegetative cell</text><text x="440" y="314" class="t" text-anchor="middle">Germinated cell</text><line x1="130" y1="224" x2="228" y2="160" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u06-spore-a)"/><text x="112" y="186" class="t" text-anchor="middle">Sporulation</text><line x1="312" y1="160" x2="410" y2="224" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u06-spore-a)"/><text x="430" y="186" class="t" text-anchor="middle">Germination</text><line x1="386" y1="262" x2="156" y2="262" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u06-spore-a)"/><text x="270" y="254" class="t" text-anchor="middle">Growth</text>
+</svg>

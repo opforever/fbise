@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -22.2 604.8 414.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.9: Obelia colony. Feeding polyps (hydranths) and a blastostyle that gives rise to medusae are joined by a common gastrovascular cavity.">
+<title>Figure 10.9: Obelia colony. Feeding polyps (hydranths) and a blastostyle that gives rise to medusae are joined by a common gastrovascular cavity.</title>
+<desc>A branching colony of Obelia: a vertical stalk with a feeding polyp on top and another on a side branch, and a blastostyle on a branch carrying small bell-shaped medusae. A shared gastrovascular cavity runs through the stalk.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M128,330 L128,150 L144,150 L144,330 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="136" y="352" class="t sm mu" text-anchor="middle">Obelia colony</text><path d="M144,250 L236,226 L240,240 L144,266 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M232,224 L232,170 L246,170 L246,228 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M210,170 C210,154 234,154 234,170 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M250,170 C250,154 274,154 274,170 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M227,150 C227,134 251,134 251,150 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M128,290 L60,260 L66,246 L128,274 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="136" cy="126" rx="20" ry="28" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M118,100 q-11,-12 -20,-22" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M127,100 q-5,-12 -10,-22" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M136,100 q0,-12 0,-22" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M145,100 q5,-12 10,-22" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M154,100 q11,-12 20,-22" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="46" cy="230" rx="14" ry="22" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M34,210 q-7,-10 -13,-18" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M46,210 q0,-10 0,-18" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M58,210 q7,-10 13,-18" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="156" y1="120" x2="290" y2="96" class="mu" stroke-width="1"/><text x="296" y="100" class="t sm" text-anchor="start">Feeding polyp (hydranth)</text><line x1="238" y1="200" x2="290" y2="206" class="mu" stroke-width="1"/><text x="296" y="210" class="t sm" text-anchor="start">Blastostyle</text><line x1="262" y1="160" x2="290" y2="164" class="mu" stroke-width="1"/><text x="296" y="168" class="t sm" text-anchor="start">Medusa (emerging)</text><line x1="144" y1="300" x2="290" y2="300" class="mu" stroke-width="1"/><text x="296" y="304" class="t sm" text-anchor="start">Gastrovascular cavity</text><text x="296" y="317" class="t sm" text-anchor="start">(continuous through the colony)</text>
+</svg>

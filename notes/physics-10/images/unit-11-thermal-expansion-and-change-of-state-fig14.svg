@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12.36 582.4 230.72" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.13: Schematic diagram of a room air cooler. Hot air is pulled through the wet pad, where water evaporates and takes heat from the air, and the cool air (coloured) is blown out by the fan.">
+<title>Figure 11.13: Schematic diagram of a room air cooler. Hot air is pulled through the wet pad, where water evaporates and takes heat from the air, and the cool air (coloured) is blown out by the fan.</title>
+<desc>A box with a wet evaporation pad on the left, a fan on the right, a pump and a reservoir of water at the bottom, hot air entering at the left and cool air leaving at the right</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u11-cool-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p10u11-cool-i" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="120" y="30" width="280" height="130" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="130" y="40" width="18" height="100" class="soft" stroke-width="0"/><line x1="130" y1="40" x2="130" y2="140" stroke="currentColor" stroke-width="1"/><line x1="148" y1="40" x2="148" y2="140" stroke="currentColor" stroke-width="1"/><rect x="130" y="130" width="260" height="24" class="soft" stroke-width="0"/><rect x="200" y="136" width="22" height="12" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="350" cy="85" r="22" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="350" y1="63" x2="350" y2="107" stroke="currentColor" stroke-width="1.5"/><line x1="328" y1="85" x2="372" y2="85" stroke="currentColor" stroke-width="1.5"/><line x1="24" y1="85" x2="116" y2="85" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u11-cool-i)"/><text x="24" y="76" class="t">hot air</text><line x1="406" y1="85" x2="498" y2="85" class="ac" stroke-width="1.5" marker-end="url(#p10u11-cool-a)"/><text x="406" y="76" class="t ac">cool air</text><line x1="139" y1="24" x2="139" y2="40" class="mu" stroke-width="1"/><text x="139" y="18" class="t" text-anchor="middle">evaporation pad</text><line x1="350" y1="24" x2="350" y2="63" class="mu" stroke-width="1"/><text x="350" y="18" class="t" text-anchor="middle">fan</text><line x1="211" y1="150" x2="211" y2="178" class="mu" stroke-width="1"/><text x="211" y="194" class="t" text-anchor="middle">pump</text><line x1="300" y1="154" x2="300" y2="178" class="mu" stroke-width="1"/><text x="300" y="194" class="t" text-anchor="middle">reservoir of water</text>
+</svg>

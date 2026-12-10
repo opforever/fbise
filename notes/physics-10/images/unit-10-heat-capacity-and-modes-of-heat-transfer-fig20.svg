@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.92 582.4 259.84" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.22: Heating a room by convection. Air heated by the gas heater rises, spreads along the ceiling, cools and sinks on the far side, and the cooler air returns along the floor to the heater.">
+<title>Figure 10.22: Heating a room by convection. Air heated by the gas heater rises, spreads along the ceiling, cools and sinks on the far side, and the cooler air returns along the floor to the heater.</title>
+<desc>A room with a gas heater at the bottom left. Arrows show hot air rising from the heater, spreading along the ceiling, sinking on the right wall and flowing back along the floor towards the heater.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u10-room-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="20" y="22" width="480" height="190" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="40" y="158" width="50" height="54" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="65" y="178" class="t sm" text-anchor="middle">gas</text><text x="65" y="194" class="t sm" text-anchor="middle">heater</text><line x1="65" y1="152" x2="65" y2="64" class="ac" stroke-width="1.5" marker-end="url(#p10u10-room-a)"/><line x1="78" y1="48" x2="440" y2="48" class="ac" stroke-width="1.5" marker-end="url(#p10u10-room-a)"/><line x1="468" y1="60" x2="468" y2="160" class="ac" stroke-width="1.5" marker-end="url(#p10u10-room-a)"/><line x1="450" y1="198" x2="98" y2="198" class="ac" stroke-width="1.5" marker-end="url(#p10u10-room-a)"/><text x="74" y="108" class="t sm">hot, less dense air rises</text><text x="260" y="40" class="t sm" text-anchor="middle">it spreads along the ceiling</text><text x="460" y="112" class="t sm" text-anchor="end">cooler, denser air sinks</text><text x="280" y="188" class="t sm" text-anchor="middle">cooler air flows back along the floor</text>
+</svg>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15.72 537.6 293.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Boyle&#x27;s law apparatus (after the book&#x27;s Fig 16.5): adding weight to the piston increases the pressure, and the volume of the gas decreases at constant temperature.">
+<title>Boyle&#x27;s law apparatus (after the book&#x27;s Fig 16.5): adding weight to the piston increases the pressure, and the volume of the gas decreases at constant temperature.</title>
+<desc>Two cylinders with pistons: the left one with one weight and a large gas volume, the right one with two weights and a small gas volume.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="u16-boyle-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<path d="M70,40 L70,210 L170,210 L170,40" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="72" y="100" width="96" height="12" class="muf"/>
+<line x1="120" y1="100" x2="120" y2="80" stroke="currentColor" stroke-width="3"/>
+<rect x="98" y="60" width="44" height="17" rx="2" class="ink"/>
+<circle cx="98.9" cy="126.7" r="3" class="muf"/>
+<circle cx="111.7" cy="131.0" r="3" class="muf"/>
+<circle cx="85.3" cy="151.7" r="3" class="muf"/>
+<circle cx="153.4" cy="185.2" r="3" class="muf"/>
+<circle cx="141.2" cy="136.6" r="3" class="muf"/>
+<circle cx="122.9" cy="141.2" r="3" class="muf"/>
+<circle cx="93.8" cy="126.9" r="3" class="muf"/>
+<circle cx="97.2" cy="195.9" r="3" class="muf"/>
+<circle cx="146.3" cy="185.8" r="3" class="muf"/>
+<circle cx="144.0" cy="134.2" r="3" class="muf"/>
+<circle cx="104.8" cy="170.7" r="3" class="muf"/>
+<circle cx="138.6" cy="189.8" r="3" class="muf"/>
+<line x1="56" y1="112" x2="56" y2="208" stroke="currentColor" stroke-width="1" marker-start="url(#u16-boyle-arr)" marker-end="url(#u16-boyle-arr)"/>
+<text x="50" y="165.0" class="t" text-anchor="end">V</text>
+<text x="120" y="230" class="t sm" text-anchor="middle">low pressure,</text>
+<text x="120" y="245" class="t sm" text-anchor="middle">large volume</text>
+<path d="M300,40 L300,210 L400,210 L400,40" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="302" y="160" width="96" height="12" class="muf"/>
+<line x1="350" y1="160" x2="350" y2="140" stroke="currentColor" stroke-width="3"/>
+<rect x="328" y="120" width="44" height="17" rx="2" class="ink"/>
+<rect x="328" y="100" width="44" height="17" rx="2" class="ink"/>
+<circle cx="380.4" cy="180.1" r="3" class="muf"/>
+<circle cx="358.5" cy="194.1" r="3" class="muf"/>
+<circle cx="350.5" cy="182.3" r="3" class="muf"/>
+<circle cx="347.9" cy="180.1" r="3" class="muf"/>
+<circle cx="384.8" cy="198.8" r="3" class="muf"/>
+<circle cx="353.8" cy="185.2" r="3" class="muf"/>
+<circle cx="382.7" cy="191.7" r="3" class="muf"/>
+<circle cx="380.6" cy="198.4" r="3" class="muf"/>
+<circle cx="350.7" cy="187.9" r="3" class="muf"/>
+<circle cx="357.9" cy="188.3" r="3" class="muf"/>
+<circle cx="322.9" cy="185.3" r="3" class="muf"/>
+<circle cx="375.0" cy="179.0" r="3" class="muf"/>
+<line x1="286" y1="172" x2="286" y2="208" stroke="currentColor" stroke-width="1" marker-start="url(#u16-boyle-arr)" marker-end="url(#u16-boyle-arr)"/>
+<text x="280" y="195.0" class="t" text-anchor="end">V</text>
+<text x="350" y="230" class="t sm" text-anchor="middle">high pressure,</text>
+<text x="350" y="245" class="t sm" text-anchor="middle">small volume</text>
+<line x1="192" y1="140" x2="270" y2="140" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-boyle-arr)"/>
+<text x="231" y="130" class="t sm" text-anchor="middle">more weight</text>
+<text x="231" y="160" class="t sm mu" text-anchor="middle">same T and</text>
+<text x="231" y="174" class="t sm mu" text-anchor="middle">amount of gas</text>
+<text x="120" y="24" class="t sm" text-anchor="middle">piston with weight</text>
+
+</svg>

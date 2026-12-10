@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -14.1 537.6 263.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two circles of radius 3 cm, each with a chord of 4 cm and the perpendicular from the centre to the chord.">
+<title>Two circles of radius 3 cm, each with a chord of 4 cm and the perpendicular from the centre to the chord.</title>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="125" cy="112" r="90" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="65" y1="179.1" x2="185" y2="179.1" class="ac" stroke-width="2.5"/><line x1="125" y1="112" x2="125" y2="179.1" stroke="currentColor" stroke-width="1.5"/><circle cx="125" cy="112" r="3" class="ink"/><polyline points="125,173.1 131,173.1 131,179.1" fill="none" stroke="currentColor" stroke-width="1"/><text x="133" y="116" class="t" text-anchor="start">P</text><text x="57" y="183.1" class="t" text-anchor="end">A</text><text x="193" y="183.1" class="t" text-anchor="start">B</text><text x="131" y="195.1" class="t" text-anchor="start">E</text><text x="131" y="146" class="t sm mu" text-anchor="start">d</text><text x="95" y="173.1" class="t sm mu" text-anchor="middle">4 cm</text><circle cx="355" cy="112" r="90" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="295" y1="179.1" x2="415" y2="179.1" class="ac" stroke-width="2.5"/><line x1="355" y1="112" x2="355" y2="179.1" stroke="currentColor" stroke-width="1.5"/><circle cx="355" cy="112" r="3" class="ink"/><polyline points="355,173.1 361,173.1 361,179.1" fill="none" stroke="currentColor" stroke-width="1"/><text x="363" y="116" class="t" text-anchor="start">Q</text><text x="287" y="183.1" class="t" text-anchor="end">C</text><text x="423" y="183.1" class="t" text-anchor="start">D</text><text x="361" y="195.1" class="t" text-anchor="start">F</text><text x="361" y="146" class="t sm mu" text-anchor="start">d</text><text x="325" y="173.1" class="t sm mu" text-anchor="middle">4 cm</text>
+</svg>

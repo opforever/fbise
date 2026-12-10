@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-25.2 -13.8 470.4 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.6: An electric circuit. The voltage V across the resistor drives the current I and the power P=VI is dissipated in R as heat.">
+<title>Figure 11.6: An electric circuit. The voltage V across the resistor drives the current I and the power P=VI is dissipated in R as heat.</title>
+<desc>A resistor R connected across two terminals marked plus and minus. An arrow shows the current I along the top wire, a double arrow shows the voltage V between the terminals, and the power P = VI is dissipated as heat in R.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u11-f116-mu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker><marker id="p11u11-f116-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><polyline points="64,40 300,40 300,60" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="300,60 300,74 292,77 308,83 292,89 308,95 292,101 308,107 292,113 308,119 292,125 308,131 292,137 308,143 300,146 300,160" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="300,160 300,190 64,190" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="60" cy="40" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="60" cy="190" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="44" y="44" class="t sm" text-anchor="middle">+</text><text x="44" y="194" class="t sm" text-anchor="middle">−</text><line x1="110" y1="190" x2="110" y2="40" class="mu" stroke-width="1" marker-end="url(#p11u11-f116-mu)" marker-start="url(#p11u11-f116-mu)"/><text x="122" y="120" class="t" text-anchor="start">V</text><line x1="170" y1="28" x2="230" y2="28" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u11-f116-ink)"/><text x="200" y="18" class="t" text-anchor="middle">I</text><text x="282" y="115" class="t" text-anchor="end">R</text><text x="322" y="112" class="t ac" text-anchor="start">P = VI</text><text x="322" y="130" class="t sm ac" text-anchor="start">heat in R</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.1 582.4 263.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 8.15: The incentre I and the three radii ID , IE , IF to the sides.">
+<title>Figure 8.15: The incentre I and the three radii ID , IE , IF to the sides.</title>
+<desc>Triangle ABC with its incircle, centre I, and perpendicular radii to the three sides at D, E and F.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M60.0,195.0 L440.0,195.0 L330.0,35.0 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="309.8" cy="126.5" r="68.5" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="309.84110907001417" y1="126.5324548348042" x2="60" y2="195" stroke="currentColor" class="mu" stroke-width="1"/><line x1="309.84110907001417" y1="126.5324548348042" x2="440" y2="195" stroke="currentColor" class="mu" stroke-width="1"/><line x1="309.84110907001417" y1="126.5324548348042" x2="330" y2="35" stroke="currentColor" class="mu" stroke-width="1"/><line x1="309.8" y1="126.5" x2="366.3" y2="87.7" stroke="currentColor" class="ac" stroke-width="1" stroke-dasharray="4 3"/><line x1="309.8" y1="126.5" x2="274.9" y2="67.6" stroke="currentColor" class="ac" stroke-width="1" stroke-dasharray="4 3"/><line x1="309.8" y1="126.5" x2="309.8" y2="195.0" stroke="currentColor" class="ac" stroke-width="1" stroke-dasharray="4 3"/><circle cx="309.8" cy="126.5" r="2" class="ink"/><text x="52" y="209" class="t" text-anchor="end">A</text><text x="448" y="209" class="t" text-anchor="start">B</text><text x="330" y="25" class="t" text-anchor="middle">C</text><text x="374.2612367331492" y="89.74361706639885" class="t" text-anchor="start">D</text><text x="266.9361908867055" y="65.63040540047083" class="t" text-anchor="end">E</text><text x="309.84110907001417" y="213.0" class="t" text-anchor="middle">F</text><text x="319.84110907001417" y="112.5324548348042" class="t" text-anchor="start">I</text><text x="340.0511729015817" y="99.13803595060153" class="t ac" text-anchor="start">r</text><text x="284.3886499783598" y="103.08143011763752" class="t ac" text-anchor="end">r</text><text x="319.84110907001417" y="164.7662274174021" class="t ac" text-anchor="start">r</text><text x="395.0" y="115.0" class="t" text-anchor="start">a</text><text x="185.0" y="111.0" class="t" text-anchor="end">b</text><text x="180.0" y="229" class="t" text-anchor="middle">c</text>
+</svg>

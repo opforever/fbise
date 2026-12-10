@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33 -21 616 392" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure (For your information): the renin-angiotensin-aldosterone system raises blood pressure. ACE is the angiotensin-converting enzyme.">
+<title>Figure (For your information): the renin-angiotensin-aldosterone system raises blood pressure. ACE is the angiotensin-converting enzyme.</title>
+<desc>Flow chart: angiotensinogen from the liver, acted on by renin from the kidney, gives angiotensin I; ACE in the lungs gives angiotensin II, which causes vasoconstriction of arteries and aldosterone release from the adrenal gland, then sodium and water retention in the kidney, so blood pressure increases.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u08-raas-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="10" y="24" width="130" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="75.0" y="44" class="t sm" text-anchor="middle">Angiotensinogen</text><text x="75.0" y="60" class="t sm" text-anchor="middle">(from the liver)</text><rect x="210" y="24" width="130" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="275.0" y="50" class="t" text-anchor="middle">Angiotensin I</text><rect x="410" y="24" width="130" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="475.0" y="50" class="t" text-anchor="middle">Angiotensin II</text><line x1="140" y1="46" x2="210" y2="46" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u08-raas-ar)"/><line x1="340" y1="46" x2="410" y2="46" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u08-raas-ar)"/><text x="175" y="36" class="t sm" text-anchor="middle">Renin</text><text x="175" y="64" class="t sm mu" text-anchor="middle">(kidney)</text><text x="375" y="36" class="t sm" text-anchor="middle">ACE</text><text x="375" y="64" class="t sm mu" text-anchor="middle">(lungs)</text><rect x="210" y="130" width="170" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="295.0" y="150" class="t sm" text-anchor="middle">Vasoconstriction</text><text x="295.0" y="166" class="t sm" text-anchor="middle">of the arteries</text><rect x="410" y="130" width="130" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="475.0" y="150" class="t sm" text-anchor="middle">Adrenal gland</text><text x="475.0" y="166" class="t sm" text-anchor="middle">releases aldosterone</text><rect x="410" y="214" width="130" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="475.0" y="234" class="t sm" text-anchor="middle">Kidney: sodium</text><text x="475.0" y="250" class="t sm" text-anchor="middle">and water retention</text><rect x="250" y="296" width="200" height="44" rx="8" fill="none" stroke-width="1.5" class="ac"/><text x="350.0" y="322" class="t" text-anchor="middle">Increased blood pressure</text><line x1="430" y1="68" x2="360" y2="130" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u08-raas-ar)"/><line x1="475" y1="68" x2="475" y2="130" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u08-raas-ar)"/><line x1="475" y1="180" x2="475" y2="214" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u08-raas-ar)"/><line x1="295" y1="174" x2="295" y2="296" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u08-raas-ar)"/><line x1="475" y1="264" x2="430" y2="296" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u08-raas-ar)"/>
+</svg>

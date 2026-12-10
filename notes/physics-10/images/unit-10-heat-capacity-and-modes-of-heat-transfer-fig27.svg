@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12 582.4 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.27 (right): What happens to the sunlight that reaches the Earth. Outlined bars are returned to space ( 6+20+5=31\,\% ). Shaded bars are absorbed ( 20+49=69\,\% ).">
+<title>Figure 10.27 (right): What happens to the sunlight that reaches the Earth. Outlined bars are returned to space ( 6+20+5=31\,\% ). Shaded bars are absorbed ( 20+49=69\,\% ).</title>
+<desc>A horizontal bar chart. Scattered by the atmosphere 6 per cent, reflected by clouds 20 per cent, reflected by the Earth’s surface 5 per cent, absorbed by the atmosphere and clouds 20 per cent, absorbed by the Earth’s surface 49 per cent.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="250" y="34" class="t sm" text-anchor="end">scattered by the atmosphere</text><rect x="260" y="18" width="26.400000000000002" height="24" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="294.4" y="34" class="t">6 %</text><text x="250" y="66" class="t sm" text-anchor="end">reflected by clouds</text><rect x="260" y="50" width="88.0" height="24" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="356.0" y="66" class="t">20 %</text><text x="250" y="98" class="t sm" text-anchor="end">reflected by Earth’s surface</text><rect x="260" y="82" width="22.0" height="24" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="290.0" y="98" class="t">5 %</text><text x="250" y="130" class="t sm" text-anchor="end">absorbed by atmosphere and clouds</text><rect x="260" y="114" width="88.0" height="24" class="soft" stroke-width="0"/><text x="356.0" y="130" class="t">20 %</text><text x="250" y="162" class="t sm" text-anchor="end">absorbed by Earth’s surface</text><rect x="260" y="146" width="215.60000000000002" height="24" class="soft" stroke-width="0"/><text x="483.6" y="162" class="t">49 %</text><line x1="260" y1="10" x2="260" y2="180" stroke="currentColor" stroke-width="1"/><text x="260" y="198" class="t sm">share of the incoming sunlight</text>
+</svg>

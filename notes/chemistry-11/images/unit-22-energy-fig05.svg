@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -10.2 560 190.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Solar energy is captured either as heat by a receiver (top) or as electricity by PV cells (bottom); the inverter changes DC to AC.">
+<title>Solar energy is captured either as heat by a receiver (top) or as electricity by PV cells (bottom); the inverter changes DC to AC.</title>
+<desc>Two rows of boxes. Top: sunlight, receiver, hot liquid. Bottom: sunlight, PV cell, inverter (DC to AC), load.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u22-q8-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="10" y="20" class="t mu">Thermal system: heat</text><rect x="10" y="28" width="90" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="55" y="53" class="t" text-anchor="middle">Sunlight</text><line x1="100" y1="48" x2="137" y2="48" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u22-q8-arr)"/><rect x="140" y="28" width="90" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="185" y="53" class="t" text-anchor="middle">Receiver</text><line x1="230" y1="48" x2="267" y2="48" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u22-q8-arr)"/><rect x="270" y="28" width="90" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="315" y="53" class="t" text-anchor="middle">Hot liquid</text><text x="10" y="108" class="t mu">Photovoltaic cells: electricity</text><rect x="10" y="116" width="90" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="55" y="141" class="t" text-anchor="middle">Sunlight</text><line x1="100" y1="136" x2="137" y2="136" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u22-q8-arr)"/><rect x="140" y="116" width="90" height="40" rx="8" fill="none" class="ac" stroke-width="2.5"/><text x="185" y="141" class="t" text-anchor="middle">PV cell</text><line x1="230" y1="136" x2="267" y2="136" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u22-q8-arr)"/><text x="250" y="129" class="t sm" text-anchor="middle">DC</text><rect x="270" y="116" width="90" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="315" y="141" class="t" text-anchor="middle">Inverter</text><line x1="360" y1="136" x2="397" y2="136" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u22-q8-arr)"/><text x="380" y="129" class="t sm" text-anchor="middle">AC</text><rect x="400" y="116" width="90" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="445" y="141" class="t" text-anchor="middle">Load</text>
+</svg>

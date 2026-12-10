@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -20.7 537.6 386.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gravity towards the centre O provides the centripetal force for a satellite moving with speed v_o in an orbit of radius r=R_E+h .">
+<title>Gravity towards the centre O provides the centripetal force for a satellite moving with speed v_o in an orbit of radius r=R_E+h .</title>
+<desc>Earth with a satellite in a circular orbit showing the radius, the tangent velocity and the gravitational force</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u15-l3a-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="u15-l3a-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><circle cx="190.0" cy="190.0" r="60.0" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="190.0" cy="190.0" r="140.0" fill="none" class="mu" stroke-width="1.5" stroke-dasharray="5 4"/><circle cx="190.0" cy="190.0" r="3" class="ink"/><text x="170.0" y="208.0" class="t">O</text><line x1="190.0" y1="190.0" x2="228.6" y2="144.0" stroke="currentColor" stroke-width="1" marker-end="url(#u15-l3a-a)"/><text x="194.0" y="160.0" class="t" font-style="italic">R<tspan dy="3" font-size="11">E</tspan></text><line x1="228.6" y1="144.0" x2="280.0" y2="82.8" stroke="currentColor" stroke-width="1" stroke-dasharray="5 4"/><text x="243.6" y="108.4" class="t" text-anchor="middle" font-style="italic">h</text><circle cx="280.0" cy="82.8" r="6.5" class="acf"/><line x1="273.1" y1="77.0" x2="211.0" y2="24.9" class="ac" stroke-width="2.5" marker-end="url(#u15-l3a-b)"/><text x="188.4" y="21.0" class="t ac" font-style="italic">v<tspan dy="3" font-size="11">o</tspan></text><line x1="286.9" y1="96.3" x2="258.6" y2="130.1" class="ac" stroke-width="2.5" marker-end="url(#u15-l3a-b)"/><text x="279.4" y="128.7" class="t ac" font-style="italic">F<tspan dy="3" font-size="11">g</tspan></text><text x="292.0" y="74.8" class="t sm">satellite, mass m</text><text x="336.0" y="262.0" class="t" font-style="italic">r = R<tspan dy="3" font-size="11">E</tspan><tspan dy="-3"> + h</tspan></text><text x="336.0" y="280.0" class="t sm mu">(radius of the orbit)</text><text x="138.0" y="272.0" class="t mu">Earth, mass M<tspan dy="3" font-size="11">E</tspan></text>
+</svg>

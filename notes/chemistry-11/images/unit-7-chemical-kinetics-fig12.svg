@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.72 582.4 293.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Reaction pathway diagram: the catalysed path (accent) has a lower peak, so a smaller E_a , but the reactants, the products and \Delta H are the same.">
+<title>Reaction pathway diagram: the catalysed path (accent) has a lower peak, so a smaller E_a , but the reactants, the products and \Delta H are the same.</title>
+<desc>Energy against reaction path for a reaction with and without a catalyst. The uncatalysed path has a high peak. The catalysed path, drawn heavier, has a lower peak. Both start at the same reactant level and end at the same product level. The two activation energies are marked.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="pp25D-q2xii-c11u07-cat-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="pp25D-q2xii-c11u07-cat-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><path d="M60,240 L60,18" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#pp25D-q2xii-c11u07-cat-a)"/><path d="M60,240 L505,240" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="22" y="129" class="t" text-anchor="middle" transform="rotate(-90 22 129)">Energy</text><text x="282" y="260" class="t" text-anchor="middle">Reaction path</text><path d="M60,152 L110,152 C150,152 150,40 220,40 C290,40 290,206 345,206 L480,206" fill="none" stroke="currentColor" stroke-width="1.5"/><path class="ac" d="M60,152 L110,152 C145,152 150,96 215,96 C280,96 285,206 345,206 L480,206" fill="none" stroke="currentColor" stroke-width="2.5"/><path class="mu" d="M220,40 L395,40" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3"/><path class="mu" d="M215,96 L455,96" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3"/><path class="mu" d="M110,152 L455,152" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3"/><path d="M395,152 L395,40" fill="none" stroke="currentColor" stroke-width="1.5" marker-start="url(#pp25D-q2xii-c11u07-cat-a)" marker-end="url(#pp25D-q2xii-c11u07-cat-a)"/><path class="ac" d="M455,152 L455,96" fill="none" stroke="currentColor" stroke-width="1.5" marker-start="url(#pp25D-q2xii-c11u07-cat-b)" marker-end="url(#pp25D-q2xii-c11u07-cat-b)"/><text x="401" y="128" class="t" text-anchor="start">E<tspan class="t sm" dy="3">a</tspan></text><text x="461" y="128" class="t ac" text-anchor="start">E<tspan class="t sm" dy="3">a</tspan></text><text x="220" y="31" class="t" text-anchor="middle">without catalyst</text><text x="215" y="86" class="t ac" text-anchor="middle">with catalyst</text><text x="66" y="171" class="t" text-anchor="start">Reactants</text><text x="480" y="199" class="t" text-anchor="end">Products</text>
+</svg>

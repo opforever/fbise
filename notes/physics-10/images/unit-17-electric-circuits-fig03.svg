@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -11.64 582.4 217.28" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 17.3 (a): Symbols for wires and connectors, and for power supplies and earth. Wires that cross are joined only where there is a dot.">
+<title>Figure 17.3 (a): Symbols for wires and connectors, and for power supplies and earth. Wires that cross are joined only where there is a dot.</title>
+<desc>Eight circuit symbols with names: wire, wires joined, wires crossing not joined, cell, battery, DC generator, AC generator and earth.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="29" y1="44" x2="101" y2="44" stroke="currentColor" stroke-width="1.5"/><text x="65" y="84" class="t sm" text-anchor="middle">wire</text><line x1="159" y1="44" x2="231" y2="44" stroke="currentColor" stroke-width="1.5"/><line x1="195" y1="26" x2="195" y2="62" stroke="currentColor" stroke-width="1.5"/><circle cx="195" cy="44" r="3.5" class="ink"/><text x="195" y="84" class="t sm" text-anchor="middle">wires joined</text><line x1="325" y1="26" x2="325" y2="62" stroke="currentColor" stroke-width="1.5"/><polyline points="289,44 316,44" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M 316 44 A 9 9 0 0 1 334 44" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="334,44 361,44" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="325" y="84" class="t sm" text-anchor="middle">wires crossing,</text><text x="325" y="97" class="t sm" text-anchor="middle">not joined</text><line x1="419" y1="44" x2="451" y2="44" stroke="currentColor" stroke-width="1.5"/><line x1="459" y1="44" x2="491" y2="44" stroke="currentColor" stroke-width="1.5"/><line x1="451" y1="31" x2="451" y2="57" stroke="currentColor" stroke-width="1.5"/><line x1="459" y1="37" x2="459" y2="51" stroke="currentColor" stroke-width="2.5"/><text x="455" y="84" class="t sm" text-anchor="middle">cell</text><line x1="29" y1="134" x2="53" y2="134" stroke="currentColor" stroke-width="1.5"/><line x1="61" y1="134" x2="69" y2="134" stroke="currentColor" stroke-width="1.5"/><line x1="77" y1="134" x2="101" y2="134" stroke="currentColor" stroke-width="1.5"/><line x1="53" y1="121" x2="53" y2="147" stroke="currentColor" stroke-width="1.5"/><line x1="61" y1="127" x2="61" y2="141" stroke="currentColor" stroke-width="2.5"/><line x1="69" y1="121" x2="69" y2="147" stroke="currentColor" stroke-width="1.5"/><line x1="77" y1="127" x2="77" y2="141" stroke="currentColor" stroke-width="2.5"/><text x="65" y="174" class="t sm" text-anchor="middle">battery</text><line x1="159" y1="134" x2="179" y2="134" stroke="currentColor" stroke-width="1.5"/><line x1="211" y1="134" x2="231" y2="134" stroke="currentColor" stroke-width="1.5"/><circle cx="195" cy="134" r="16" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="187" y1="134" x2="203" y2="134" stroke="currentColor" stroke-width="1.5"/><line x1="187" y1="139" x2="203" y2="139" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/><text x="195" y="174" class="t sm" text-anchor="middle">DC generator</text><line x1="289" y1="134" x2="309" y2="134" stroke="currentColor" stroke-width="1.5"/><line x1="341" y1="134" x2="361" y2="134" stroke="currentColor" stroke-width="1.5"/><circle cx="325" cy="134" r="16" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M 316 134 Q 320.5 124 325 134 T 334 134" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="325" y="174" class="t sm" text-anchor="middle">AC generator</text><line x1="455" y1="116" x2="455" y2="124" stroke="currentColor" stroke-width="1.5"/><line x1="443" y1="124" x2="467" y2="124" stroke="currentColor" stroke-width="1.5"/><line x1="447" y1="129" x2="463" y2="129" stroke="currentColor" stroke-width="1.5"/><line x1="451" y1="134" x2="459" y2="134" stroke="currentColor" stroke-width="1.5"/><text x="455" y="174" class="t sm" text-anchor="middle">earth (ground)</text>
+</svg>

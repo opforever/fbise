@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 12.8: A charge moving with velocity v at an angle θ to the magnetic field B . Only the component v sin θ , perpendicular to B , produces the force.">
+<title>Figure 12.8: A charge moving with velocity v at an angle θ to the magnetic field B . Only the component v sin θ , perpendicular to B , produces the force.</title>
+<desc>A horizontal arrow B and a longer arrow v at an angle theta above it, both starting from the charge q. A dashed vertical line from the tip of v to the line of B marks the component v sin theta, and a measured length along B marks v cos theta.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u12-mc-angle-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u12-mc-angle-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p11u12-mc-angle-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><line x1="110" y1="190" x2="410" y2="190" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u12-mc-angle-k)"/><text x="420" y="195" class="t" text-anchor="start">B</text><line x1="110" y1="190" x2="286.2" y2="42.2" class="ac" stroke-width="2.5" marker-end="url(#p11u12-mc-angle-a)"/><text x="294.2" y="38.2" class="t ac" text-anchor="start">v</text><line x1="286.2" y1="42.2" x2="286.2" y2="190" class="mu" stroke-width="1" stroke-dasharray="4 4"/><line x1="110" y1="212" x2="286.2" y2="212" class="mu" stroke-width="1" marker-end="url(#p11u12-mc-angle-m)" marker-start="url(#p11u12-mc-angle-m)"/><text x="198.1" y="230" class="t mu" text-anchor="middle">v cos θ (along B)</text><text x="294.2" y="120.1" class="t mu" text-anchor="start">v sin θ</text><path d="M170,190 A60,60 0 0,0 155.96266658713867,151.43274341880766" fill="none" class="mu" stroke-width="1"/><text x="184" y="176" class="t" text-anchor="middle">θ</text><circle cx="110" cy="190" r="4" class="ink"/><text x="100" y="206" class="t" text-anchor="end">q</text>
+</svg>

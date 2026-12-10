@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -9 582.4 168" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 9.5 (b): Noise-cancelling headphones. The cancelling wave is 180^\circ out of phase with the environmental noise, so the two destructively interfere and the unwanted sound is cancelled out.">
+<title>Figure 9.5 (b): Noise-cancelling headphones. The cancelling wave is 180^\circ out of phase with the environmental noise, so the two destructively interfere and the unwanted sound is cancelled out.</title>
+<desc>Environmental noise wave plus an inverted cancelling wave equals a flat line labelled silence</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p9u09-hp-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p9u09-hp-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><polyline points="20,70 21.6,66.2 23.2,62.6 24.9,59.1 26.5,55.9 28.1,53 29.8,50.6 31.4,48.6 33,47.2 34.6,46.3 36.2,46 37.9,46.3 39.5,47.2 41.1,48.6 42.8,50.6 44.4,53 46,55.9 47.6,59.1 49.2,62.6 50.9,66.2 52.5,70 54.1,73.8 55.8,77.4 57.4,80.9 59,84.1 60.6,87 62.2,89.4 63.9,91.4 65.5,92.8 67.1,93.7 68.8,94 70.4,93.7 72,92.8 73.6,91.4 75.2,89.4 76.9,87 78.5,84.1 80.1,80.9 81.8,77.4 83.4,73.8 85,70 86.6,66.2 88.2,62.6 89.9,59.1 91.5,55.9 93.1,53 94.8,50.6 96.4,48.6 98,47.2 99.6,46.3 101.2,46 102.9,46.3 104.5,47.2 106.1,48.6 107.8,50.6 109.4,53 111,55.9 112.6,59.1 114.2,62.6 115.9,66.2 117.5,70 119.1,73.8 120.8,77.4 122.4,80.9 124,84.1 125.6,87 127.2,89.4 128.9,91.4 130.5,92.8 132.1,93.7 133.8,94 135.4,93.7 137,92.8 138.6,91.4 140.2,89.4 141.9,87 143.5,84.1 145.1,80.9 146.8,77.4 148.4,73.8 150,70" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="85" y="22" class="t" text-anchor="middle">environmental noise</text><text x="165" y="74" class="t" text-anchor="middle">+</text><polyline points="180,70 181.6,73.8 183.2,77.4 184.9,80.9 186.5,84.1 188.1,87 189.8,89.4 191.4,91.4 193,92.8 194.6,93.7 196.2,94 197.9,93.7 199.5,92.8 201.1,91.4 202.8,89.4 204.4,87 206,84.1 207.6,80.9 209.2,77.4 210.9,73.8 212.5,70 214.1,66.2 215.8,62.6 217.4,59.1 219,55.9 220.6,53 222.2,50.6 223.9,48.6 225.5,47.2 227.1,46.3 228.8,46 230.4,46.3 232,47.2 233.6,48.6 235.2,50.6 236.9,53 238.5,55.9 240.1,59.1 241.8,62.6 243.4,66.2 245,70 246.6,73.8 248.2,77.4 249.9,80.9 251.5,84.1 253.1,87 254.8,89.4 256.4,91.4 258,92.8 259.6,93.7 261.2,94 262.9,93.7 264.5,92.8 266.1,91.4 267.8,89.4 269.4,87 271,84.1 272.6,80.9 274.2,77.4 275.9,73.8 277.5,70 279.1,66.2 280.8,62.6 282.4,59.1 284,55.9 285.6,53 287.2,50.6 288.9,48.6 290.5,47.2 292.1,46.3 293.8,46 295.4,46.3 297,47.2 298.6,48.6 300.2,50.6 301.9,53 303.5,55.9 305.1,59.1 306.8,62.6 308.4,66.2 310,70" fill="none" class="ac" stroke-width="1.5"/><text x="245" y="22" class="t ac" text-anchor="middle">cancelling wave</text><text x="245" y="38" class="t sm mu" text-anchor="middle">(180° out of phase)</text><text x="330" y="74" class="t" text-anchor="middle">=</text><line x1="345" y1="70" x2="490" y2="70" stroke="currentColor" stroke-width="1.5"/><text x="417" y="22" class="t" text-anchor="middle">silence</text><line x1="20" y1="70" x2="150" y2="70" class="mu" stroke-width="1"/><line x1="180" y1="70" x2="310" y2="70" class="mu" stroke-width="1"/><text x="260" y="128" class="t sm mu" text-anchor="middle">the two waves have equal amplitude and opposite phase, so they add to zero</text>
+</svg>

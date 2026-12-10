@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -25.92 582.4 483.84" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.5: Steps for the formation of recombinant plasmid. The gene of interest (accent) is cut from human DNA, ligated into the cut plasmid, and the recombinant plasmid is taken up by a host cell.">
+<title>Figure 10.5: Steps for the formation of recombinant plasmid. The gene of interest (accent) is cut from human DNA, ligated into the cut plasmid, and the recombinant plasmid is taken up by a host cell.</title>
+<desc>Flow diagram: human DNA and a bacterial plasmid are cut by the same restriction enzyme, the gene of interest is joined into the cut plasmid by DNA ligase to make a recombinant plasmid, and the host bacterium takes up the recombinant plasmid.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u10-s07-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><circle cx="70" cy="50" r="24" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="70" cy="50" r="8" class="ink"/><text x="70" y="94" class="t" text-anchor="middle">Human cell</text><line x1="98" y1="50" x2="130" y2="50" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u10-s07-a)"/><line x1="132" y1="50" x2="238" y2="50" class="mu" stroke-width="1.5"/><line x1="166" y1="50" x2="204" y2="50" class="ac" stroke-width="2.5"/><text x="185" y="34" class="t" text-anchor="middle">Human DNA</text><ellipse cx="440" cy="50" rx="62" ry="32" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="424" cy="50" r="14" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="478" y="98" class="t" text-anchor="middle">Bacterium</text><line x1="410" y1="50" x2="376" y2="50" class="mu" stroke-width="1"/><text x="372" y="54" class="t" text-anchor="end">Plasmid</text><line x1="186" y1="66" x2="206" y2="152" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u10-s07-a)"/><line x1="424" y1="70" x2="336" y2="150" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u10-s07-a)"/><text x="296" y="106" class="t" text-anchor="middle">Restriction enzyme</text><text x="296" y="123" class="t" text-anchor="middle">cleaves both DNAs</text><line x1="176" y1="190" x2="226" y2="190" class="ac" stroke-width="2.5"/><text x="201" y="216" class="t" text-anchor="middle">Gene of</text><text x="201" y="232" class="t" text-anchor="middle">interest</text><text x="262" y="194" class="t" text-anchor="middle">+</text><path d="M339.3,170.1 A22,22 0 1,1 320.7,170.1" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="330" y="232" class="t" text-anchor="middle">Cut plasmid</text><line x1="262" y1="244" x2="262" y2="276" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u10-s07-a)"/><text x="276" y="258" class="t">DNA ligase seals the</text><text x="276" y="275" class="t">gene into the plasmid</text><circle cx="262" cy="306" r="22" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M242.9,295.0 A22,22 0 0,1 262.0,284.0" fill="none" class="ac" stroke-width="2.5"/><text x="298" y="310" class="t">Recombinant plasmid</text><line x1="262" y1="336" x2="262" y2="360" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u10-s07-a)"/><text x="276" y="346" class="t">Host cell takes up the</text><text x="276" y="363" class="t">recombinant plasmid</text><ellipse cx="262" cy="396" rx="70" ry="26" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="262" cy="396" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M251.6,390.0 A12,12 0 0,1 262.0,384.0" fill="none" class="ac" stroke-width="2.5"/><text x="344" y="400" class="t">Transformed bacterium</text>
+</svg>

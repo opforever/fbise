@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -19.2 627.2 358.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schematic profile (not to scale horizontally): forest belts change with altitude from the coast to the northern mountains.">
+<title>Schematic profile (not to scale horizontally): forest belts change with altitude from the coast to the northern mountains.</title>
+<desc>Schematic cross-section from the Arabian Sea coast in the south to the northern mountains, with altitude lines at 1,000, 4,000, 4,500 and 5,000 metres. Mangroves are at sea level, thorn and scrub forests below 1,000 m, coniferous forests from 1,000 to 4,000 m, alpine forests from 4,000 to 4,500 m and permanent snow above 5,000 m.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<path d="M20,280 L320,274 L390,235 L425,160 L450,110 L470,70 L485,30 L498,52 L512,18 L522,48 L530,40 L530,280 Z" class="soft" stroke="currentColor" stroke-width="1.5"/>
+<g stroke="currentColor" stroke-width="1" stroke-dasharray="5 4" class="mu">
+<line x1="20" y1="235" x2="530" y2="235"/><line x1="20" y1="100" x2="530" y2="100"/>
+<line x1="20" y1="77.5" x2="530" y2="77.5"/><line x1="20" y1="55" x2="530" y2="55"/>
+</g>
+<line x1="535" y1="280" x2="535" y2="10" stroke="currentColor"/>
+<text x="539" y="284" class="t sm">0</text>
+<text x="539" y="239" class="t sm">1000</text>
+<text x="539" y="104" class="t sm">4000</text>
+<text x="539" y="81" class="t sm">4500</text>
+<text x="539" y="59" class="t sm">5000</text>
+<text x="541" y="12" class="t sm">m</text>
+<text x="40" y="45" class="t">Permanent snow (above 5,000 m)</text>
+<text x="40" y="94" class="t">Alpine forests (4,000 to 4,500 m)</text>
+<text x="40" y="160" class="t">Coniferous forests (1,000 to 4,000 m)</text>
+<text x="40" y="178" class="t sm">oak, walnut, deodar, chestnut, fir, spruce, blue pine</text>
+<text x="30" y="250" class="t sm">Below 1,000 m: tropical thorn (plains),</text>
+<text x="30" y="264" class="t sm">sub-tropical scrub (foothills), riverain bela (Indus)</text>
+<text x="20" y="302" class="t">Sea level: mangroves on the coast</text>
+<text x="548" y="302" class="t mu" text-anchor="end">South (Arabian Sea) to North (mountains)</text>
+
+</svg>

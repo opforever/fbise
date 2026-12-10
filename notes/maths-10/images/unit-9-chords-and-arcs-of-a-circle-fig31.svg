@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15 537.6 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Circle with centre P, diameter DC perpendicular to chord AB at E, with AB of 10 cm and PE of 12 cm.">
+<title>Circle with centre P, diameter DC perpendicular to chord AB at E, with AB of 10 cm and PE of 12 cm.</title>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="240" cy="125" r="104" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="21" x2="240" y2="229" class="ac" stroke-width="2.5"/><line x1="200" y1="221" x2="280" y2="221" stroke="currentColor" stroke-width="1.5"/><circle cx="240" cy="125" r="3" class="ink"/><polyline points="240,215 246,215 246,221" fill="none" stroke="currentColor" stroke-width="1"/><text x="248" y="125" class="t" text-anchor="start">P</text><text x="240" y="15" class="t" text-anchor="middle">D</text><text x="250" y="243" class="t" text-anchor="start">C</text><text x="204" y="213" class="t" text-anchor="start">A</text><text x="276" y="213" class="t" text-anchor="end">B</text><text x="232" y="235" class="t" text-anchor="end">E</text>
+</svg>

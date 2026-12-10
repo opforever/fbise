@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.8 582.4 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Monoclonal antibodies are all the same and bind one antigen; polyclonal antibodies are several types and bind more than one antigen.">
+<title>Monoclonal antibodies are all the same and bind one antigen; polyclonal antibodies are several types and bind more than one antigen.</title>
+<desc>Left panel: three identical antibodies, drawn in colour, each binding triangular antigens on a cell surface. Right panel: three different antibodies binding triangles, squares and circles.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="131" y="40" class="t" text-anchor="middle">Monoclonal antibodies</text><text x="389" y="40" class="t" text-anchor="middle">Polyclonal antibodies</text><path d="M56,100 L56,122 M44,144 L56,122 L68,144" fill="none" class="ac" stroke-width="1.5"/><path d="M38,158 L50,158 L44,146 Z" fill="none" stroke="currentColor" stroke-width="1"/><path d="M62,158 L74,158 L68,146 Z" fill="none" stroke="currentColor" stroke-width="1"/><path d="M126,100 L126,122 M114,144 L126,122 L138,144" fill="none" class="ac" stroke-width="1.5"/><path d="M108,158 L120,158 L114,146 Z" fill="none" stroke="currentColor" stroke-width="1"/><path d="M132,158 L144,158 L138,146 Z" fill="none" stroke="currentColor" stroke-width="1"/><path d="M196,100 L196,122 M184,144 L196,122 L208,144" fill="none" class="ac" stroke-width="1.5"/><path d="M178,158 L190,158 L184,146 Z" fill="none" stroke="currentColor" stroke-width="1"/><path d="M202,158 L214,158 L208,146 Z" fill="none" stroke="currentColor" stroke-width="1"/><text x="56" y="92" class="t sm" text-anchor="middle">antibody</text><path d="M316,100 L316,122 M304,144 L316,122 L328,144" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M298,158 L310,158 L304,146 Z" fill="none" stroke="currentColor" stroke-width="1"/><path d="M322,158 L334,158 L328,146 Z" fill="none" stroke="currentColor" stroke-width="1"/><path d="M386,100 L386,122 M374,144 L386,122 L398,144" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="369" y="147" width="10" height="11" fill="none" stroke="currentColor" stroke-width="1"/><rect x="393" y="147" width="10" height="11" fill="none" stroke="currentColor" stroke-width="1"/><path d="M456,100 L456,122 M444,144 L456,122 L468,144" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="444" cy="152" r="6" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="468" cy="152" r="6" fill="none" stroke="currentColor" stroke-width="1"/><line x1="20" y1="158" x2="242" y2="158" stroke="currentColor" stroke-width="1.5"/><line x1="278" y1="158" x2="500" y2="158" stroke="currentColor" stroke-width="1.5"/><text x="131" y="178" class="t sm mu" text-anchor="middle">antigens on the cell surface</text><text x="389" y="178" class="t sm mu" text-anchor="middle">antigens on the cell surface</text><text x="131" y="198" class="t sm" text-anchor="middle">one type of antibody</text><text x="131" y="214" class="t sm" text-anchor="middle">binds one antigen only</text><text x="389" y="198" class="t sm" text-anchor="middle">several types of antibody</text><text x="389" y="214" class="t sm" text-anchor="middle">bind more than one antigen</text>
+</svg>

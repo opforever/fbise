@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -11.4 582.4 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Antiretrovirals are a subset of antivirals.">
+<title>Antiretrovirals are a subset of antivirals.</title>
+<desc>A large box labelled antivirals, which treat herpes, hepatitis and influenza, containing a smaller outlined box labelled antiretrovirals, which treat retrovirus infections such as HIV.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="12" y="12" width="496" height="166" rx="8" class="soft"/><text x="28" y="36" class="t" text-anchor="start">Antivirals</text><text x="28" y="54" class="t sm" text-anchor="start">treat viral infections: herpes, hepatitis and influenza viruses</text><rect x="28" y="72" width="464" height="92" rx="8" fill="none" class="ac" stroke-width="1.5"/><text x="44" y="98" class="t ac" text-anchor="start">Antiretrovirals</text><text x="44" y="118" class="t sm" text-anchor="start">a subset: treat retrovirus infections, mainly HIV</text><text x="44" y="136" class="t sm" text-anchor="start">retroviruses use RNA and reverse transcriptase</text><text x="44" y="154" class="t sm" text-anchor="start">act on different stages of the HIV life cycle</text>
+</svg>

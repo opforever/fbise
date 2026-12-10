@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-27 -11.04 504 206.08" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schematic of a two-chain molecule with bridges.">
+<title>Schematic of a two-chain molecule with bridges.</title>
+<desc>Schematic of two chains drawn as long lines, an upper chain and a lower chain, with letters. P marks the upper chain, Q the lower chain, R a bracket joining two points on the upper chain, S marks two links between the chains and T marks the left end of the upper chain.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="60" y1="60" x2="420" y2="60" stroke="currentColor" stroke-width="2.5"/><line x1="60" y1="130" x2="420" y2="130" stroke="currentColor" stroke-width="2.5"/><path d="M150,60 L150,40 L240,40 L240,60" fill="none" class="ac" stroke-width="1.5"/><line x1="160" y1="60" x2="160" y2="130" class="ac" stroke-width="1.5"/><line x1="385" y1="60" x2="372" y2="130" class="ac" stroke-width="1.5"/><circle cx="300" cy="24" r="11" fill="none" stroke="currentColor" stroke-width="1"/><text x="300" y="28" class="t" text-anchor="middle">P</text><line x1="300" y1="35" x2="300" y2="56" class="mu" stroke-width="1"/><circle cx="300" cy="166" r="11" fill="none" stroke="currentColor" stroke-width="1"/><text x="300" y="170" class="t" text-anchor="middle">Q</text><line x1="300" y1="155" x2="300" y2="134" class="mu" stroke-width="1"/><circle cx="195" cy="18" r="11" fill="none" stroke="currentColor" stroke-width="1"/><text x="195" y="22" class="t" text-anchor="middle">R</text><line x1="195" y1="29" x2="195" y2="40" class="mu" stroke-width="1"/><circle cx="270" cy="95" r="11" fill="none" stroke="currentColor" stroke-width="1"/><text x="270" y="99" class="t" text-anchor="middle">S</text><line x1="259" y1="95" x2="166" y2="95" class="mu" stroke-width="1"/><line x1="281" y1="95" x2="376" y2="95" class="mu" stroke-width="1"/><circle cx="30" cy="60" r="11" fill="none" stroke="currentColor" stroke-width="1"/><text x="30" y="64" class="t" text-anchor="middle">T</text><line x1="41" y1="60" x2="54" y2="60" class="mu" stroke-width="1"/>
+</svg>

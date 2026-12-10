@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -18 537.6 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.12: Stress-strain curve for a ductile material. A proportional limit, B elastic limit (yield point), C lower yield point, D ultimate tensile strength, E fracture point.">
+<title>Figure 7.12: Stress-strain curve for a ductile material. A proportional limit, B elastic limit (yield point), C lower yield point, D ultimate tensile strength, E fracture point.</title>
+<desc>Stress-strain curve for a ductile material. The straight part OA is proportional, the curve rises to the elastic limit B, dips to the lower yield point C, rises to the maximum at D and falls to the fracture point E. The shaded area below OB is the elastic region.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u07-long-q4-ax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><line x1="60" y1="260" x2="446" y2="260" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u07-long-q4-ax)"/><line x1="60" y1="260" x2="60" y2="24" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u07-long-q4-ax)"/><text class="t" x="438" y="284" text-anchor="middle">Strain</text><text class="t" x="66" y="30" text-anchor="start">Stress</text><path d="M60,260 L150,205 Q178,186 195,175 L195,260 Z" class="soft" stroke="none"/><line x1="195" y1="175" x2="195" y2="260" class="mu" stroke-width="1" stroke-dasharray="4 3"/><path d="M60,260 L150,205 Q178,186 195,175 C218,166 232,188 245,183 C276,180 300,120 330,112 C345,110 360,140 372,150" fill="none" class="ac" stroke-width="2.5"/><circle cx="150" cy="205" r="3.5" class="ink"/><text class="t" x="156" y="223" text-anchor="start">A</text><circle cx="195" cy="175" r="3.5" class="ink"/><text class="t" x="187" y="167" text-anchor="end">B</text><circle cx="245" cy="183" r="3.5" class="ink"/><text class="t" x="251" y="201" text-anchor="start">C</text><circle cx="330" cy="112" r="3.5" class="ink"/><text class="t" x="330" y="102" text-anchor="middle">D</text><circle cx="372" cy="150" r="3.5" class="ink"/><text class="t" x="380" y="154" text-anchor="start">E</text><text class="t sm" x="120" y="290" text-anchor="middle">Elastic region</text><text class="t sm" x="300" y="290" text-anchor="middle">Plastic region</text>
+</svg>

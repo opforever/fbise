@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -19.8 582.4 369.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.3: the right bisectors of B C and A C meet at O . The circle with centre O and radius O A (or O B ) passes through A , B and C .">
+<title>Figure 11.3: the right bisectors of B C and A C meet at O . The circle with centre O and radius O A (or O B ) passes through A , B and C .</title>
+<desc>A triangle ABC with the dashed right bisectors of BC and AC meeting at O. A circle in the accent colour with centre O passes through all three vertices.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<circle cx="268.4" cy="180.7" r="119" fill="none" class="ac" stroke-width="2.5"/>
+<polygon points="152.5,207.6 285.9,63.1 382.3,215" fill="none" class="mu" stroke-width="1"/>
+<path d="M388.9 122.2 A118.8 118.8 0 0 0 404.4 71.1" fill="none" class="mu" stroke-width="1"/>
+<path d="M242.7 173.7 A118.8 118.8 0 0 0 295.5 181.4" fill="none" class="mu" stroke-width="1"/>
+<path d="M425.6 104.4 A118.8 118.8 0 0 0 372.7 96.7" fill="none" class="mu" stroke-width="1"/>
+<path d="M279.3 155.9 A118.8 118.8 0 0 0 263.8 207" fill="none" class="mu" stroke-width="1"/>
+<line x1="158.5" y1="250.4" x2="378.3" y2="111.1" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M289 141.3 A151.8 151.8 0 0 0 246.1 88.2" fill="none" class="mu" stroke-width="1"/>
+<path d="M238.3 332.8 A151.8 151.8 0 0 0 284.5 282.6" fill="none" class="mu" stroke-width="1"/>
+<path d="M296.6 89.8 A151.8 151.8 0 0 0 250.4 140.1" fill="none" class="mu" stroke-width="1"/>
+<path d="M245.8 281.3 A151.8 151.8 0 0 0 288.7 334.5" fill="none" class="mu" stroke-width="1"/>
+<line x1="264.2" y1="310.8" x2="272.6" y2="50.7" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="268.4" y1="180.7" x2="152.5" y2="207.6" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<circle cx="152.5" cy="207.6" r="3" class="ink"/>
+<text x="143.5" y="211.6" class="t" text-anchor="end">A</text>
+<circle cx="285.9" cy="63.1" r="3" class="ink"/>
+<text x="285.9" y="54.1" class="t" text-anchor="middle">B</text>
+<circle cx="382.3" cy="215" r="3" class="ink"/>
+<text x="391.3" y="219" class="t" text-anchor="start">C</text>
+<circle cx="268.4" cy="180.7" r="3" class="acf"/>
+<text x="272.4" y="195.7" class="t" text-anchor="start">O</text>
+
+</svg>

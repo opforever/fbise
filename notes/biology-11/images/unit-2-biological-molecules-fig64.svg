@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -15 627.2 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Prostaglandins are made from arachidonic acid. Aspirin reduces fever and pain by inhibiting their synthesis.">
+<title>Prostaglandins are made from arachidonic acid. Aspirin reduces fever and pain by inhibiting their synthesis.</title>
+<desc>Arachidonic acid gives prostaglandins, which have four effects: fever and inflammation, pain, blood pressure change and platelet aggregation. Aspirin blocks the first arrow.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="pp-25b-q5or-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="10" y="95" width="120" height="44" rx="4" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="70" y="114" class="t" text-anchor="middle">Arachidonic</text><text x="70" y="130" class="t" text-anchor="middle">acid</text><rect x="190" y="95" width="120" height="44" rx="4" class="soft ac" stroke-width="1.5"/><text x="250" y="114" class="t" text-anchor="middle">Prostaglandins</text><text x="250" y="130" class="t sm mu" text-anchor="middle">local hormones</text><line x1="130" y1="117" x2="188" y2="117" stroke="currentColor" stroke-width="1.5" marker-end="url(#pp-25b-q5or-arr)"/><line x1="310" y1="117" x2="350" y2="40" stroke="currentColor" stroke-width="1" marker-end="url(#pp-25b-q5or-arr)"/><text x="356" y="44" class="t">Fever and inflammation</text><line x1="310" y1="117" x2="350" y2="85" stroke="currentColor" stroke-width="1" marker-end="url(#pp-25b-q5or-arr)"/><text x="356" y="89" class="t">Intensify pain</text><line x1="310" y1="117" x2="350" y2="130" stroke="currentColor" stroke-width="1" marker-end="url(#pp-25b-q5or-arr)"/><text x="356" y="134" class="t">Raise or lower blood pressure</text><line x1="310" y1="117" x2="350" y2="175" stroke="currentColor" stroke-width="1" marker-end="url(#pp-25b-q5or-arr)"/><text x="356" y="179" class="t">Platelet aggregation (clotting)</text><rect x="95" y="185" width="120" height="30" rx="4" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="155" y="204" class="t" text-anchor="middle">Aspirin</text><line x1="155" y1="185" x2="155" y2="126" stroke="currentColor" stroke-width="1.5"/><line x1="143" y1="123" x2="167" y2="123" stroke="currentColor" stroke-width="2.5"/><text x="165" y="160" class="t sm mu">inhibits synthesis</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -18 560 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gas exchange through a stoma: CO₂ enters, O₂ leaves; the palisade cells are the site of photosynthesis.">
+<title>Gas exchange through a stoma: CO₂ enters, O₂ leaves; the palisade cells are the site of photosynthesis.</title>
+<desc>Leaf cross-section: palisade mesophyll on the left and top, spongy mesophyll below, a stoma in the lower epidermis. An arrow shows CO₂ entering the stoma and an accent arrow shows O₂ leaving it.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u09-l2-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="110" y="30" width="50" height="16" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="166" y="30" width="50" height="16" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="222" y="30" width="50" height="16" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="278" y="30" width="50" height="16" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="334" y="30" width="50" height="16" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="110" y="50" width="50" height="96" rx="14" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="166" y="50" width="50" height="96" rx="14" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="222" y="50" width="50" height="96" rx="14" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="278" y="50" width="50" height="96" rx="14" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="334" y="50" width="50" height="96" rx="14" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="140" cy="180" rx="24" ry="13" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="196" cy="180" rx="24" ry="13" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="252" cy="180" rx="24" ry="13" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="308" cy="180" rx="24" ry="13" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="110" y="208" width="50" height="16" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="166" y="208" width="50" height="16" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="222" y="208" width="50" height="16" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="334" y="208" width="50" height="16" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="278" y="208" width="15" height="16" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="313" y="208" width="15" height="16" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="390" y="30" width="40" height="96" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="396" y1="46" x2="424" y2="46" class="mu" stroke-width="1"/><line x1="396" y1="70" x2="424" y2="70" class="mu" stroke-width="1"/><line x1="396" y1="94" x2="424" y2="94" class="mu" stroke-width="1"/><line x1="396" y1="118" x2="424" y2="118" class="mu" stroke-width="1"/><text x="4" y="84" class="t sm">palisade</text><text x="4" y="98" class="t sm">mesophyll</text><line x1="60" y1="102" x2="108" y2="102" class="mu" stroke-width="1"/><text x="4" y="186" class="t sm">spongy</text><text x="4" y="200" class="t sm">mesophyll</text><line x1="56" y1="196" x2="114" y2="186" class="mu" stroke-width="1"/><line x1="312" y1="268" x2="312" y2="240" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u09-l2-arr)"/><text x="322" y="286" class="t sm">CO₂ in</text><line x1="296" y1="240" x2="284" y2="266" class="ac" stroke-width="1.5" marker-end="url(#b11u09-l2-arr)"/><text x="236" y="286" class="t sm">O₂ out</text>
+</svg>

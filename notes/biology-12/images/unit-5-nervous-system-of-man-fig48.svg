@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.2 582.4 246.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The ruler drop test: person B drops the ruler and person A catches it; the catch distance is converted to reaction time.">
+<title>The ruler drop test: person B drops the ruler and person A catches it; the catch distance is converted to reaction time.</title>
+<desc>A ruler hanging between the open thumb and first finger of a hand</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u05-rd-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b12u05-rd-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="b12u05-rd-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><rect x="60" y="40" width="26" height="150" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="60" y1="40" x2="82" y2="40" class="mu" stroke-width="1"/><line x1="60" y1="55" x2="74" y2="55" class="mu" stroke-width="1"/><line x1="60" y1="70" x2="74" y2="70" class="mu" stroke-width="1"/><line x1="60" y1="85" x2="74" y2="85" class="mu" stroke-width="1"/><line x1="60" y1="100" x2="74" y2="100" class="mu" stroke-width="1"/><line x1="60" y1="115" x2="82" y2="115" class="mu" stroke-width="1"/><line x1="60" y1="130" x2="74" y2="130" class="mu" stroke-width="1"/><line x1="60" y1="145" x2="74" y2="145" class="mu" stroke-width="1"/><line x1="60" y1="160" x2="74" y2="160" class="mu" stroke-width="1"/><line x1="60" y1="175" x2="74" y2="175" class="mu" stroke-width="1"/><line x1="60" y1="190" x2="82" y2="190" class="mu" stroke-width="1"/><text x="96" y="44" class="t sm" text-anchor="start">0 cm (at the top of the thumb)</text><path d="M150,160 C170,150 190,150 205,160 L205,190 L150,190 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="150" y1="160" x2="150" y2="150" stroke="currentColor" stroke-width="1.5"/><text x="214" y="170" class="t sm" text-anchor="start">Person A: thumb and first finger</text><text x="214" y="184" class="t sm" text-anchor="start">open around the ruler</text><text x="96" y="20" class="t" text-anchor="start">Person B drops the ruler without warning</text><line x1="40" y1="60" x2="40" y2="150" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u05-rd-a)"/><text x="10" y="214" class="t sm mu" text-anchor="start">catch distance (cm) is read at the top of the thumb</text>
+</svg>

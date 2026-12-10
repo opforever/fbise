@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -21.6 582.4 403.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.9: M is the mid-point of P B , C D ⊥ P B meets the semicircle at D , and the arc with centre P and radius P D cuts the given arc at E . P E is the tangent.">
+<title>Figure 11.9: M is the mid-point of P B , C D ⊥ P B meets the semicircle at D , and the arc with centre P and radius P D cuts the given arc at E . P E is the tangent.</title>
+<desc>An arc AB with an outside point P on the left. The line PB cuts the arc at C. A dashed semicircle on PB as diameter passes through D, above C. An arc centred at P through D cuts the given arc at E. The line PE, in the accent colour with an arrowhead, is the tangent.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="m10u11-tout-ac" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs>
+<path d="M422.4 244.2 A115.5 115.5 0 1 0 219.8 256.6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="79" y1="164.6" x2="422.4" y2="244.2" class="mu" stroke-width="1"/>
+<path d="M422.4 244.2 A176.2 176.2 0 0 0 79 164.6" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="202.3" y1="193.2" x2="240.5" y2="28.5" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M282.7 108.8 A211.2 211.2 0 0 0 225.3 12.3" fill="none" class="mu" stroke-width="1"/>
+<polyline points="210.1,195 211.9,187.2 204.1,185.4" fill="none" stroke="currentColor" stroke-width="1"/>
+<line x1="79" y1="164.6" x2="330.8" y2="66.3" class="ac" stroke-width="2.5" marker-end="url(#m10u11-tout-ac)"/>
+<circle cx="79" cy="164.6" r="3" class="ink"/>
+<text x="72" y="179.6" class="t" text-anchor="end">P</text>
+<circle cx="422.4" cy="244.2" r="3" class="ink"/>
+<text x="431.4" y="248.2" class="t" text-anchor="start">B</text>
+<circle cx="202.3" cy="193.2" r="3" class="ink"/>
+<text x="201.3" y="210.2" class="t" text-anchor="start">C</text>
+<circle cx="250.7" cy="204.4" r="3" class="ink"/>
+<text x="250.7" y="220.4" class="t" text-anchor="middle">M</text>
+<circle cx="240.5" cy="28.5" r="3" class="ink"/>
+<text x="247.5" y="21.5" class="t" text-anchor="start">D</text>
+<circle cx="275.7" cy="87.8" r="3" class="acf"/>
+<text x="268.7" y="80.8" class="t" text-anchor="end">E</text>
+<circle cx="219.8" cy="256.6" r="3" class="ink"/>
+<text x="212.8" y="271.6" class="t" text-anchor="end">A</text>
+
+</svg>

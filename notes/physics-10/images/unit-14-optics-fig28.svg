@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -12.48 604.8 232.96" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The visible spectrum (Section 14.6). The colours in order of increasing frequency run from red to violet, and in order of decreasing wavelength from red to violet.">
+<title>The visible spectrum (Section 14.6). The colours in order of increasing frequency run from red to violet, and in order of decreasing wavelength from red to violet.</title>
+<desc>Seven boxes from red to violet showing the wavelength range in nanometres and the frequency range in terahertz of each colour. An arrow below shows wavelength falling and frequency rising from red to violet.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u14-sp-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="10" y="58" class="t sm mu" text-anchor="start">colour</text><text x="10" y="94" class="t sm mu" text-anchor="start">wavelength (nm)</text><text x="10" y="122" class="t sm mu" text-anchor="start">frequency (THz)</text><rect x="118" y="36" width="54" height="100" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="145" y="58" class="t" text-anchor="middle">red</text><text x="145" y="94" class="t sm" text-anchor="middle">620–750</text><text x="145" y="122" class="t sm" text-anchor="middle">400–480</text><rect x="176" y="36" width="54" height="100" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="203" y="58" class="t" text-anchor="middle">orange</text><text x="203" y="94" class="t sm" text-anchor="middle">590–620</text><text x="203" y="122" class="t sm" text-anchor="middle">480–510</text><rect x="234" y="36" width="54" height="100" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="261" y="58" class="t" text-anchor="middle">yellow</text><text x="261" y="94" class="t sm" text-anchor="middle">565–590</text><text x="261" y="122" class="t sm" text-anchor="middle">510–530</text><rect x="292" y="36" width="54" height="100" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="319" y="58" class="t" text-anchor="middle">green</text><text x="319" y="94" class="t sm" text-anchor="middle">500–565</text><text x="319" y="122" class="t sm" text-anchor="middle">530–600</text><rect x="350" y="36" width="54" height="100" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="377" y="58" class="t" text-anchor="middle">blue</text><text x="377" y="94" class="t sm" text-anchor="middle">485–500</text><text x="377" y="122" class="t sm" text-anchor="middle">600–620</text><rect x="408" y="36" width="54" height="100" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="435" y="58" class="t" text-anchor="middle">indigo</text><text x="435" y="94" class="t sm" text-anchor="middle">450–485</text><text x="435" y="122" class="t sm" text-anchor="middle">620–670</text><rect x="466" y="36" width="54" height="100" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="493" y="58" class="t" text-anchor="middle">violet</text><text x="493" y="94" class="t sm" text-anchor="middle">400–450</text><text x="493" y="122" class="t sm" text-anchor="middle">670–790</text><line x1="118" y1="160" x2="520" y2="160" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u14-sp-ink)" marker-start="url(#p10u14-sp-ink)"/><text x="118" y="180" class="t sm mu" text-anchor="start">longest wavelength,</text><text x="118" y="194" class="t sm mu" text-anchor="start">lowest frequency</text><text x="520" y="180" class="t sm mu" text-anchor="end">shortest wavelength,</text><text x="520" y="194" class="t sm mu" text-anchor="end">highest frequency</text>
+</svg>

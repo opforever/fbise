@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -11.4 582.4 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 13.21: Sound waves in reflection, refraction and diffraction. (a) A wave bounces off a hard surface. (b) Sound bends as it passes through air of different temperatures. (c) Sound spreads out after passing through a small opening.">
+<title>Figure 13.21: Sound waves in reflection, refraction and diffraction. (a) A wave bounces off a hard surface. (b) Sound bends as it passes through air of different temperatures. (c) Sound spreads out after passing through a small opening.</title>
+<desc>Three panels: a ray reflecting from a flat surface, a ray bending down through warm and cool air, and wavefronts spreading out after a gap in a barrier.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<marker id="p10u13-rr-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><text x="10" y="20" class="t" text-anchor="start" font-weight="550">(a) reflection</text><text x="180" y="20" class="t" text-anchor="start" font-weight="550">(b) refraction</text><text x="350" y="20" class="t" text-anchor="start" font-weight="550">(c) diffraction</text><line x1="10" y1="140" x2="150" y2="140" stroke="currentColor" stroke-width="2.5"/><line x1="20" y1="40" x2="80" y2="138" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u13-rr-a)"/><line x1="80" y1="138" x2="140" y2="40" class="ac" stroke-width="1.5" marker-end="url(#p10u13-rr-a)"/><text x="16" y="160" class="t sm mu" text-anchor="start">sound bounces off</text><text x="16" y="176" class="t sm mu" text-anchor="start">a hard surface</text><line x1="180" y1="140" x2="330" y2="140" stroke="currentColor" stroke-width="2.5"/><text x="186" y="60" class="t sm mu" text-anchor="start">warm air</text><text x="186" y="128" class="t sm mu" text-anchor="start">cool air</text><path d="M190 138 Q250 20 320 138" class="ac" fill="none" stroke-width="1.5"/><text x="185" y="160" class="t sm mu" text-anchor="start">sound bends towards</text><text x="185" y="176" class="t sm mu" text-anchor="start">the cooler ground</text><line x1="400" y1="34" x2="400" y2="78" stroke="currentColor" stroke-width="2.5"/><line x1="400" y1="102" x2="400" y2="140" stroke="currentColor" stroke-width="2.5"/><path d="M410.3 70.6 A22 22 0 0 1 410.3 109.4" class="ac" fill="none" stroke-width="1.5"/><path d="M420.7 51.2 A44 44 0 0 1 420.7 128.8" class="ac" fill="none" stroke-width="1.5"/><path d="M431.0 31.7 A66 66 0 0 1 431.0 148.3" class="ac" fill="none" stroke-width="1.5"/><line x1="350" y1="34" x2="350" y2="140" class="mu" stroke-width="1"/><line x1="372" y1="34" x2="372" y2="140" class="mu" stroke-width="1"/><text x="350" y="160" class="t sm mu" text-anchor="start">waves spread out after</text><text x="350" y="176" class="t sm mu" text-anchor="start">passing a small opening</text>
+</svg>

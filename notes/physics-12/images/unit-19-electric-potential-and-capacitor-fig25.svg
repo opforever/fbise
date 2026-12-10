@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-38.8 -12 537.6 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Three capacitors C in series in one branch and two capacitors C in series in a second branch; the two branches are in parallel between A and B across 100 V.">
+<title>Three capacitors C in series in one branch and two capacitors C in series in a second branch; the two branches are in parallel between A and B across 100 V.</title>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u19-n6-d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><polyline points="70,40 70,160" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="390,40 390,160" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="70,40 145,40" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="155,40 225,40" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="235,40 305,40" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="315,40 390,40" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="145" y1="27" x2="145" y2="53" stroke="currentColor" stroke-width="2.5"/><line x1="155" y1="27" x2="155" y2="53" stroke="currentColor" stroke-width="2.5"/><text x="150" y="22" class="t" text-anchor="middle">C</text><line x1="225" y1="27" x2="225" y2="53" stroke="currentColor" stroke-width="2.5"/><line x1="235" y1="27" x2="235" y2="53" stroke="currentColor" stroke-width="2.5"/><text x="230" y="22" class="t" text-anchor="middle">C</text><line x1="305" y1="27" x2="305" y2="53" stroke="currentColor" stroke-width="2.5"/><line x1="315" y1="27" x2="315" y2="53" stroke="currentColor" stroke-width="2.5"/><text x="310" y="22" class="t" text-anchor="middle">C</text><polyline points="70,100 185,100" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="195,100 265,100" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="275,100 390,100" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="185" y1="87" x2="185" y2="113" stroke="currentColor" stroke-width="2.5"/><line x1="195" y1="87" x2="195" y2="113" stroke="currentColor" stroke-width="2.5"/><text x="190" y="82" class="t" text-anchor="middle">C</text><line x1="265" y1="87" x2="265" y2="113" stroke="currentColor" stroke-width="2.5"/><line x1="275" y1="87" x2="275" y2="113" stroke="currentColor" stroke-width="2.5"/><text x="270" y="82" class="t" text-anchor="middle">C</text><circle cx="70" cy="100" r="3.5" class="ink"/><circle cx="390" cy="100" r="3.5" class="ink"/><circle cx="70" cy="160" r="3.5" class="ink"/><circle cx="390" cy="160" r="3.5" class="ink"/><text x="58" y="165" class="t" text-anchor="end">A</text><text x="402" y="165" class="t">B</text><line x1="78" y1="186" x2="382" y2="186" stroke="currentColor" stroke-width="1" marker-start="url(#u19-n6-d)" marker-end="url(#u19-n6-d)"/><text x="230.0" y="180" class="t" text-anchor="middle">V = 100 V</text>
+</svg>

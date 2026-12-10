@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -18 604.8 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="One alveolus and its capillary. Oxygen diffuses from the air into the blood and carbon dioxide diffuses from the blood into the air across the thin moist wall.">
+<title>One alveolus and its capillary. Oxygen diffuses from the air into the blood and carbon dioxide diffuses from the blood into the air across the thin moist wall.</title>
+<desc>A large circle for an alveolus beside a blood capillary containing red blood cells, with an arrow for oxygen going into the blood and an arrow for carbon dioxide going out, and labels for the thin moist wall.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u03-gas-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><circle cx="130" cy="150" r="104" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="130" cy="150" r="97" fill="none" class="mu" stroke-width="1" stroke-dasharray="2 3"/><rect x="240" y="84" width="64" height="198" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="272" cy="116" rx="20" ry="10" class="muf"/><ellipse cx="272" cy="182" rx="20" ry="10" class="muf"/><ellipse cx="272" cy="248" rx="20" ry="10" class="muf"/><line x1="150" y1="130" x2="266" y2="130" class="ac" stroke-width="1.5" marker-end="url(#b12u03-gas-a)"/><text x="150" y="122" class="t ac">O₂ in</text><line x1="268" y1="204" x2="150" y2="204" class="ac" stroke-width="1.5" marker-end="url(#b12u03-gas-a)"/><text x="150" y="196" class="t ac">CO₂ out</text><text x="100" y="166" class="t" text-anchor="middle">Air in the</text><text x="100" y="182" class="t" text-anchor="middle">alveolus</text><circle cx="182" cy="60" r="2" class="ink"/><line x1="182" y1="60" x2="346" y2="36" class="mu" stroke-width="1"/><text x="352" y="40" class="t">Wall 0.1 µm thick</text><circle cx="200" cy="76" r="2" class="ink"/><line x1="200" y1="76" x2="346" y2="62" class="mu" stroke-width="1"/><text x="352" y="66" class="t">Moist squamous epithelium</text><circle cx="300" cy="98" r="2" class="ink"/><line x1="300" y1="98" x2="346" y2="100" class="mu" stroke-width="1"/><text x="352" y="104" class="t">Blood capillary</text><circle cx="290" cy="182" r="2" class="ink"/><line x1="290" y1="182" x2="346" y2="182" class="mu" stroke-width="1"/><text x="352" y="186" class="t">Red blood cell</text><circle cx="60" cy="218" r="2" class="ink"/><line x1="60" y1="218" x2="14" y2="284" class="mu" stroke-width="1"/><text x="20" y="288" class="t">Moist lining with surfactant</text>
+</svg>

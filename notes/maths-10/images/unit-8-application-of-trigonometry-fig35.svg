@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -10.2 582.4 190.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Left: right triangle AEF (right angle at E ). Right: isosceles triangle PEF .">
+<title>Left: right triangle AEF (right angle at E ). Right: isosceles triangle PEF .</title>
+<desc>Right triangle AEF with hypotenuse 40 cm and angle 30 degrees, and the isosceles triangle PEF with two sides of 50 cm and base 20 cm.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M50,30 L50,150 L130,30 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M60,30 L60,40 L50,40" fill="none" stroke="currentColor" class="mu" stroke-width="1"/><path d="M64.4,128.4 A26,26 0 0 0 50.0,124.0" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="66" y="100" class="t sm" text-anchor="middle">30°</text><text x="44" y="24" class="t" text-anchor="end">E</text><text x="136" y="24" class="t" text-anchor="start">F</text><text x="44" y="158" class="t" text-anchor="end">A</text><text x="90" y="22" class="t" text-anchor="middle">a</text><text x="104" y="102" class="t" text-anchor="start">40 cm</text><path d="M330,30 L470,30 L400,150 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="324" y="24" class="t" text-anchor="end">E</text><text x="476" y="24" class="t" text-anchor="start">F</text><text x="400" y="168" class="t" text-anchor="middle">P</text><text x="400" y="22" class="t" text-anchor="middle">20 cm</text><text x="352" y="100" class="t" text-anchor="end">50 cm</text><text x="452" y="100" class="t" text-anchor="start">50 cm</text><text x="400" y="128" class="t ac" text-anchor="middle">x</text>
+</svg>

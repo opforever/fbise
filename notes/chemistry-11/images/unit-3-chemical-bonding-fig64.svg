@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15.48 537.6 288.96" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tetrachloromethane: four equal C-Cl bond dipoles cancel.">
+<title>Tetrachloromethane: four equal C-Cl bond dipoles cancel.</title>
+<desc>Carbon in the centre with four chlorine atoms around it. Each C-Cl bond has an arrow pointing to Cl, showing the bond dipole, and the four arrows cancel.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u03-ccl4-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="c11u03-ccl4-arr-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="228.4" y1="122.2" x2="162.5" y2="78.3" class="ac" stroke-width="1.5" marker-end="url(#c11u03-ccl4-arr-ac)"/><circle cx="150.0" cy="70.0" r="15" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="150.0" y="74.5" class="t sm" text-anchor="middle">Cl</text><line x1="251.6" y1="122.2" x2="317.5" y2="78.3" class="ac" stroke-width="1.5" marker-end="url(#c11u03-ccl4-arr-ac)"/><circle cx="330.0" cy="70.0" r="15" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="330.0" y="74.5" class="t sm" text-anchor="middle">Cl</text><line x1="228.4" y1="137.8" x2="162.5" y2="181.7" class="ac" stroke-width="1.5" marker-end="url(#c11u03-ccl4-arr-ac)"/><circle cx="150.0" cy="190.0" r="15" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="150.0" y="194.5" class="t sm" text-anchor="middle">Cl</text><line x1="251.6" y1="137.8" x2="317.5" y2="181.7" class="ac" stroke-width="1.5" marker-end="url(#c11u03-ccl4-arr-ac)"/><circle cx="330.0" cy="190.0" r="15" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="330.0" y="194.5" class="t sm" text-anchor="middle">Cl</text><circle cx="240.0" cy="130.0" r="14" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="240.0" y="134.5" class="t" text-anchor="middle">C</text><text x="240.0" y="110.0" class="t sm" text-anchor="middle">δ+</text><text x="116.0" y="74.0" class="t sm" text-anchor="end">δ−</text><text x="364.0" y="74.0" class="t sm" text-anchor="start">δ−</text><text x="116.0" y="194.0" class="t sm" text-anchor="end">δ−</text><text x="364.0" y="194.0" class="t sm" text-anchor="start">δ−</text><text x="240.0" y="246.0" class="t" text-anchor="middle">four equal bond dipoles cancel: net dipole = 0</text>
+</svg>

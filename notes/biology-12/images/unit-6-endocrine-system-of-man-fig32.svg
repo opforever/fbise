@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -20.4 627.2 380.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 6.6: Positive feedback in childbirth: each stage increases the next until the baby is born.">
+<title>Figure 6.6: Positive feedback in childbirth: each stage increases the next until the baby is born.</title>
+<desc>Five boxes in a column for the oxytocin loop, with a solid return arrow from the last box to the first to show reinforcement.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u06-long-q12a-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="ink" stroke="none"/></marker></defs><rect x="60" y="14" width="300" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="210.0" y="42.0" class="t" text-anchor="middle">Head of baby pushes against cervix</text><rect x="60" y="80" width="300" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="210.0" y="99" class="t" text-anchor="middle">Stretch receptors in cervix send</text><text x="210.0" y="116" class="t sm" text-anchor="middle">nerve impulses to the brain</text><rect x="60" y="146" width="300" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="210.0" y="165" class="t" text-anchor="middle">Brain stimulates pituitary gland</text><text x="210.0" y="182" class="t sm" text-anchor="middle">to secrete oxytocin</text><rect x="60" y="212" width="300" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="210.0" y="231" class="t" text-anchor="middle">Oxytocin carried in the blood</text><text x="210.0" y="248" class="t sm" text-anchor="middle">to the uterus</text><rect x="60" y="278" width="300" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="210.0" y="297" class="t" text-anchor="middle">Oxytocin stimulates uterine contractions</text><text x="210.0" y="314" class="t sm" text-anchor="middle">that push the baby towards the cervix</text><line x1="210.0" y1="60" x2="210.0" y2="80" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-long-q12a-arr)"/><line x1="210.0" y1="126" x2="210.0" y2="146" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-long-q12a-arr)"/><line x1="210.0" y1="192" x2="210.0" y2="212" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-long-q12a-arr)"/><line x1="210.0" y1="258" x2="210.0" y2="278" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-long-q12a-arr)"/><path d="M360,301.0 H430 V37.0 H360" fill="none" stroke="currentColor" stroke-width="2.5" marker-end="url(#b12u06-long-q12a-arr)" class="ac"/><text x="438" y="173.0" class="t sm" text-anchor="start">reinforces</text>
+</svg>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -14.4 537.6 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Chord AB of a circle of radius 13\,\text{cm} , with OM\perp AB and OM=10\,\text{cm} .">
+<title>Chord AB of a circle of radius 13\,\text{cm} , with OM\perp AB and OM=10\,\text{cm} .</title>
+<desc>A circle with centre O and a horizontal chord AB below the centre. M is the midpoint of AB, OM is perpendicular to AB with length 10 centimetres, and OB is a radius of 13 centimetres.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<circle cx="240" cy="115" r="100" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="176.1" y1="191.9" x2="303.9" y2="191.9" class="ac" stroke-width="2.5"/>
+<line x1="240" y1="115" x2="303.9" y2="191.9" stroke="currentColor" stroke-width="1.5"/>
+<line x1="240" y1="115" x2="240" y2="191.9" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M 240 181.9 L 250 181.9 L 250 191.9" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="240" cy="115" r="2.5" class="ink"/>
+<text class="t" x="226" y="109">O</text>
+<text class="t" x="160.1" y="195.9">A</text>
+<text class="t" x="309.9" y="195.9">B</text>
+<text class="t" x="236" y="207.9">M</text>
+<text class="t sm" x="275.9" y="149.5">13</text>
+<text class="t sm" x="218" y="157.5">10</text>
+
+</svg>

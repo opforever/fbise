@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -13.8 537.6 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Parallelogram PQRS with diagonals meeting at T ; the longer side x (accent) is the side opposite the obtuse angle. Figures are sketches and not drawn to scale.">
+<title>Parallelogram PQRS with diagonals meeting at T ; the longer side x (accent) is the side opposite the obtuse angle. Figures are sketches and not drawn to scale.</title>
+<desc>Parallelogram with diagonals 12 and 22 meeting at 143 degrees</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polygon points="128.9,144.8 435.5,194.0 351.1,85.2 44.5,36.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><line x1="128.9" y1="144.8" x2="351.1" y2="85.2" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" class="mu"/><line x1="44.5" y1="36.0" x2="435.5" y2="194.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" class="mu"/><circle cx="240.0" cy="115.0" r="2" fill="currentColor"/><text class="t" x="120.9" y="156.8" text-anchor="end">P</text><text class="t" x="443.5" y="206.0" text-anchor="start">Q</text><text class="t" x="359.1" y="81.2" text-anchor="start">R</text><text class="t" x="36.5" y="30.0" text-anchor="end">S</text><text class="t" x="236.0" y="107.0" text-anchor="middle">T</text><text class="t" x="190.4" y="145.9" text-anchor="start">6</text><text class="t" x="301.6" y="92.1" text-anchor="start">6</text><text class="t" x="331.8" y="172.5" text-anchor="end">11</text><text class="t" x="150.2" y="67.5" text-anchor="start">11</text><text class="t ac" x="191.8" y="52.6" text-anchor="end">x</text><line x1="44.5" y1="36.0" x2="351.1" y2="85.2" stroke="currentColor" stroke-width="2.5" class="ac"/><path d="M257.4,110.3 A18,18 0 0 0 223.3,108.3" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="242.1" y="85.1" text-anchor="middle">143°</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -13.32 604.8 248.64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DNA stability and variability as two outcomes of replication: correct copying keeps the sequence stable (accent); uncorrected errors produce variation.">
+<title>DNA stability and variability as two outcomes of replication: correct copying keeps the sequence stable (accent); uncorrected errors produce variation.</title>
+<desc>A flow chart: DNA replication leads either to errors corrected by proofreading and repair, giving stability, or to errors not corrected, giving mutations and variability, or a DNA break that can lead to cancer.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u13-stab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="12" y="80" width="120" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="72" y="108" class="t" text-anchor="middle">DNA replication</text><path d="M132,104 L168,104 L168,50 L204,50" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u13-stab)"/><path d="M132,104 L168,104 L168,158 L204,158" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u13-stab)"/><rect x="204" y="26" width="150" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="279" y="48" class="t" text-anchor="middle">Errors corrected</text><text x="279" y="64" class="t sm" text-anchor="middle">proofreading and repair</text><line x1="354" y1="50" x2="386" y2="50" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u13-stab)"/><rect x="386" y="26" width="142" height="48" rx="8" fill="none" class="ac" stroke-width="1.5"/><text x="457" y="48" class="t" text-anchor="middle">Stability</text><text x="457" y="64" class="t sm" text-anchor="middle">sequence conserved</text><rect x="204" y="134" width="150" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="279" y="156" class="t" text-anchor="middle">Errors not corrected</text><text x="279" y="172" class="t sm" text-anchor="middle">mistakes in base sequence</text><line x1="354" y1="158" x2="386" y2="158" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u13-stab)"/><rect x="386" y="134" width="142" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="457" y="156" class="t" text-anchor="middle">Variability</text><text x="457" y="172" class="t sm" text-anchor="middle">mutation, new alleles</text><text x="279" y="16" class="t sm" text-anchor="middle">DNA polymerase II and III</text><text x="457" y="206" class="t sm" text-anchor="middle">or a break in the DNA (cancer)</text>
+</svg>

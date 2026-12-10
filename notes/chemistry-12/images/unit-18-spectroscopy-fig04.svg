@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -16.56 604.8 309.12" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Electronic transitions. The longer the arrow, the more energy is needed and the shorter the wavelength absorbed. \sigma\to\sigma^* needs the most energy; n\to\pi^* needs the least.">
+<title>Electronic transitions. The longer the arrow, the more energy is needed and the shorter the wavelength absorbed. \sigma\to\sigma^* needs the most energy; n\to\pi^* needs the least.</title>
+<desc>Energy levels sigma, pi, n, pi star and sigma star with arrows for the four electronic transitions</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u18-tr-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="u18-tr-e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><line x1="22" y1="262" x2="22" y2="24" stroke="currentColor" stroke-width="1" marker-end="url(#u18-tr-e)"/><text x="16" y="150" class="t sm" text-anchor="middle" transform="rotate(-90 16 150)">energy</text><line x1="70" y1="40" x2="420" y2="40" stroke="currentColor" stroke-width="1.5"/><text x="56" y="45" class="t" text-anchor="middle">σ*</text><text x="428" y="44" class="t sm mu">antibonding</text><line x1="70" y1="95" x2="420" y2="95" stroke="currentColor" stroke-width="1.5"/><text x="56" y="100" class="t" text-anchor="middle">π*</text><text x="428" y="99" class="t sm mu">antibonding</text><line x1="70" y1="160" x2="420" y2="160" stroke="currentColor" stroke-width="1.5"/><text x="56" y="165" class="t" text-anchor="middle">n</text><text x="428" y="164" class="t sm mu">non-bonding (lone pair)</text><line x1="70" y1="205" x2="420" y2="205" stroke="currentColor" stroke-width="1.5"/><text x="56" y="210" class="t" text-anchor="middle">π</text><text x="428" y="209" class="t sm mu">bonding</text><line x1="70" y1="250" x2="420" y2="250" stroke="currentColor" stroke-width="1.5"/><text x="56" y="255" class="t" text-anchor="middle">σ</text><text x="428" y="254" class="t sm mu">bonding</text><line x1="125" y1="248" x2="125" y2="43" class="ac" stroke-width="1.5" marker-end="url(#u18-tr-arr)"/><text x="131" y="149" class="t sm">σ→σ*</text><line x1="205" y1="158" x2="205" y2="43" class="ac" stroke-width="1.5" marker-end="url(#u18-tr-arr)"/><text x="211" y="140" class="t sm">n→σ*</text><line x1="285" y1="203" x2="285" y2="98" class="ac" stroke-width="1.5" marker-end="url(#u18-tr-arr)"/><text x="291" y="154" class="t sm">π→π*</text><line x1="365" y1="158" x2="365" y2="98" class="ac" stroke-width="1.5" marker-end="url(#u18-tr-arr)"/><text x="371" y="131" class="t sm">n→π*</text><text x="125" y="272" class="t sm mu" text-anchor="middle">largest ΔE</text><text x="365" y="272" class="t sm mu" text-anchor="middle">smallest ΔE</text>
+</svg>

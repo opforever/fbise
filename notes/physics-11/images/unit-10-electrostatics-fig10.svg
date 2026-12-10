@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15.6 537.6 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.6: Electric field lines of an isolated negative charge in 2-dimension.">
+<title>Figure 10.6: Electric field lines of an isolated negative charge in 2-dimension.</title>
+<desc>A negative charge at the centre with twelve straight lines coming in from all directions, each with an arrowhead pointing towards the charge.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u10-fl-a6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="254" y1="130" x2="356" y2="130" class="ac" stroke-width="1.5"/><path d="M313.0 130.0 L309.0 130.0" fill="none" class="ac" stroke-width="1.5" marker-end="url(#p11u10-fl-a6)"/><line x1="252.1" y1="137" x2="340.5" y2="188" class="ac" stroke-width="1.5"/><path d="M303.2 166.5 L299.8 164.5" fill="none" class="ac" stroke-width="1.5" marker-end="url(#p11u10-fl-a6)"/><line x1="247" y1="142.1" x2="298" y2="230.5" class="ac" stroke-width="1.5"/><path d="M276.5 193.2 L274.5 189.8" fill="none" class="ac" stroke-width="1.5" marker-end="url(#p11u10-fl-a6)"/><line x1="240" y1="144" x2="240" y2="246" class="ac" stroke-width="1.5"/><path d="M240.0 203.0 L240.0 199.0" fill="none" class="ac" stroke-width="1.5" marker-end="url(#p11u10-fl-a6)"/><line x1="233" y1="142.1" x2="182" y2="230.5" class="ac" stroke-width="1.5"/><path d="M203.5 193.2 L205.5 189.8" fill="none" class="ac" stroke-width="1.5" marker-end="url(#p11u10-fl-a6)"/><line x1="227.9" y1="137" x2="139.5" y2="188" class="ac" stroke-width="1.5"/><path d="M176.8 166.5 L180.2 164.5" fill="none" class="ac" stroke-width="1.5" marker-end="url(#p11u10-fl-a6)"/><line x1="226" y1="130" x2="124" y2="130" class="ac" stroke-width="1.5"/><path d="M167.0 130.0 L171.0 130.0" fill="none" class="ac" stroke-width="1.5" marker-end="url(#p11u10-fl-a6)"/><line x1="227.9" y1="123" x2="139.5" y2="72" class="ac" stroke-width="1.5"/><path d="M176.8 93.5 L180.2 95.5" fill="none" class="ac" stroke-width="1.5" marker-end="url(#p11u10-fl-a6)"/><line x1="233" y1="117.9" x2="182" y2="29.5" class="ac" stroke-width="1.5"/><path d="M203.5 66.8 L205.5 70.2" fill="none" class="ac" stroke-width="1.5" marker-end="url(#p11u10-fl-a6)"/><line x1="240" y1="116" x2="240" y2="14" class="ac" stroke-width="1.5"/><path d="M240.0 57.0 L240.0 61.0" fill="none" class="ac" stroke-width="1.5" marker-end="url(#p11u10-fl-a6)"/><line x1="247" y1="117.9" x2="298" y2="29.5" class="ac" stroke-width="1.5"/><path d="M276.5 66.8 L274.5 70.2" fill="none" class="ac" stroke-width="1.5" marker-end="url(#p11u10-fl-a6)"/><line x1="252.1" y1="123" x2="340.5" y2="72" class="ac" stroke-width="1.5"/><path d="M303.2 93.5 L299.8 95.5" fill="none" class="ac" stroke-width="1.5" marker-end="url(#p11u10-fl-a6)"/><circle cx="240" cy="130" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="240" y="134.5" class="t" text-anchor="middle">−</text>
+</svg>

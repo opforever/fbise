@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.72 582.4 293.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.27 (left): Trapping heat by greenhouse gases. Sunlight reaches the Earth and some is reflected into space. The Earth emits infrared radiation, which the greenhouse gases absorb and re-emit back towards the Earth, so the heat is trapped near the surface.">
+<title>Figure 10.27 (left): Trapping heat by greenhouse gases. Sunlight reaches the Earth and some is reflected into space. The Earth emits infrared radiation, which the greenhouse gases absorb and re-emit back towards the Earth, so the heat is trapped near the surface.</title>
+<desc>The Sun at the top left sends light down to the Earth’s surface through a band labelled greenhouse gases. A dashed arrow shows some light reflected back to space. An upward arrow shows infrared radiation from the Earth reaching the greenhouse gas layer, and a downward arrow shows it being re-emitted towards the Earth.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u10-gh-i" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p10u10-gh-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker><marker id="p10u10-gh-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><circle cx="60" cy="38" r="16" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="84" y="43" class="t">Sun</text><rect x="20" y="106" width="480" height="44" class="soft" stroke-width="0"/><text x="28" y="132" class="t mu">greenhouse gases in the atmosphere</text><rect x="20" y="220" width="480" height="28" class="soft" stroke-width="0"/><text x="28" y="238" class="t mu">Earth’s surface</text><line x1="70" y1="56" x2="150" y2="214" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u10-gh-i)"/><text x="106" y="76" class="t sm">sunlight</text><line x1="158" y1="214" x2="262" y2="34" class="mu" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#p10u10-gh-m)"/><text x="268" y="44" class="t sm">some light is reflected</text><text x="268" y="58" class="t sm">back into space</text><line x1="350" y1="214" x2="350" y2="156" class="ac" stroke-width="1.5" marker-end="url(#p10u10-gh-a)"/><text x="342" y="186" class="t sm" text-anchor="end">infrared from</text><text x="342" y="200" class="t sm" text-anchor="end">the Earth</text><line x1="430" y1="156" x2="430" y2="214" class="ac" stroke-width="1.5" marker-end="url(#p10u10-gh-a)"/><text x="438" y="186" class="t sm">absorbed and</text><text x="438" y="200" class="t sm">re-emitted</text>
+</svg>

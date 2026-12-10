@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -5.04 582.4 94.08" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 4.11: the correct solution has two parts. The student&#x27;s answer x &gt; 2 is only the right-hand ray.">
+<title>Figure 4.11: the correct solution has two parts. The student&#x27;s answer x &gt; 2 is only the right-hand ray.</title>
+<desc>Number line with open circles at minus 5 and 2, rays to the left of minus 5 and to the right of 2.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="m10u04-w2-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="m10u04-w2-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3.4" markerHeight="3.4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="12" y1="52" x2="134.38" y2="52" stroke="currentColor" stroke-width="1.5" marker-start="url(#m10u04-w2-a)"/><line x1="144.38" y1="52" x2="375.62" y2="52" stroke="currentColor" stroke-width="1.5"/><line x1="385.62" y1="52" x2="508" y2="52" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u04-w2-a)"/><line x1="36" y1="48" x2="36" y2="56" stroke="currentColor" stroke-width="1"/><text x="36" y="72" class="t sm" text-anchor="middle">−8</text><line x1="70.46" y1="48" x2="70.46" y2="56" stroke="currentColor" stroke-width="1"/><text x="70.46" y="72" class="t sm" text-anchor="middle">−7</text><line x1="104.92" y1="48" x2="104.92" y2="56" stroke="currentColor" stroke-width="1"/><text x="104.92" y="72" class="t sm" text-anchor="middle">−6</text><text x="139.38" y="72" class="t sm" text-anchor="middle">−5</text><line x1="173.85" y1="48" x2="173.85" y2="56" stroke="currentColor" stroke-width="1"/><text x="173.85" y="72" class="t sm" text-anchor="middle">−4</text><line x1="208.31" y1="48" x2="208.31" y2="56" stroke="currentColor" stroke-width="1"/><text x="208.31" y="72" class="t sm" text-anchor="middle">−3</text><line x1="242.77" y1="48" x2="242.77" y2="56" stroke="currentColor" stroke-width="1"/><text x="242.77" y="72" class="t sm" text-anchor="middle">−2</text><line x1="277.23" y1="48" x2="277.23" y2="56" stroke="currentColor" stroke-width="1"/><text x="277.23" y="72" class="t sm" text-anchor="middle">−1</text><line x1="311.69" y1="48" x2="311.69" y2="56" stroke="currentColor" stroke-width="1"/><text x="311.69" y="72" class="t sm" text-anchor="middle">0</text><line x1="346.15" y1="48" x2="346.15" y2="56" stroke="currentColor" stroke-width="1"/><text x="346.15" y="72" class="t sm" text-anchor="middle">1</text><text x="380.62" y="72" class="t sm" text-anchor="middle">2</text><line x1="415.08" y1="48" x2="415.08" y2="56" stroke="currentColor" stroke-width="1"/><text x="415.08" y="72" class="t sm" text-anchor="middle">3</text><line x1="449.54" y1="48" x2="449.54" y2="56" stroke="currentColor" stroke-width="1"/><text x="449.54" y="72" class="t sm" text-anchor="middle">4</text><line x1="484" y1="48" x2="484" y2="56" stroke="currentColor" stroke-width="1"/><text x="484" y="72" class="t sm" text-anchor="middle">5</text><line x1="12" y1="52" x2="134.38" y2="52" class="ac" stroke-width="2.5" marker-start="url(#m10u04-w2-b)"/><circle cx="139.38" cy="52" r="4.5" fill="none" class="ac" stroke-width="1.5"/><line x1="385.62" y1="52" x2="508" y2="52" class="ac" stroke-width="2.5" marker-end="url(#m10u04-w2-b)"/><circle cx="380.62" cy="52" r="4.5" fill="none" class="ac" stroke-width="1.5"/><text x="87.69" y="24" class="t ac" text-anchor="middle">x&lt;−5</text><text x="435.75" y="24" class="t ac" text-anchor="middle">x&gt;2</text>
+</svg>

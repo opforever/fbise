@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -14.4 537.6 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The laws of reflection: the normal is perpendicular to the surface, and the angle of reflection equals the angle of incidence.">
+<title>The laws of reflection: the normal is perpendicular to the surface, and the angle of reflection equals the angle of incidence.</title>
+<desc>Incident and reflected rays on each side of the normal, with equal angles theta i and theta r</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u14-lq1-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><line x1="60" y1="190" x2="420" y2="190" stroke="currentColor" stroke-width="2.5"/><line x1="240" y1="40" x2="240" y2="190" class="mu" stroke-width="1" stroke-dasharray="4 4"/><line x1="120" y1="60" x2="240" y2="190" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u14-lq1-a)"/><line x1="240" y1="190" x2="360" y2="60" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u14-lq1-a)"/><path d="M240,150 A40,40 0 0 0 212.8,160.6" fill="none" stroke="currentColor" stroke-width="1"/><path d="M240,150 A40,40 0 0 1 267.2,160.6" fill="none" stroke="currentColor" stroke-width="1"/><text x="40" y="44" class="t">Incident ray</text><text x="368" y="44" class="t">Reflected ray</text><text x="248" y="48" class="t mu">Normal</text><text x="186" y="146" class="t" text-anchor="end">θ<tspan dy="3" font-size="11">i</tspan></text><text x="282" y="146" class="t">θ<tspan dy="3" font-size="11">r</tspan></text><text x="380" y="214" class="t mu">Mirror</text>
+</svg>

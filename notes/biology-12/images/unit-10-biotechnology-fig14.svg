@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -20.04 627.2 374.08" role="img" aria-label="Temperature programme of a thermocycler (schematic, not to scale)" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.9: Steps of the PCR mechanism as set in the thermocycler (PCR machine).">
+<title>Figure 10.9: Steps of the PCR mechanism as set in the thermocycler (PCR machine).</title>
+<desc>Temperature programme of a thermocycler (schematic, not to scale)</desc>
+<style>
+.g-grid{stroke:#e4e4ea;stroke-width:1px}
+.g-axis{stroke:#444;stroke-width:1.2px}
+.g-tick{stroke:#444;stroke-width:1px}
+.g-arrowhead{fill:#444}
+.g-arrowhead-c1{fill:#2f6fdb}.g-arrowhead-c2{fill:#c0392b}
+.g-arrowhead-c3{fill:#2a9d8f}.g-arrowhead-c4{fill:#d68910}
+.g-curve,.g-seg,.g-guide{fill:none;stroke-width:2px;stroke-linecap:round;stroke-linejoin:round}
+.g-guide{stroke-width:1.3px}
+.g-dashed{stroke-dasharray:6 5}
+.g-dotted{stroke-dasharray:1.5 4.5}
+.g-area{fill:#2f6fdb;fill-opacity:.16;stroke:none}
+.g-poly{fill:#2f6fdb;fill-opacity:.16;stroke:#2f6fdb;stroke-width:1.5px}
+.g-poly.nofill{fill:none}
+.g-open{fill:#ffffff;stroke-width:1.8px}
+.g-closed{stroke-width:1.8px}
+.g-closed.c1{fill:#2f6fdb}.g-closed.c2{fill:#c0392b}
+.g-closed.c3{fill:#2a9d8f}.g-closed.c4{fill:#d68910}
+.c1{stroke:#2f6fdb}.c2{stroke:#c0392b}.c3{stroke:#2a9d8f}.c4{stroke:#d68910}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+rect:not([class]),circle:not([class]),path:not([class]),line:not([class]),
+polygon:not([class]),polyline:not([class]),ellipse:not([class]){fill:none;stroke:#444}
+</style>
+<defs><clipPath id="g112-clip"><rect x="83" y="32" width="433" height="268.46"/></clipPath><marker id="g112-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="g-arrowhead"/></marker><marker id="g112-arr1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="g-arrowhead-c1"/></marker><marker id="g112-arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="g-arrowhead-c2"/></marker><marker id="g112-arr3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="g-arrowhead-c3"/></marker><marker id="g112-arr4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="g-arrowhead-c4"/></marker></defs><line class="g-grid" x1="83" y1="32" x2="83" y2="300.46"/><line class="g-grid" x1="83" y1="291.1222608695652" x2="516" y2="291.1222608695652"/><line class="g-grid" x1="83" y1="160.39391304347825" x2="516" y2="160.39391304347825"/><line class="g-grid" x1="83" y1="132.38069565217393" x2="516" y2="132.38069565217393"/><line class="g-grid" x1="83" y1="81.02313043478262" x2="516" y2="81.02313043478262"/><line class="g-axis" x1="83" y1="300.46" x2="516" y2="300.46" marker-end="url(#g112-arr)"/><line class="g-axis" x1="83" y1="300.46" x2="83" y2="32" marker-end="url(#g112-arr)"/><line class="g-tick" x1="80" y1="291.1222608695652" x2="86" y2="291.1222608695652"/><line class="g-tick" x1="80" y1="160.39391304347825" x2="86" y2="160.39391304347825"/><line class="g-tick" x1="80" y1="132.38069565217393" x2="86" y2="132.38069565217393"/><line class="g-tick" x1="80" y1="81.02313043478262" x2="86" y2="81.02313043478262"/><g clip-path="url(#g112-clip)"><line class="g-seg c2" x1="95.73529411764706" y1="81.02313043478262" x2="197.61764705882354" y2="81.02313043478262"/><line class="g-seg c2" x1="197.61764705882354" y1="81.02313043478262" x2="223.08823529411765" y2="160.39391304347825"/><line class="g-seg c2" x1="223.08823529411765" y1="160.39391304347825" x2="261.2941176470588" y2="160.39391304347825"/><line class="g-seg c2" x1="261.2941176470588" y1="160.39391304347825" x2="274.02941176470586" y2="132.38069565217393"/><line class="g-seg c2" x1="274.02941176470586" y1="132.38069565217393" x2="426.85294117647055" y2="132.38069565217393"/><line class="g-seg c2" x1="426.85294117647055" y1="132.38069565217393" x2="439.5882352941176" y2="291.1222608695652"/><line class="g-seg c2" x1="439.5882352941176" y1="291.1222608695652" x2="503.2647058823529" y2="291.1222608695652"/><line class="g-guide c2 g-dashed" x1="146.6764705882353" y1="32" x2="146.6764705882353" y2="300.46"/><line class="g-guide c2 g-dashed" x1="324.97058823529414" y1="32" x2="324.97058823529414" y2="300.46"/></g>
+</svg>

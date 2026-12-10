@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15.12 537.6 282.24" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fig. 19.5: Parallel combination of three capacitors.">
+<title>Fig. 19.5: Parallel combination of three capacitors.</title>
+<desc>Three capacitors C1, C2 and C3 each connected between rails A and B, with a battery V.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polyline points="60,125 60,50 410,50" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="60,135 60,210 410,210" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="46" y1="125" x2="74" y2="125" stroke="currentColor" stroke-width="1.5"/><line x1="53" y1="135" x2="67" y2="135" stroke="currentColor" stroke-width="3.2"/><text x="38" y="122" class="t sm" text-anchor="middle">+</text><text x="38" y="150" class="t sm" text-anchor="middle">−</text><text x="30" y="136" class="t" text-anchor="end">V</text><polyline points="180,50 180,125" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="180,135 180,210" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="167" y1="125" x2="193" y2="125" stroke="currentColor" stroke-width="2.5"/><line x1="167" y1="135" x2="193" y2="135" stroke="currentColor" stroke-width="2.5"/><text x="198" y="135" class="t">C<tspan font-size="11" dy="4">1</tspan></text><text x="160" y="124" class="t sm" text-anchor="end">+Q<tspan font-size="11" dy="4">1</tspan></text><text x="160" y="146" class="t sm" text-anchor="end">−Q<tspan font-size="11" dy="4">1</tspan></text><circle cx="180" cy="50" r="3.5" class="ink"/><circle cx="180" cy="210" r="3.5" class="ink"/><polyline points="295,50 295,125" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="295,135 295,210" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="282" y1="125" x2="308" y2="125" stroke="currentColor" stroke-width="2.5"/><line x1="282" y1="135" x2="308" y2="135" stroke="currentColor" stroke-width="2.5"/><text x="313" y="135" class="t">C<tspan font-size="11" dy="4">2</tspan></text><text x="275" y="124" class="t sm" text-anchor="end">+Q<tspan font-size="11" dy="4">2</tspan></text><text x="275" y="146" class="t sm" text-anchor="end">−Q<tspan font-size="11" dy="4">2</tspan></text><circle cx="295" cy="50" r="3.5" class="ink"/><circle cx="295" cy="210" r="3.5" class="ink"/><polyline points="410,50 410,125" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="410,135 410,210" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="397" y1="125" x2="423" y2="125" stroke="currentColor" stroke-width="2.5"/><line x1="397" y1="135" x2="423" y2="135" stroke="currentColor" stroke-width="2.5"/><text x="428" y="135" class="t">C<tspan font-size="11" dy="4">3</tspan></text><text x="390" y="124" class="t sm" text-anchor="end">+Q<tspan font-size="11" dy="4">3</tspan></text><text x="390" y="146" class="t sm" text-anchor="end">−Q<tspan font-size="11" dy="4">3</tspan></text><circle cx="60" cy="50" r="3.5" class="ink"/><circle cx="60" cy="210" r="3.5" class="ink"/><text x="60" y="38" class="t" text-anchor="middle">A</text><text x="60" y="232" class="t" text-anchor="middle">B</text><text x="235" y="242" class="t mu" text-anchor="middle">same p.d. V across every capacitor</text>
+</svg>

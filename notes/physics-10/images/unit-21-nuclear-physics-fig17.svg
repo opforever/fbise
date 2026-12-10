@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -12.6 604.8 235.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 21.17: Smoke alarm. (a) Alpha particles from americium-241 ionize the air between two plates, so a steady current flows. (b) Smoke particles disturb the ions, the current falls and the alarm is triggered.">
+<title>Figure 21.17: Smoke alarm. (a) Alpha particles from americium-241 ionize the air between two plates, so a steady current flows. (b) Smoke particles disturb the ions, the current falls and the alarm is triggered.</title>
+<desc>Two panels of a smoke alarm chamber with two plates, a source of alpha particles, ions and a battery; in the second panel smoke particles interrupt the ions</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u21-sa-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="10.0" y="22.0" class="t" font-weight="550">(a) Clean air</text><line x1="40.0" y1="64.0" x2="220.0" y2="64.0" stroke="currentColor" stroke-width="2.5"/><line x1="40.0" y1="134.0" x2="220.0" y2="134.0" stroke="currentColor" stroke-width="2.5"/><text x="226.0" y="68.0" class="t sm">+</text><text x="226.0" y="138.0" class="t sm">-</text><rect x="120.0" y="122.0" width="20.0" height="12.0" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="130.0" y="160.0" class="t sm" text-anchor="middle">americium-241 (alpha source)</text><text x="70.0" y="80.0" class="t sm mu" text-anchor="middle">+</text><text x="98.0" y="112.0" class="t sm mu" text-anchor="middle">-</text><text x="110.0" y="84.0" class="t sm mu" text-anchor="middle">+</text><text x="160.0" y="100.0" class="t sm mu" text-anchor="middle">-</text><text x="186.0" y="82.0" class="t sm mu" text-anchor="middle">+</text><text x="200.0" y="112.0" class="t sm mu" text-anchor="middle">-</text><path d="M40,64 L20,64 L20,134 L40,134" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="12.0" y1="95.0" x2="28.0" y2="95.0" stroke="currentColor" stroke-width="2.5"/><line x1="15.0" y1="104.0" x2="25.0" y2="104.0" stroke="currentColor" stroke-width="1.5"/><text x="280.0" y="22.0" class="t" font-weight="550">(b) Smoke in the chamber</text><line x1="310.0" y1="64.0" x2="490.0" y2="64.0" stroke="currentColor" stroke-width="2.5"/><line x1="310.0" y1="134.0" x2="490.0" y2="134.0" stroke="currentColor" stroke-width="2.5"/><text x="496.0" y="68.0" class="t sm">+</text><text x="496.0" y="138.0" class="t sm">-</text><rect x="390.0" y="122.0" width="20.0" height="12.0" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="400.0" y="160.0" class="t sm" text-anchor="middle">americium-241 (alpha source)</text><text x="340.0" y="80.0" class="t sm mu" text-anchor="middle">+</text><text x="470.0" y="112.0" class="t sm mu" text-anchor="middle">-</text><circle cx="372.0" cy="98.0" r="9" class="muf"/><circle cx="410.0" cy="84.0" r="11" class="muf"/><circle cx="440.0" cy="108.0" r="8" class="muf"/><circle cx="392.0" cy="104.0" r="7" class="muf"/><path d="M310,64 L290,64 L290,134 L310,134" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="282.0" y1="95.0" x2="298.0" y2="95.0" stroke="currentColor" stroke-width="2.5"/><line x1="285.0" y1="104.0" x2="295.0" y2="104.0" stroke="currentColor" stroke-width="1.5"/><text x="10.0" y="198.0" class="t sm">Ions carry a steady current.</text><text x="280.0" y="198.0" class="t sm">Smoke disrupts the ions: alarm sounds.</text>
+</svg>

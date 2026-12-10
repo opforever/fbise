@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15 537.6 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Glycoproteins and glycolipids on the outer surfaces of two neighbouring cells. Their carbohydrate chains interact at the cell surface.">
+<title>Glycoproteins and glycolipids on the outer surfaces of two neighbouring cells. Their carbohydrate chains interact at the cell surface.</title>
+<desc>Two membranes with carbohydrate chains projecting from their outer surfaces, one from a glycoprotein and one from a glycolipid.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u01-long-q5-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="40" y="70" width="280" height="16" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="40" y="190" width="280" height="16" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="140" y1="86" x2="140" y2="114" stroke="currentColor" stroke-width="1.5"/><line x1="140" y1="114" x2="128" y2="124" stroke="currentColor" stroke-width="1.5"/><line x1="140" y1="114" x2="152" y2="124" stroke="currentColor" stroke-width="1.5"/><circle cx="128" cy="124" r="4" fill="currentColor" stroke="currentColor" stroke-width="1"/><circle cx="152" cy="124" r="4" fill="currentColor" stroke="currentColor" stroke-width="1"/><circle cx="140" cy="134" r="4" fill="currentColor" stroke="currentColor" stroke-width="1"/><line x1="300" y1="190" x2="300" y2="166" stroke="currentColor" stroke-width="1.5"/><circle cx="300" cy="162" r="4" fill="currentColor" stroke="currentColor" stroke-width="1"/><circle cx="294" cy="154" r="4" fill="currentColor" stroke="currentColor" stroke-width="1"/><circle cx="306" cy="154" r="4" fill="currentColor" stroke="currentColor" stroke-width="1"/><line x1="320" y1="78" x2="335" y2="52" class="mu" stroke-width="1"/><text x="340" y="56" class="t">Cell A (plasma membrane)</text><circle cx="320" cy="78" r="2" class="ink"/><line x1="140" y1="120" x2="335" y2="100" class="mu" stroke-width="1"/><text x="340" y="104" class="t">Glycoprotein</text><circle cx="140" cy="120" r="2" class="ink"/><line x1="306" y1="154" x2="335" y2="148" class="mu" stroke-width="1"/><text x="340" y="152" class="t">Glycolipid</text><circle cx="306" cy="154" r="2" class="ink"/><line x1="320" y1="198" x2="335" y2="200" class="mu" stroke-width="1"/><text x="340" y="204" class="t">Cell B (plasma membrane)</text><circle cx="320" cy="198" r="2" class="ink"/><text x="40" y="240" class="t sm">Carbohydrate chains on the outer surface act as markers for cell to cell recognition.</text>
+</svg>

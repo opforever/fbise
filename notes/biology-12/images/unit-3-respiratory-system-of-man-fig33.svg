@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.4 582.4 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pneumonia compared with healthy alveoli. In pneumonia the alveoli are filled with fluid and cells, and their walls are thickened by oedema.">
+<title>Pneumonia compared with healthy alveoli. In pneumonia the alveoli are filled with fluid and cells, and their walls are thickened by oedema.</title>
+<desc>Two groups of alveoli: healthy alveoli with thin walls, and pneumonia alveoli filled with fluid and with thickened walls</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="130" cy="110" r="15" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="96" cy="94" r="15" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="164" cy="94" r="15" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="96" cy="126" r="15" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="164" cy="126" r="15" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="130" cy="78" r="15" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="130" cy="142" r="15" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="390" cy="110" r="15" class="soft" stroke="currentColor" stroke-width="2.5"/><circle cx="356" cy="94" r="15" class="soft" stroke="currentColor" stroke-width="2.5"/><circle cx="424" cy="94" r="15" class="soft" stroke="currentColor" stroke-width="2.5"/><circle cx="356" cy="126" r="15" class="soft" stroke="currentColor" stroke-width="2.5"/><circle cx="424" cy="126" r="15" class="soft" stroke="currentColor" stroke-width="2.5"/><circle cx="390" cy="78" r="15" class="soft" stroke="currentColor" stroke-width="2.5"/><circle cx="390" cy="142" r="15" class="soft" stroke="currentColor" stroke-width="2.5"/><circle cx="386" cy="112" r="2.5" class="ink"/><circle cx="396" cy="107" r="2.5" class="ink"/><circle cx="392" cy="118" r="2.5" class="ink"/><circle cx="384" cy="98" r="2.5" class="ink"/><circle cx="398" cy="122" r="2.5" class="ink"/><text x="130" y="190" class="t" text-anchor="middle">Healthy alveoli</text><text x="130" y="208" class="t sm" text-anchor="middle">thin walls, air-filled</text><text x="390" y="190" class="t" text-anchor="middle">Pneumonia</text><text x="390" y="208" class="t sm" text-anchor="middle">fluid and cells fill the alveoli</text><text x="390" y="224" class="t sm" text-anchor="middle">walls thickened by oedema</text>
+</svg>

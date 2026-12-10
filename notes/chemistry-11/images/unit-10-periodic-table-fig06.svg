@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -10.2 604.8 190.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The two roles of aluminium oxide. The accent marks the oxide that behaves both ways.">
+<title>The two roles of aluminium oxide. The accent marks the oxide that behaves both ways.</title>
+<desc>Two reaction rows: Al2O3 with HCl giving AlCl3 and water, labelled as a base, and Al2O3 with NaOH and water giving NaAl(OH)4, labelled as an acid.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u10-a-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="20" y="56" class="t ac">Al₂O₃</text><text x="64" y="56" class="t">+ 6HCl</text><line x1="215" y1="52" x2="305" y2="52" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u10-a-arr)"/><text x="260" y="38" class="t mu" text-anchor="middle">as a base</text><text x="315" y="56" class="t">2AlCl₃ + 3H₂O</text><text x="20" y="126" class="t ac">Al₂O₃</text><text x="64" y="126" class="t">+ 2NaOH + 3H₂O</text><line x1="215" y1="122" x2="305" y2="122" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u10-a-arr)"/><text x="260" y="108" class="t mu" text-anchor="middle">as an acid</text><text x="315" y="126" class="t">2NaAl(OH)₄</text><line x1="20" y1="82" x2="520" y2="82" stroke="currentColor" stroke-width="1" class="mu" stroke-dasharray="4 3"/><text x="20" y="156" class="t sm mu">Both reactions of Al₂O₃ occur, so it is amphoteric.</text>
+</svg>

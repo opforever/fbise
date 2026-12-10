@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -14.7 604.8 274.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Thermohaline circulation: warm water flows polewards at the surface, cools and sinks, and returns along the ocean floor.">
+<title>Thermohaline circulation: warm water flows polewards at the surface, cools and sinks, and returns along the ocean floor.</title>
+<desc>Cross-section of the ocean with heating at the tropical end, warm surface flow towards the pole, cooling and sinking at the polar end, a deep return flow and upwelling.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="lq8-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="lq8-aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="lq8-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><rect x="20.0" y="60.0" width="500.0" height="160.0" rx="0" class="soft"/><line x1="20.0" y1="60.0" x2="520.0" y2="60.0" stroke="currentColor" stroke-width="1.5"/><line x1="20.0" y1="220.0" x2="520.0" y2="220.0" stroke="currentColor" stroke-width="1.5"/><text x="24.0" y="238.0" class="t sm mu">tropics (near the equator)</text><text x="516.0" y="238.0" class="t sm mu" text-anchor="end">polar region</text><line x1="70.0" y1="16.0" x2="70.0" y2="52.0" class="ac" stroke-width="1.5" marker-end="url(#lq8-aa)"/><line x1="90.0" y1="16.0" x2="90.0" y2="52.0" class="ac" stroke-width="1.5" marker-end="url(#lq8-aa)"/><line x1="110.0" y1="16.0" x2="110.0" y2="52.0" class="ac" stroke-width="1.5" marker-end="url(#lq8-aa)"/><text x="118.0" y="34.0" class="t sm ac">heating</text><line x1="420.0" y1="54.0" x2="420.0" y2="18.0" class="mu" stroke-width="1.5" marker-end="url(#lq8-m)"/><line x1="440.0" y1="54.0" x2="440.0" y2="18.0" class="mu" stroke-width="1.5" marker-end="url(#lq8-m)"/><line x1="460.0" y1="54.0" x2="460.0" y2="18.0" class="mu" stroke-width="1.5" marker-end="url(#lq8-m)"/><text x="412.0" y="34.0" class="t sm" text-anchor="end">cooling</text><line x1="80.0" y1="86.0" x2="440.0" y2="86.0" class="ac" stroke-width="2.5" marker-end="url(#lq8-aa)"/><text x="260.0" y="78.0" class="t sm ac" text-anchor="middle">warm surface flow towards the pole</text><line x1="462.0" y1="96.0" x2="462.0" y2="186.0" stroke="currentColor" stroke-width="2.5" marker-end="url(#lq8-a)"/><text x="454.0" y="138.0" class="t sm" text-anchor="end">sinking</text><text x="454.0" y="152.0" class="t sm mu" text-anchor="end">(cold, salty)</text><line x1="440.0" y1="200.0" x2="80.0" y2="200.0" stroke="currentColor" stroke-width="2.5" marker-end="url(#lq8-a)"/><text x="260.0" y="192.0" class="t sm" text-anchor="middle">deep spreading of cold, dense water</text><line x1="58.0" y1="190.0" x2="58.0" y2="98.0" class="mu" stroke-width="2.5" marker-end="url(#lq8-m)"/><text x="66.0" y="140.0" class="t sm">upwelling</text><text x="250.0" y="124.0" class="t mu" text-anchor="middle">heat carried from the tropics to the poles</text>
+</svg>

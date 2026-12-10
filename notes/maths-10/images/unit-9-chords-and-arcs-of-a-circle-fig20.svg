@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 9.20: parallel chords EF and GH cut off equal arcs EG and FH (accent).">
+<title>Figure 9.20: parallel chords EF and GH cut off equal arcs EG and FH (accent).</title>
+<desc>A circle with centre P, parallel horizontal chords EF above and GH below, dashed diagonals EH and FG crossing at P, and the left arc EG and right arc FH in accent colour with single ticks.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<circle cx="260" cy="125" r="95" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<path d="M187.2,63.9 A95,95 0 0 0 187.2,186.1" fill="none" class="ac" stroke-width="2.5"/>
+<path d="M332.8,186.1 A95,95 0 0 0 332.8,63.9" fill="none" class="ac" stroke-width="2.5"/>
+<line x1="187.2" y1="63.9" x2="332.8" y2="63.9" stroke="currentColor" stroke-width="1.5"/>
+<line x1="187.2" y1="186.1" x2="332.8" y2="186.1" stroke="currentColor" stroke-width="1.5"/>
+<line x1="187.2" y1="63.9" x2="332.8" y2="186.1" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="332.8" y1="63.9" x2="187.2" y2="186.1" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="170" y1="125" x2="160" y2="125" stroke="currentColor" stroke-width="1.5"/>
+<line x1="350" y1="125" x2="360" y2="125" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="187.2" cy="63.9" r="3" class="ink"/>
+<circle cx="332.8" cy="63.9" r="3" class="ink"/>
+<circle cx="187.2" cy="186.1" r="3" class="ink"/>
+<circle cx="332.8" cy="186.1" r="3" class="ink"/>
+<circle cx="260" cy="125" r="3" class="ink"/>
+<text x="181" y="58.8" class="t" text-anchor="end">E</text>
+<text x="339" y="58.8" class="t" text-anchor="start">F</text>
+<text x="181" y="200.2" class="t" text-anchor="end">G</text>
+<text x="339" y="200.2" class="t" text-anchor="start">H</text>
+<text x="260" y="116" class="t" text-anchor="middle">P</text>
+
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-34.2 -14.4 638.4 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Modes of nutrition in bacteria. Autotrophs fix carbon dioxide; heterotrophs use organic carbon compounds.">
+<title>Modes of nutrition in bacteria. Autotrophs fix carbon dioxide; heterotrophs use organic carbon compounds.</title>
+<desc>A tree of bacterial nutrition. Modes of nutrition divide into autotrophic (photosynthetic and chemoautotrophic) and heterotrophic (saprotrophic and parasitic, which are obligate or facultative).</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="132.0" y="6" width="240" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="252" y="27.0" class="t" text-anchor="middle">Modes of nutrition in bacteria</text><line x1="252" y1="40" x2="252" y2="55.0" stroke="currentColor" stroke-width="1"/><line x1="125" y1="55.0" x2="380" y2="55.0" stroke="currentColor" stroke-width="1"/><line x1="125" y1="55.0" x2="125" y2="70" stroke="currentColor" stroke-width="1"/><line x1="380" y1="55.0" x2="380" y2="70" stroke="currentColor" stroke-width="1"/><rect x="60.0" y="70" width="130" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="125" y="91.0" class="t" text-anchor="middle">Autotrophic</text><rect x="315.0" y="70" width="130" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="380" y="91.0" class="t" text-anchor="middle">Heterotrophic</text><line x1="125" y1="104" x2="125" y2="119.0" stroke="currentColor" stroke-width="1"/><line x1="60" y1="119.0" x2="190" y2="119.0" stroke="currentColor" stroke-width="1"/><line x1="60" y1="119.0" x2="60" y2="134" stroke="currentColor" stroke-width="1"/><line x1="190" y1="119.0" x2="190" y2="134" stroke="currentColor" stroke-width="1"/><line x1="380" y1="104" x2="380" y2="119.0" stroke="currentColor" stroke-width="1"/><line x1="320" y1="119.0" x2="440" y2="119.0" stroke="currentColor" stroke-width="1"/><line x1="320" y1="119.0" x2="320" y2="134" stroke="currentColor" stroke-width="1"/><line x1="440" y1="119.0" x2="440" y2="134" stroke="currentColor" stroke-width="1"/><rect x="5.0" y="134" width="110" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="60" y="155.0" class="t" text-anchor="middle">Photosynthetic</text><rect x="124.0" y="134" width="132" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="190" y="155.0" class="t" text-anchor="middle">Chemoautotrophic</text><rect x="265.0" y="134" width="110" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="320" y="155.0" class="t" text-anchor="middle">Saprotrophic</text><rect x="394.0" y="134" width="92" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="440" y="155.0" class="t" text-anchor="middle">Parasitic</text><line x1="440" y1="168" x2="440" y2="183.0" stroke="currentColor" stroke-width="1"/><line x1="418" y1="183.0" x2="512" y2="183.0" stroke="currentColor" stroke-width="1"/><line x1="418" y1="183.0" x2="418" y2="198" stroke="currentColor" stroke-width="1"/><line x1="512" y1="183.0" x2="512" y2="198" stroke="currentColor" stroke-width="1"/><rect x="376.0" y="198" width="84" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="418" y="219.0" class="t" text-anchor="middle">Obligate</text><rect x="467.0" y="198" width="90" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="512" y="219.0" class="t" text-anchor="middle">Facultative</text>
+</svg>

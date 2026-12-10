@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -14.4 604.8 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 12.4: Tree diagram of two coins tossed one after the other. The first pair of branches is Maria&#x27;s coin, the second pair is Haleema&#x27;s coin. The four leaves are the four equally likely outcomes; the highlighted path is HH.">
+<title>Figure 12.4: Tree diagram of two coins tossed one after the other. The first pair of branches is Maria&#x27;s coin, the second pair is Haleema&#x27;s coin. The four leaves are the four equally likely outcomes; the highlighted path is HH.</title>
+<desc>Tree diagram: a root with two branches H and T for Maria&#x27;s coin, each with two branches H and T for Haleema&#x27;s coin, giving outcomes HH, HT, TH, TT.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="190" y="22" class="t sm mu" text-anchor="middle">Maria's coin</text><text x="340" y="22" class="t sm mu" text-anchor="middle">Haleema's coin</text><text x="470" y="22" class="t sm mu" text-anchor="middle">Outcomes</text><line x1="40" y1="130" x2="177" y2="80" stroke="currentColor" stroke-width="1.5"/><line x1="40" y1="130" x2="177" y2="180" stroke="currentColor" stroke-width="1.5"/><line x1="203" y1="80" x2="327" y2="50" class="ac" stroke-width="1.5"/><line x1="203" y1="80" x2="327" y2="110" stroke="currentColor" stroke-width="1.5"/><line x1="203" y1="180" x2="327" y2="150" stroke="currentColor" stroke-width="1.5"/><line x1="203" y1="180" x2="327" y2="210" stroke="currentColor" stroke-width="1.5"/><circle cx="40" cy="130" r="4" class="ink"/><circle cx="190" cy="80" r="13" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="190" y="84" class="t" text-anchor="middle">H</text><circle cx="190" cy="180" r="13" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="190" y="184" class="t" text-anchor="middle">T</text><circle cx="340" cy="50" r="13" fill="none" stroke="currentColor" stroke-width="1.5" class="ac"/><text x="340" y="54" class="t ac" text-anchor="middle">H</text><circle cx="340" cy="110" r="13" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="340" y="114" class="t" text-anchor="middle">T</text><circle cx="340" cy="150" r="13" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="340" y="154" class="t" text-anchor="middle">H</text><circle cx="340" cy="210" r="13" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="340" y="214" class="t" text-anchor="middle">T</text><text x="470" y="54" class="t ac" text-anchor="middle">HH</text><text x="470" y="114" class="t" text-anchor="middle">HT</text><text x="470" y="154" class="t" text-anchor="middle">TH</text><text x="470" y="214" class="t" text-anchor="middle">TT</text>
+</svg>

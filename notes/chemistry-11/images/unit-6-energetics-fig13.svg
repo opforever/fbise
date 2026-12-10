@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -18 604.8 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Energy level diagram for the solution of \ce{NaCl} (the +3\,\mathrm{kJ} step is exaggerated). The accent arrow is the enthalpy of solution.">
+<title>Energy level diagram for the solution of \ce{NaCl} (the +3\,\mathrm{kJ} step is exaggerated). The accent arrow is the enthalpy of solution.</title>
+<desc>An energy level diagram. Solid sodium chloride is on the bottom line. An arrow up of 786 kJ leads to the gaseous ions on a high level, then an arrow down of 783 kJ leads to the aqueous ions, which are just above the solid. An accent arrow on the right shows the enthalpy of solution of plus 3 kJ.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u06-lv-i" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="c11u06-lv-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="30" y1="240" x2="500" y2="240" stroke="currentColor" stroke-width="2.5"/><line x1="200" y1="70" x2="330" y2="70" stroke="currentColor" stroke-width="2.5"/><line x1="330" y1="196" x2="500" y2="196" stroke="currentColor" stroke-width="2.5"/><text x="110" y="262" class="t" text-anchor="middle">NaCl(s)</text><text x="265" y="60" class="t" text-anchor="middle">Na⁺(g) + Cl⁻(g)</text><text x="415" y="186" class="t" text-anchor="middle">Na⁺(aq) + Cl⁻(aq)</text><line x1="200" y1="240" x2="200" y2="72" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u06-lv-i)"/><text x="192" y="150" class="t sm" text-anchor="end">ΔH<tspan dy="3" font-size="11">reverse lattice</tspan><tspan dy="-3"></tspan></text><text x="192" y="164" class="t sm" text-anchor="end">+786 kJ</text><line x1="330" y1="70" x2="330" y2="194" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u06-lv-i)"/><text x="338" y="140" class="t sm">ΔH<tspan dy="3" font-size="11">hydration</tspan><tspan dy="-3"></tspan></text><text x="338" y="154" class="t sm">−783 kJ</text><line x1="470" y1="240" x2="470" y2="198" class="ac" stroke-width="1.5" marker-end="url(#c11u06-lv-a)"/><text x="462" y="262" class="t sm ac" text-anchor="end">ΔH<tspan dy="3" font-size="11">solution</tspan><tspan dy="-3">= +3 kJ</tspan></text>
+</svg>

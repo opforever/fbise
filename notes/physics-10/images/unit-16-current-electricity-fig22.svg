@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -12 537.6 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Circuit for measuring resistance. The ammeter is in series with the unknown resistance and the voltmeter is in parallel across it. The rheostat controls the current.">
+<title>Circuit for measuring resistance. The ammeter is in series with the unknown resistance and the voltmeter is in parallel across it. The rheostat controls the current.</title>
+<desc>Cell, switch and rheostat in series with an ammeter and an unknown resistance, with a voltmeter across the resistance.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M60 40 V96" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M44 100 H76" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M52 110 H68" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M60 114 V180" fill="none" stroke="currentColor" stroke-width="1.5"/><text class="t" x="24" y="108">ε</text><path d="M60 180 H420" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M60 40 H180" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="180" y="34" width="60" height="12" fill="none" stroke="currentColor" stroke-width="1.5"/><text class="t sm" x="184" y="26">rheostat</text><path d="M240 40 H318" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="330" cy="40" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/><text class="t sm" x="326" y="44">A</text><path d="M342 40 H420" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M420 40 V80" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="413" y="80" width="14" height="60" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M420 140 V180" fill="none" stroke="currentColor" stroke-width="1.5"/><text class="t sm" x="436" y="114">R</text><path d="M420 80 H460 V98" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M420 140 H460 V122" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="460" cy="110" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/><text class="t sm" x="456" y="114">V</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -14.7 560 274.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four tropisms: a shoot bending to light, a root growing down under gravity, a tendril coiling round a rod, and hyphae growing to a nutrient.">
+<title>Four tropisms: a shoot bending to light, a root growing down under gravity, a tendril coiling round a rod, and hyphae growing to a nutrient.</title>
+<desc>Four small drawings: a shoot curving towards light rays, a root growing downward with a gravity arrow, a tendril coiled round a vertical rod, and branching hyphae growing towards a dot marking a nutrient.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u09-l21-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><path d="M60,190 Q60,120 90,90 Q110,70 120,60" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u09-l21-arr)"/><line x1="140" y1="40" x2="150" y2="46" stroke="currentColor" stroke-width="1"/><line x1="150" y1="60" x2="160" y2="66" stroke="currentColor" stroke-width="1"/><line x1="130" y1="22" x2="140" y2="28" stroke="currentColor" stroke-width="1"/><text x="60" y="214" class="t sm" text-anchor="middle">phototropism</text><text x="60" y="228" class="t sm" text-anchor="middle">(light)</text><path d="M190,50 Q190,110 200,140 Q210,170 200,200" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="230" y1="60" x2="230" y2="110" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u09-l21-arr)"/><text x="230" y="128" class="t sm" text-anchor="middle">gravity</text><text x="195" y="214" class="t sm" text-anchor="middle">geotropism</text><text x="195" y="228" class="t sm" text-anchor="middle">(gravity)</text><line x1="320" y1="40" x2="320" y2="200" stroke="currentColor" stroke-width="2.5"/><ellipse cx="312" cy="69" rx="10" ry="5" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="312" cy="91" rx="10" ry="5" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="312" cy="113" rx="10" ry="5" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="312" cy="135" rx="10" ry="5" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="312" cy="157" rx="10" ry="5" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="312" cy="179" rx="10" ry="5" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="320" y="214" class="t sm" text-anchor="middle">thigmotropism</text><text x="320" y="228" class="t sm" text-anchor="middle">(touch)</text><circle cx="440" cy="60" r="7" class="ac" stroke-width="1.5" fill="none"/><path d="M420,182 Q430,135 440,70" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M440,192 Q440,140 440,70" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M455,177 Q447,132 440,70" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M410,162 Q425,125 440,70" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="440" y="214" class="t sm" text-anchor="middle">chemotropism</text><text x="440" y="228" class="t sm" text-anchor="middle">(chemicals)</text>
+</svg>

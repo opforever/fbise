@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15.72 604.8 293.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The region under y=f(x) from a to b rotated about the x -axis. A thin slice at x is a disc of radius r=f(x) and thickness \Delta x ; its volume is \pi[f(x)]^{2}\Delta x .">
+<title>The region under y=f(x) from a to b rotated about the x -axis. A thin slice at x is a disc of radius r=f(x) and thickness \Delta x ; its volume is \pi[f(x)]^{2}\Delta x .</title>
+<desc>A curve from a to b above the x-axis, its mirror image below (dashed), ellipses at the ends showing the solid, and a thin disc at x with radius r = f(x) and thickness delta x.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="m3-disc-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="m3-disc-arr-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="30" y1="130" x2="512" y2="130" stroke="currentColor" stroke-width="1" marker-end="url(#m3-disc-arr)"/><text x="518" y="134" class="t">x</text><text x="110" y="146" class="t sm mu">axis of rotation</text><path d="M90,95.0 L100,94.9 L110,94.8 L120,94.5 L130,94.2 L140,93.7 L150,93.1 L160,92.5 L170,91.7 L180,90.8 L190,89.8 L200,88.7 L210,87.5 L220,86.2 L230,84.8 L240,83.3 L250,81.7 L260,80.0 L270,78.2 L280,76.3 L290,74.2 L300,72.1 L310,69.9 L320,67.5 L330,65.1 L340,62.6 L350,59.9 L360,57.2 L370,54.3 L380,51.3 L390,48.3 L400,45.1 L410,41.9 L420,38.5 L430,35.0" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M90,165.0 L100,165.1 L110,165.2 L120,165.5 L130,165.8 L140,166.3 L150,166.9 L160,167.5 L170,168.3 L180,169.2 L190,170.2 L200,171.3 L210,172.5 L220,173.8 L230,175.2 L240,176.7 L250,178.3 L260,180.0 L270,181.8 L280,183.7 L290,185.8 L300,187.9 L310,190.1 L320,192.5 L330,194.9 L340,197.4 L350,200.1 L360,202.8 L370,205.7 L380,208.7 L390,211.7 L400,214.9 L410,218.1 L420,221.5 L430,225.0" fill="none" class="mu" stroke-width="1.5" stroke-dasharray="5 4"/><ellipse cx="90" cy="130" rx="9" ry="35.0" fill="none" stroke="currentColor" stroke-width="1"/><ellipse cx="430" cy="130" rx="18" ry="95.0" fill="none" stroke="currentColor" stroke-width="1"/><rect x="294.0" y="72.1" width="12" height="115.8" class="soft"/><ellipse cx="294.0" cy="130" rx="5" ry="57.9" fill="none" class="ac" stroke-width="1.5"/><ellipse cx="306.0" cy="130" rx="5" ry="57.9" class="soft ac" stroke-width="1.5"/><line x1="294.0" y1="72.1" x2="306.0" y2="72.1" class="ac" stroke-width="1.5"/><line x1="294.0" y1="187.9" x2="306.0" y2="187.9" class="ac" stroke-width="1.5"/><line x1="306.0" y1="130" x2="306.0" y2="74.1" class="ac" stroke-width="1.5" marker-end="url(#m3-disc-arr-ac)"/><text x="316.0" y="105.1" class="t ac">r = f(x)</text><text x="300" y="62.1" class="t" text-anchor="middle">Δx</text><text x="200" y="76.7" class="t" text-anchor="middle">y = f(x)</text><text x="90" y="183.0" class="t" text-anchor="middle">a</text><text x="430" y="243.0" class="t" text-anchor="middle">b</text><text x="300" y="205.9" class="t sm" text-anchor="middle">x</text>
+</svg>

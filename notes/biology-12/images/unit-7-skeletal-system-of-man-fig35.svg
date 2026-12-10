@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.36 582.4 286.72" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.5: Bones of the cranium (schematic side view)">
+<title>Figure 7.5: Bones of the cranium (schematic side view)</title>
+<desc>Schematic side view of the cranium showing occipital, parietal, frontal, temporal, sphenoid and ethmoid bones, with paired and unpaired bones marked.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="50" y="16" width="112" height="100" rx="10" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="106.0" y="64.0" class="t" text-anchor="middle">Occipital</text><text x="106.0" y="82.0" class="t sm" text-anchor="middle">unpaired</text><rect x="170" y="16" width="122" height="100" rx="10" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="231.0" y="64.0" class="t" text-anchor="middle">Parietal (2)</text><text x="231.0" y="82.0" class="t sm" text-anchor="middle">paired</text><rect x="300" y="16" width="120" height="100" rx="10" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="360.0" y="64.0" class="t" text-anchor="middle">Frontal</text><text x="360.0" y="82.0" class="t sm" text-anchor="middle">unpaired</text><rect x="170" y="128" width="110" height="92" rx="10" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="225.0" y="172.0" class="t" text-anchor="middle">Temporal (2)</text><text x="225.0" y="190.0" class="t sm" text-anchor="middle">paired</text><rect x="292" y="128" width="86" height="60" rx="10" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="335.0" y="156.0" class="t" text-anchor="middle">Sphenoid</text><text x="335.0" y="174.0" class="t sm" text-anchor="middle">unpaired</text><rect x="292" y="196" width="86" height="30" rx="10" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="335.0" y="216.0" class="t sm" text-anchor="middle">Ethmoid</text><text x="50" y="150" class="t sm" text-anchor="start">back</text><text x="400" y="240" class="t sm" text-anchor="end">front</text>
+</svg>

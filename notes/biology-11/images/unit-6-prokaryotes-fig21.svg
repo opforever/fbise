@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -17.4 582.4 324.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 6.7: Structure of a bacterial flagellum: the basal body is anchored in the plasma membrane, the hook bends the flagellum outward and the hollow filament rotates to move the cell.">
+<title>Figure 6.7: Structure of a bacterial flagellum: the basal body is anchored in the plasma membrane, the hook bends the flagellum outward and the hollow filament rotates to move the cell.</title>
+<desc>Labelled diagram of a flagellum: filament, hook and basal body, drawn through the capsule, cell wall and plasma membrane, with the cytoplasm below.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<rect x="80" y="150" width="180" height="130" rx="40" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="92" y="162" width="156" height="106" rx="34" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="104" y="174" width="132" height="82" rx="28" class="soft" stroke="none"/>
+<rect x="104" y="174" width="132" height="82" rx="28" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<ellipse cx="150" cy="202" rx="14" ry="4" class="ac" fill="none" stroke-width="1.5"/>
+<ellipse cx="150" cy="212" rx="14" ry="4" class="ac" fill="none" stroke-width="1.5"/>
+<ellipse cx="150" cy="222" rx="14" ry="4" class="ac" fill="none" stroke-width="1.5"/>
+<ellipse cx="150" cy="232" rx="14" ry="4" class="ac" fill="none" stroke-width="1.5"/>
+<path d="M150,198 C150,166 160,146 190,130" class="ac" fill="none" stroke-width="2.5"/>
+<line x1="190" y1="130" x2="330" y2="48" class="ac" stroke-width="2.5"/>
+<line x1="334" y1="48" x2="344" y2="48" class="mu" stroke-width="1"/>
+<text x="350" y="52" class="t">Filament</text>
+<line x1="180" y1="140" x2="344" y2="140" class="mu" stroke-width="1"/>
+<text x="350" y="144" class="t">Hook</text>
+<line x1="256" y1="165" x2="344" y2="165" class="mu" stroke-width="1"/>
+<text x="350" y="169" class="t">Capsule</text>
+<line x1="250" y1="190" x2="344" y2="190" class="mu" stroke-width="1"/>
+<text x="350" y="194" class="t">Cell wall</text>
+<line x1="240" y1="215" x2="344" y2="215" class="mu" stroke-width="1"/>
+<text x="350" y="219" class="t">Plasma membrane</text>
+<line x1="225" y1="245" x2="344" y2="245" class="mu" stroke-width="1"/>
+<text x="350" y="249" class="t">Cytoplasm</text>
+<line x1="136" y1="217" x2="84" y2="217" class="mu" stroke-width="1"/>
+<text x="8" y="221" class="t">Basal body</text>
+
+</svg>

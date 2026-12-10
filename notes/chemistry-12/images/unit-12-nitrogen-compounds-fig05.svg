@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -18.84 604.8 351.68" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Electrophoresis of glycine (Gly, pI 6.0), lysine (Lys, pI 9.7) and aspartic acid (Asp, pI 2.8) at three pH values. Below its pI a species is positive and moves to the cathode; above its pI it is negative and moves to the anode. Distances are schematic.">
+<title>Electrophoresis of glycine (Gly, pI 6.0), lysine (Lys, pI 9.7) and aspartic acid (Asp, pI 2.8) at three pH values. Below its pI a species is positive and moves to the cathode; above its pI it is negative and moves to the anode. Distances are schematic.</title>
+<desc>Three strips at pH 3, 6 and 11 with the cathode on the left and anode on the right, showing spots for lysine, glycine and aspartic acid moving different distances</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<text x="62" y="24" class="t">cathode (−)</text>
+<text x="518" y="24" class="t" text-anchor="end">anode (+)</text>
+<text x="290" y="24" class="t sm mu" text-anchor="middle">start line</text>
+<rect x="70" y="56" width="440" height="28" class="soft"/>
+<rect x="62" y="52" width="8" height="36" class="ink"/>
+<rect x="510" y="52" width="8" height="36" class="ink"/>
+<line x1="290" y1="56" x2="290" y2="84" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="12" y="75" class="t">pH 3</text>
+<ellipse cx="140" cy="70" rx="9" ry="7" class="ink"/>
+<text x="140" y="48" class="t sm" text-anchor="middle">Lys</text>
+<ellipse cx="245" cy="70" rx="9" ry="7" class="ink"/>
+<text x="245" y="102" class="t sm" text-anchor="middle">Gly</text>
+<ellipse cx="290" cy="70" rx="9" ry="7" class="ink"/>
+<text x="290" y="48" class="t sm" text-anchor="middle">Asp</text>
+<rect x="70" y="151" width="440" height="28" class="soft"/>
+<rect x="62" y="147" width="8" height="36" class="ink"/>
+<rect x="510" y="147" width="8" height="36" class="ink"/>
+<line x1="290" y1="151" x2="290" y2="179" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="12" y="170" class="t">pH 6</text>
+<ellipse cx="170" cy="165" rx="9" ry="7" class="ink"/>
+<text x="170" y="143" class="t sm" text-anchor="middle">Lys</text>
+<ellipse cx="290" cy="165" rx="9" ry="7" class="ink"/>
+<text x="290" y="197" class="t sm" text-anchor="middle">Gly</text>
+<ellipse cx="415" cy="165" rx="9" ry="7" class="ink"/>
+<text x="415" y="143" class="t sm" text-anchor="middle">Asp</text>
+<rect x="70" y="246" width="440" height="28" class="soft"/>
+<rect x="62" y="242" width="8" height="36" class="ink"/>
+<rect x="510" y="242" width="8" height="36" class="ink"/>
+<line x1="290" y1="246" x2="290" y2="274" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="12" y="265" class="t">pH 11</text>
+<ellipse cx="350" cy="260" rx="9" ry="7" class="ink"/>
+<text x="350" y="238" class="t sm" text-anchor="middle">Lys</text>
+<ellipse cx="435" cy="260" rx="9" ry="7" class="ink"/>
+<text x="435" y="292" class="t sm" text-anchor="middle">Gly</text>
+<ellipse cx="485" cy="260" rx="9" ry="7" class="ink"/>
+<text x="485" y="238" class="t sm" text-anchor="middle">Asp</text>
+
+</svg>

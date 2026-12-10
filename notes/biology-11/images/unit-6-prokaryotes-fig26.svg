@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -34.36 582.4 342.72" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The nitrogen cycle with the bacteria that drive each step: fixation by Rhizobium, ammonification by saprotrophic bacteria, nitrification by Nitrosomonas and Nitrobacter, and denitrification by denitrifying bacteria.">
+<title>The nitrogen cycle with the bacteria that drive each step: fixation by Rhizobium, ammonification by saprotrophic bacteria, nitrification by Nitrosomonas and Nitrobacter, and denitrification by denitrifying bacteria.</title>
+<desc>Cycle diagram of nitrogen: nitrogen gas in the atmosphere is fixed to ammonium, ammonium is nitrified to nitrate, nitrate is returned to nitrogen gas by denitrification, and dead organic nitrogen is converted to ammonium by ammonification.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="ex-long10-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<path d="M460,56 C460,-6 60,-6 60,56" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#ex-long10-arr)"/>
+<text x="260" y="-2" class="t" text-anchor="middle">Denitrification by denitrifying bacteria</text>
+<rect x="10" y="56" width="100" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="60" y="73" class="t" text-anchor="middle">N₂</text>
+<text x="60" y="89" class="t sm" text-anchor="middle">atmosphere</text>
+<rect x="210" y="56" width="100" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="260" y="73" class="t" text-anchor="middle">NH₄⁺</text>
+<text x="260" y="89" class="t sm" text-anchor="middle">ammonium</text>
+<rect x="410" y="56" width="100" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="460" y="73" class="t" text-anchor="middle">NO₃⁻</text>
+<text x="460" y="89" class="t sm" text-anchor="middle">nitrate</text>
+<rect x="210" y="200" width="100" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="260" y="218" class="t" text-anchor="middle">Organic N</text>
+<text x="260" y="234" class="t sm" text-anchor="middle">dead matter</text>
+<line x1="112" y1="76" x2="206" y2="76" stroke="currentColor" stroke-width="1.5" marker-end="url(#ex-long10-arr)"/>
+<text x="160" y="96" class="t sm" text-anchor="middle">Nitrogen fixation</text>
+<text x="160" y="110" class="t sm" text-anchor="middle">(Rhizobium)</text>
+<line x1="312" y1="76" x2="406" y2="76" stroke="currentColor" stroke-width="1.5" marker-end="url(#ex-long10-arr)"/>
+<text x="360" y="96" class="t sm" text-anchor="middle">Nitrification</text>
+<text x="360" y="110" class="t sm" text-anchor="middle">Nitrosomonas,</text>
+<text x="360" y="124" class="t sm" text-anchor="middle">Nitrobacter</text>
+<line x1="260" y1="198" x2="260" y2="100" stroke="currentColor" stroke-width="1.5" marker-end="url(#ex-long10-arr)"/>
+<text x="272" y="152" class="t sm">Ammonification</text>
+<text x="272" y="166" class="t sm">saprotrophic bacteria</text>
+
+</svg>

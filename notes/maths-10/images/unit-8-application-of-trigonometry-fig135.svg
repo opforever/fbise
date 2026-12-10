@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15 537.6 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The three face diagonals AC , CF and AF form \triangle ACF ; \theta=\angle ACF (accent). Figures are sketches and not drawn to scale.">
+<title>The three face diagonals AC , CF and AF form \triangle ACF ; \theta=\angle ACF (accent). Figures are sketches and not drawn to scale.</title>
+<desc>Cuboid with DC 12 cm, CG 10 cm and AD 9 cm and the triangle ACF</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="121.6" y1="210.0" x2="121.6" y2="84.6" stroke="currentColor" stroke-width="1.5"/><line x1="191.2" y1="165.4" x2="191.2" y2="40.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" class="mu"/><line x1="288.8" y1="210.0" x2="288.8" y2="84.6" stroke="currentColor" stroke-width="1.5"/><line x1="358.4" y1="165.4" x2="358.4" y2="40.0" stroke="currentColor" stroke-width="1.5"/><line x1="121.6" y1="210.0" x2="288.8" y2="210.0" stroke="currentColor" stroke-width="1.5"/><line x1="121.6" y1="84.6" x2="288.8" y2="84.6" stroke="currentColor" stroke-width="1.5"/><line x1="191.2" y1="165.4" x2="358.4" y2="165.4" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" class="mu"/><line x1="191.2" y1="40.0" x2="358.4" y2="40.0" stroke="currentColor" stroke-width="1.5"/><line x1="121.6" y1="210.0" x2="191.2" y2="165.4" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" class="mu"/><line x1="121.6" y1="84.6" x2="191.2" y2="40.0" stroke="currentColor" stroke-width="1.5"/><line x1="288.8" y1="210.0" x2="358.4" y2="165.4" stroke="currentColor" stroke-width="1.5"/><line x1="288.8" y1="84.6" x2="358.4" y2="40.0" stroke="currentColor" stroke-width="1.5"/><text class="t" x="113.6" y="78.6" text-anchor="end">A</text><text class="t" x="296.8" y="78.6" text-anchor="start">B</text><text class="t" x="296.8" y="226.0" text-anchor="start">C</text><text class="t" x="113.6" y="226.0" text-anchor="end">D</text><text class="t" x="183.2" y="32.0" text-anchor="end">E</text><text class="t" x="366.4" y="32.0" text-anchor="start">F</text><text class="t" x="366.4" y="181.4" text-anchor="start">G</text><text class="t" x="183.2" y="181.4" text-anchor="end">H</text><line x1="121.6" y1="84.6" x2="288.8" y2="210.0" stroke="currentColor" stroke-width="1.5"/><line x1="288.8" y1="210.0" x2="358.4" y2="40.0" stroke="currentColor" stroke-width="1.5"/><line x1="121.6" y1="84.6" x2="358.4" y2="40.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" class="mu"/><path d="M269.6,195.6 A24,24 0 0 1 297.9,187.8" fill="none" stroke="currentColor" stroke-width="1" class="ac"/><text class="t sm ac" x="278.1" y="175.4" text-anchor="middle">θ</text><text class="t" x="205.2" y="228.0" text-anchor="middle">12 cm</text><text class="t" x="333.6" y="201.7" text-anchor="start">10 cm</text><text class="t" x="113.6" y="151.3" text-anchor="end">9 cm</text>
+</svg>

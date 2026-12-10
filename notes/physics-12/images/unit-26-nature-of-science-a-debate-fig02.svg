@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -19.92 627.2 371.84" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The four kinds of symmetry named in the book: (i) reflection about a mirror line, (ii) translation by equal steps, (iii) rotation (a hexagon looks the same after every 6 0 ∘ turn), (iv) point symmetry about the centre O.">
+<title>The four kinds of symmetry named in the book: (i) reflection about a mirror line, (ii) translation by equal steps, (iii) rotation (a hexagon looks the same after every 6 0 ∘ turn), (iv) point symmetry about the centre O.</title>
+<desc>Four panels: butterfly with a mirror line, a row of identical triangles, a hexagon with a rotation arrow, and a letter Z with centre O joining points P and P prime</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u26-sy-arra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="140" y1="16" x2="140" y2="134" class="ac" stroke-width="1.5" stroke-dasharray="5 4"/><ellipse cx="112" cy="58" rx="27" ry="20" transform="rotate(-25 112 58)" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="118" cy="98" rx="18" ry="14" transform="rotate(20 118 98)" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="168" cy="58" rx="27" ry="20" transform="rotate(25 168 58)" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="162" cy="98" rx="18" ry="14" transform="rotate(-20 162 98)" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="140" cy="78" rx="4" ry="34" class="ink"/><text x="148" y="24" class="t sm ac">mirror line</text><text x="20" y="156" class="t" font-weight="550">(i) reflection symmetry</text><polygon points="300,100 340,100 320,62" class="soft" stroke="currentColor" stroke-width="1.5"/><polygon points="360,100 400,100 380,62" class="soft" stroke="currentColor" stroke-width="1.5"/><polygon points="420,100 460,100 440,62" class="soft" stroke="currentColor" stroke-width="1.5"/><polygon points="480,100 520,100 500,62" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="300" y1="116" x2="520" y2="116" class="ac" stroke-width="1.5" marker-end="url(#u26-sy-arra)"/><text x="318" y="134" class="t sm">slide by equal steps</text><text x="292" y="156" class="t" font-weight="550">(ii) translational symmetry</text><polygon points="158.0,250.0 134.0,208.4 86.0,208.4 62.0,250.0 86.0,291.6 134.0,291.6" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="110" cy="250" r="2.5" class="ink"/><path d="M157.5,289.9 A62,62 0 0,0 157.5,210.1" fill="none" class="ac" stroke-width="1.5" marker-end="url(#u26-sy-arra)"/><text x="182" y="244" class="t">turn 60°:</text><text x="182" y="262" class="t">same shape</text><text x="20" y="320" class="t" font-weight="550">(iii) rotational symmetry</text><path d="M380,205 L460,205 L380,275 L460,275" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><line x1="380" y1="205" x2="460" y2="275" class="ac" stroke-width="1.5" stroke-dasharray="5 4"/><circle cx="420" cy="240" r="4" class="acf"/><text x="398" y="246" class="t">O</text><text x="362" y="200" class="t">P</text><text x="466" y="290" class="t">P′</text><text x="292" y="320" class="t" font-weight="550">(iv) point symmetry</text>
+</svg>

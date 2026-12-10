@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15.36 604.8 286.72" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Homology: two organisms descended from a common ancestor keep similar sequences (one letter differs here) and similar 3D shapes. The short DNA sequences are only an illustration.">
+<title>Homology: two organisms descended from a common ancestor keep similar sequences (one letter differs here) and similar 3D shapes. The short DNA sequences are only an illustration.</title>
+<desc>A common ancestor box with arrows to organism 1 and organism 2. Below, organism 1 has the sequence ATGGCATTA and organism 2 has ATGGCCTTA with one letter changed, joined by an arrow labelled sequence homology. Below that, both have the same helix shape, joined by an arrow labelled structural homology.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u12-hm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="195" y="8" width="150" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270" y="28" class="t" text-anchor="middle">common ancestor</text><line x1="230" y1="38" x2="130" y2="76" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u12-hm)"/><line x1="310" y1="38" x2="410" y2="76" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u12-hm)"/><rect x="60" y="78" width="140" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="130" y="98" class="t" text-anchor="middle">organism 1</text><rect x="340" y="78" width="140" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="410" y="98" class="t" text-anchor="middle">organism 2</text><text x="130" y="142" class="t" text-anchor="middle">ATGGCATTA</text><text x="410" y="142" class="t" text-anchor="middle">ATGGC<tspan class="ac">C</tspan>TTA</text><line x1="200" y1="137" x2="340" y2="137" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u12-hm)"/><text x="270" y="126" class="t" text-anchor="middle">sequence homology</text><path d="M100,214 q5.0,-16 10.0,0 q5.0,16 10.0,0 q5.0,-16 10.0,0 q5.0,16 10.0,0 q5.0,-16 10.0,0 q5.0,16 10.0,0" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="100" cy="214" r="2.5" class="ink"/><circle cx="160" cy="214" r="2.5" class="ink"/><path d="M380,214 q5.0,-16 10.0,0 q5.0,16 10.0,0 q5.0,-16 10.0,0 q5.0,16 10.0,0 q5.0,-16 10.0,0 q5.0,16 10.0,0" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="380" cy="214" r="2.5" class="ink"/><circle cx="440" cy="214" r="2.5" class="ink"/><line x1="200" y1="209" x2="340" y2="209" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u12-hm)"/><text x="270" y="198" class="t" text-anchor="middle">structural homology</text><text x="270" y="168" class="t sm mu" text-anchor="middle">similar order of bases or amino acids</text><text x="270" y="240" class="t sm mu" text-anchor="middle">similar 3D shape</text>
+</svg>

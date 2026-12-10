@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -19.8 604.8 369.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3.2: Human respiratory tract (nose, mouth and throat in side view). The three parts of the pharynx lie one below the other behind the nasal cavity, the mouth and the larynx.">
+<title>Figure 3.2: Human respiratory tract (nose, mouth and throat in side view). The three parts of the pharynx lie one below the other behind the nasal cavity, the mouth and the larynx.</title>
+<desc>Side view of the head showing the nasal cavity, internal nares, oral cavity, uvula, the nasopharynx, oropharynx and laryngopharynx, the epiglottis, larynx and oesophagus.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M300,24 C230,14 150,32 132,82 L110,112 L132,122 L132,160 L136,196 C142,212 160,214 178,214 L196,300" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M300,24 C336,44 338,200 304,300" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M136,100 C170,88 222,90 244,102 L244,128 C200,128 160,126 136,124 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="244" y="90" width="38" height="150" class="soft"/><line x1="282" y1="90" x2="282" y2="240" stroke="currentColor" stroke-width="1.5"/><line x1="244" y1="146" x2="282" y2="146" class="mu" stroke-width="1" stroke-dasharray="3 3"/><line x1="244" y1="196" x2="282" y2="196" class="mu" stroke-width="1" stroke-dasharray="3 3"/><path d="M138,134 L228,134 L246,146" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M240,146 C240,158 244,164 248,160" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M134,140 L134,166 L140,200 L172,206 L246,200" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M144,184 C160,156 210,150 240,168 L240,200 L172,204 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M246,202 C256,208 262,218 262,234" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="214" y="216" width="32" height="46" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="218" y="262" width="26" height="54" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="250" y="240" width="30" height="76" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="200" cy="108" r="2" class="ink"/><line x1="200" y1="108" x2="362" y2="40" class="mu" stroke-width="1"/><text x="368" y="44" class="t">Nasal cavity</text><circle cx="244" cy="114" r="2" class="ink"/><line x1="244" y1="114" x2="362" y2="66" class="mu" stroke-width="1"/><text x="368" y="70" class="t">Internal nares</text><circle cx="270" cy="118" r="2" class="ink"/><line x1="270" y1="118" x2="362" y2="92" class="mu" stroke-width="1"/><text x="368" y="96" class="t">Nasopharynx</text><circle cx="246" cy="156" r="2" class="ink"/><line x1="246" y1="156" x2="362" y2="118" class="mu" stroke-width="1"/><text x="368" y="122" class="t">Uvula</text><circle cx="272" cy="170" r="2" class="ink"/><line x1="272" y1="170" x2="362" y2="144" class="mu" stroke-width="1"/><text x="368" y="148" class="t">Oropharynx</text><circle cx="262" cy="214" r="2" class="ink"/><line x1="262" y1="214" x2="362" y2="190" class="mu" stroke-width="1"/><text x="368" y="194" class="t">Epiglottis</text><circle cx="270" cy="220" r="2" class="ink"/><line x1="270" y1="220" x2="362" y2="216" class="mu" stroke-width="1"/><text x="368" y="220" class="t">Laryngopharynx</text><circle cx="214" cy="240" r="2" class="ink"/><line x1="214" y1="240" x2="170" y2="240" class="mu" stroke-width="1"/><text x="164" y="244" class="t" text-anchor="end">Larynx</text><circle cx="280" cy="280" r="2" class="ink"/><line x1="280" y1="280" x2="362" y2="280" class="mu" stroke-width="1"/><text x="368" y="284" class="t">Oesophagus</text><circle cx="136" cy="160" r="2" class="ink"/><line x1="136" y1="160" x2="100" y2="160" class="mu" stroke-width="1"/><text x="94" y="164" class="t" text-anchor="end">Oral cavity</text>
+</svg>

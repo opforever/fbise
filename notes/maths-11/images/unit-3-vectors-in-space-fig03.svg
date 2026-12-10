@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -10.2 537.6 190.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3.3: a and its negative − a have the same length and opposite directions.">
+<title>Figure 3.3: a and its negative − a have the same length and opposite directions.</title>
+<desc>Two arrows of equal length pointing in opposite directions, labelled a and minus a.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="m11u03-neg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="m11u03-negc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="90" y1="140" x2="220" y2="60" class="ac" stroke="currentColor" stroke-width="2.5" marker-end="url(#m11u03-negc)"/><line x1="380" y1="60" x2="250" y2="140" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u03-neg)"/><text x="132" y="86" class="t" text-anchor="end" font-style="italic">a</text><text x="330" y="126" class="t" text-anchor="start" font-style="italic">−a</text>
+</svg>

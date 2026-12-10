@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 18.9 (d): inside a forward-biased LED. An electron falls from the conduction band into a hole in the valence band and the energy it loses leaves as light.">
+<title>Figure 18.9 (d): inside a forward-biased LED. An electron falls from the conduction band into a hole in the valence band and the energy it loses leaves as light.</title>
+<desc>Two energy bands. An electron in the upper band drops into a hole in the lower band and a wavy arrow shows light given out.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u18-ppB6-f189d-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p10u18-ppB6-f189d-muf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><text x="20" y="22" class="t" font-weight="550">(c) inside a forward-biased LED</text><rect x="120" y="44" width="300" height="50" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="120" y="170" width="300" height="50" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="130" y="62" class="t sm mu">conduction band (higher energy level)</text><text x="130" y="212" class="t sm mu">valence band (lower energy level)</text><circle cx="230" cy="80" r="6" class="ink"/><circle cx="230" cy="192" r="5.5" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="230" y1="92" x2="230" y2="180" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u18-ppB6-f189d-ink)"/><text x="244" y="124" class="t sm">electron falls into a hole</text><path d="M300,150 q10,-14 20,0 t20,0 t20,0 t20,0 t20,0" fill="none" class="ac" stroke-width="1.5"/><text x="412" y="154" class="t ac">light</text><line x1="60" y1="214" x2="60" y2="50" class="mu" stroke-width="1" marker-end="url(#p10u18-ppB6-f189d-muf)"/><text x="60" y="40" class="t sm mu" text-anchor="middle">energy</text>
+</svg>

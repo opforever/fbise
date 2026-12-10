@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -14.16 537.6 264.32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="\theta=\operatorname{Tan}^{-1}\frac34 : opposite 3 , adjacent 4 , hypotenuse 5 .">
+<title>\theta=\operatorname{Tan}^{-1}\frac34 : opposite 3 , adjacent 4 , hypotenuse 5 .</title>
+<desc>Right triangle with sides 3, 4 and 5 and angle theta opposite the side 3</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<polygon points="70,200 290.0,200 290.0,35.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M274.0,200 L274.0,184 L290.0,184" fill="none" stroke="currentColor" stroke-width="1"/>
+<path d="M128,200 A58,58 0 0,0 116.4,165.2" fill="none" class="ac" stroke-width="1.5"/>
+<text x="136" y="193" class="t ac">θ</text>
+<text x="160" y="105" class="t" text-anchor="middle">5</text>
+<text x="300.0" y="122" class="t">3</text>
+<text x="180" y="222" class="t" text-anchor="middle">4</text>
+
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.12 582.4 282.24" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.23: Household hot-water system (storage tank type). Cold water enters at the bottom and is heated by the element or burner. The hot water rises to the top, from where it flows out to the tap.">
+<title>Figure 10.23: Household hot-water system (storage tank type). Cold water enters at the bottom and is heated by the element or burner. The hot water rises to the top, from where it flows out to the tap.</title>
+<desc>A storage tank with a heating element at the bottom. Cold water enters near the bottom on the left, hot water rises to the top and leaves through a pipe on the right. A thermostat sits on the side of the tank.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u10-hw-i" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p10u10-hw-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="151" y="31" width="178" height="168" class="soft" stroke-width="0"/><rect x="150" y="30" width="180" height="170" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M185,186 L195,176 L205,186 L215,176 L225,186 L235,176 L245,186 L255,176 L265,186 L275,176 L285,186 L295,176" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="240" y="218" class="t sm" text-anchor="middle">burner or electric element</text><line x1="30" y1="170" x2="150" y2="170" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u10-hw-i)"/><text x="30" y="160" class="t sm">cold water in</text><line x1="330" y1="50" x2="490" y2="50" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u10-hw-i)"/><text x="490" y="40" class="t sm" text-anchor="end">hot water out</text><line x1="205" y1="166" x2="205" y2="84" class="ac" stroke-width="1.5" marker-end="url(#p10u10-hw-a)"/><text x="216" y="110" class="t sm">hot water rises</text><text x="216" y="126" class="t sm">to the top</text><text x="240" y="66" class="t mu" text-anchor="middle">hot water</text><rect x="330" y="120" width="22" height="26" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="360" y="138" class="t sm">thermostat</text><text x="240" y="240" class="t" text-anchor="middle">storage tank</text>
+</svg>

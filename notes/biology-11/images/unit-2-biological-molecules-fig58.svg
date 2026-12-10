@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -17.4 560 324.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Formation of a phosphodiester bond. The 3′ OH of the growing chain attacks the 5′ phosphate of the incoming nucleotide, and pyrophosphate is released.">
+<title>Formation of a phosphodiester bond. The 3′ OH of the growing chain attacks the 5′ phosphate of the incoming nucleotide, and pyrophosphate is released.</title>
+<desc>Two boxes at the top, one for the growing chain with its free 3 prime OH and one for the incoming nucleotide with its 5 prime phosphate. Arrows point down to a box labelled sugar, 3 prime O, P, 5 prime sugar, with the new bond highlighted. A third arrow points to a box for pyrophosphate released and hydrolysed to two phosphates.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u02-ex-long-q19-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="10" y="40" width="230" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="125" y="65" class="t sm" text-anchor="middle">Growing chain: sugar with free 3′ OH</text><rect x="260" y="40" width="230" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="375" y="65" class="t sm" text-anchor="middle">Incoming dNTP: 5′ phosphate</text><line x1="150" y1="82" x2="222" y2="150" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u02-ex-long-q19-arr)"/><line x1="350" y1="82" x2="278" y2="150" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u02-ex-long-q19-arr)"/><rect x="120" y="150" width="260" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5" class="ac"/><text x="250" y="175" class="t ac" text-anchor="middle">Sugar–3′O–P–5′ sugar</text><text x="250" y="208" class="t sm mu" text-anchor="middle">phosphodiester bond (new)</text><line x1="250" y1="190" x2="250" y2="236" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u02-ex-long-q19-arr)"/><rect x="60" y="240" width="380" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="250" y="258" class="t sm" text-anchor="middle">Pyrophosphate (two P joined) is released and hydrolysed</text><text x="250" y="273" class="t sm" text-anchor="middle">to two phosphates; the energy drives polymerisation forward.</text>
+</svg>

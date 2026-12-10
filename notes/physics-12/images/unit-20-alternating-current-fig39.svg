@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-18 -11.1 336 207.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="An alternating voltage source connected across a pure inductor L .">
+<title>An alternating voltage source connected across a pure inductor L .</title>
+<desc>AC source V across an inductor L with current I</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u20-lq5-arr-acf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><circle cx="60" cy="95" r="17" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M51,95 c3,-10 6,-10 9,0 c3,10 6,10 9,0" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="60,78 60,30 230,30 230,48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><g transform="translate(230,48) rotate(90)"><path d="M0,0 H17 a6,6 0 0 1 12,0 a6,6 0 0 1 12,0 a6,6 0 0 1 12,0 a6,6 0 0 1 12,0 a6,6 0 0 1 12,0 H94" fill="none" stroke="currentColor" stroke-width="1.5"/></g><polyline points="230,142 230,160 60,160 60,112" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><line x1="128" y1="30" x2="150" y2="30" stroke="currentColor" class="ac" stroke-width="1.5" marker-end="url(#u20-lq5-arr-acf)"/><text x="140" y="20" class="t ac" text-anchor="middle">I</text><text x="34" y="100" class="t" text-anchor="end">V</text><text x="250" y="100" class="t">L</text>
+</svg>

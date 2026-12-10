@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -19.8 604.8 369.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The digestive tract as a chemical barrier: hydrochloric acid from the oxyntic cells of the stomach kills bacteria in food, and enzymes in gastric, intestinal and pancreatic juices digest them.">
+<title>The digestive tract as a chemical barrier: hydrochloric acid from the oxyntic cells of the stomach kills bacteria in food, and enzymes in gastric, intestinal and pancreatic juices digest them.</title>
+<desc>Simple diagram of the stomach with acid, the small intestine and the pancreas, with labels giving the secretion of each that kills or digests bacteria in food</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u09-git-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><path d="M120,70 C80,70 62,110 82,150 C100,184 160,190 192,164 C214,146 206,118 176,112 C158,108 150,96 148,84 C146,74 134,70 120,70 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="104" cy="110" r="3" class="acf"/><circle cx="120" cy="138" r="3" class="acf"/><circle cx="140" cy="156" r="3" class="acf"/><circle cx="160" cy="138" r="3" class="acf"/><circle cx="96" cy="140" r="3" class="acf"/><rect x="80" y="210" width="150" height="18" rx="9" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="100" y="232" width="150" height="18" rx="9" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="80" y="254" width="150" height="18" rx="9" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="150" y1="188" x2="150" y2="210" stroke="currentColor" stroke-width="1.5"/><path d="M270,196 C300,180 360,190 372,206 C360,224 296,224 270,214 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M270,205 L232,219" class="mu" stroke="currentColor" stroke-width="1" fill="none"/><text x="20" y="22" class="t" text-anchor="start">Food with bacteria</text><path d="M60,30 L90,60 L110,72" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-git-k)"/><line x1="205" y1="135" x2="300" y2="100" class="mu" stroke-width="1"/><text x="306" y="90" class="t" text-anchor="start">Stomach</text><text x="306" y="106" class="t sm mu" text-anchor="start">oxyntic (parietal) cells make</text><text x="306" y="120" class="t sm mu" text-anchor="start">hydrochloric acid (dots);</text><text x="306" y="134" class="t sm mu" text-anchor="start">gastric juice has enzymes</text><line x1="250" y1="243" x2="296" y2="252" class="mu" stroke-width="1"/><text x="302" y="254" class="t" text-anchor="start">Small intestine</text><text x="302" y="270" class="t sm mu" text-anchor="start">intestinal juice has enzymes</text><line x1="372" y1="206" x2="400" y2="190" class="mu" stroke-width="1"/><text x="404" y="188" class="t" text-anchor="start">Pancreas</text><text x="404" y="204" class="t sm mu" text-anchor="start">pancreatic juice</text><text x="404" y="218" class="t sm mu" text-anchor="start">has enzymes</text><path d="M155,276 L155,296" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-git-k)"/><text x="155" y="314" class="t" text-anchor="middle">Bacteria killed or digested</text>
+</svg>

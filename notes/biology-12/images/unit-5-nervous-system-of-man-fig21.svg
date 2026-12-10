@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -10.44 582.4 194.88" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Speed of the nerve impulse in the two kinds of axon, on one scale. The myelinated axon (accent) conducts up to about 40 times faster than a non-myelinated axon at its fastest.">
+<title>Speed of the nerve impulse in the two kinds of axon, on one scale. The myelinated axon (accent) conducts up to about 40 times faster than a non-myelinated axon at its fastest.</title>
+<desc>Horizontal bar chart: a very short bar for the non-myelinated axon at 1 to 3 metres per second and a long bar for the myelinated axon at up to 120 metres per second.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u05-velocity-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="12" y="41" class="t" text-anchor="start">Non-myelinated axon</text><text x="12" y="56" class="t sm" text-anchor="start">1 to 3 m per second</text><text x="12" y="91" class="t" text-anchor="start">Myelinated axon</text><text x="12" y="106" class="t sm" text-anchor="start">up to 120 m per second</text><rect x="170" y="30" width="8.5" height="24" class="ink"/><rect x="170" y="80" width="340.0" height="24" class="acf"/><line x1="170" y1="120" x2="510" y2="120" stroke="currentColor" stroke-width="1.5"/><line x1="170" y1="120" x2="170" y2="126" stroke="currentColor" stroke-width="1"/><text x="170" y="140" class="t sm" text-anchor="middle">0</text><line x1="226.667" y1="120" x2="226.667" y2="126" stroke="currentColor" stroke-width="1"/><text x="226.667" y="140" class="t sm" text-anchor="middle">20</text><line x1="283.333" y1="120" x2="283.333" y2="126" stroke="currentColor" stroke-width="1"/><text x="283.333" y="140" class="t sm" text-anchor="middle">40</text><line x1="340" y1="120" x2="340" y2="126" stroke="currentColor" stroke-width="1"/><text x="340" y="140" class="t sm" text-anchor="middle">60</text><line x1="396.667" y1="120" x2="396.667" y2="126" stroke="currentColor" stroke-width="1"/><text x="396.667" y="140" class="t sm" text-anchor="middle">80</text><line x1="453.333" y1="120" x2="453.333" y2="126" stroke="currentColor" stroke-width="1"/><text x="453.333" y="140" class="t sm" text-anchor="middle">100</text><line x1="510" y1="120" x2="510" y2="126" stroke="currentColor" stroke-width="1"/><text x="510" y="140" class="t sm" text-anchor="middle">120</text><text x="340" y="162" class="t sm" text-anchor="middle">Speed of the impulse (m per second)</text>
+</svg>

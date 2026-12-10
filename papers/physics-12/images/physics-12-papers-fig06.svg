@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-48.8 -10.92 537.6 203.84" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two branches between A and B, each with two capacitors C in series; the two branches are in parallel.">
+<title>Two branches between A and B, each with two capacitors C in series; the two branches are in parallel.</title>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polyline points="30,90 100,90" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="340,90 410,90" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="100,40 100,140" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="340,40 340,140" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="100,40 165,40" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="175,40 255,40" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="265,40 340,40" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="165" y1="27" x2="165" y2="53" stroke="currentColor" stroke-width="2.5"/><line x1="175" y1="27" x2="175" y2="53" stroke="currentColor" stroke-width="2.5"/><text x="170" y="20" class="t" text-anchor="middle">C</text><line x1="255" y1="27" x2="255" y2="53" stroke="currentColor" stroke-width="2.5"/><line x1="265" y1="27" x2="265" y2="53" stroke="currentColor" stroke-width="2.5"/><text x="260" y="20" class="t" text-anchor="middle">C</text><polyline points="100,140 165,140" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="175,140 255,140" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="265,140 340,140" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="165" y1="127" x2="165" y2="153" stroke="currentColor" stroke-width="2.5"/><line x1="175" y1="127" x2="175" y2="153" stroke="currentColor" stroke-width="2.5"/><text x="170" y="172" class="t" text-anchor="middle">C</text><line x1="255" y1="127" x2="255" y2="153" stroke="currentColor" stroke-width="2.5"/><line x1="265" y1="127" x2="265" y2="153" stroke="currentColor" stroke-width="2.5"/><text x="260" y="172" class="t" text-anchor="middle">C</text><circle cx="30" cy="90" r="3.5" class="ink"/><circle cx="100" cy="90" r="3.5" class="ink"/><circle cx="340" cy="90" r="3.5" class="ink"/><circle cx="410" cy="90" r="3.5" class="ink"/><text x="30" y="78" class="t" text-anchor="middle">A</text><text x="410" y="78" class="t" text-anchor="middle">B</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -13.2 537.6 246.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 14.17: Electron-positron annihilation. The two photons leave in opposite directions.">
+<title>Figure 14.17: Electron-positron annihilation. The two photons leave in opposite directions.</title>
+<desc>An electron arriving from the left and a positron from the right meet at a point and two wavy photon lines leave in opposite directions.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u14-ee-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u14-ee-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="40" y1="110" x2="205" y2="110" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u14-ee-k)"/><text x="40" y="98" class="t" text-anchor="start">e<tspan font-size="11" dy="-5">−</tspan></text><line x1="440" y1="110" x2="275" y2="110" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u14-ee-k)"/><text x="440" y="98" class="t" text-anchor="end">e<tspan font-size="11" dy="-5">+</tspan></text><circle cx="240" cy="110" r="28" fill="none" class="mu" stroke-width="1" stroke-dasharray="3 3"/><polyline points="262,90 264.1,89.3 266.1,88.6 266.7,86.1 266.5,82.6 267.8,81 271.9,82.8 276,84.7 277.2,83 275.8,78 275,73.7 277.2,73.1 281.8,75.6 285.7,77.3 286.5,75.1 285.1,70 284.4,66 286.9,65.8 291.6,68.4 295.3,69.8 295.8,67.2 294.3,62 293.9,58.3 296.7,58.5 301.5,61.2 304.9,62.3 305.1,59.3 303.6,54.1 303.5,50.7 306.6,51.3 311.3,54 314.5,54.7 314.4,51.3 312.8,46.1 313,43.1 316.4,44.1 321.1,46.8 324,47.1 323.6,43.4 322.1,38.2 322.6,35.5 326.3,36.9 330.9,39.5 333.5,39.4 332.8,35.2 332.1,31.2 333.7,29.9 336.6,30.2 338.8,29.8 340,28" class="ac" stroke-width="1.5" fill="none"/><text x="350" y="28" class="t ac" text-anchor="start">γ</text><polyline points="218,130 215.9,130.7 213.9,131.4 213.3,133.9 213.5,137.4 212.2,139 208.1,137.2 204,135.3 202.8,137 204.2,142 205,146.3 202.8,146.9 198.2,144.4 194.3,142.7 193.5,144.9 194.9,150 195.6,154 193.1,154.2 188.4,151.6 184.7,150.2 184.2,152.8 185.7,158 186.1,161.7 183.3,161.5 178.5,158.8 175.1,157.7 174.9,160.7 176.4,165.9 176.5,169.3 173.4,168.7 168.7,166 165.5,165.3 165.6,168.7 167.2,173.9 167,176.9 163.6,175.9 158.9,173.2 156,172.9 156.4,176.6 157.9,181.8 157.4,184.5 153.7,183.1 149.1,180.5 146.5,180.6 147.2,184.8 147.9,188.8 146.3,190.1 143.4,189.8 141.2,190.2 140,192" class="ac" stroke-width="1.5" fill="none"/><text x="128" y="200" class="t ac" text-anchor="end">γ</text><text x="240" y="160" class="t sm" text-anchor="middle">annihilation</text>
+</svg>

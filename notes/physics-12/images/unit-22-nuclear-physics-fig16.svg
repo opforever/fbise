@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -12.96 627.2 241.92" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Alpha bends slightly towards the negative plate; beta bends strongly towards the positive plate; gamma is not deflected.">
+<title>Alpha bends slightly towards the negative plate; beta bends strongly towards the positive plate; gamma is not deflected.</title>
+<desc>Deflection of alpha, beta and gamma radiation between charged plates.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u22-sq4-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><line x1="170" y1="40" x2="420" y2="40" stroke="currentColor" stroke-width="2.5"/><line x1="170" y1="190" x2="420" y2="190" stroke="currentColor" stroke-width="2.5"/><text x="158" y="45" class="t" text-anchor="end">+</text><text x="158" y="195" class="t" text-anchor="end">−</text><text x="430" y="44" class="t sm">positive plate</text><text x="430" y="194" class="t sm">negative plate</text><line x1="404" y1="54" x2="404" y2="92" class="mu" stroke-width="1" marker-end="url(#u22-sq4-a)"/><text x="412" y="78" class="t mu">E</text><rect x="14" y="104" width="36" height="22" rx="3" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="32" y="142" class="t sm" text-anchor="middle">source</text><line x1="50" y1="115" x2="540" y2="115" class="ac" stroke-width="1.5"/><text x="540" y="108" class="t ac" text-anchor="end">γ: not deflected</text><path d="M50,115 L170,115 Q300,116 420,133 L540,150" fill="none" stroke="currentColor" stroke-width="2.5"/><text x="540" y="166" class="t" text-anchor="end">α: small deflection</text><path d="M50,115 L170,115 Q260,113 330,70 L375,42" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 4"/><text x="176" y="64" class="t sm">β⁻: large deflection</text>
+</svg>

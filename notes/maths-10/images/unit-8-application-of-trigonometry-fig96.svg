@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -14.4 537.6 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The height h=DT (accent) is wanted. Figures are sketches and not drawn to scale.">
+<title>The height h=DT (accent) is wanted. Figures are sketches and not drawn to scale.</title>
+<desc>A building seen from two points 150 ft apart at angles of elevation 35 and 48 degrees</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="137.2" y1="192.0" x2="342.8" y2="192.0" stroke="currentColor" stroke-width="1.5"/><line x1="342.8" y1="192.0" x2="342.8" y2="48.0" stroke="currentColor" stroke-width="2.5" class="ac"/><line x1="137.2" y1="192.0" x2="342.8" y2="48.0" stroke="currentColor" stroke-width="1.5"/><line x1="213.2" y1="192.0" x2="342.8" y2="48.0" stroke="currentColor" stroke-width="1.5"/><polyline points="333.8,192.0 333.8,183.0 342.8,183.0" fill="none" stroke="currentColor" stroke-width="1"/><text class="t" x="129.2" y="208.0" text-anchor="end">A</text><text class="t" x="213.2" y="210.0" text-anchor="middle">B</text><text class="t" x="350.8" y="208.0" text-anchor="start">D</text><text class="t" x="350.8" y="46.0" text-anchor="start">T</text><text class="t ac" x="334.8" y="124.0" text-anchor="end">h</text><line x1="137.2" y1="218.0" x2="213.2" y2="218.0" stroke="currentColor" stroke-width="1" class="mu"/><line x1="137.2" y1="214.0" x2="137.2" y2="222.0" stroke="currentColor" stroke-width="1" class="mu"/><line x1="213.2" y1="214.0" x2="213.2" y2="222.0" stroke="currentColor" stroke-width="1" class="mu"/><text class="t" x="175.2" y="234.0" text-anchor="middle">150 ft</text><path d="M197.2,192.0 A60,60 0 0 0 186.3,157.6" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="213.5" y="171.9" text-anchor="middle">35°</text><path d="M247.2,192.0 A34,34 0 0 0 235.9,166.7" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="260.7" y="174.8" text-anchor="middle">48°</text>
+</svg>

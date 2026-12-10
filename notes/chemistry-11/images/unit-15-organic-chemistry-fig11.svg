@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -12.36 627.2 230.72" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 15.12: The four parts of an IUPAC name and what each shows.">
+<title>Figure 15.12: The four parts of an IUPAC name and what each shows.</title>
+<desc>A name drawn as four boxes in a row: prefix, root or stem name, suffix of the root name (an, en, yn) and suffix of the principal group, each with a note saying what it shows.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="30" y="82" width="90" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="75" y="110" class="t" text-anchor="middle">Prefix</text><rect x="134" y="82" width="136" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="202" y="110" class="t" text-anchor="middle">Root / stem name</text><rect x="284" y="82" width="120" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="344" y="101" class="t" text-anchor="middle">Suffix of root</text><text x="344" y="117" class="t" text-anchor="middle">(an, en, yn)</text><rect x="418" y="82" width="122" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="479" y="101" class="t" text-anchor="middle">Suffix of</text><text x="479" y="117" class="t" text-anchor="middle">principal group</text><line x1="75" y1="76" x2="75" y2="56" class="mu" stroke-width="1" /><text x="75" y="18" class="t sm" text-anchor="middle">shows substituents</text><text x="75" y="32" class="t sm" text-anchor="middle">and their position on</text><text x="75" y="46" class="t sm" text-anchor="middle">the principal chain</text><line x1="344" y1="76" x2="344" y2="56" class="mu" stroke-width="1" /><text x="344" y="32" class="t sm" text-anchor="middle">shows saturation and</text><text x="344" y="46" class="t sm" text-anchor="middle">unsaturation in the parent chain</text><line x1="202" y1="134" x2="202" y2="154" class="mu" stroke-width="1" /><text x="202" y="172" class="t sm" text-anchor="middle">shows the number of carbon</text><text x="202" y="186" class="t sm" text-anchor="middle">atoms in the parent chain</text><line x1="479" y1="134" x2="479" y2="154" class="mu" stroke-width="1" /><text x="479" y="172" class="t sm" text-anchor="middle">indicates the</text><text x="479" y="186" class="t sm" text-anchor="middle">family name</text>
+</svg>

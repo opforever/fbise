@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-34.2 -10.2 638.4 190.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nuclear mitosis in fungi: the spindle forms inside the intact nuclear envelope, the daughter chromosomes move apart, and the envelope constricts between the two clusters. Drawn from the description in the book.">
+<title>Nuclear mitosis in fungi: the spindle forms inside the intact nuclear envelope, the daughter chromosomes move apart, and the envelope constricts between the two clusters. Drawn from the description in the book.</title>
+<desc>Three stages of fungal nuclear mitosis: a nucleus with a spindle and chromosomes inside, an elongated nucleus with chromosomes at both ends, and a dumbbell-shaped nucleus constricting between two clusters.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u07-nmit-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="90" y="150" class="t sm" text-anchor="middle">1 Spindle forms inside</text><text x="280" y="150" class="t sm" text-anchor="middle">2 Chromosomes move apart</text><text x="470" y="150" class="t sm" text-anchor="middle">3 Envelope constricts</text><ellipse cx="90" cy="80" rx="55" ry="34" class="soft " stroke="currentColor" stroke-width="1.5"/><circle cx="50" cy="80" r="3" class="ink"/><circle cx="130" cy="80" r="3" class="ink"/><line x1="53" y1="72.8" x2="127" y2="72.8" class="mu" stroke-width="1"/><line x1="53" y1="80.0" x2="127" y2="80.0" class="mu" stroke-width="1"/><line x1="53" y1="87.2" x2="127" y2="87.2" class="mu" stroke-width="1"/><circle cx="90" cy="72" r="2.5" class="ink"/><circle cx="90" cy="80" r="2.5" class="ink"/><circle cx="90" cy="88" r="2.5" class="ink"/><ellipse cx="280" cy="80" rx="70" ry="32" class="soft " stroke="currentColor" stroke-width="1.5"/><circle cx="225" cy="80" r="3" class="ink"/><circle cx="335" cy="80" r="3" class="ink"/><line x1="228" y1="80" x2="332" y2="80" class="mu" stroke-width="1"/><circle cx="246" cy="72" r="2.5" class="ink"/><circle cx="314" cy="72" r="2.5" class="ink"/><circle cx="246" cy="80" r="2.5" class="ink"/><circle cx="314" cy="80" r="2.5" class="ink"/><circle cx="246" cy="88" r="2.5" class="ink"/><circle cx="314" cy="88" r="2.5" class="ink"/><path d="M420,60 C430,45 455,48 470,66 C485,48 515,45 522,70 C530,95 505,115 470,98 C440,115 410,100 420,60 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="440" cy="80" r="3" class="ink"/><circle cx="500" cy="80" r="3" class="ink"/><circle cx="448" cy="74" r="2.5" class="ink"/><circle cx="492" cy="74" r="2.5" class="ink"/><circle cx="448" cy="80" r="2.5" class="ink"/><circle cx="492" cy="80" r="2.5" class="ink"/><circle cx="448" cy="86" r="2.5" class="ink"/><circle cx="492" cy="86" r="2.5" class="ink"/><text x="15" y="22" class="t ac" text-anchor="start">Nuclear envelope stays intact</text><line x1="100" y1="26" x2="110" y2="50" class="mu" stroke-width="1"/>
+</svg>

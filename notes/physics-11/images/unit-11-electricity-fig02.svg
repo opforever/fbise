@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -16.2 604.8 302.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.1 (b): Motion of electrons in the presence of an electric field. The electrons drift towards the positive terminal, so the conventional current is in the opposite sense.">
+<title>Figure 11.1 (b): Motion of electrons in the presence of an electric field. The electrons drift towards the positive terminal, so the conventional current is in the opposite sense.</title>
+<desc>A closed circuit with a battery at the bottom and a conductor of length L at the top. Five electrons inside the conductor carry arrows pointing right. An arrow above shows the conventional current pointing left.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u11-f111b-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p11u11-f111b-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u11-f111b-mu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><rect x="120" y="75" width="300" height="30" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><polyline points="120,90 60,90 60,220 258,220" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="282,220 480,220 480,90 420,90" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="282" y1="206" x2="282" y2="234" stroke="currentColor" stroke-width="1.5"/><line x1="258" y1="212" x2="258" y2="228" stroke="currentColor" stroke-width="3.2"/><text x="248" y="208" class="t sm" text-anchor="middle">−</text><text x="292" y="208" class="t sm" text-anchor="middle">+</text><circle cx="150" cy="90" r="5" class="acf"/><line x1="158" y1="90" x2="176" y2="90" class="ac" stroke-width="1.5" marker-end="url(#p11u11-f111b-ac)"/><circle cx="205" cy="90" r="5" class="acf"/><line x1="213" y1="90" x2="231" y2="90" class="ac" stroke-width="1.5" marker-end="url(#p11u11-f111b-ac)"/><circle cx="260" cy="90" r="5" class="acf"/><line x1="268" y1="90" x2="286" y2="90" class="ac" stroke-width="1.5" marker-end="url(#p11u11-f111b-ac)"/><circle cx="315" cy="90" r="5" class="acf"/><line x1="323" y1="90" x2="341" y2="90" class="ac" stroke-width="1.5" marker-end="url(#p11u11-f111b-ac)"/><circle cx="370" cy="90" r="5" class="acf"/><line x1="378" y1="90" x2="396" y2="90" class="ac" stroke-width="1.5" marker-end="url(#p11u11-f111b-ac)"/><line x1="400" y1="46" x2="150" y2="46" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u11-f111b-ink)"/><text x="275" y="36" class="t" text-anchor="middle">I (conventional current)</text><line x1="120" y1="126" x2="420" y2="126" class="mu" stroke-width="1" marker-end="url(#p11u11-f111b-mu)" marker-start="url(#p11u11-f111b-mu)"/><text x="270" y="144" class="t mu" text-anchor="middle">L</text><text x="270" y="170" class="t ac" text-anchor="middle">free electrons drift to the right, towards the + terminal</text><text x="270" y="252" class="t" text-anchor="middle">V (battery)</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 14.15: A magnifying glass. The object is closer to the lens than the focal length F , so the rays leave the lens still spreading. The eye traces them back (dashed) to an upright, enlarged, virtual image on the same side as the object.">
+<title>Figure 14.15: A magnifying glass. The object is closer to the lens than the focal length F , so the rays leave the lens still spreading. The eye traces them back (dashed) to an upright, enlarged, virtual image on the same side as the object.</title>
+<desc>A convex lens with the object between the lens and the focus. The refracted rays diverge towards an eye. Dashed lines traced backwards meet at an upright larger virtual image behind the object.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u14-mf-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p10u14-mf-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="20" y1="110" x2="500" y2="110" class="mu" stroke-width="1"/><path d="M250 40 Q266 110 250 180 Q234 110 250 40 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="190" cy="110" r="2.5" class="ink" stroke="none"/><circle cx="310" cy="110" r="2.5" class="ink" stroke="none"/><text x="190" y="128" class="t sm" text-anchor="middle">F</text><text x="310" y="101" class="t sm" text-anchor="middle">F</text><line x1="214" y1="110" x2="214" y2="90" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u14-mf-ink)"/><text x="214" y="144" class="t" text-anchor="middle">object</text><line x1="214" y1="90" x2="250" y2="90" stroke="currentColor" stroke-width="1.5"/><line x1="232" y1="90" x2="232.7" y2="90" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u14-mf-ink)"/><line x1="250" y1="90" x2="400" y2="140" stroke="currentColor" stroke-width="1.5"/><line x1="325" y1="115" x2="328" y2="116" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u14-mf-ink)"/><line x1="214" y1="90" x2="400" y2="193.3" stroke="currentColor" stroke-width="1.5"/><line x1="325.6" y1="152" x2="329.3" y2="154.1" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u14-mf-ink)"/><line x1="250" y1="90" x2="160" y2="60" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="214" y1="90" x2="160" y2="60" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="160" y1="110" x2="160" y2="60" class="ac" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#p10u14-mf-ac)"/><text x="152" y="89" class="t ac" text-anchor="end">virtual image</text><circle cx="418" cy="170" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="418" cy="170" r="3" class="ink" stroke="none"/><text x="434" y="174" class="t" text-anchor="start">eye</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15.3 537.6 285.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dot-and-cross diagram of NH3 with the lone pair on N.">
+<title>Dot-and-cross diagram of NH3 with the lone pair on N.</title>
+<desc>Nitrogen with three hydrogen atoms bonded to it and one lone pair of two electrons above the nitrogen.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u03-nh3-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="c11u03-nh3-arr-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="255.0" y1="130.0" x2="315.0" y2="130.0" stroke="currentColor" stroke-width="1.5"/><circle cx="285.0" cy="137.0" r="2.2" class="ink"/><path d="M282.0,120.0 L288.0,126.0 M288.0,120.0 L282.0,126.0" stroke="currentColor" stroke-width="1.2" fill="none"/><line x1="240.0" y1="145.0" x2="240.0" y2="195.0" stroke="currentColor" stroke-width="1.5"/><circle cx="233.0" cy="170.0" r="2.2" class="ink"/><path d="M244.0,167.0 L250.0,173.0 M250.0,167.0 L244.0,173.0" stroke="currentColor" stroke-width="1.2" fill="none"/><line x1="225.0" y1="130.0" x2="165.0" y2="130.0" stroke="currentColor" stroke-width="1.5"/><circle cx="195.0" cy="123.0" r="2.2" class="ink"/><path d="M192.0,134.0 L198.0,140.0 M198.0,134.0 L192.0,140.0" stroke="currentColor" stroke-width="1.2" fill="none"/><circle cx="240.0" cy="130.0" r="15" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="240.0" y="134.5" class="t" text-anchor="middle">N</text><circle cx="330.0" cy="130.0" r="15" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="330.0" y="134.5" class="t" text-anchor="middle">H</text><circle cx="240.0" cy="210.0" r="15" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="240.0" y="214.5" class="t" text-anchor="middle">H</text><circle cx="150.0" cy="130.0" r="15" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="150.0" y="134.5" class="t" text-anchor="middle">H</text><circle cx="235.8" cy="103.3" r="2.2" class="ink"/><circle cx="244.2" cy="103.3" r="2.2" class="ink"/>
+</svg>

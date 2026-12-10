@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15 537.6 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="In 5 hours the hour hand turns 5\times30^\circ=150^\circ . The tip travels along an arc (accent) of radius 10 cm.">
+<title>In 5 hours the hour hand turns 5\times30^\circ=150^\circ . The tip travels along an arc (accent) of radius 10 cm.</title>
+<desc>Clock face with the hour hand moving from 12 to 5, an arc of 150 degrees traced by its tip, hand length 10 cm.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="240" cy="125" r="100" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="25" x2="240" y2="33" stroke="currentColor" stroke-width="1"/><line x1="290" y1="38.4" x2="286" y2="45.3" stroke="currentColor" stroke-width="1"/><line x1="326.6" y1="75" x2="319.7" y2="79" stroke="currentColor" stroke-width="1"/><line x1="340" y1="125" x2="332" y2="125" stroke="currentColor" stroke-width="1"/><line x1="326.6" y1="175" x2="319.7" y2="171" stroke="currentColor" stroke-width="1"/><line x1="290" y1="211.6" x2="286" y2="204.7" stroke="currentColor" stroke-width="1"/><line x1="240" y1="225" x2="240" y2="217" stroke="currentColor" stroke-width="1"/><line x1="190" y1="211.6" x2="194" y2="204.7" stroke="currentColor" stroke-width="1"/><line x1="153.4" y1="175" x2="160.3" y2="171" stroke="currentColor" stroke-width="1"/><line x1="140" y1="125" x2="148" y2="125" stroke="currentColor" stroke-width="1"/><line x1="153.4" y1="75" x2="160.3" y2="79" stroke="currentColor" stroke-width="1"/><line x1="190" y1="38.4" x2="194" y2="45.3" stroke="currentColor" stroke-width="1"/><line x1="240" y1="125" x2="240" y2="45" class="mu" stroke-width="1.5"/><line x1="240" y1="125" x2="280" y2="194.3" stroke="currentColor" stroke-width="2.5"/><path d="M280,194.3 A80,80 0 0 0 240,45" fill="none" class="ac" stroke-width="2.5"/><circle cx="240" cy="125" r="3" class="ink"/><text x="232" y="49" class="t sm mu" text-anchor="end">start</text><text x="230" y="159" class="t sm" text-anchor="end">after 5 hours</text><text x="250" y="95" class="t sm mu" text-anchor="start">10 cm</text><text x="274" y="139" class="t sm" text-anchor="start">150°</text>
+</svg>

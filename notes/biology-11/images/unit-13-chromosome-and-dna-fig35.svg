@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -22.56 560 421.12" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure: the levels of organisation of a chromosome, from the DNA double helix to the chromosome.">
+<title>Figure: the levels of organisation of a chromosome, from the DNA double helix to the chromosome.</title>
+<desc>Six levels of chromosome organisation, from the 2 nm DNA double helix to the 1400 nm chromosome, each level coiling the one before.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u13-q2-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="140" y="10" width="220" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="250" y="29" class="t" text-anchor="middle">DNA double helix</text><text x="250" y="45" class="t sm" text-anchor="middle">2 nm thick</text><line x1="250" y1="55" x2="250" y2="71" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u13-q2-arr)"/><text x="262" y="67" class="t sm" text-anchor="start">wraps round 8 histones (nucleosome)</text><rect x="140" y="72" width="220" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="250" y="91" class="t" text-anchor="middle">Nucleosome string</text><text x="250" y="107" class="t sm" text-anchor="middle">10 nm thick, beads on a string</text><line x1="250" y1="117" x2="250" y2="133" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u13-q2-arr)"/><text x="262" y="129" class="t sm" text-anchor="start">coils about its own axis</text><rect x="140" y="134" width="220" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="250" y="153" class="t" text-anchor="middle">Chromatin fibre</text><text x="250" y="169" class="t sm" text-anchor="middle">30 nm thick</text><line x1="250" y1="179" x2="250" y2="195" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u13-q2-arr)"/><text x="262" y="191" class="t sm" text-anchor="start">further coiling gives a supercoil</text><rect x="140" y="196" width="220" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="250" y="215" class="t" text-anchor="middle">Supercoil</text><text x="250" y="231" class="t sm" text-anchor="middle">300 nm thick</text><line x1="250" y1="241" x2="250" y2="257" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u13-q2-arr)"/><text x="262" y="253" class="t sm" text-anchor="start">further coiling round itself</text><rect x="140" y="258" width="220" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="250" y="277" class="t" text-anchor="middle">Chromatid</text><text x="250" y="293" class="t sm" text-anchor="middle">700 nm thick</text><line x1="250" y1="303" x2="250" y2="319" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u13-q2-arr)"/><text x="262" y="315" class="t sm" text-anchor="start">two chromatids joined at the centromere</text><rect x="140" y="320" width="220" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="250" y="339" class="t" text-anchor="middle">Chromosome</text><text x="250" y="355" class="t sm" text-anchor="middle">1400 nm, two chromatids</text>
+</svg>

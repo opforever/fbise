@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -18.72 627.2 349.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="X-ray tube: heated filament (cathode), tungsten target on a copper anode, evacuated glass tube, high p.d. and window.">
+<title>X-ray tube: heated filament (cathode), tungsten target on a copper anode, evacuated glass tube, high p.d. and window.</title>
+<desc>Labelled X-ray tube with filament, target, copper anode, electron beam, window, X-ray beam and high voltage supply</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u25-l3-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="u25-l3-arra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="120" y="80" width="320" height="120" rx="55" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="140" y="70" class="t">evacuated glass tube</text><rect x="40" y="125" width="176" height="30" class="muf"/><text x="12" y="96" class="t">copper anode (+)</text><polygon points="214,121 238,121 222,159 214,159" class="ink"/><text x="244" y="112" class="t">tungsten target</text><path d="M381,110 L408,110 L408,170 L381,170" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M396,122 l7,4 l-12,5 l12,5 l-12,5 l12,5 l-7,4" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M396,122 L396,116 L470,116 M396,150 L396,158 L470,158" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="330" y="70" class="t">heated filament (cathode, −)</text><rect x="470" y="108" width="70" height="58" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="478" y="133" class="t sm">filament</text><text x="478" y="150" class="t sm">supply</text><line x1="376" y1="140" x2="244" y2="140" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#u25-l3-arr)"/><text x="282" y="160" class="t">electrons</text><rect x="204" y="197" width="40" height="7" class="muf"/><line x1="222" y1="152" x2="196" y2="258" class="ac" stroke-width="1.5" stroke-dasharray="4 3"/><line x1="222" y1="152" x2="224" y2="258" class="ac" stroke-width="1.5" stroke-dasharray="4 3"/><line x1="222" y1="152" x2="252" y2="258" class="ac" stroke-width="1.5" stroke-dasharray="4 3"/><text x="256" y="218" class="t">window</text><text x="262" y="252" class="t ac">X-ray beam</text><path d="M40,155 L40,290 L230,290 M380,290 L505,290 L505,166" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="230" y="276" width="150" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="240" y="295" class="t">high p.d. (≈ 50 kV)</text><text x="46" y="176" class="t sm">heat carried</text><text x="46" y="191" class="t sm">away by rod</text>
+</svg>

@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+Disallow: /fit-mcq/
+
+Sitemap: https://fbisefold.vercel.app/sitemap.xml

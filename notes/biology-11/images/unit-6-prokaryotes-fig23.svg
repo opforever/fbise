@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -19.2 604.8 358.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figures 6.10 and 6.11: conjugation passes a plasmid through a bridge, transduction carries a DNA fragment by a bacteriophage, and transformation takes up free DNA. The accent marks the transferred DNA.">
+<title>Figures 6.10 and 6.11: conjugation passes a plasmid through a bridge, transduction carries a DNA fragment by a bacteriophage, and transformation takes up free DNA. The accent marks the transferred DNA.</title>
+<desc>Three rows show gene transfer: in conjugation a plasmid crosses a bridge from a donor to a recipient cell; in transduction a phage carries a DNA fragment into a new cell; in transformation a free DNA fragment is absorbed and joins the recipient chromosome.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="ex-long3-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<text x="40" y="28" class="t">Conjugation</text>
+<rect x="40" y="44" width="120" height="32" rx="16" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<ellipse cx="72" cy="60" rx="10" ry="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="110" cy="60" r="7" class="ac" fill="none" stroke-width="2.5"/>
+<line x1="160" y1="60" x2="220" y2="60" stroke="currentColor" stroke-width="1.5"/>
+<rect x="220" y="44" width="120" height="32" rx="16" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<ellipse cx="292" cy="60" rx="10" ry="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="320" cy="60" r="7" class="ac" fill="none" stroke-width="2.5"/>
+<text x="362" y="56" class="t sm">Plasmid copied and passed</text>
+<text x="362" y="70" class="t sm">through the bridge</text>
+<text x="40" y="142" class="t">Transduction</text>
+<circle cx="70" cy="166" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="70" y1="176" x2="70" y2="190" stroke="currentColor" stroke-width="1.5"/>
+<line x1="86" y1="170" x2="224" y2="170" stroke="currentColor" stroke-width="1.5" marker-end="url(#ex-long3-arr)"/>
+<rect x="230" y="154" width="120" height="32" rx="16" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<ellipse cx="290" cy="170" rx="24" ry="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="282" y1="170" x2="298" y2="170" class="ac" stroke-width="2.5"/>
+<text x="362" y="166" class="t sm">Phage carries a bacterial DNA</text>
+<text x="362" y="180" class="t sm">fragment into a new cell</text>
+<text x="40" y="252" class="t">Transformation</text>
+<line x1="44" y1="276" x2="66" y2="276" class="ac" stroke-width="2.5"/>
+<line x1="76" y1="290" x2="98" y2="290" class="ac" stroke-width="2.5"/>
+<line x1="50" y1="302" x2="70" y2="302" class="ac" stroke-width="2.5"/>
+<line x1="110" y1="286" x2="224" y2="286" stroke="currentColor" stroke-width="1.5" marker-end="url(#ex-long3-arr)"/>
+<rect x="230" y="270" width="120" height="32" rx="16" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<ellipse cx="290" cy="286" rx="24" ry="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="282" y1="286" x2="298" y2="286" class="ac" stroke-width="2.5"/>
+<text x="362" y="282" class="t sm">Free DNA is taken up and</text>
+<text x="362" y="296" class="t sm">joins the recipient chromosome</text>
+
+</svg>

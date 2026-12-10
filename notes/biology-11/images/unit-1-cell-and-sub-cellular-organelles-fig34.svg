@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-34.8 -17.52 649.6 327.04" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 1.28: Nucleus. The nuclear envelope has two membranes with pores; inside are the nucleoplasm, nucleolus and chromatin.">
+<title>Figure 1.28: Nucleus. The nuclear envelope has two membranes with pores; inside are the nucleoplasm, nucleolus and chromatin.</title>
+<desc>A nucleus cut open: a double nuclear envelope with nuclear pores and a perinuclear space between the membranes, nucleoplasm inside containing a dark nucleolus and threads of chromatin.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="170" cy="145" r="108" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="170" cy="145" r="98" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="205.2" cy="48.2" r="5" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="259.2" cy="93.5" r="5" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="271.4" cy="162.9" r="5" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="236.2" cy="223.9" r="5" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="152.1" cy="246.4" r="5" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="91.1" cy="211.2" r="5" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="73.2" cy="109.8" r="5" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="118.5" cy="55.8" r="5" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="242" cy="59.2" r="1.8" class="ink"/><circle cx="275.2" cy="106.7" r="1.8" class="ink"/><circle cx="267" cy="201" r="1.8" class="ink"/><circle cx="208.3" cy="250.2" r="1.8" class="ink"/><circle cx="64.8" cy="183.3" r="1.8" class="ink"/><circle cx="84.2" cy="73" r="1.8" class="ink"/><circle cx="150" cy="135" r="18" class="ink"/><path d="M190,100 q10,-12 18,0 q12,14 -4,18 q-18,-2 -14,-18" fill="none" stroke="currentColor" stroke-width="1"/><path d="M175,170 q10,-12 18,0 q12,14 -4,18" fill="none" stroke="currentColor" stroke-width="1"/><path d="M120,175 q10,-10 16,0 q10,12 -4,14" fill="none" stroke="currentColor" stroke-width="1"/><path d="M205,150 q12,-8 20,2 q8,10 -6,14" fill="none" stroke="currentColor" stroke-width="1"/><line x1="246.4" y1="68.6" x2="330" y2="30" class="mu" stroke-width="1"/><text x="336" y="34" class="t">Nuclear envelope</text><line x1="271.4" y1="162.9" x2="330" y2="70" class="mu" stroke-width="1"/><text x="336" y="74" class="t">Nuclear pore</text><line x1="168" y1="135" x2="330" y2="150" class="mu" stroke-width="1"/><text x="336" y="154" class="t">Nucleolus</text><line x1="207" y1="106" x2="330" y2="190" class="mu" stroke-width="1"/><text x="336" y="194" class="t">Chromatin</text><line x1="215" y1="190" x2="330" y2="230" class="mu" stroke-width="1"/><text x="336" y="234" class="t">Nucleoplasm</text><line x1="134.8" y1="241.8" x2="134.8" y2="262" class="mu" stroke-width="1"/><text x="134.8" y="278" class="t" text-anchor="middle">Perinuclear space</text>
+</svg>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.72 582.4 293.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tower BT of height h ; first point C, second point D, CD=40\,\mathrm{m} , DB=x .">
+<title>Tower BT of height h ; first point C, second point D, CD=40\,\mathrm{m} , DB=x .</title>
+<desc>Tower BT with points C and D on the ground, 40 m apart, angle of elevation 30 degrees at C and 60 degrees at D</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="pp-26-B-q2v-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<line x1="30" y1="200" x2="500" y2="200" stroke="currentColor" stroke-width="1.5"/>
+<rect x="445" y="45" width="10" height="155" class="muf"/>
+<line x1="181.5" y1="200" x2="450" y2="45" class="ac" stroke-width="1.5"/>
+<line x1="360.5" y1="200" x2="450" y2="45" class="ac" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M223.5,200 A42,42 0 0,0 217.9,179.0" fill="none" class="ac" stroke-width="1.5"/>
+<path d="M390.5,200 A30,30 0 0,0 375.5,174.0" fill="none" class="ac" stroke-width="1.5"/>
+<path d="M431,200 L431,186 L445,186" fill="none" stroke="currentColor" stroke-width="1"/>
+<text x="230" y="193" class="t ac">30°</text>
+<text x="395" y="191" class="t ac">60°</text>
+<circle cx="181.5" cy="200" r="3.5" class="ink"/><circle cx="360.5" cy="200" r="3.5" class="ink"/>
+<text x="176" y="220" class="t">C</text>
+<text x="355" y="220" class="t">D</text>
+<text x="446" y="220" class="t">B</text>
+<text x="460" y="50" class="t">T</text>
+<text x="462" y="128" class="t">h</text>
+<line x1="181.5" y1="236" x2="360.5" y2="236" stroke="currentColor" stroke-width="1" marker-start="url(#pp-26-B-q2v-arr)" marker-end="url(#pp-26-B-q2v-arr)"/>
+<text x="271" y="255" class="t" text-anchor="middle">40 m</text>
+<line x1="360.5" y1="236" x2="450" y2="236" stroke="currentColor" stroke-width="1" marker-start="url(#pp-26-B-q2v-arr)" marker-end="url(#pp-26-B-q2v-arr)"/>
+<text x="405" y="255" class="t" text-anchor="middle">x</text>
+
+</svg>

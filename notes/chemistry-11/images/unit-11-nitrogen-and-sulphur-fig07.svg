@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -12 537.6 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.5: Crystal structure of sulphur, the \ce{S8} ring">
+<title>Figure 11.5: Crystal structure of sulphur, the \ce{S8} ring</title>
+<desc>A ring of eight sulphur atoms, each joined to its two neighbours.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M252.0,33.0 L278.9,44.1" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M295.9,61.1 L307.0,88.0" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M307.0,112.0 L295.9,138.9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M278.9,155.9 L252.0,167.0" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M228.0,167.0 L201.1,155.9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M184.1,138.9 L173.0,112.0" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M173.0,88.0 L184.1,61.1" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M201.1,44.1 L228.0,33.0" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="240.0" cy="28.0" r="13" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="240.0" y="32.5" class="t" text-anchor="middle">S</text><circle cx="290.9" cy="49.1" r="13" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="290.9" y="53.6" class="t" text-anchor="middle">S</text><circle cx="312.0" cy="100.0" r="13" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="312.0" y="104.5" class="t" text-anchor="middle">S</text><circle cx="290.9" cy="150.9" r="13" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="290.9" y="155.4" class="t" text-anchor="middle">S</text><circle cx="240.0" cy="172.0" r="13" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="240.0" y="176.5" class="t" text-anchor="middle">S</text><circle cx="189.1" cy="150.9" r="13" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="189.1" y="155.4" class="t" text-anchor="middle">S</text><circle cx="168.0" cy="100.0" r="13" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="168.0" y="104.5" class="t" text-anchor="middle">S</text><circle cx="189.1" cy="49.1" r="13" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="189.1" y="53.6" class="t" text-anchor="middle">S</text><text x="240" y="108" class="t sm" text-anchor="middle">S₈</text>
+</svg>

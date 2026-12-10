@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -14.1 604.8 263.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dot-and-cross diagrams of H₂S and PH₃. Dots are the electrons of the central atom and crosses are the electrons of hydrogen.">
+<title>Dot-and-cross diagrams of H₂S and PH₃. Dots are the electrons of the central atom and crosses are the electrons of hydrogen.</title>
+<desc>Left: sulphur with two shared pairs to hydrogen and two lone pairs. Right: phosphorus with three shared pairs to hydrogen and one lone pair.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="135" y="18" class="t mu" text-anchor="middle">H₂S</text><text x="405" y="18" class="t mu" text-anchor="middle">PH₃</text><circle cx="135" cy="110" r="35.1" fill="none" class="mu" stroke-width="1"/><text x="135" y="114.5" class="t" text-anchor="middle">S</text><circle cx="110.221" cy="145.387" r="20.25" fill="none" class="mu" stroke-width="1"/><text x="110.221" y="149.887" class="t" text-anchor="middle">H</text><circle cx="159.779" cy="145.387" r="20.25" fill="none" class="mu" stroke-width="1"/><text x="159.779" y="149.887" class="t" text-anchor="middle">H</text><circle cx="103.845" cy="126.167" r="2.3" class="ink"/><path d="M127.863,142.206 L133.063,147.406 M127.863,147.406 L133.063,142.206" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="139.537" cy="144.806" r="2.3" class="ink"/><path d="M163.555,123.567 L168.755,128.767 M163.555,128.767 L168.755,123.567" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="156.053" cy="81.9149" r="2.3" class="ink"/><circle cx="148.796" cy="77.7249" r="2.3" class="ink"/><circle cx="121.204" cy="77.7249" r="2.3" class="ink"/><circle cx="113.947" cy="81.9149" r="2.3" class="ink"/><circle cx="405" cy="105" r="35.1" fill="none" class="mu" stroke-width="1"/><text x="405" y="109.5" class="t" text-anchor="middle">P</text><circle cx="369.613" cy="129.779" r="20.25" fill="none" class="mu" stroke-width="1"/><text x="369.613" y="134.279" class="t" text-anchor="middle">H</text><circle cx="405" cy="148.2" r="20.25" fill="none" class="mu" stroke-width="1"/><text x="405" y="152.7" class="t" text-anchor="middle">H</text><circle cx="440.387" cy="129.779" r="20.25" fill="none" class="mu" stroke-width="1"/><text x="440.387" y="134.279" class="t" text-anchor="middle">H</text><circle cx="370.194" cy="109.537" r="2.3" class="ink"/><path d="M386.233,133.555 L391.433,138.755 M386.233,138.755 L391.433,133.555" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="388.753" cy="136.113" r="2.3" class="ink"/><path d="M418.647,133.513 L423.847,138.713 M418.647,138.713 L423.847,133.513" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="421.167" cy="136.155" r="2.3" class="ink"/><path d="M437.206,106.937 L442.406,112.137 M437.206,112.137 L442.406,106.937" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="409.19" cy="70.151" r="2.3" class="ink"/><circle cx="400.81" cy="70.151" r="2.3" class="ink"/><circle cx="120" cy="214" r="2.3" class="ink"/><text x="128" y="218" class="t sm" text-anchor="start">electron of S or P</text><path d="M297.4,211.4 L302.6,216.6 M297.4,216.6 L302.6,211.4" fill="none" stroke="currentColor" stroke-width="1.3"/><text x="309" y="218" class="t sm" text-anchor="start">electron of H</text>
+</svg>

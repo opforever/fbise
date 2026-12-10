@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12 582.4 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 1.11: Regions of the small intestine (schematic)">
+<title>Figure 1.11: Regions of the small intestine (schematic)</title>
+<desc>Three boxes in a row joined by arrows from left to right: duodenum, jejunum and ileum, with their lengths and their main functions.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u01-long-q3-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="8" y="30" width="140" height="150" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="78" y="52" class="t" text-anchor="middle">Duodenum</text><text x="78" y="72" class="t sm" text-anchor="middle">20 to 25 cm, C-shaped</text><text x="78" y="88" class="t sm" text-anchor="middle">Curves round the head</text><text x="78" y="104" class="t sm" text-anchor="middle">of the pancreas</text><text x="78" y="120" class="t sm" text-anchor="middle">Bile and pancreatic</text><text x="78" y="136" class="t sm" text-anchor="middle">juice enter here</text><rect x="190" y="30" width="140" height="150" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="52" class="t" text-anchor="middle">Jejunum</text><text x="260" y="72" class="t sm" text-anchor="middle">About 2.5 m long</text><text x="260" y="88" class="t sm" text-anchor="middle">Digestion of protein,</text><text x="260" y="104" class="t sm" text-anchor="middle">carbohydrate and fat</text><text x="260" y="120" class="t sm" text-anchor="middle">is completed here</text><rect x="372" y="30" width="140" height="150" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="442" y="52" class="t" text-anchor="middle">Ileum</text><text x="442" y="72" class="t sm" text-anchor="middle">About 3.5 m long</text><text x="442" y="88" class="t sm" text-anchor="middle">Main absorption site</text><text x="442" y="104" class="t sm" text-anchor="middle">Vitamin B12 is absorbed</text><text x="442" y="120" class="t sm" text-anchor="middle">with intrinsic factor</text><line x1="148" y1="105" x2="190" y2="105" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u01-long-q3-arr)"/><line x1="330" y1="105" x2="372" y2="105" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u01-long-q3-arr)"/><text x="8" y="22" class="t sm mu">From the stomach (chyme)</text><text x="260" y="194" class="t sm mu" text-anchor="middle">The folded wall and villi of the jejunum and ileum increase the absorptive surface.</text>
+</svg>

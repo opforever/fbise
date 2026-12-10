@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -12.96 627.2 241.92" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fission of uranium-235 by a slow neutron.">
+<title>Fission of uranium-235 by a slow neutron.</title>
+<desc>Neutron, U-235, unstable U-236, fragments Ba-141 and Kr-92 and three neutrons.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u22-l6-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><circle cx="26" cy="104" r="6" class="ink"/><line x1="34" y1="104" x2="86" y2="104" stroke="currentColor" stroke-width="1.5" marker-end="url(#u22-l6-a)"/><text x="6" y="86" class="t sm">slow neutron</text><circle cx="124" cy="104" r="34" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="124" y="109" class="t" text-anchor="middle">U-235</text><line x1="162" y1="104" x2="192" y2="104" stroke="currentColor" stroke-width="1.5" marker-end="url(#u22-l6-a)"/><path d="M198,104 C198,72 238,78 250,90 C262,78 302,72 302,104 C302,136 262,130 250,118 C238,130 198,136 198,104 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="250" y="109" class="t" text-anchor="middle">U-236*</text><text x="250" y="152" class="t sm mu" text-anchor="middle">unstable, splits</text><line x1="306" y1="92" x2="352" y2="58" stroke="currentColor" stroke-width="1.5" marker-end="url(#u22-l6-a)"/><line x1="306" y1="116" x2="352" y2="150" stroke="currentColor" stroke-width="1.5" marker-end="url(#u22-l6-a)"/><circle cx="384" cy="48" r="28" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="384" y="53" class="t sm" text-anchor="middle">Ba-141</text><circle cx="384" cy="160" r="24" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="384" y="165" class="t sm" text-anchor="middle">Kr-92</text><circle cx="452" cy="86" r="5" class="ink"/><circle cx="462" cy="104" r="5" class="ink"/><circle cx="452" cy="122" r="5" class="ink"/><line x1="459" y1="86" x2="500" y2="74" stroke="currentColor" stroke-width="1.5" marker-end="url(#u22-l6-a)"/><line x1="469" y1="104" x2="510" y2="104" stroke="currentColor" stroke-width="1.5" marker-end="url(#u22-l6-a)"/><line x1="459" y1="122" x2="500" y2="134" stroke="currentColor" stroke-width="1.5" marker-end="url(#u22-l6-a)"/><text x="478" y="160" class="t sm">3 fast neutrons</text><text x="280" y="206" class="t ac" text-anchor="middle">energy released ≈ 200 MeV, mostly as kinetic energy of the fragments</text>
+</svg>

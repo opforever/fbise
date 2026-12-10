@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -16.32 537.6 304.64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The velocity v_P=x_0\omega of P is along the tangent. Its horizontal component, v=v_P\sin\theta , is the velocity of Q.">
+<title>The velocity v_P=x_0\omega of P is along the tangent. Its horizontal component, v=v_P\sin\theta , is the velocity of Q.</title>
+<desc>Point P on the circle with its tangential velocity vector and the horizontal component of that velocity, which is the velocity of Q</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="lq2v-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="lq2v-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="52.0" y1="160.0" x2="338.0" y2="160.0" stroke="currentColor" stroke-width="1" marker-end="url(#lq2v-k)"/><line x1="190.0" y1="270.0" x2="190.0" y2="28.0" stroke="currentColor" stroke-width="1" marker-end="url(#lq2v-k)"/><text x="342.0" y="165.0" class="t">X</text><text x="174.0" y="38.0" class="t">Y</text><circle cx="190" cy="160" r="100" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="5 4"/><line x1="190.0" y1="160.0" x2="271.9" y2="102.6" stroke="currentColor" stroke-width="1.5"/><line x1="271.9" y1="102.6" x2="271.9" y2="160.0" class="mu" stroke-width="1" stroke-dasharray="4 3"/><path d="M216,160 A26,26 0 0,0 211.3,145.1" fill="none" stroke="currentColor" stroke-width="1"/><text x="221.0" y="154.0" class="t sm">θ</text><path d="M129.6,63.3 A114,114 0 0,0 95.5,96.3" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#lq2v-k)"/><text x="94.8" y="74.0" class="t">ω</text><circle cx="271.9" cy="102.6" r="4.5" class="ink"/><circle cx="271.9" cy="160.0" r="4" class="ink"/><text x="280.9" y="98.6" class="t">P</text><text x="174.0" y="177.0" class="t">O</text><text x="271.9" y="180.0" class="t" text-anchor="middle">Q</text><text x="297.0" y="177.0" class="t sm">+x<tspan class="t sm" dy="4">0</tspan></text><text x="60.0" y="177.0" class="t sm">−x<tspan class="t sm" dy="4">0</tspan></text><line x1="271.9" y1="102.6" x2="271.9" y2="40.4" class="mu" stroke-width="1" stroke-dasharray="3 3"/><line x1="228.3" y1="102.6" x2="228.3" y2="40.4" class="mu" stroke-width="1" stroke-dasharray="3 3"/><line x1="271.9" y1="102.6" x2="228.3" y2="40.4" stroke="currentColor" stroke-width="1.5" marker-end="url(#lq2v-k)"/><text x="224.3" y="42.4" class="t" text-anchor="end">v<tspan class="t sm" dy="4">P</tspan></text><line x1="271.9" y1="102.6" x2="228.3" y2="102.6" class="ac" stroke-width="1.5" marker-end="url(#lq2v-a)"/><text x="222.3" y="107.6" class="t ac" text-anchor="end">v</text><path d="M271.9,80.6 A22,22 0 0,0 259.3,84.6" fill="none" stroke="currentColor" stroke-width="1"/><text x="262.9" y="75.6" class="t sm">θ</text><line x1="271.9" y1="194.0" x2="228.3" y2="194.0" class="ac" stroke-width="1.5" marker-end="url(#lq2v-a)"/><text x="250.1" y="211.0" class="t ac" text-anchor="middle">v</text><text x="318.0" y="44.0" class="t sm mu">vₚ = x₀ω along the tangent</text><text x="318.0" y="60.0" class="t sm mu">v = vₚ sin θ (horizontal</text><text x="318.0" y="76.0" class="t sm mu">component) = velocity of Q</text>
+</svg>

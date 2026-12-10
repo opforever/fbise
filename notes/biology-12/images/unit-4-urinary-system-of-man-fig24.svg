@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -20.4 627.2 380.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 4.5: The countercurrent multiplier mechanism">
+<title>Figure 4.5: The countercurrent multiplier mechanism</title>
+<desc>Thin descending limb and thick ascending limb of the loop of Henle, the vasa recta running in the opposite direction, and the collecting duct, with arrows showing water leaving the descending limb and the duct and salt leaving the ascending limb.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u04-ex-cc-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="150" y="150" width="250" height="170" rx="0" stroke="currentColor" stroke-width="0" class="soft"/><line x1="20" y1="150" x2="540" y2="150" stroke="currentColor" stroke-width="1" class="mu"/><text x="20" y="140" class="t sm">Cortex</text><text x="20" y="176" class="t sm">Medulla</text><path d="M 230 40 L 230 280 C 230 318, 300 318, 300 280 L 300 40" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M 300 280 L 300 40" stroke="currentColor" stroke-width="2.5" fill="none"/><path d="M 190 40 L 190 300 C 190 338, 340 338, 340 300 L 340 40" stroke="currentColor" stroke-width="1" fill="none" class="mu"/><path d="M 520 40 L 520 320" stroke="currentColor" stroke-width="2.5" fill="none"/><line x1="230" y1="80" x2="230" y2="104" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u04-ex-cc-arr)"/><line x1="300" y1="104" x2="300" y2="80" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u04-ex-cc-arr)"/><line x1="190" y1="80" x2="190" y2="104" stroke="currentColor" stroke-width="1" class="mu" marker-end="url(#b12u04-ex-cc-arr)"/><line x1="340" y1="104" x2="340" y2="80" stroke="currentColor" stroke-width="1" class="mu" marker-end="url(#b12u04-ex-cc-arr)"/><line x1="520" y1="80" x2="520" y2="104" stroke="currentColor" stroke-width="2.5" marker-end="url(#b12u04-ex-cc-arr)"/><line x1="226" y1="210" x2="206" y2="210" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u04-ex-cc-arr)"/><line x1="304" y1="200" x2="328" y2="200" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u04-ex-cc-arr)"/><line x1="516" y1="250" x2="490" y2="250" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u04-ex-cc-arr)"/><text x="170" y="74" class="t" text-anchor="end">Thin descending limb</text><line x1="176" y1="70" x2="230" y2="70" class="mu" stroke-width="1"/><circle cx="230" cy="70" r="2" class="ink"/><text x="170" y="124" class="t" text-anchor="end">Vasa recta (blood)</text><line x1="176" y1="120" x2="190" y2="120" class="mu" stroke-width="1"/><circle cx="190" cy="120" r="2" class="ink"/><text x="364" y="64" class="t" text-anchor="start">Thick ascending limb</text><line x1="358" y1="60" x2="300" y2="60" class="mu" stroke-width="1"/><circle cx="300" cy="60" r="2" class="ink"/><text x="364" y="114" class="t" text-anchor="start">Vasa recta (blood)</text><line x1="358" y1="110" x2="340" y2="110" class="mu" stroke-width="1"/><circle cx="340" cy="110" r="2" class="ink"/><text x="364" y="204" class="t" text-anchor="start">NaCl leaves</text><line x1="358" y1="200" x2="330" y2="200" class="mu" stroke-width="1"/><circle cx="330" cy="200" r="2" class="ink"/><text x="520" y="24" class="t" text-anchor="end">Collecting duct</text><text x="512" y="240" class="t sm" text-anchor="end">Water leaves under ADH</text><text x="162" y="255" class="t sm">Water leaves by</text><text x="162" y="269" class="t sm">osmosis</text>
+</svg>

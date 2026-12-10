@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-27.6 -18 515.2 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The ladder, wall and ground form a right triangle with hypotenuse 15\,\mathrm{ft} .">
+<title>The ladder, wall and ground form a right triangle with hypotenuse 15\,\mathrm{ft} .</title>
+<desc>Ladder of length 15 ft against a vertical wall; the foot is x from the wall, the top is y above the ground.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="rev2q8-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<line x1="100" y1="20" x2="100" y2="270" stroke="currentColor" stroke-width="3"/>
+<line x1="100" y1="270" x2="430" y2="270" stroke="currentColor" stroke-width="1.5"/>
+<line x1="100" y1="44" x2="180" y2="270" class="ac" stroke-width="3"/>
+<path d="M100,256 h14 v14" fill="none" stroke="currentColor" stroke-width="1"/>
+<line x1="138" y1="52" x2="138" y2="92" stroke="currentColor" stroke-width="1.5" marker-end="url(#rev2q8-ar)"/>
+<line x1="192" y1="256" x2="242" y2="256" stroke="currentColor" stroke-width="1.5" marker-end="url(#rev2q8-ar)"/>
+<text x="30" y="150" class="t">wall</text>
+<text x="84" y="160" class="t">y</text>
+<text x="134" y="290" class="t">x</text>
+<text x="150" y="150" class="t ac">ladder 15 ft</text>
+<text x="250" y="260" class="t mu">2 ft/min</text>
+<text x="146" y="80" class="t mu">sliding down</text>
+<text x="330" y="290" class="t mu">ground</text>
+
+</svg>

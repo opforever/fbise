@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -9 604.8 168" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lewis structure and shape of BeF₂. The two bonding pairs are 180° apart, so the molecule is linear.">
+<title>Lewis structure and shape of BeF₂. The two bonding pairs are 180° apart, so the molecule is linear.</title>
+<desc>Left: Lewis structure F to Be to F with three lone pairs on each fluorine. Right: ball model of a linear F, Be, F molecule with the angle 180 degrees marked.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="135" y="18" class="t mu" text-anchor="middle">Lewis structure</text><text x="400" y="18" class="t mu" text-anchor="middle">Shape</text><text x="55" y="89.5" class="t" text-anchor="middle">F</text><text x="135" y="89.5" class="t" text-anchor="middle">Be</text><text x="215" y="89.5" class="t" text-anchor="middle">F</text><line x1="64" y1="85" x2="126" y2="85" stroke="currentColor" stroke-width="1.5"/><line x1="144" y1="85" x2="206" y2="85" stroke="currentColor" stroke-width="1.5"/><circle cx="51.8" cy="72" r="1.7" class="ink"/><circle cx="58.2" cy="72" r="1.7" class="ink"/><circle cx="58.2" cy="98" r="1.7" class="ink"/><circle cx="51.8" cy="98" r="1.7" class="ink"/><circle cx="42" cy="88.2" r="1.7" class="ink"/><circle cx="42" cy="81.8" r="1.7" class="ink"/><circle cx="211.8" cy="72" r="1.7" class="ink"/><circle cx="218.2" cy="72" r="1.7" class="ink"/><circle cx="218.2" cy="98" r="1.7" class="ink"/><circle cx="211.8" cy="98" r="1.7" class="ink"/><circle cx="228" cy="81.8" r="1.7" class="ink"/><circle cx="228" cy="88.2" r="1.7" class="ink"/><line x1="386" y1="85" x2="336" y2="85" stroke="currentColor" stroke-width="1.5"/><line x1="414" y1="85" x2="464" y2="85" stroke="currentColor" stroke-width="1.5"/><circle cx="400" cy="85" r="14" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="400" y="89.5" class="t" text-anchor="middle">Be</text><circle cx="325" cy="85" r="11" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="325" y="89.5" class="t" text-anchor="middle">F</text><circle cx="475" cy="85" r="11" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="475" y="89.5" class="t" text-anchor="middle">F</text><path d="M400.0,85.0 A0,0 0 0 1 400.0,85.0" fill="none" class="mu" stroke-width="1"/><text x="400" y="128" class="t sm" text-anchor="middle">180°</text>
+</svg>

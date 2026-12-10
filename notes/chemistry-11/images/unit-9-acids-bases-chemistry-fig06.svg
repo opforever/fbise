@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -16.56 627.2 309.12" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Choose the indicator whose bar lies inside the pH jump of the titration (accent bars). Phenolphthalein fits the first two jumps and methyl orange fits the third.">
+<title>Choose the indicator whose bar lies inside the pH jump of the titration (accent bars). Phenolphthalein fits the first two jumps and methyl orange fits the third.</title>
+<desc>Horizontal bars on a pH scale from 0 to 14. Three bars for the pH change at the end point: 3 to 11 for strong acid with strong base, 6.5 to 10 for weak acid with strong base, 3.5 to 7.5 for strong acid with weak base. Four bars for the colour change range of phenolphthalein, bromothymol blue, phenol red and methyl orange.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M353,26 L353,244" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 4"/><text x="12" y="18" class="t sm mu">pH change near the end point</text><text x="175" y="44" class="t" text-anchor="end">strong acid + strong base</text><rect x="257" y="34" width="192" height="12" class="acf"/><text x="175" y="70" class="t" text-anchor="end">weak acid + strong base</text><rect x="341" y="60" width="84" height="12" class="acf"/><text x="175" y="96" class="t" text-anchor="end">strong acid + weak base</text><rect x="269" y="86" width="96" height="12" class="acf"/><text x="12" y="120" class="t sm mu">colour change range of the indicator</text><text x="175" y="144" class="t" text-anchor="end">phenolphthalein</text><rect x="384" y="134" width="41" height="12" class="ink"/><text x="175" y="170" class="t" text-anchor="end">bromothymol blue</text><rect x="329" y="160" width="38" height="12" class="ink"/><text x="175" y="196" class="t" text-anchor="end">phenol red</text><rect x="348" y="186" width="29" height="12" class="ink"/><text x="175" y="222" class="t" text-anchor="end">methyl orange</text><rect x="262" y="212" width="29" height="12" class="ink"/><path d="M185,244 L521,244" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M185,240 L185,248 M233,240 L233,248 M281,240 L281,248 M329,240 L329,248 M377,240 L377,248 M425,240 L425,248 M473,240 L473,248 M521,240 L521,248" fill="none" stroke="currentColor" stroke-width="1"/><text x="185" y="264" class="t sm" text-anchor="middle">0</text><text x="233" y="264" class="t sm" text-anchor="middle">2</text><text x="281" y="264" class="t sm" text-anchor="middle">4</text><text x="329" y="264" class="t sm" text-anchor="middle">6</text><text x="377" y="264" class="t sm" text-anchor="middle">8</text><text x="425" y="264" class="t sm" text-anchor="middle">10</text><text x="473" y="264" class="t sm" text-anchor="middle">12</text><text x="521" y="264" class="t sm" text-anchor="middle">14</text><text x="545" y="248" class="t sm mu" text-anchor="middle">pH</text>
+</svg>

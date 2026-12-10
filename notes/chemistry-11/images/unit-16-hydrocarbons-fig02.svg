@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -9.6 582.4 179.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The two propagation steps form a cycle: the chlorine radical is regenerated, so one radical can convert many ethane molecules.">
+<title>The two propagation steps form a cycle: the chlorine radical is regenerated, so one radical can convert many ethane molecules.</title>
+<desc>Two boxes, chlorine radical on the left and ethyl radical on the right. An arrow from left to right is labelled plus ethane, HCl formed. An arrow from right to left is labelled plus chlorine, chloroethane formed.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u16-xch" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="currentColor"/></marker></defs>
+<rect x="12" y="70" width="160" height="60" rx="8" fill="none" class="ac" stroke-width="1.5"/>
+<text class="t ac" x="92" y="96" text-anchor="middle">Cl·</text>
+<text class="t sm mu" x="92" y="116" text-anchor="middle">chlorine radical</text>
+<rect x="348" y="70" width="160" height="60" rx="8" fill="none" class="ac" stroke-width="1.5"/>
+<text class="t ac" x="428" y="96" text-anchor="middle">C₂H₅·</text>
+<text class="t sm mu" x="428" y="116" text-anchor="middle">ethyl radical</text>
+<path d="M172 85 L348 85" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u16-xch)"/>
+<text class="t" x="260" y="72" text-anchor="middle">+ C₂H₆, HCl formed</text>
+<path d="M348 115 L172 115" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u16-xch)"/>
+<text class="t" x="260" y="140" text-anchor="middle">+ Cl₂, C₂H₅Cl formed</text>
+<text class="t sm mu" x="260" y="104" text-anchor="middle">chain repeats</text>
+
+</svg>

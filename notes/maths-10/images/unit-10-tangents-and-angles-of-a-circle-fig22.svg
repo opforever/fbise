@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.5 582.4 252" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.22: AB is a diameter and \angle CAB=34^\circ . The unknown angles are y=\angle ABC and z=\angle COB .">
+<title>Figure 10.22: AB is a diameter and \angle CAB=34^\circ . The unknown angles are y=\angle ABC and z=\angle COB .</title>
+<desc>A circle with a horizontal diameter AB through the centre O. A point C on the upper arc to the right is joined to A and B with a right angle mark at C. The angle at A is 34 degrees, the angle at B is marked y and the central angle COB is marked z.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<circle cx="260" cy="115" r="85" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="175" y1="115" x2="345" y2="115" stroke="currentColor" stroke-width="1.5"/>
+<line x1="175" y1="115" x2="291.8" y2="36.2" stroke="currentColor" stroke-width="1.5"/>
+<line x1="291.8" y1="36.2" x2="345" y2="115" stroke="currentColor" stroke-width="1.5"/>
+<line x1="260" y1="115" x2="291.8" y2="36.2" class="mu" stroke-width="1"/>
+<polyline points="284.4,41.2 289.4,48.7 296.9,43.7" fill="none" stroke="currentColor" stroke-width="1"/>
+<path d="M199,115 A24,24 0 0 0 194.9,101.6" fill="none" class="mu" stroke-width="1"/>
+<text x="215.2" y="106.7" class="t sm" text-anchor="start">34°</text>
+<path d="M333.8,98.4 A20,20 0 0 0 325,115" fill="none" class="mu" stroke-width="1"/>
+<text x="315.9" y="103.5" class="t ac" text-anchor="end">y</text>
+<path d="M278,115 A18,18 0 0 0 266.7,98.3" fill="none" class="mu" stroke-width="1"/>
+<text x="284.9" y="102.2" class="t ac" text-anchor="start">z</text>
+<circle cx="260" cy="115" r="3" class="ink"/>
+<circle cx="175" cy="115" r="3" class="ink"/>
+<circle cx="345" cy="115" r="3" class="ink"/>
+<circle cx="291.8" cy="36.2" r="3" class="ink"/>
+<text x="165" y="119.5" class="t" text-anchor="end">A</text>
+<text x="355" y="119.5" class="t" text-anchor="start">B</text>
+<text x="296.3" y="29.6" class="t" text-anchor="start">C</text>
+<text x="260" y="132.5" class="t" text-anchor="middle">O</text>
+
+</svg>

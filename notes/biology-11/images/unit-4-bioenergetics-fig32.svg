@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.68 582.4 255.36" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Photolysis of water supplies electrons to PS II, protons to the thylakoid lumen and oxygen to the air.">
+<title>Photolysis of water supplies electrons to PS II, protons to the thylakoid lumen and oxygen to the air.</title>
+<desc>Diagram: water splits into protons that enter the lumen, electrons that refill P680, and oxygen that is released.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u04-lq5-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="20" y="92" width="120" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5" class=""/><text x="80.0" y="123.0" class="t" text-anchor="middle">H₂O</text><line x1="140" y1="118" x2="232" y2="62" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04-lq5-arr)"/><rect x="232" y="40" width="268" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5" class=""/><text x="366.0" y="59.0" class="t" text-anchor="middle">2H⁺ into the thylakoid lumen</text><text x="366.0" y="75.0" class="t sm" text-anchor="middle">drives ATP synthesis</text><line x1="140" y1="118" x2="232" y2="122" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04-lq5-arr)"/><rect x="232" y="100" width="268" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="2.5" class="ac"/><text x="366.0" y="119.0" class="t" text-anchor="middle">2e⁻ refill the holes in P680 (PS II)</text><text x="366.0" y="135.0" class="t sm" text-anchor="middle">replace electrons lost to light</text><line x1="140" y1="118" x2="232" y2="182" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04-lq5-arr)"/><rect x="232" y="160" width="268" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5" class=""/><text x="366.0" y="179.0" class="t" text-anchor="middle">½O₂ released to the air</text><text x="366.0" y="195.0" class="t sm" text-anchor="middle">by-product of photolysis</text>
+</svg>

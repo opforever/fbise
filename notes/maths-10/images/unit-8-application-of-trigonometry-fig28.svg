@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15.6 604.8 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 8.16: The e-circle opposite A, with centre I_1 and the radii I_1D , I_1E , I_1F to the lines AB , BC , AC .">
+<title>Figure 8.16: The e-circle opposite A, with centre I_1 and the radii I_1D , I_1E , I_1F to the lines AB , BC , AC .</title>
+<desc>Triangle ABC with the excircle opposite A on the far side of BC, touching BC and the extensions of AB and AC.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="50" y1="135" x2="282.71149414162625" y2="67.63614643268714" stroke="currentColor" stroke-width="1.5"/><line x1="50" y1="135" x2="279.83314696918694" y2="211.611048989729" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="80" x2="215" y2="190" stroke="currentColor" stroke-width="1.5"/><circle cx="303.7" cy="140.1" r="75.4" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="80" x2="303.6796416266539" y2="140.07156501732806" stroke="currentColor" class="mu" stroke-width="1"/><line x1="215" y1="190" x2="303.6796416266539" y2="140.07156501732806" stroke="currentColor" class="mu" stroke-width="1"/><line x1="50" y1="135" x2="303.6796416266539" y2="140.07156501732806" stroke="currentColor" class="mu" stroke-width="1"/><line x1="303.7" y1="140.1" x2="282.7" y2="67.6" stroke="currentColor" class="ac" stroke-width="1" stroke-dasharray="4 3"/><line x1="303.7" y1="140.1" x2="230.1" y2="123.4" stroke="currentColor" class="ac" stroke-width="1" stroke-dasharray="4 3"/><line x1="303.7" y1="140.1" x2="279.8" y2="211.6" stroke="currentColor" class="ac" stroke-width="1" stroke-dasharray="4 3"/><circle cx="303.7" cy="140.1" r="2" class="ink"/><text x="42" y="139" class="t" text-anchor="end">A</text><text x="236" y="70" class="t" text-anchor="end">B</text><text x="211" y="208" class="t" text-anchor="end">C</text><text x="288.71149414162625" y="59.63614643268714" class="t" text-anchor="start">D</text><text x="220.1456166773286" y="127.35928661975413" class="t" text-anchor="end">E</text><text x="285.83314696918694" y="229.611048989729" class="t" text-anchor="start">F</text><text x="313.6796416266539" y="130.07156501732806" class="t" text-anchor="start">I₁</text><text x="301.1955678841401" y="97.8538557250076" class="t ac" text-anchor="start">r₁</text><text x="270.91262915199127" y="147.7154258185411" class="t ac" text-anchor="start">r₁</text><text x="299.75639429792045" y="191.84130700352853" class="t ac" text-anchor="start">r₁</text>
+</svg>

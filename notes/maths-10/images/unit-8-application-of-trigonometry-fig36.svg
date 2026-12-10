@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The space diagonal AG (thick) and the floor diagonal AC (dashed).">
+<title>The space diagonal AG (thick) and the floor diagonal AC (dashed).</title>
+<desc>Box with the space diagonal AG drawn thick, the floor diagonal AC dashed, 8 cm long, 6 cm wide and 5 cm high, angle theta at A.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="90" y1="195" x2="240" y2="195" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="195" x2="300" y2="125" stroke="currentColor" stroke-width="1.5"/><line x1="90" y1="195" x2="90" y2="115" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="195" x2="240" y2="115" stroke="currentColor" stroke-width="1.5"/><line x1="90" y1="115" x2="240" y2="115" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="115" x2="300" y2="45" stroke="currentColor" stroke-width="1.5"/><line x1="90" y1="115" x2="150" y2="45" stroke="currentColor" stroke-width="1.5"/><line x1="150" y1="45" x2="300" y2="45" stroke="currentColor" stroke-width="1.5"/><line x1="300" y1="125" x2="300" y2="45" stroke="currentColor" stroke-width="1.5"/><line x1="90" y1="195" x2="150" y2="125" stroke="currentColor" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="150" y1="125" x2="300" y2="125" stroke="currentColor" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="150" y1="125" x2="150" y2="45" stroke="currentColor" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="90" y1="195" x2="300" y2="125" stroke="currentColor" class="mu" stroke-width="1.5" stroke-dasharray="4 3"/><line x1="90" y1="195" x2="300" y2="45" stroke="currentColor" class="ac" stroke-width="2.5"/><text x="82" y="211" class="t" text-anchor="end">A</text><text x="242" y="213" class="t" text-anchor="start">B</text><text x="308" y="131" class="t" text-anchor="start">C</text><text x="144" y="119" class="t" text-anchor="end">D</text><text x="82" y="111" class="t" text-anchor="end">E</text><text x="244" y="107" class="t" text-anchor="start">F</text><text x="306" y="41" class="t" text-anchor="start">G</text><text x="146" y="37" class="t" text-anchor="end">H</text><text x="82" y="155.0" class="t" text-anchor="end">5 cm</text><text x="165" y="229" class="t" text-anchor="middle">8 cm</text><text x="300" y="185" class="t" text-anchor="start">6 cm</text><text x="150" y="189" class="t ac" text-anchor="start">θ</text>
+</svg>

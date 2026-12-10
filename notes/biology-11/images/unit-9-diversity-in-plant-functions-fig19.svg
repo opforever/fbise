@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -10.2 604.8 190.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Skills box of the book: the structure and position of stomata in a hydrophyte, a mesophyte and a xerophyte (diagrams of a leaf in section). The stomata are drawn in the accent colour.">
+<title>Skills box of the book: the structure and position of stomata in a hydrophyte, a mesophyte and a xerophyte (diagrams of a leaf in section). The stomata are drawn in the accent colour.</title>
+<desc>Three leaf sections: a hydrophyte with stomata on the upper surface and a very thin cuticle, a mesophyte with stomata on the lower surface and a thin cuticle, and a xerophyte with sunken stomata in pits and a very thick cuticle.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u09-3p-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b11u09-3p-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="15" y="56" width="150" height="48" rx="0" class="soft" stroke="currentColor" stroke-width="1"/><ellipse cx="41" cy="56" rx="3.5" ry="5" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="49" cy="56" rx="3.5" ry="5" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="86" cy="56" rx="3.5" ry="5" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="94" cy="56" rx="3.5" ry="5" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="131" cy="56" rx="3.5" ry="5" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="139" cy="56" rx="3.5" ry="5" class="acf" stroke="currentColor" stroke-width="1"/><rect x="195" y="56" width="150" height="48" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="221" cy="104" rx="3.5" ry="5" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="229" cy="104" rx="3.5" ry="5" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="266" cy="104" rx="3.5" ry="5" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="274" cy="104" rx="3.5" ry="5" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="311" cy="104" rx="3.5" ry="5" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="319" cy="104" rx="3.5" ry="5" class="acf" stroke="currentColor" stroke-width="1"/><path d="M375,56 L525,56 L525,104 L507,104 L507,90 L483,90 L483,104 L462,104 L462,90 L438,90 L438,104 L417,104 L417,90 L393,90 L393,104 L375,104 Z" class="soft" fill="none" stroke="currentColor" stroke-width="2.5"/><ellipse cx="401" cy="90" rx="3.5" ry="5" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="409" cy="90" rx="3.5" ry="5" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="446" cy="90" rx="3.5" ry="5" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="454" cy="90" rx="3.5" ry="5" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="491" cy="90" rx="3.5" ry="5" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="499" cy="90" rx="3.5" ry="5" class="acf" stroke="currentColor" stroke-width="1"/><text x="90" y="28" class="t" text-anchor="middle">Hydrophyte</text><text x="90" y="140" class="t sm mu" text-anchor="middle">Stomata on upper epidermis</text><text x="90" y="155" class="t sm mu" text-anchor="middle">Cuticle very thin or none</text><text x="270" y="28" class="t" text-anchor="middle">Mesophyte</text><text x="270" y="140" class="t sm mu" text-anchor="middle">Stomata on lower epidermis</text><text x="270" y="155" class="t sm mu" text-anchor="middle">Cuticle less thick</text><text x="450" y="28" class="t" text-anchor="middle">Xerophyte</text><text x="450" y="140" class="t sm mu" text-anchor="middle">Sunken stomata</text><text x="450" y="155" class="t sm mu" text-anchor="middle">Cuticle very thick</text>
+</svg>

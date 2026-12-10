@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.72 582.4 293.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 9.12 (a): Diffraction of water waves through a small slit. The slit is comparable with the wavelength, so the waves spread out in semicircles beyond it.">
+<title>Figure 9.12 (a): Diffraction of water waves through a small slit. The slit is comparable with the wavelength, so the waves spread out in semicircles beyond it.</title>
+<desc>Plane waves meeting a barrier with a narrow gap and spreading as semicircular waves on the far side</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p9u09-da-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p9u09-da-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="185" y="16" width="10" height="96" class="ink"/><rect x="185" y="136" width="10" height="104" class="ink"/><line x1="60" y1="92" x2="60" y2="156" class="mu" stroke-width="1.5"/><line x1="100" y1="92" x2="100" y2="156" class="mu" stroke-width="1.5"/><line x1="140" y1="92" x2="140" y2="156" class="mu" stroke-width="1.5"/><polyline points="195.8,151.4 198.7,150.6 201.4,149.6 204,148.2 206.5,146.7 208.7,144.8 210.8,142.7 212.7,140.5 214.2,138 215.6,135.4 216.6,132.7 217.4,129.8 217.8,126.9 218,124 217.8,121.1 217.4,118.2 216.6,115.3 215.6,112.6 214.2,110 212.7,107.5 210.8,105.3 208.7,103.2 206.5,101.3 204,99.8 201.4,98.4 198.7,97.4 195.8,96.6" fill="none" class="ac" stroke-width="1.5"/><polyline points="201.6,178.8 207.3,177.3 212.8,175.2 218,172.5 222.9,169.3 227.5,165.6 231.6,161.5 235.3,156.9 238.5,152 241.2,146.8 243.3,141.3 244.8,135.6 245.7,129.9 246,124 245.7,118.1 244.8,112.4 243.3,106.7 241.2,101.2 238.5,96 235.3,91.1 231.6,86.5 227.5,82.4 222.9,78.7 218,75.5 212.8,72.8 207.3,70.7 201.6,69.2" fill="none" class="ac" stroke-width="1.5"/><polyline points="207.5,206.2 216,203.9 224.2,200.7 232,196.7 239.4,192 246.2,186.4 252.4,180.2 258,173.4 262.7,166 266.7,158.2 269.9,150 272.2,141.5 273.5,132.8 274,124 273.5,115.2 272.2,106.5 269.9,98 266.7,89.8 262.7,82 258,74.6 252.4,67.8 246.2,61.6 239.4,56 232,51.3 224.2,47.3 216,44.1 207.5,41.8" fill="none" class="ac" stroke-width="1.5"/><line x1="30" y1="252" x2="100" y2="252" stroke="currentColor" stroke-width="1.5" marker-end="url(#p9u09-da-k)"/><text x="106" y="256" class="t sm mu">plane waves</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -14.16 604.8 264.32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 5.2: (a) positive work, (b) negative work, (c) zero work.">
+<title>Figure 5.2: (a) positive work, (b) negative work, (c) zero work.</title>
+<desc>Three panels showing a force at an acute angle, an obtuse angle and a right angle to the displacement, with the component F cos theta along the displacement</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u05-work-c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u05-work-d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><text x="12.0" y="22.0" class="t">(a)</text><circle cx="30" cy="130" r="4" class="ink"/><line x1="30.0" y1="130.0" x2="91.3" y2="78.6" class="ac" stroke-width="1.5" marker-end="url(#p11u05-work-d)"/><line x1="91.3" y1="78.6" x2="91.3" y2="130.0" class="mu" stroke-width="1" stroke-dasharray="5 4"/><path d="M54.0,130.0 A24,24 0 0 0 48.4,114.6" fill="none" stroke="currentColor" stroke-width="1"/><text x="63.6" y="120.3" class="t" font-style="italic">θ</text><text x="97.3" y="82.6" class="t ac" font-style="italic">F</text><line x1="30.0" y1="150.0" x2="130.0" y2="150.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u05-work-c)"/><text x="140.0" y="154.0" class="t" font-style="italic">d</text><text x="20.0" y="184.0" class="t sm">F cos θ &gt; 0</text><text x="20.0" y="204.0" class="t">positive work</text><text x="20.0" y="222.0" class="t sm mu">0° ≤ θ &lt; 90°</text><text x="195.0" y="22.0" class="t">(b)</text><circle cx="215" cy="130" r="4" class="ink"/><line x1="215.0" y1="130.0" x2="153.7" y2="78.6" class="ac" stroke-width="1.5" marker-end="url(#p11u05-work-d)"/><line x1="153.7" y1="78.6" x2="153.7" y2="130.0" class="mu" stroke-width="1" stroke-dasharray="5 4"/><path d="M239.0,130.0 A24,24 0 0 0 196.6,114.6" fill="none" stroke="currentColor" stroke-width="1"/><text x="224.7" y="96.4" class="t" font-style="italic">θ</text><text x="137.7" y="82.6" class="t ac" font-style="italic">F</text><line x1="215.0" y1="150.0" x2="315.0" y2="150.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u05-work-c)"/><text x="325.0" y="154.0" class="t" font-style="italic">d</text><text x="205.0" y="184.0" class="t sm">F cos θ &lt; 0</text><text x="205.0" y="204.0" class="t">negative work</text><text x="205.0" y="222.0" class="t sm mu">90° &lt; θ ≤ 180°</text><text x="380.0" y="22.0" class="t">(c)</text><circle cx="400" cy="130" r="4" class="ink"/><line x1="400.0" y1="130.0" x2="400.0" y2="50.0" class="ac" stroke-width="1.5" marker-end="url(#p11u05-work-d)"/><path d="M424.0,130.0 A24,24 0 0 0 400.0,106.0" fill="none" stroke="currentColor" stroke-width="1"/><text x="424.3" y="105.7" class="t" font-style="italic">θ</text><text x="408.0" y="54.0" class="t ac" font-style="italic">F</text><line x1="400.0" y1="150.0" x2="500.0" y2="150.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u05-work-c)"/><text x="510.0" y="154.0" class="t" font-style="italic">d</text><text x="390.0" y="184.0" class="t sm">F cos θ = 0</text><text x="390.0" y="204.0" class="t">zero work</text><text x="390.0" y="222.0" class="t sm mu">θ = 90°</text>
+</svg>

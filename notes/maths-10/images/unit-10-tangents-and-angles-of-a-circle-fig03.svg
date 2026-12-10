@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12 582.4 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.3: the tangents at the ends A and B of a diameter are parallel.">
+<title>Figure 10.3: the tangents at the ends A and B of a diameter are parallel.</title>
+<desc>A circle with a horizontal diameter AB through the centre O and two vertical tangent lines touching the circle at A on the left and B on the right, each with a right angle mark.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<circle cx="260" cy="100" r="70" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="190" y1="100" x2="330" y2="100" stroke="currentColor" stroke-width="1.5"/>
+<line x1="190" y1="20" x2="190" y2="180" class="ac" stroke-width="1.5"/>
+<line x1="330" y1="20" x2="330" y2="180" class="ac" stroke-width="1.5"/>
+<polyline points="199,100 199,91 190,91" fill="none" stroke="currentColor" stroke-width="1"/>
+<polyline points="321,100 321,91 330,91" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="190" cy="100" r="3" class="ink"/>
+<circle cx="330" cy="100" r="3" class="ink"/>
+<circle cx="260" cy="100" r="3" class="ink"/>
+<text x="182" y="118" class="t" text-anchor="end">A</text>
+<text x="338" y="118" class="t" text-anchor="start">B</text>
+<text x="260" y="118" class="t" text-anchor="middle">O</text>
+<text x="180" y="28" class="t sm" text-anchor="end">tangent</text>
+<text x="340" y="28" class="t sm" text-anchor="start">tangent</text>
+
+</svg>

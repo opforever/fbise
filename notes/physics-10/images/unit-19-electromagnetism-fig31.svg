@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15 537.6 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Field of a solenoid: the field inside points from the South pole to the North pole, and the field outside leaves the North pole.">
+<title>Field of a solenoid: the field inside points from the South pole to the North pole, and the field outside leaves the North pole.</title>
+<desc>A solenoid with its North pole at the left end; arrows show the field lines leaving the left end, curving round and entering the right end, and an arrow inside pointing left.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u19-crq2-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p10u19-crq2-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><ellipse cx="186.0" cy="120" rx="5" ry="30" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="202.8" cy="120" rx="5" ry="30" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="219.6" cy="120" rx="5" ry="30" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="236.4" cy="120" rx="5" ry="30" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="253.2" cy="120" rx="5" ry="30" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="270.0" cy="120" rx="5" ry="30" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="286.8" cy="120" rx="5" ry="30" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="303.6" cy="120" rx="5" ry="30" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="320.4" cy="120" rx="5" ry="30" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="337.2" cy="120" rx="5" ry="30" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="253.2" y1="162" x2="253.2" y2="146" class="ac" stroke-width="2.5" marker-end="url(#p10u19-crq2-b)"/><text x="263.2" y="170" class="t ac" font-style="italic">I</text><path d="M180 118 C130 4 400 4 342 118" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u19-crq2-a)"/><path d="M180 122 C130 236 400 236 342 122" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u19-crq2-a)"/><line x1="330" y1="120" x2="192" y2="120" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u19-crq2-a)"/><text x="150" y="126" class="t ac">N</text><text x="356" y="126" class="t">S</text><text x="440" y="62" class="t sm mu" text-anchor="end">field outside</text><text x="440" y="210" class="t sm mu" text-anchor="end">field lines leave N</text>
+</svg>

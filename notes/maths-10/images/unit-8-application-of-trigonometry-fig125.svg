@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -11.4 537.6 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Parallelogram ABCD with AB=c , BC=a and \angle B=\theta . Figures are sketches and not drawn to scale.">
+<title>Parallelogram ABCD with AB=c , BC=a and \angle B=\theta . Figures are sketches and not drawn to scale.</title>
+<desc>Parallelogram ABCD with sides c and a and angle theta at B</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polygon points="137.8,154.0 410.3,154.0 342.2,36.0 69.7,36.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><text class="t" x="129.8" y="170.0" text-anchor="end">A</text><text class="t" x="418.3" y="170.0" text-anchor="start">B</text><text class="t" x="350.2" y="32.0" text-anchor="start">C</text><text class="t" x="61.7" y="32.0" text-anchor="end">D</text><text class="t" x="274.1" y="172.0" text-anchor="middle">c</text><text class="t" x="388.3" y="99.0" text-anchor="start">a</text><path d="M398.3,133.2 A24,24 0 0 0 386.3,154.0" fill="none" stroke="currentColor" stroke-width="1" class="ac"/><text class="t sm ac" x="375.7" y="138.0" text-anchor="middle">θ</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -16.2 604.8 302.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Where the meristems are: apical meristems at the shoot apex and root tip, and lateral meristems (vascular and cork cambium) in the stem.">
+<title>Where the meristems are: apical meristems at the shoot apex and root tip, and lateral meristems (vascular and cork cambium) in the stem.</title>
+<desc>A plant drawing with accent markers at the shoot apex and the root tip, and a stem cross-section with the vascular cambium in accent and the cork cambium at the outside.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs></defs><line x1="110" y1="60" x2="110" y2="230" stroke="currentColor" stroke-width="1.5"/><ellipse cx="110" cy="48" rx="12" ry="9" fill="none" class="ac" stroke-width="2.5"/><text x="110" y="30" class="t sm" text-anchor="middle">shoot apex</text><ellipse cx="110" cy="240" rx="12" ry="9" fill="none" class="ac" stroke-width="2.5"/><text x="110" y="268" class="t sm" text-anchor="middle">root tip</text><line x1="124" y1="48" x2="150" y2="48" class="mu" stroke-width="1"/><text x="154" y="52" class="t sm">apical meristems</text><text x="154" y="66" class="t sm">(primary growth)</text><circle cx="360" cy="140" r="72" fill="none" class="mu" stroke-width="1"/><circle cx="360" cy="140" r="60" fill="none" class="ac" stroke-width="2.5"/><circle cx="360" cy="140" r="46" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="360" cy="140" r="22" class="soft" stroke="currentColor" stroke-width="1"/><line x1="412" y1="96" x2="430" y2="66" class="mu" stroke-width="1"/><text x="434" y="70" class="t sm">cork cambium</text><line x1="420" y1="154" x2="440" y2="174" class="mu" stroke-width="1"/><text x="444" y="178" class="t sm">vascular</text><text x="444" y="192" class="t sm">cambium</text><text x="300" y="256" class="t sm" text-anchor="middle">lateral meristems (secondary growth)</text>
+</svg>

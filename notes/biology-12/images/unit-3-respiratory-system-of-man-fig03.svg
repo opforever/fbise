@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -22.8 604.8 425.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3.1: Human respiratory tract. The upper tract (accent) is the nose, nasal cavity and pharynx; the lower tract is the larynx, trachea, bronchi and lungs.">
+<title>Figure 3.1: Human respiratory tract. The upper tract (accent) is the nose, nasal cavity and pharynx; the lower tract is the larynx, trachea, bronchi and lungs.</title>
+<desc>Front view of the head, neck and chest showing the nose, nasal cavity, pharynx, larynx, trachea, bronchi and two lungs, with brackets marking the upper and lower respiratory tract.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<ellipse cx="200" cy="60" rx="46" ry="52" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M176,106 L176,156 M224,106 L224,156" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M192,42 L208,42 L224,88 L176,88 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="200" y1="42" x2="200" y2="88" stroke="currentColor" stroke-width="1"/><path d="M188,86 L212,86 L208,134 L192,134 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="188" y="134" width="24" height="26" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M192,160 L192,236 L158,264 L164,272 L198,248 L236,272 L242,264 L208,236 L208,160 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="192" y1="168" x2="208" y2="168" class="mu" stroke-width="1"/><line x1="192" y1="177" x2="208" y2="177" class="mu" stroke-width="1"/><line x1="192" y1="186" x2="208" y2="186" class="mu" stroke-width="1"/><line x1="192" y1="195" x2="208" y2="195" class="mu" stroke-width="1"/><line x1="192" y1="204" x2="208" y2="204" class="mu" stroke-width="1"/><line x1="192" y1="213" x2="208" y2="213" class="mu" stroke-width="1"/><line x1="192" y1="222" x2="208" y2="222" class="mu" stroke-width="1"/><path d="M186,228 C186,226 160,224 138,238 C110,258 104,312 110,346 C116,362 150,366 176,358 C184,354 186,342 186,322 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M214,228 C214,226 240,224 262,238 C290,258 296,312 290,346 C284,362 250,366 224,358 C216,354 214,342 214,322 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M192,236 L158,264 L164,272 L198,248 L236,272 L242,264 L208,236" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="180" cy="76" r="2" class="ink"/><line x1="180" y1="76" x2="120" y2="76" class="mu" stroke-width="1"/><text x="114" y="80" class="t" text-anchor="end">Nose</text><circle cx="206" cy="60" r="2" class="ink"/><line x1="206" y1="60" x2="310" y2="60" class="mu" stroke-width="1"/><text x="316" y="64" class="t">Nasal cavity</text><circle cx="210" cy="110" r="2" class="ink"/><line x1="210" y1="110" x2="310" y2="108" class="mu" stroke-width="1"/><text x="316" y="112" class="t">Pharynx (throat)</text><circle cx="212" cy="148" r="2" class="ink"/><line x1="212" y1="148" x2="310" y2="148" class="mu" stroke-width="1"/><text x="316" y="152" class="t">Larynx</text><circle cx="208" cy="196" r="2" class="ink"/><line x1="208" y1="196" x2="310" y2="196" class="mu" stroke-width="1"/><text x="316" y="200" class="t">Trachea</text><circle cx="240" cy="268" r="2" class="ink"/><line x1="240" y1="268" x2="310" y2="268" class="mu" stroke-width="1"/><text x="316" y="272" class="t">Bronchi</text><circle cx="288" cy="318" r="2" class="ink"/><line x1="288" y1="318" x2="310" y2="318" class="mu" stroke-width="1"/><text x="316" y="322" class="t">Lungs</text><path d="M440,50 L446,50 L446,132 L440,132" fill="none" stroke="currentColor" stroke-width="1"/><text x="454" y="84" class="t ac">Upper</text><text x="454" y="100" class="t ac">respiratory</text><text x="454" y="116" class="t ac">tract</text><path d="M440,138 L446,138 L446,364 L440,364" fill="none" stroke="currentColor" stroke-width="1"/><text x="454" y="232" class="t">Lower</text><text x="454" y="248" class="t">respiratory</text><text x="454" y="264" class="t">tract</text>
+</svg>

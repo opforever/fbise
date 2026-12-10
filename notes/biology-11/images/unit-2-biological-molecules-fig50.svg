@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -15.72 560 293.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dehydration synthesis (top) joins two α-glucose units to form maltose, releasing water; hydrolysis (bottom) reverses it by adding water.">
+<title>Dehydration synthesis (top) joins two α-glucose units to form maltose, releasing water; hydrolysis (bottom) reverses it by adding water.</title>
+<desc>Top row: two α-glucose hexagon boxes join through a –OH and an –H, arrow to maltose, and water released. Bottom row: maltose and water change back into two α-glucose units by hydrolysis, each gaining a group from the water.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u02-ex-long-q3-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="10" y="22" class="t">Dehydration synthesis (condensation)</text><rect x="20" y="34" width="130" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="85" y="59" class="t" text-anchor="middle">α-glucose</text><text x="172" y="59" class="t ac" text-anchor="middle">–OH</text><text x="200" y="59" class="t" text-anchor="middle">+</text><text x="230" y="59" class="t" text-anchor="middle">H–</text><rect x="252" y="34" width="130" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="317" y="59" class="t" text-anchor="middle">α-glucose</text><line x1="392" y1="54" x2="422" y2="54" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u02-ex-long-q3-arr)"/><rect x="428" y="34" width="62" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5" class="ac"/><text x="459" y="59" class="t ac" text-anchor="middle">Maltose</text><text x="459" y="92" class="t" text-anchor="middle">+ H₂O</text><text x="20" y="100" class="t sm mu">α-1,4 glycosidic bond (C1 of one glucose to C4 of the other).</text><text x="10" y="140" class="t">Hydrolysis (reverse)</text><rect x="20" y="154" width="100" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5" class="ac"/><text x="70" y="179" class="t ac" text-anchor="middle">Maltose</text><text x="150" y="179" class="t" text-anchor="middle">+ H₂O</text><line x1="196" y1="174" x2="232" y2="174" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u02-ex-long-q3-arr)"/><rect x="240" y="154" width="110" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="295" y="179" class="t" text-anchor="middle">α-glucose</text><text x="364" y="179" class="t" text-anchor="middle">+</text><rect x="378" y="154" width="110" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="433" y="179" class="t" text-anchor="middle">α-glucose</text><text x="295" y="210" class="t sm mu" text-anchor="middle">gains –OH</text><text x="433" y="210" class="t sm mu" text-anchor="middle">gains –H</text><text x="10" y="250" class="t sm">Water is removed to make the bond and added to break it.</text>
+</svg>

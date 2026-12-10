@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.72 582.4 293.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 16.16: Resistance measurement. The ammeter is in series with the unknown resistance and the rheostat; the voltmeter is in parallel with the unknown resistance.">
+<title>Figure 16.16: Resistance measurement. The ammeter is in series with the unknown resistance and the rheostat; the voltmeter is in parallel with the unknown resistance.</title>
+<desc>A circuit with a cell, a rheostat, an ammeter and an unknown resistance in series, and a voltmeter connected across the unknown resistance.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<marker id="p10u16-ex-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><line x1="90" y1="50" x2="155" y2="50" stroke="currentColor" stroke-width="1.5"/><line x1="155" y1="36" x2="155" y2="64" stroke="currentColor" stroke-width="2.5"/><line x1="165" y1="42" x2="165" y2="58" stroke="currentColor" stroke-width="2.5"/><line x1="165" y1="50" x2="300" y2="50" stroke="currentColor" stroke-width="1.5"/><polyline points="300,50 309.0,50 318.0,42 331.5,58 345.0,42 358.5,58 372.0,42 381.0,50 390,50" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="390" y1="50" x2="430" y2="50" stroke="currentColor" stroke-width="1.5"/><line x1="325" y1="22" x2="365" y2="44" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u16-ex-a)"/><line x1="430" y1="50" x2="430" y2="180" stroke="currentColor" stroke-width="1.5"/><line x1="430" y1="180" x2="290" y2="180" stroke="currentColor" stroke-width="1.5"/><polyline points="230,180 236.0,180 242.0,172 251.0,188 260.0,172 269.0,188 278.0,172 284.0,180 290,180" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="230" y1="180" x2="90" y2="180" stroke="currentColor" stroke-width="1.5"/><line x1="90" y1="180" x2="90" y2="123" stroke="currentColor" stroke-width="1.5"/><circle cx="90" cy="110" r="13" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="90" y="114.5" class="t" text-anchor="middle">A</text><line x1="90" y1="97" x2="90" y2="50" stroke="currentColor" stroke-width="1.5"/><line x1="230" y1="180" x2="230" y2="230" stroke="currentColor" stroke-width="1.5"/><line x1="230" y1="230" x2="247" y2="230" stroke="currentColor" stroke-width="1.5"/><circle cx="260" cy="230" r="13" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="234.5" class="t" text-anchor="middle">V</text><line x1="273" y1="230" x2="290" y2="230" stroke="currentColor" stroke-width="1.5"/><line x1="290" y1="230" x2="290" y2="180" stroke="currentColor" stroke-width="1.5"/><circle cx="230" cy="180" r="3" class="ink"/><circle cx="290" cy="180" r="3" class="ink"/><text x="143" y="42" class="t" text-anchor="middle">+</text><text x="177" y="42" class="t" text-anchor="middle">−</text><text x="160" y="24" class="t" text-anchor="middle">emf (cell)</text><text x="345" y="16" class="t sm" text-anchor="start">rheostat</text><text x="70" y="114" class="t" text-anchor="end">ammeter</text><text x="260" y="164" class="t" text-anchor="middle">unknown resistance</text><text x="260" y="256" class="t" text-anchor="middle">voltmeter</text>
+</svg>

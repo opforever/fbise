@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -13.5 627.2 252" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Conformations of ethane seen along the \ce{C-C} bond (Newman projections). Only about 12\,\mathrm{kJ\,mol^{-1}} separates them, so rotation is free at room temperature.">
+<title>Conformations of ethane seen along the \ce{C-C} bond (Newman projections). Only about 12\,\mathrm{kJ\,mol^{-1}} separates them, so rotation is free at room temperature.</title>
+<desc>Newman projections of ethane: staggered and eclipsed conformations</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u7-nm-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><circle cx="130" cy="100" r="36" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="130.0" y1="136.0" x2="130.0" y2="162.0" class="mu" stroke-width="1.5"/><text x="130.0" y="178.0" class="t mu" text-anchor="middle">H</text><line x1="98.8" y1="82.0" x2="76.3" y2="69.0" class="mu" stroke-width="1.5"/><text x="65.9" y="67.0" class="t mu" text-anchor="middle">H</text><line x1="161.2" y1="82.0" x2="183.7" y2="69.0" class="mu" stroke-width="1.5"/><text x="194.1" y="67.0" class="t mu" text-anchor="middle">H</text><line x1="130.0" y1="100.0" x2="130.0" y2="38.0" stroke="currentColor" stroke-width="1.5"/><text x="130.0" y="30.0" class="t" text-anchor="middle">H</text><line x1="130.0" y1="100.0" x2="183.7" y2="131.0" stroke="currentColor" stroke-width="1.5"/><text x="194.1" y="141.0" class="t" text-anchor="middle">H</text><line x1="130.0" y1="100.0" x2="76.3" y2="131.0" stroke="currentColor" stroke-width="1.5"/><text x="65.9" y="141.0" class="t" text-anchor="middle">H</text><circle cx="130" cy="100" r="3" class="ink"/><circle cx="430" cy="100" r="36" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="437.5" y1="64.8" x2="442.9" y2="39.4" class="mu" stroke-width="1.5"/><line x1="456.8" y1="124.1" x2="476.1" y2="141.5" class="mu" stroke-width="1.5"/><line x1="395.8" y1="111.1" x2="371.0" y2="119.2" class="mu" stroke-width="1.5"/><line x1="430.0" y1="100.0" x2="430.0" y2="38.0" stroke="currentColor" stroke-width="1.5"/><text x="430.0" y="30.0" class="t" text-anchor="middle">H</text><line x1="430.0" y1="100.0" x2="483.7" y2="131.0" stroke="currentColor" stroke-width="1.5"/><text x="494.1" y="141.0" class="t" text-anchor="middle">H</text><line x1="430.0" y1="100.0" x2="376.3" y2="131.0" stroke="currentColor" stroke-width="1.5"/><text x="365.9" y="141.0" class="t" text-anchor="middle">H</text><circle cx="430" cy="100" r="3" class="ink"/><text x="130.0" y="198.0" class="t" text-anchor="middle">staggered (lower energy)</text><text x="430.0" y="198.0" class="t" text-anchor="middle">eclipsed (higher energy)</text><line x1="222.0" y1="100.0" x2="338.0" y2="100.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#u7-nm-a)" marker-start="url(#u7-nm-a)"/><text x="280.0" y="90.0" class="t sm" text-anchor="middle">rotate 60°</text><text x="280.0" y="118.0" class="t sm mu" text-anchor="middle">about 12 kJ mol⁻¹</text><text x="280.0" y="216.0" class="t sm mu" text-anchor="middle">front carbon: bonds meet at the centre; back carbon: bonds start at the circle</text>
+</svg>

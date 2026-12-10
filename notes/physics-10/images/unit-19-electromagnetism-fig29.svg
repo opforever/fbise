@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -13.8 604.8 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 19.22(a): Block diagram of a cathode ray oscilloscope. The electron gun makes the beam, the focusing electrode narrows it, the Y and X plates deflect it, and it lights a spot on the fluorescent screen.">
+<title>Figure 19.22(a): Block diagram of a cathode ray oscilloscope. The electron gun makes the beam, the focusing electrode narrows it, the Y and X plates deflect it, and it lights a spot on the fluorescent screen.</title>
+<desc>A funnel-shaped evacuated tube with an electron gun on the left, a focusing electrode, a pair of horizontal plates for vertical deflection, a pair of vertical plates for horizontal deflection, an accent beam and a fluorescent screen on the right.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u19-cro-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p10u19-cro-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p10u19-cro-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><path d="M30,70 H250 L440,30 V190 L250,150 H30 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="38" y="96" width="12" height="28" class="soft" stroke-width="1.5" stroke="currentColor"/><line x1="84" y1="86" x2="84" y2="104" stroke="currentColor" stroke-width="2.5"/><line x1="84" y1="116" x2="84" y2="134" stroke="currentColor" stroke-width="2.5"/><line x1="110" y1="86" x2="110" y2="104" stroke="currentColor" stroke-width="2.5"/><line x1="110" y1="116" x2="110" y2="134" stroke="currentColor" stroke-width="2.5"/><rect x="140" y="98" width="28" height="24" class="soft" stroke-width="1.5" stroke="currentColor"/><line x1="190" y1="94" x2="230" y2="94" stroke="currentColor" stroke-width="2.5"/><line x1="190" y1="126" x2="230" y2="126" stroke="currentColor" stroke-width="2.5"/><line x1="262" y1="84" x2="262" y2="136" stroke="currentColor" stroke-width="2.5"/><line x1="292" y1="84" x2="292" y2="136" stroke="currentColor" stroke-width="2.5"/><line x1="440" y1="30" x2="440" y2="190" stroke="currentColor" stroke-width="2.5"/><line x1="52" y1="110" x2="438" y2="110" class="ac" stroke-width="1.5" marker-end="url(#p10u19-cro-a)"/><text x="70" y="176" class="t" text-anchor="middle">electron gun</text><text x="154" y="200" class="t" text-anchor="middle">focusing electrode</text><line x1="154" y1="124" x2="154" y2="188" class="mu" stroke-width="1"/><line x1="210" y1="128" x2="210" y2="164" class="mu" stroke-width="1"/><line x1="277" y1="138" x2="277" y2="188" class="mu" stroke-width="1"/><text x="210" y="176" class="t" text-anchor="middle">Y plates</text><text x="277" y="200" class="t" text-anchor="middle">X plates</text><text x="330" y="98" class="t sm ac">electron beam</text><text x="480" y="60" class="t sm mu" text-anchor="middle">fluorescent</text><text x="480" y="74" class="t sm mu" text-anchor="middle">screen</text><text x="30" y="46" class="t sm mu">evacuated glass tube</text><line x1="110" y1="50" x2="110" y2="66" class="mu" stroke-width="1"/>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -17.4 582.4 324.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="K_\beta emission. A fast electron has removed one K electron; an M-shell electron falls into the vacancy and a K_\beta photon is emitted.">
+<title>K_\beta emission. A fast electron has removed one K electron; an M-shell electron falls into the vacancy and a K_\beta photon is emitted.</title>
+<desc>Atom with K, L, M, N shells; an electron falls from the M shell to a vacancy in the K shell and a wavy K beta photon leaves</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u25-s7-arra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><circle cx="150" cy="150" r="42" fill="none" class="mu" stroke-width="1"/><text x="183" y="201" class="t" text-anchor="middle">K</text><circle cx="150" cy="150" r="72" fill="none" class="mu" stroke-width="1"/><text x="200" y="226" class="t" text-anchor="middle">L</text><circle cx="150" cy="150" r="102" fill="none" class="mu" stroke-width="1"/><text x="217" y="250" class="t" text-anchor="middle">M</text><circle cx="150" cy="150" r="130" fill="none" class="mu" stroke-width="1"/><text x="232" y="272" class="t" text-anchor="middle">N</text><circle cx="150" cy="150" r="12" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="146" y="155" class="t">+</text><circle cx="113.6" cy="171.0" r="4" class="ink"/><circle cx="219.5" cy="131.4" r="4" class="ink"/><circle cx="168.6" cy="80.5" r="4" class="ink"/><circle cx="99.1" cy="99.1" r="4" class="ink"/><circle cx="80.5" cy="168.6" r="4" class="ink"/><circle cx="131.4" cy="219.5" r="4" class="ink"/><circle cx="200.9" cy="200.9" r="4" class="ink"/><circle cx="167.7" cy="49.5" r="4" class="ink"/><circle cx="84.4" cy="71.9" r="4" class="ink"/><circle cx="48.0" cy="150.0" r="4" class="ink"/><circle cx="84.4" cy="228.1" r="4" class="ink"/><circle cx="167.7" cy="250.5" r="4" class="ink"/><circle cx="215.0" cy="37.4" r="4" class="ink"/><circle cx="37.4" cy="85.0" r="4" class="ink"/><circle cx="85.0" cy="262.6" r="4" class="ink"/><circle cx="186.4" cy="129.0" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="238.3" cy="99.0" r="4" class="ink"/><line x1="233.3" y1="102.0" x2="192.4" y2="126.0" class="ac" stroke-width="1.5" marker-end="url(#u25-s7-arra)"/><path d="M246.3,93.0 L249.8,95.6 L251.0,93.3 L250.8,88.2 L252.1,86.2 L255.6,89.0 L259.0,91.4 L260.0,88.8 L259.9,83.7 L261.3,82.0 L264.9,85.0 L268.2,87.2 L269.1,84.3 L268.9,79.2 L270.5,77.9 L274.2,81.0 L277.4,82.9 L278.1,79.8 L278.0,74.8 L279.8,73.7 L283.5,76.9 L286.5,78.7 L287.2,75.3 L287.1,70.4 L289.0,69.6 L292.8,72.9 L295.7,74.4 L296.2,70.8 L296.2,66.0 L298.2,65.5 L302.0,68.9 L304.8,70.1 L305.3,66.3 L305.3,61.6 L307.5,61.4 L311.3,64.8 L314.0,65.8 L314.3,61.7 L314.4,57.2 L316.7,57.3 L320.6,60.8 L323.1,61.4 L323.4,57.2 L323.6,52.8 L326.0,53.3 L329.9,56.7 L332.3,57.1 L332.4,52.7 L332.7,48.5 L335.3,49.2 L339.1,52.6 L341.4,52.7 L341.5,48.1 L341.8,44.1 L344.5,45.2 L348.4,48.6 L350.5,48.3 L350.5,43.6 L351.0,39.8 L354.5,42.6 L356.3,41.7 L358.2,40.9 L360.0,40.0" fill="none" class="ac" stroke-width="1.5" marker-end="url(#u25-s7-arra)"/><text x="366" y="40" class="t ac">Kβ X-ray photon</text><text x="300" y="140" class="t">Kβ: an electron falls</text><text x="300" y="158" class="t">from the M shell to the</text><text x="300" y="176" class="t">vacancy in the K shell</text><text x="300" y="206" class="t">hf = E(M) − E(K)</text><line x1="298" y1="246" x2="190.4" y2="134.0" class="mu" stroke-width="1"/><text x="300" y="252" class="t">vacancy in K shell</text>
+</svg>

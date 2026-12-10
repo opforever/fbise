@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -22.8 582.4 425.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="How excess carbon dioxide leads to ocean acidification and damage to coral reefs.">
+<title>How excess carbon dioxide leads to ocean acidification and damage to coral reefs.</title>
+<desc>Six boxes joined by downward arrows: fossil fuel burning raises carbon dioxide, the ocean absorbs it, carbonic acid lowers pH, shells and skeletons are harder to build, structures weaken, and marine food webs are disrupted.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u15-acid-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="40" y="10" width="440" height="44" rx="8" class="" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="30" class="t" text-anchor="middle">Burning of fossil fuels and deforestation</text><text x="260" y="46" class="t sm" text-anchor="middle">raise CO₂ in the atmosphere</text><line x1="260" y1="55" x2="260" y2="69" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u15-acid-a)"/><rect x="40" y="70" width="440" height="44" rx="8" class="" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="90" class="t" text-anchor="middle">The ocean absorbs the excess CO₂</text><text x="260" y="106" class="t sm" text-anchor="middle">about 25% of the CO₂ released</text><line x1="260" y1="115" x2="260" y2="129" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u15-acid-a)"/><rect x="40" y="130" width="440" height="44" rx="8" class="ac" fill="none" stroke-width="2.5"/><text x="260" y="150" class="t" text-anchor="middle">CO₂ combines with water to give carbonic acid</text><text x="260" y="166" class="t sm" text-anchor="middle">the pH of the ocean falls (acidification)</text><line x1="260" y1="175" x2="260" y2="189" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u15-acid-a)"/><rect x="40" y="190" width="440" height="44" rx="8" class="" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="210" class="t" text-anchor="middle">Calcium carbonate shells and skeletons</text><text x="260" y="226" class="t sm" text-anchor="middle">are harder to build and maintain</text><line x1="260" y1="235" x2="260" y2="249" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u15-acid-a)"/><rect x="40" y="250" width="440" height="44" rx="8" class="" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="270" class="t" text-anchor="middle">Weaker structures, more predation and disease</text><text x="260" y="286" class="t sm" text-anchor="middle">corals, molluscs and some plankton harmed</text><line x1="260" y1="295" x2="260" y2="309" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u15-acid-a)"/><rect x="40" y="310" width="440" height="44" rx="8" class="" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="330" class="t" text-anchor="middle">Marine ecosystems and food webs are disrupted</text><text x="260" y="346" class="t sm" text-anchor="middle">coral erosion outpaces rebuilding (predicted by 2080)</text>
+</svg>

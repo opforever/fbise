@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -19.56 604.8 365.12" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.13: Bone repair: haematoma formation, fibrocartilaginous callus formation, bony callus formation and bone remodelling.">
+<title>Figure 7.13: Bone repair: haematoma formation, fibrocartilaginous callus formation, bony callus formation and bone remodelling.</title>
+<desc>Four stages of fracture repair drawn left to right with arrows: blood clot, soft callus, hard callus of spongy bone and remodelled bone</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u07-repair-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><ellipse cx="70" cy="138" rx="40" ry="32" class="muf" stroke="currentColor" stroke-width="1.5"/><rect x="26" y="66" width="84" height="32" rx="16" class="soft" stroke="currentColor" stroke-width="1.5" transform="rotate(90 68 82)"/><rect x="24" y="186" width="100" height="32" rx="16" class="soft" stroke="currentColor" stroke-width="1.5" transform="rotate(90 74 202)"/><ellipse cx="200" cy="138" rx="46" ry="40" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="186" y="122" width="28" height="30" class="muf" stroke="currentColor" stroke-width="1.5"/><path d="M170,104 q8,-8 10,6 M230,172 q-8,8 -10,-6" class="mu" stroke-width="1" fill="none"/><rect x="156" y="66" width="84" height="32" rx="16" class="soft" stroke="currentColor" stroke-width="1.5" transform="rotate(90 198 82)"/><rect x="154" y="186" width="100" height="32" rx="16" class="soft" stroke="currentColor" stroke-width="1.5" transform="rotate(90 204 202)"/><ellipse cx="330" cy="138" rx="46" ry="40" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M300,122 q6,-6 12,0" class="mu" stroke-width="1" fill="none"/><path d="M316,108 q6,-6 12,0" class="mu" stroke-width="1" fill="none"/><path d="M338,114 q6,-6 12,0" class="mu" stroke-width="1" fill="none"/><path d="M356,124 q6,-6 12,0" class="mu" stroke-width="1" fill="none"/><path d="M306,150 q6,-6 12,0" class="mu" stroke-width="1" fill="none"/><path d="M324,166 q6,-6 12,0" class="mu" stroke-width="1" fill="none"/><path d="M344,160 q6,-6 12,0" class="mu" stroke-width="1" fill="none"/><path d="M360,148 q6,-6 12,0" class="mu" stroke-width="1" fill="none"/><rect x="224" y="130" width="212" height="32" rx="16" class="soft" stroke="currentColor" stroke-width="1.5" transform="rotate(90 330 146)"/><rect x="354" y="130" width="212" height="32" rx="16" class="soft" stroke="currentColor" stroke-width="1.5" transform="rotate(90 460 146)"/><ellipse cx="460" cy="138" rx="22" ry="16" stroke="currentColor" stroke-width="1" fill="none"/><line x1="124" y1="138" x2="146" y2="138" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u07-repair-k)"/><line x1="254" y1="138" x2="276" y2="138" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u07-repair-k)"/><line x1="384" y1="138" x2="406" y2="138" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u07-repair-k)"/><text x="70" y="278" class="t" text-anchor="middle">Haematoma formation</text><text x="70" y="294" class="t sm mu" text-anchor="middle">blood clot</text><text x="200" y="278" class="t" text-anchor="middle">Fibrocartilaginous</text><text x="200" y="294" class="t" text-anchor="middle">callus formation</text><text x="200" y="310" class="t sm mu" text-anchor="middle">soft callus</text><text x="330" y="278" class="t" text-anchor="middle">Bony callus</text><text x="330" y="294" class="t" text-anchor="middle">formation</text><text x="330" y="310" class="t sm mu" text-anchor="middle">hard callus of spongy bone</text><text x="460" y="278" class="t" text-anchor="middle">Bone remodelling</text><text x="460" y="294" class="t sm mu" text-anchor="middle">shaped like the original</text>
+</svg>

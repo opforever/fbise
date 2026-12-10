@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -16.32 582.4 304.64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 6.15: Magnus effect. The spinning ball drags air with it, so the air moves faster over one side (lower pressure) and slower on the other (higher pressure); the ball is pushed towards the low-pressure side.">
+<title>Figure 6.15: Magnus effect. The spinning ball drags air with it, so the air moves faster over one side (lower pressure) and slower on the other (higher pressure); the ball is pushed towards the low-pressure side.</title>
+<desc>A spinning ball in a stream of air flowing from left to right. The streamlines are crowded over the top of the ball where the air is faster and the pressure lower, and spread out below where the air is slower and the pressure higher. A force arrow points upward, towards the low-pressure side.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u06-pp-25-D-q2-vii-mag-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u06-pp-25-D-q2-vii-mag-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><circle cx="260" cy="140" r="38" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M236,126 A28,28 0 0 1 284,126" fill="none" class="ac" stroke-width="1.5" marker-end="url(#p11u06-pp-25-D-q2-vii-mag-a)"/><text x="260" y="150" class="t sm" text-anchor="middle">spin</text><path d="M30,120 C140,118 180,76 260,76 C340,76 380,116 500,118" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u06-pp-25-D-q2-vii-mag-k)"/><path d="M30,100 C140,98 180,48 260,48 C340,48 380,96 500,98" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u06-pp-25-D-q2-vii-mag-k)"/><path d="M30,160 C140,162 190,196 260,196 C330,196 380,162 500,162" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u06-pp-25-D-q2-vii-mag-k)"/><path d="M30,180 C140,182 190,232 260,232 C330,232 380,182 500,182" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u06-pp-25-D-q2-vii-mag-k)"/><text x="30" y="22" class="t">Wind</text><line x1="420" y1="70" x2="420" y2="24" class="ac" stroke-width="1.5" marker-end="url(#p11u06-pp-25-D-q2-vii-mag-a)"/><text x="430" y="50" class="t ac">Force</text><text x="500" y="20" class="t sm" text-anchor="end">Top: faster air, lower pressure</text><text x="500" y="258" class="t sm" text-anchor="end">Bottom: slower air, higher pressure</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -19.8 627.2 369.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 5.17: The limbic system. Thalamus, hypothalamus, amygdala and hippocampus (accent) lie in the middle of the brain, below the cerebrum.">
+<title>Figure 5.17: The limbic system. Thalamus, hypothalamus, amygdala and hippocampus (accent) lie in the middle of the brain, below the cerebrum.</title>
+<desc>Side view of the brain with the thalamus, hypothalamus, amygdala, hippocampus, frontal lobe and olfactory bulb marked</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u05-b517-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b12u05-b517-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="b12u05-b517-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><path d="M175,190 C165,120 205,64 285,62 C365,60 415,105 415,175 C415,205 400,226 380,232 L270,240 C230,244 195,238 182,218 C176,208 175,199 175,190 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M200,130 C215,110 235,118 245,100" class="mu" fill="none" stroke-width="1"/><path d="M250,92 C270,100 280,84 300,92" class="mu" fill="none" stroke-width="1"/><path d="M310,86 C330,98 345,84 365,96" class="mu" fill="none" stroke-width="1"/><path d="M375,110 C392,124 380,138 398,150" class="mu" fill="none" stroke-width="1"/><path d="M205,160 C225,150 232,168 250,156" class="mu" fill="none" stroke-width="1"/><path d="M330,120 C345,134 360,124 372,140" class="mu" fill="none" stroke-width="1"/><ellipse cx="205" cy="236" rx="12" ry="7" class="acf" transform="rotate(20 205 236)"/><ellipse cx="292" cy="184" rx="26" ry="16" class="acf"/><ellipse cx="292" cy="214" rx="18" ry="8" class="acf"/><ellipse cx="332" cy="222" rx="14" ry="9" class="acf"/><path d="M322,200 C350,180 380,196 372,226 C366,240 345,238 340,228" class="ac" fill="none" stroke-width="2.5"/><path d="M232,176 C236,130 330,118 360,150" class="mu" fill="none" stroke-width="1.5" stroke-dasharray="3 3"/><line x1="266" y1="184" x2="156" y2="184" class="mu" stroke-width="1"/><text x="150" y="188" class="t" text-anchor="end">Thalamus</text><line x1="274" y1="214" x2="156" y2="214" class="mu" stroke-width="1"/><text x="150" y="218" class="t" text-anchor="end">Hypothalamus</text><line x1="370" y1="198" x2="436" y2="198" class="mu" stroke-width="1"/><text x="442" y="202" class="t" text-anchor="start">Hippocampus</text><line x1="346" y1="226" x2="436" y2="226" class="mu" stroke-width="1"/><text x="442" y="230" class="t" text-anchor="start">Amygdala</text><line x1="212" y1="124" x2="156" y2="124" class="mu" stroke-width="1"/><text x="150" y="128" class="t" text-anchor="end">Frontal lobe</text><line x1="194" y1="240" x2="156" y2="240" class="mu" stroke-width="1"/><text x="150" y="244" class="t" text-anchor="end">Olfactory bulb</text>
+</svg>

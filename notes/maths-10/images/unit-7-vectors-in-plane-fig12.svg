@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.8 582.4 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.18: \overrightarrow{AB}=\vec u and \overrightarrow{BC}=-\vec v . By the head to tail rule \overrightarrow{AC}=\vec u+(-\vec v)=\vec u-\vec v .">
+<title>Figure 7.18: \overrightarrow{AB}=\vec u and \overrightarrow{BC}=-\vec v . By the head to tail rule \overrightarrow{AC}=\vec u+(-\vec v)=\vec u-\vec v .</title>
+<desc>Triangle ABC with u along AB, minus v along BC and the highlighted vector u minus v along AC.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="m10u07-sub-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="m10u07-sub-a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="m10u07-sub-a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs>
+<line x1="60" y1="50" x2="356" y2="50" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u07-sub-a)"/><line x1="360" y1="50" x2="250" y2="180" class="mu" stroke-width="1.5" marker-end="url(#m10u07-sub-a3)"/><line x1="60" y1="50" x2="246" y2="176" class="ac" stroke-width="2.5" marker-end="url(#m10u07-sub-a2)"/><circle cx="60" cy="50" r="3.5" class="ink"/><circle cx="360" cy="50" r="3.5" class="ink"/><circle cx="250" cy="180" r="3.5" class="ink"/><text x="40" y="46" class="t" text-anchor="end">A</text><text x="370" y="46" class="t" text-anchor="start">B</text><text x="256" y="200" class="t" text-anchor="start">C</text><text x="210" y="40" class="t" text-anchor="middle" font-style="italic">u</text><text x="330" y="126" class="t mu" text-anchor="end">−v</text><text x="120" y="130" class="t ac" text-anchor="end">u − v</text>
+
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -14.16 560 264.32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure: DNA polymerase III adding nucleotides to a primer in the 5&#x27; to 3&#x27; direction.">
+<title>Figure: DNA polymerase III adding nucleotides to a primer in the 5&#x27; to 3&#x27; direction.</title>
+<desc>DNA polymerase III sitting on the growing end of a new strand: the RNA primer at the left, nucleotides added at the free 3&#x27; end, and the template strand running 3&#x27; to 5&#x27;.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u13-q8-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><line x1="30" y1="150" x2="470" y2="150" stroke="currentColor" stroke-width="2.5"/><line x1="30" y1="124" x2="110" y2="124" class="ac" stroke-width="2.5"/><line x1="110" y1="124" x2="330" y2="124" stroke="currentColor" stroke-width="1.5"/><line x1="130" y1="118" x2="130" y2="130" stroke="currentColor" stroke-width="1"/><line x1="150" y1="118" x2="150" y2="130" stroke="currentColor" stroke-width="1"/><line x1="170" y1="118" x2="170" y2="130" stroke="currentColor" stroke-width="1"/><line x1="190" y1="118" x2="190" y2="130" stroke="currentColor" stroke-width="1"/><line x1="210" y1="118" x2="210" y2="130" stroke="currentColor" stroke-width="1"/><line x1="230" y1="118" x2="230" y2="130" stroke="currentColor" stroke-width="1"/><line x1="250" y1="118" x2="250" y2="130" stroke="currentColor" stroke-width="1"/><line x1="270" y1="118" x2="270" y2="130" stroke="currentColor" stroke-width="1"/><line x1="290" y1="118" x2="290" y2="130" stroke="currentColor" stroke-width="1"/><line x1="310" y1="118" x2="310" y2="130" stroke="currentColor" stroke-width="1"/><ellipse cx="330" cy="100" rx="44" ry="22" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="330" y="64" class="t" text-anchor="middle">DNA polymerase III</text><text x="70" y="112" class="t" text-anchor="middle">RNA primer</text><text x="12" y="128" class="t sm" text-anchor="start">5'</text><text x="338" y="140" class="t sm" text-anchor="start">3'</text><text x="10" y="154" class="t sm" text-anchor="start">3'</text><text x="476" y="154" class="t sm" text-anchor="start">5'</text><text x="200" y="172" class="t sm" text-anchor="start">template strand (3' to 5')</text><text x="200" y="190" class="t sm" text-anchor="start">new strand (5' to 3')</text><text x="30" y="210" class="t sm" text-anchor="start">Each nucleotide is added to the free 3'-OH end,</text><text x="30" y="226" class="t sm" text-anchor="start">so the new strand always grows 5' to 3'.</text>
+</svg>

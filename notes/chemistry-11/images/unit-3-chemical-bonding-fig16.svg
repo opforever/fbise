@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -10.2 604.8 190.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lewis structure and shape of H₂O: two bonding pairs and two lone pairs (accent), bent, 104.5°.">
+<title>Lewis structure and shape of H₂O: two bonding pairs and two lone pairs (accent), bent, 104.5°.</title>
+<desc>Left: Lewis structure of water with two lone pairs on oxygen. Right: ball model of a bent molecule with two lone pairs drawn above the oxygen atom.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="135" y="18" class="t mu" text-anchor="middle">Lewis structure</text><text x="400" y="18" class="t mu" text-anchor="middle">Shape</text><text x="135" y="89.5" class="t" text-anchor="middle">O</text><text x="95" y="123.5" class="t" text-anchor="middle">H</text><text x="175" y="123.5" class="t" text-anchor="middle">H</text><line x1="127.381" y1="91.4765" x2="102.619" y2="112.524" stroke="currentColor" stroke-width="1.5"/><line x1="142.619" y1="91.4765" x2="167.381" y2="112.524" stroke="currentColor" stroke-width="1.5"/><circle cx="138.729" cy="72.1417" r="1.7" class="ink"/><circle cx="144.271" cy="75.3417" r="1.7" class="ink"/><circle cx="125.729" cy="75.3417" r="1.7" class="ink"/><circle cx="131.271" cy="72.1417" r="1.7" class="ink"/><line x1="390.4" y1="97.2" x2="360" y2="120" stroke="currentColor" stroke-width="1.5"/><line x1="409.6" y1="97.2" x2="440" y2="120" stroke="currentColor" stroke-width="1.5"/><path d="M394.0,80.0 C401.1,68.2 388.3,49.8 377.9,57.1 C367.6,64.3 380.5,82.6 394.0,80.0 Z" class="ac" fill="none" stroke-width="1.5"/><circle cx="386.821" cy="64.5175" r="1.8" class="acf"/><circle cx="381.906" cy="67.959" r="1.8" class="acf"/><path d="M406.0,80.0 C419.5,82.6 432.4,64.3 422.1,57.1 C411.7,49.8 398.9,68.2 406.0,80.0 Z" class="ac" fill="none" stroke-width="1.5"/><circle cx="418.094" cy="67.959" r="1.8" class="acf"/><circle cx="413.179" cy="64.5175" r="1.8" class="acf"/><circle cx="400" cy="90" r="12" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="400" y="94.5" class="t" text-anchor="middle">O</text><circle cx="352" cy="126" r="10" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="352" y="130.5" class="t" text-anchor="middle">H</text><circle cx="448" cy="126" r="10" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="448" y="130.5" class="t" text-anchor="middle">H</text><text x="400" y="152" class="t sm" text-anchor="middle">104.5°</text><text x="458" y="56" class="t sm ac" text-anchor="start">two lone pairs</text>
+</svg>

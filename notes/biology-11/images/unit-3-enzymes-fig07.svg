@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -18 627.2 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3.3: Lock (enzyme) and key (substrate). (a) Separate. (b) Lock-key complex.">
+<title>Figure 3.3: Lock (enzyme) and key (substrate). (a) Separate. (b) Lock-key complex.</title>
+<desc>A key labelled substrate and a padlock labelled enzyme, shown apart in panel a and with the key inserted in the lock in panel b.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u03-mo-m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="10" y="24" class="t" style="font-weight:550" text-anchor="start">(a)</text><circle cx="60" cy="60" r="12" class="ac" fill="none" stroke-width="1.5"/><path d="M72,60 L170,60 M156,60 L156,69 M144,60 L144,69" class="ac" fill="none" stroke-width="1.5" /><text x="110" y="100" class="t" text-anchor="middle">Key (substrate)</text><rect x="330" y="50" width="80" height="60" rx="4" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M348,50 L348,34 A22,22 0 0 1 392,34 L392,50" fill="none" stroke="currentColor" stroke-width="1.5" /><circle cx="370" cy="74" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M370,79 L370,92" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="370" y="140" class="t" text-anchor="middle">Lock (enzyme)</text><path d="M240,110 L240,160" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u03-mo-m1)"/><text x="10" y="184" class="t" style="font-weight:550" text-anchor="start">(b)</text><circle cx="120" cy="230" r="12" class="ac" fill="none" stroke-width="1.5"/><path d="M132,230 L336,230 M322,230 L322,239 M310,230 L310,239" class="ac" fill="none" stroke-width="1.5" /><rect x="330" y="216" width="80" height="60" rx="4" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M348,216 L348,200 A22,22 0 0 1 392,200 L392,216" fill="none" stroke="currentColor" stroke-width="1.5" /><circle cx="370" cy="240" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M370,245 L370,258" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="240" y="288" class="t" text-anchor="middle">Lock-key complex</text>
+</svg>

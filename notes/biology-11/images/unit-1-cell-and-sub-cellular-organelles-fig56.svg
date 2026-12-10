@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15.6 537.6 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Left: the large (60S) and small (40S) subunits of a eukaryotic ribosome. Right: a polysome, several ribosomes reading one mRNA and making a growing polypeptide (after Fig. 1.16 and 1.17).">
+<title>Left: the large (60S) and small (40S) subunits of a eukaryotic ribosome. Right: a polysome, several ribosomes reading one mRNA and making a growing polypeptide (after Fig. 1.16 and 1.17).</title>
+<desc>Two separate ribosomal subunits on the left; on the right, three ribosomes lined up on a single strand of mRNA, each with a growing polypeptide chain.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u01-long-q8-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><ellipse cx="100" cy="80" rx="58" ry="40" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="100" cy="180" rx="44" ry="32" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="20" y="28" class="th">Subunits</text><line x1="158" y1="80" x2="166" y2="72" class="mu" stroke-width="1"/><text x="170" y="76" class="t">Large subunit (60S)</text><circle cx="158" cy="80" r="2" class="ink"/><line x1="144" y1="180" x2="166" y2="180" class="mu" stroke-width="1"/><text x="170" y="184" class="t">Small subunit (40S)</text><circle cx="144" cy="180" r="2" class="ink"/><text x="290" y="28" class="th">Polysome</text><line x1="290" y1="210" x2="470" y2="210" stroke="currentColor" stroke-width="1.5"/><path d="M320,150 C314,140 326,132 320,120" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="320" cy="162" r="16" class="soft" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="320" cy="190" r="11" class="soft" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M380,150 C374,140 386,132 380,120" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="380" cy="162" r="16" class="soft" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="380" cy="190" r="11" class="soft" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M440,150 C434,140 446,132 440,120" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="440" cy="162" r="16" class="soft" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="440" cy="190" r="11" class="soft" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="320" y1="122" x2="286" y2="92" class="mu" stroke-width="1"/><text x="290" y="96" class="t">Growing polypeptide</text><circle cx="320" cy="122" r="2" class="ink"/><text x="380" y="232" class="t" text-anchor="middle">mRNA</text><text x="290" y="248" class="t sm">Several ribosomes read one mRNA</text>
+</svg>

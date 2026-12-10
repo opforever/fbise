@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -18 604.8 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="From ovule to seed in a seed plant. The integuments surround the megasporangium and leave a small opening, the micropyle; after fertilization the zygote becomes the embryo, the integuments become the seed coat, and the whole ovule becomes the seed.">
+<title>From ovule to seed in a seed plant. The integuments surround the megasporangium and leave a small opening, the micropyle; after fertilization the zygote becomes the embryo, the integuments become the seed coat, and the whole ovule becomes the seed.</title>
+<desc>Two panels. Left: an ovule with a double-walled integument that has an opening at the top (micropyle) around a megasporangium containing one megaspore mother cell. Right: a seed with a seed coat around stored food and an embryo.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u08-ovule-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><path d="M100,70 L100,210 Q100,250 140,250 Q180,250 180,210 L180,70" stroke="currentColor" fill="none" stroke-width="1.5"/><path d="M124,70 L124,202 Q124,226 140,226 Q156,226 156,202 L156,70" stroke="currentColor" fill="none" stroke-width="1.5"/><line x1="100" y1="70" x2="124" y2="70" stroke="currentColor" stroke-width="1.5"/><line x1="156" y1="70" x2="180" y2="70" stroke="currentColor" stroke-width="1.5"/><ellipse cx="140" cy="170" rx="12" ry="50" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="140" cy="190" rx="7" ry="7" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="140" cy="190" r="2.5" class="ink"/><line x1="140" y1="70" x2="140" y2="44" class="mu" stroke-width="1"/><text x="140" y="38" class="t" text-anchor="middle">Micropyle</text><line x1="100" y1="120" x2="92" y2="120" class="mu" stroke-width="1"/><text x="86" y="124" class="t" text-anchor="end">Integuments</text><line x1="152" y1="150" x2="204" y2="150" class="mu" stroke-width="1"/><text x="210" y="154" class="t" text-anchor="start">Megasporangium</text><line x1="147" y1="192" x2="204" y2="196" class="mu" stroke-width="1"/><text x="210" y="200" class="t" text-anchor="start">Megaspore mother cell</text><text x="140" y="278" class="t" text-anchor="middle">Ovule</text><path d="M380,70 L380,210 Q380,250 420,250 Q460,250 460,210 L460,70" stroke="currentColor" fill="none" stroke-width="1.5"/><path d="M404,70 L404,202 Q404,226 420,226 Q436,226 436,202 L436,70" stroke="currentColor" fill="none" stroke-width="1.5"/><line x1="380" y1="70" x2="404" y2="70" stroke="currentColor" stroke-width="1.5"/><line x1="436" y1="70" x2="460" y2="70" stroke="currentColor" stroke-width="1.5"/><line x1="404" y1="70" x2="436" y2="70" stroke="currentColor" stroke-width="1.5"/><ellipse cx="420" cy="168" rx="12" ry="50" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="420" cy="150" rx="6" ry="14" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="420" cy="150" r="2" class="ink"/><line x1="460" y1="110" x2="468" y2="110" class="mu" stroke-width="1"/><text x="474" y="114" class="t" text-anchor="start">Seed coat</text><line x1="426" y1="150" x2="468" y2="150" class="mu" stroke-width="1"/><text x="474" y="154" class="t" text-anchor="start">Embryo</text><line x1="428" y1="190" x2="468" y2="190" class="mu" stroke-width="1"/><text x="474" y="194" class="t" text-anchor="start">Stored food</text><text x="420" y="278" class="t" text-anchor="middle">Seed</text><line x1="206" y1="100" x2="352" y2="100" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u08-ovule-a)"/><text x="279" y="88" class="t" text-anchor="middle">fertilization</text><text x="279" y="118" class="t sm" text-anchor="middle">ovule becomes seed</text>
+</svg>

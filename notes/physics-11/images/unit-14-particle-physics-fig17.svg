@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -7.8 582.4 145.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 14.16: Composition of matter according to string theory. Matter is made of molecules, molecules of atoms, atoms of nucleons, and nucleons of tiny vibrating strings.">
+<title>Figure 14.16: Composition of matter according to string theory. Matter is made of molecules, molecules of atoms, atoms of nucleons, and nucleons of tiny vibrating strings.</title>
+<desc>A chain of boxes with arrows: matter, molecule, atom, nucleon, string, the last highlighted.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u14-st-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="17" y="34" width="78" height="36" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="56" y="57" class="t" text-anchor="middle">Matter</text><line x1="98" y1="52" x2="116" y2="52" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u14-st-k)"/><rect x="119" y="34" width="78" height="36" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="158" y="57" class="t" text-anchor="middle">Molecule</text><line x1="200" y1="52" x2="218" y2="52" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u14-st-k)"/><rect x="221" y="34" width="78" height="36" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="57" class="t" text-anchor="middle">Atom</text><line x1="302" y1="52" x2="320" y2="52" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u14-st-k)"/><rect x="323" y="34" width="78" height="36" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="362" y="57" class="t" text-anchor="middle">Nucleon</text><line x1="404" y1="52" x2="422" y2="52" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u14-st-k)"/><rect x="425" y="34" width="78" height="36" rx="8" fill="none" class="ac" stroke-width="1.5"/><text x="464" y="57" class="t ac" text-anchor="middle">String</text><text x="464" y="96" class="t sm" text-anchor="middle">vibrating, one-dimensional</text><text x="464" y="110" class="t sm" text-anchor="middle">string</text>
+</svg>

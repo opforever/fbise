@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -18.6 537.6 347.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Circle with centre P and inscribed triangle ABC. The tangent ST touches the circle at A. Angle SAB is 63 degrees, angle TAC is 57 degrees, y is angle BAC, x is angle ACB and z is angle ABC.">
+<title>Circle with centre P and inscribed triangle ABC. The tangent ST touches the circle at A. Angle SAB is 63 degrees, angle TAC is 57 degrees, y is angle BAC, x is angle ACB and z is angle ABC.</title>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="240" cy="155" r="96.2" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="143.8" y1="30" x2="143.8" y2="280" stroke="currentColor" stroke-width="1.5"/><line x1="143.8" y1="155" x2="296.5" y2="77.2" stroke="currentColor" stroke-width="1.5"/><line x1="143.8" y1="155" x2="279.1" y2="242.8" stroke="currentColor" stroke-width="1.5"/><line x1="296.5" y1="77.2" x2="279.1" y2="242.8" stroke="currentColor" stroke-width="1.5"/><circle cx="240" cy="155" r="3" class="ink"/><text x="250" y="159.5" class="t" text-anchor="start">P</text><text x="133.8" y="159.5" class="t" text-anchor="end">A</text><text x="303.6" y="74.6" class="t" text-anchor="start">B</text><text x="286.2" y="254.4" class="t" text-anchor="start">C</text><text x="135.2" y="29.5" class="t" text-anchor="end">S</text><text x="135.2" y="289.5" class="t" text-anchor="end">T</text><path d="M143.8 133 A22 22 0 0 1 163.4 145" fill="none" stroke="currentColor" stroke-width="1"/><text x="166.8" y="122" class="t" text-anchor="middle">63°</text><path d="M143.8 177 A22 22 0 0 0 162.3 167" fill="none" stroke="currentColor" stroke-width="1"/><text x="164.8" y="198.2" class="t" text-anchor="middle">57°</text><path d="M174.1 139.6 A34 34 0 0 1 172.4 173.5" fill="none" stroke="currentColor" stroke-width="1.5" class="t ac"/><text x="190.8" y="162" class="t ac" text-anchor="middle">y</text><path d="M281.6 219 A24 24 0 0 0 259 229.8" fill="none" stroke="currentColor" stroke-width="1.5" class="t ac"/><text x="263.6" y="214.8" class="t ac" text-anchor="middle">x</text><path d="M275.1 88.1 A24 24 0 0 0 294 101.1" fill="none" stroke="currentColor" stroke-width="1.5" class="t ac"/><text x="276.1" y="111.4" class="t ac" text-anchor="middle">z</text>
+</svg>

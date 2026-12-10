@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -19.2 537.6 358.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.2: Recognition of a palindromic sequence by EcoRI and the production of sticky ends.">
+<title>Figure 10.2: Recognition of a palindromic sequence by EcoRI and the production of sticky ends.</title>
+<desc>Flow diagram: a palindromic site GAATTC is found on both strands; EcoRI cuts each strand between G and A, giving fragments with 5&#x27;-AATT-3&#x27; sticky ends; complementary sticky ends pair and DNA ligase seals the backbone.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u10-long-q1-f1-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="60" y="10" width="360" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="240" y="32" class="t" text-anchor="middle">Palindromic site 5'-GAATTC-3' on one strand</text><text x="240" y="50" class="t sm" text-anchor="middle">and 3'-CTTAAG-5' on the complementary strand</text><line x1="240" y1="62" x2="240" y2="92" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u10-long-q1-f1-arr)"/><text x="256" y="76" class="t sm" text-anchor="start">EcoRI binds the site</text><rect x="60" y="92" width="360" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="240" y="114" class="t" text-anchor="middle">EcoRI cuts each strand between G and A</text><text x="240" y="132" class="t sm" text-anchor="middle">(a staggered cut: the two cuts are not level)</text><line x1="240" y1="144" x2="240" y2="174" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u10-long-q1-f1-arr)"/><text x="256" y="158" class="t sm" text-anchor="start">sticky ends are formed</text><rect x="60" y="174" width="360" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="240" y="196" class="t" text-anchor="middle">Two fragments, each with 5'-AATT-3' sticky ends</text><text x="240" y="214" class="t sm" text-anchor="middle">(single-stranded overhangs on both fragments)</text><line x1="240" y1="226" x2="240" y2="256" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u10-long-q1-f1-arr)"/><text x="256" y="240" class="t sm" text-anchor="start">complementary ends join</text><rect x="60" y="256" width="360" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="240" y="278" class="t" text-anchor="middle">Sticky ends pair by hydrogen bonds</text><text x="240" y="296" class="t sm" text-anchor="middle">DNA ligase then seals the sugar-phosphate backbone</text>
+</svg>

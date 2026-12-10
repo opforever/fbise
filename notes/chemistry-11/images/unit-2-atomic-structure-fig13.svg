@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -7.44 582.4 138.88" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A chlorine atom has one unpaired 3p electron, so it is a free radical. The chloride ion has no unpaired electron, so it is not a free radical.">
+<title>A chlorine atom has one unpaired 3p electron, so it is a free radical. The chloride ion has no unpaired electron, so it is not a free radical.</title>
+<desc>Orbital boxes for 3s and the three 3p orbitals. The chlorine atom has paired arrows in 3s, px and py, and a single arrow in pz. The chloride ion has paired arrows in all four boxes.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="cl11u02-u" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="111" y="14" class="t sm" text-anchor="middle">3s</text><text x="151" y="14" class="t sm" text-anchor="middle">3px</text><text x="191" y="14" class="t sm" text-anchor="middle">3py</text><text x="231" y="14" class="t sm" text-anchor="middle">3pz</text><text x="14" y="41.0" class="t">Cl atom</text><rect x="94" y="20" width="34" height="34" stroke="currentColor" fill="none" stroke-width="1.5"/><line x1="104.88" y1="48" x2="104.88" y2="27" stroke="currentColor" stroke-width="1.5" marker-end="url(#cl11u02-u)"/><line x1="117.12" y1="26" x2="117.12" y2="47" stroke="currentColor" stroke-width="1.5" marker-end="url(#cl11u02-u)"/><rect x="134" y="20" width="34" height="34" stroke="currentColor" fill="none" stroke-width="1.5"/><line x1="144.88" y1="48" x2="144.88" y2="27" stroke="currentColor" stroke-width="1.5" marker-end="url(#cl11u02-u)"/><line x1="157.12" y1="26" x2="157.12" y2="47" stroke="currentColor" stroke-width="1.5" marker-end="url(#cl11u02-u)"/><rect x="174" y="20" width="34" height="34" stroke="currentColor" fill="none" stroke-width="1.5"/><line x1="184.88" y1="48" x2="184.88" y2="27" stroke="currentColor" stroke-width="1.5" marker-end="url(#cl11u02-u)"/><line x1="197.12" y1="26" x2="197.12" y2="47" stroke="currentColor" stroke-width="1.5" marker-end="url(#cl11u02-u)"/><rect x="214" y="20" width="34" height="34" stroke="currentColor" fill="none" stroke-width="1.5"/><line x1="231.0" y1="48" x2="231.0" y2="27" stroke="currentColor" stroke-width="1.5" marker-end="url(#cl11u02-u)"/><text x="266" y="41.0" class="t sm mu">one unpaired electron: a free radical</text><text x="14" y="91.0" class="t">Cl⁻ ion</text><rect x="94" y="70" width="34" height="34" stroke="currentColor" fill="none" stroke-width="1.5"/><line x1="104.88" y1="98" x2="104.88" y2="77" stroke="currentColor" stroke-width="1.5" marker-end="url(#cl11u02-u)"/><line x1="117.12" y1="76" x2="117.12" y2="97" stroke="currentColor" stroke-width="1.5" marker-end="url(#cl11u02-u)"/><rect x="134" y="70" width="34" height="34" stroke="currentColor" fill="none" stroke-width="1.5"/><line x1="144.88" y1="98" x2="144.88" y2="77" stroke="currentColor" stroke-width="1.5" marker-end="url(#cl11u02-u)"/><line x1="157.12" y1="76" x2="157.12" y2="97" stroke="currentColor" stroke-width="1.5" marker-end="url(#cl11u02-u)"/><rect x="174" y="70" width="34" height="34" stroke="currentColor" fill="none" stroke-width="1.5"/><line x1="184.88" y1="98" x2="184.88" y2="77" stroke="currentColor" stroke-width="1.5" marker-end="url(#cl11u02-u)"/><line x1="197.12" y1="76" x2="197.12" y2="97" stroke="currentColor" stroke-width="1.5" marker-end="url(#cl11u02-u)"/><rect x="214" y="70" width="34" height="34" stroke="currentColor" fill="none" stroke-width="1.5"/><line x1="224.88" y1="98" x2="224.88" y2="77" stroke="currentColor" stroke-width="1.5" marker-end="url(#cl11u02-u)"/><line x1="237.12" y1="76" x2="237.12" y2="97" stroke="currentColor" stroke-width="1.5" marker-end="url(#cl11u02-u)"/><text x="266" y="91.0" class="t sm mu">no unpaired electron: not a free radical</text>
+</svg>

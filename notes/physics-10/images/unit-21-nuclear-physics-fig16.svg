@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12 582.4 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 21.16: The international trefoil symbol for radiation. The book also shows the supplementary IAEA symbol, a triangle that warns &quot;danger, stay away&quot;.">
+<title>Figure 21.16: The international trefoil symbol for radiation. The book also shows the supplementary IAEA symbol, a triangle that warns &quot;danger, stay away&quot;.</title>
+<desc>Three blades arranged round a central disc, the radiation trefoil warning symbol</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M165.0,39.4 A70,70 0 0 0 95.0,39.4 L112.0,68.8 A36.0,36.0 0 0 1 148.0,68.8 Z" class="acf"/><path d="M60.0,100.0 A70,70 0 0 0 95.0,160.6 L112.0,131.2 A36.0,36.0 0 0 1 94.0,100.0 Z" class="acf"/><path d="M165.0,160.6 A70,70 0 0 0 200.0,100.0 L166.0,100.0 A36.0,36.0 0 0 1 148.0,131.2 Z" class="acf"/><circle cx="130.0" cy="100.0" r="18.0" class="acf"/><line x1="210.0" y1="60.0" x2="262.0" y2="50.0" class="mu" stroke-width="1"/><text x="268.0" y="54.0" class="t">Three blades around a central disc:</text><text x="268.0" y="72.0" class="t">the international radiation warning</text><text x="268.0" y="90.0" class="t">(trefoil) symbol</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.8 582.4 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Right angles at E and G; \angle D=34^\circ , DG=14.4\,\mathrm{cm} and GF=9.6\,\mathrm{cm} .">
+<title>Right angles at E and G; \angle D=34^\circ , DG=14.4\,\mathrm{cm} and GF=9.6\,\mathrm{cm} .</title>
+<desc>Two right triangles DEG and EGF sharing the side GE.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="80" y1="60" x2="300" y2="60" stroke="currentColor" stroke-width="1.5"/><line x1="80" y1="60" x2="300" y2="160" stroke="currentColor" stroke-width="1.5"/><line x1="300" y1="60" x2="300" y2="160" stroke="currentColor" stroke-width="1.5"/><line x1="300" y1="160" x2="430" y2="160" stroke="currentColor" stroke-width="1.5"/><line x1="300" y1="60" x2="430" y2="160" stroke="currentColor" stroke-width="1.5"/><path d="M290,60 L290,70 L300,70" fill="none" stroke="currentColor" class="mu" stroke-width="1"/><path d="M310,160 L310,150 L300,150" fill="none" stroke="currentColor" class="mu" stroke-width="1"/><text x="72" y="56" class="t" text-anchor="end">D</text><text x="300" y="50" class="t" text-anchor="middle">E</text><text x="296" y="178" class="t" text-anchor="end">G</text><text x="438" y="164" class="t" text-anchor="start">F</text><text x="150" y="74" class="t sm" text-anchor="start">34°</text><text x="213" y="135" class="t" text-anchor="end">14.4 cm</text><text x="365" y="180" class="t" text-anchor="middle">9.6 cm</text><text x="308" y="114" class="t" text-anchor="start">GE</text>
+</svg>

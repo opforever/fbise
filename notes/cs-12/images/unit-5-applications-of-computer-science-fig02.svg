@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -17.76 627.2 331.52" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The three-stage design used in both examples: IoT sensors, a cloud platform and a Blockchain ledger, joined to a user dashboard.">
+<title>The three-stage design used in both examples: IoT sensors, a cloud platform and a Blockchain ledger, joined to a user dashboard.</title>
+<desc>Sensors send data to a network hub, then to the cloud platform; the cloud sends results down to a dashboard and records down to a blockchain ledger.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u5-sys-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="12" y="16" width="150" height="100" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="87" y="36" class="t" text-anchor="middle" font-weight="550">1. IoT sensors</text><text x="87" y="56" class="t sm" text-anchor="middle">CO, NO2, rain,</text><text x="87" y="72" class="t sm" text-anchor="middle">water level,</text><text x="87" y="88" class="t sm" text-anchor="middle">temperature</text><rect x="205" y="16" width="150" height="100" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="280" y="36" class="t" text-anchor="middle" font-weight="550">Network hub</text><text x="280" y="56" class="t sm" text-anchor="middle">receives readings</text><text x="280" y="72" class="t sm" text-anchor="middle">over Wi-Fi and</text><text x="280" y="88" class="t sm" text-anchor="middle">forwards them</text><rect x="398" y="16" width="150" height="100" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="473" y="36" class="t" text-anchor="middle" font-weight="550">2. Cloud platform</text><text x="473" y="56" class="t sm" text-anchor="middle">stores big data</text><text x="473" y="72" class="t sm" text-anchor="middle">ML analysis, AQI</text><text x="473" y="88" class="t sm" text-anchor="middle">alerts, forecasts</text><line x1="163" y1="66" x2="203" y2="66" stroke="currentColor" stroke-width="1.5" marker-end="url(#u5-sys-arr)"/><line x1="356" y1="66" x2="396" y2="66" stroke="currentColor" stroke-width="1.5" marker-end="url(#u5-sys-arr)"/><rect x="205" y="180" width="150" height="100" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="280" y="200" class="t" text-anchor="middle" font-weight="550">Dashboard / app</text><text x="280" y="220" class="t sm" text-anchor="middle">shows trends</text><text x="280" y="236" class="t sm" text-anchor="middle">sends alerts</text><text x="280" y="252" class="t sm" text-anchor="middle">to people</text><rect x="398" y="180" width="150" height="100" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="473" y="200" class="t" text-anchor="middle" font-weight="550">3. Blockchain</text><text x="473" y="220" class="t sm" text-anchor="middle">tamper-proof</text><text x="473" y="236" class="t sm" text-anchor="middle">record of data</text><text x="473" y="252" class="t sm" text-anchor="middle">and relief aid</text><path d="M430,117 V148 H280 V178" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#u5-sys-arr)"/><line x1="500" y1="117" x2="500" y2="178" stroke="currentColor" stroke-width="1.5" marker-end="url(#u5-sys-arr)"/><text x="355" y="141" class="t sm mu" text-anchor="middle">results</text><text x="508" y="152" class="t sm mu">records</text>
+</svg>

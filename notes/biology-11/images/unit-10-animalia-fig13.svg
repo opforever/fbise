@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -21.84 627.2 407.68" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A roundworm. Above: a cylindrical body tapering at both ends. Below: in cross-section the muscle layer (shaded) is broken into four longitudinal quadrants and the cavity is a pseudocoelom, not a true coelom. (The book&#x27;s Figure 10.11 shows photographs of Enterobius vermicularis , the female pinworm, and Ascaris .)">
+<title>A roundworm. Above: a cylindrical body tapering at both ends. Below: in cross-section the muscle layer (shaded) is broken into four longitudinal quadrants and the cavity is a pseudocoelom, not a true coelom. (The book&#x27;s Figure 10.11 shows photographs of Enterobius vermicularis , the female pinworm, and Ascaris .)</title>
+<desc>A side view of a long cylindrical roundworm tapering at both ends with the mouth at the front and anus at the back, and a cross-section showing an outer layer, four separate muscle quadrants, a pseudocoelom space and a central gut.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="180" y="16" class="t" text-anchor="middle">Side view</text><path d="M24,64 Q60,42 120,42 L240,42 Q300,46 336,64 Q300,82 240,86 L120,86 Q60,86 24,64 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="34" y1="68" x2="44" y2="108" class="mu" stroke-width="1"/><text x="44" y="120" class="t sm" text-anchor="start">Mouth (anterior)</text><line x1="326" y1="68" x2="316" y2="108" class="mu" stroke-width="1"/><text x="316" y="120" class="t sm" text-anchor="end">Anus (posterior)</text><text x="180" y="140" class="t sm mu" text-anchor="middle">cylindrical, tapering at both ends</text><text x="170" y="172" class="t sm" text-anchor="middle"></text><path d="M90,250 a80,80 0 1,0 160,0 a80,80 0 1,0 -160,0 M98,250 a72,72 0 1,0 144,0 a72,72 0 1,0 -144,0 Z" fill-rule="evenodd" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M188.7,184.6 A68,68 0 0 1 237.8,254.7 L223.9,253.8 A54,54 0 0 0 184.9,198.1 Z" class="muf" stroke="currentColor" stroke-width="1.5"/><path d="M235.4,268.7 A68,68 0 0 1 165.3,317.8 L166.2,303.9 A54,54 0 0 0 221.9,264.9 Z" class="muf" stroke="currentColor" stroke-width="1.5"/><path d="M151.3,315.4 A68,68 0 0 1 102.2,245.3 L116.1,246.2 A54,54 0 0 0 155.1,301.9 Z" class="muf" stroke="currentColor" stroke-width="1.5"/><path d="M104.6,231.3 A68,68 0 0 1 174.7,182.2 L173.8,196.1 A54,54 0 0 0 118.1,235.1 Z" class="muf" stroke="currentColor" stroke-width="1.5"/><path d="M138,250 a32,32 0 1,0 64,0 a32,32 0 1,0 -64,0 M150,250 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0 Z" fill-rule="evenodd" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="195.99353089275084" y1="178.58336082027097" x2="310" y2="190" class="mu" stroke-width="1"/><text x="316" y="194" class="t sm" text-anchor="start">Ectoderm</text><line x1="216.72871103025767" y1="210.7899558091211" x2="310" y2="214" class="mu" stroke-width="1"/><text x="316" y="218" class="t sm" text-anchor="start">Muscle quadrants (dorsolateral, 2)</text><line x1="213.0" y1="250.0" x2="310" y2="244" class="mu" stroke-width="1"/><text x="316" y="248" class="t sm" text-anchor="start">Pseudocoelom</text><line x1="193.56400246295289" y1="260.9880748052582" x2="310" y2="268" class="mu" stroke-width="1"/><text x="316" y="272" class="t sm" text-anchor="start">Endoderm</text><line x1="209.2100441908789" y1="296.72871103025767" x2="310" y2="296" class="mu" stroke-width="1"/><text x="316" y="300" class="t sm" text-anchor="start">Muscle quadrants (ventrolateral, 2)</text><text x="170" y="350" class="t sm mu" text-anchor="middle">Cross-section</text>
+</svg>

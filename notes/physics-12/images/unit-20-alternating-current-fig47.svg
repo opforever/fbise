@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -10.2 604.8 190.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Phasor diagrams for a resistor, an inductor and a capacitor, with the current I as reference.">
+<title>Phasor diagrams for a resistor, an inductor and a capacitor, with the current I as reference.</title>
+<desc>Three phasor diagrams for R, L and C</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u20-lq8b-arr-acf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="u20-lq8b-arr-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><line x1="20" y1="88" x2="165" y2="88" stroke="currentColor" class="ac" stroke-width="2.5" marker-end="url(#u20-lq8b-arr-acf)"/><line x1="20" y1="100" x2="125" y2="100" stroke="currentColor" stroke-width="1.5" marker-end="url(#u20-lq8b-arr-ink)"/><text x="171" y="92" class="t ac">V</text><text x="131" y="104" class="t">I</text><text x="95" y="160" class="t mu" text-anchor="middle">resistor: in phase</text><line x1="230" y1="120" x2="345" y2="120" stroke="currentColor" stroke-width="1.5" marker-end="url(#u20-lq8b-arr-ink)"/><line x1="230" y1="120" x2="230" y2="20" stroke="currentColor" class="ac" stroke-width="2.5" marker-end="url(#u20-lq8b-arr-acf)"/><polyline points="242,120 242,108 230,108" fill="none" stroke="currentColor" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><text x="351" y="124" class="t">I</text><text x="238" y="26" class="t ac">V</text><text x="247" y="102" class="t sm">90°</text><text x="285" y="160" class="t mu" text-anchor="middle">inductor: V leads I</text><line x1="400" y1="40" x2="510" y2="40" stroke="currentColor" stroke-width="1.5" marker-end="url(#u20-lq8b-arr-ink)"/><line x1="400" y1="40" x2="400" y2="132" stroke="currentColor" class="ac" stroke-width="2.5" marker-end="url(#u20-lq8b-arr-acf)"/><polyline points="412,40 412,52 400,52" fill="none" stroke="currentColor" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><text x="516" y="44" class="t">I</text><text x="408" y="130" class="t ac">V</text><text x="417" y="68" class="t sm">90°</text><text x="455" y="160" class="t mu" text-anchor="middle">capacitor: V lags I</text>
+</svg>

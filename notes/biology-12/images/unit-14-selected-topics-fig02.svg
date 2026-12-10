@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -12.84 604.8 239.68" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Why modern biotechnology makes biological warfare a continuing threat: genetic modification of pathogens can increase their virulence, their resistance to treatments and their ability to spread.">
+<title>Why modern biotechnology makes biological warfare a continuing threat: genetic modification of pathogens can increase their virulence, their resistance to treatments and their ability to spread.</title>
+<desc>Modern biotechnology leads to genetic modification of pathogens, which branches into three results: greater virulence, more resistance to treatments and greater ability to spread.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u14-cur-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="150" y="12" width="240" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270.0" y="36.5" class="t" text-anchor="middle">Modern biotechnology</text><line x1="270" y1="52" x2="270" y2="76" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-cur-a)"/><rect x="150" y="77" width="240" height="40" rx="8" fill="none" class="ac"  stroke-width="1.5"/><text x="270.0" y="101.5" class="t" text-anchor="middle">Genetic modification of pathogens</text><line x1="270" y1="117" x2="92" y2="152" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-cur-a)"/><line x1="270" y1="117" x2="270" y2="152" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-cur-a)"/><line x1="270" y1="117" x2="448" y2="152" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u14-cur-a)"/><rect x="12" y="153" width="160" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="92.0" y="172.0" class="t" text-anchor="middle">Greater virulence</text><text x="92.0" y="189.0" class="t sm" text-anchor="middle">more severe disease</text><rect x="190" y="153" width="160" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270.0" y="172.0" class="t" text-anchor="middle">More resistance</text><text x="270.0" y="189.0" class="t" text-anchor="middle">to treatments</text><rect x="368" y="153" width="160" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="448.0" y="172.0" class="t" text-anchor="middle">Greater ability</text><text x="448.0" y="189.0" class="t" text-anchor="middle">to spread</text>
+</svg>

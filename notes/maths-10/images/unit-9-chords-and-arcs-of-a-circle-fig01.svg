@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 9.1: the right bisectors of A B and B C meet at P . The circle with centre P and radius P A passes through A , B and C .">
+<title>Figure 9.1: the right bisectors of A B and B C meet at P . The circle with centre P and radius P A passes through A , B and C .</title>
+<desc>A circle through three points A, B and C on its circumference. The dashed right bisectors of AB and BC cross at the centre P, with right angle marks at the midpoints of the chords.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<circle cx="260" cy="125" r="100" fill="none" class="ac" stroke-width="2.5"/>
+<polygon points="169.4,167.3 350.6,167.3 268.7,25.4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="260" y1="25" x2="260" y2="233" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="173.4" y1="175" x2="353.5" y2="71" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<polyline points="260,158.3 251,158.3 251,167.3" fill="none" stroke="currentColor" stroke-width="1"/>
+<polyline points="301.9,100.8 297.4,93 305.2,88.5" fill="none" stroke="currentColor" stroke-width="1"/>
+<line x1="214.7" y1="162.3" x2="214.7" y2="172.3" stroke="currentColor" stroke-width="1.5"/>
+<line x1="305.3" y1="162.3" x2="305.3" y2="172.3" stroke="currentColor" stroke-width="1.5"/>
+<line x1="325.8" y1="134.3" x2="334.5" y2="129.3" stroke="currentColor" stroke-width="1.5"/>
+<line x1="284.9" y1="63.4" x2="293.5" y2="58.4" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="169.4" cy="167.3" r="3" class="ink"/>
+<circle cx="350.6" cy="167.3" r="3" class="ink"/>
+<circle cx="268.7" cy="25.4" r="3" class="ink"/>
+<circle cx="260" cy="125" r="3" class="acf"/>
+<text x="161" y="178.1" class="t" text-anchor="end">A</text>
+<text x="359" y="178.1" class="t" text-anchor="start">B</text>
+<text x="270" y="14.9" class="t" text-anchor="middle">C</text>
+<text x="256" y="116" class="t" text-anchor="end">P</text>
+
+</svg>

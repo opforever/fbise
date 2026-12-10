@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -19.2 537.6 358.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A simple pendulum: the bob of mass m swings through the angle \theta from the vertical, and the string has length l .">
+<title>A simple pendulum: the bob of mass m swings through the angle \theta from the vertical, and the string has length l .</title>
+<desc>Simple pendulum with its pivot O at the top, a dashed vertical line, the string of length l drawn in accent, the bob of mass m displaced by the angle theta from the vertical.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="240" y1="40" x2="240" y2="290" class="mu" stroke-width="1" stroke-dasharray="5 4"/><path d="M240 110 A70 70 0 0 1 269.6 103.5" class="mu" stroke-width="1" fill="none"/><text x="262" y="134" class="t" font-style="italic">θ</text><line x1="240" y1="40" x2="325.4" y2="223.1" class="ac" stroke-width="2.5"/><text x="302" y="150" class="t ac" font-style="italic">l</text><circle cx="240" cy="40" r="3" class="ink"/><text x="224" y="36" class="t">O</text><circle cx="333" cy="239.4" r="18" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="362" y="244" class="t" font-style="italic">m</text>
+</svg>

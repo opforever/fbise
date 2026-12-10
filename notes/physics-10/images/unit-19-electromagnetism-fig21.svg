@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -9 582.4 168" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The five coil positions marked on the graph. Vertical coil: e.m.f. zero. Horizontal coil: e.m.f. at its largest, in opposite directions in positions 2 and 4.">
+<title>The five coil positions marked on the graph. Vertical coil: e.m.f. zero. Horizontal coil: e.m.f. at its largest, in opposite directions in positions 2 and 4.</title>
+<desc>Five small end views of a coil between two poles: vertical, horizontal, vertical, horizontal, vertical, labelled 1 to 5.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u19-gpos-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p10u19-gpos-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p10u19-gpos-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><rect x="26" y="24" width="8" height="52" class="soft" stroke-width="1.5" stroke="currentColor"/><rect x="86" y="24" width="8" height="52" class="soft" stroke-width="1.5" stroke="currentColor"/><line x1="60" y1="30" x2="60" y2="70" class="ac" stroke-width="2.5"/><text x="60" y="102" class="t" text-anchor="middle">1</text><text x="60" y="120" class="t sm mu" text-anchor="middle">e.m.f. zero</text><rect x="126" y="24" width="8" height="52" class="soft" stroke-width="1.5" stroke="currentColor"/><rect x="186" y="24" width="8" height="52" class="soft" stroke-width="1.5" stroke="currentColor"/><line x1="140" y1="50" x2="180" y2="50" class="ac" stroke-width="2.5"/><text x="160" y="102" class="t" text-anchor="middle">2</text><text x="160" y="120" class="t sm mu" text-anchor="middle">e.m.f. maximum</text><rect x="226" y="24" width="8" height="52" class="soft" stroke-width="1.5" stroke="currentColor"/><rect x="286" y="24" width="8" height="52" class="soft" stroke-width="1.5" stroke="currentColor"/><line x1="260" y1="30" x2="260" y2="70" class="ac" stroke-width="2.5"/><text x="260" y="102" class="t" text-anchor="middle">3</text><text x="260" y="120" class="t sm mu" text-anchor="middle">e.m.f. zero</text><rect x="326" y="24" width="8" height="52" class="soft" stroke-width="1.5" stroke="currentColor"/><rect x="386" y="24" width="8" height="52" class="soft" stroke-width="1.5" stroke="currentColor"/><line x1="340" y1="50" x2="380" y2="50" class="ac" stroke-width="2.5"/><text x="360" y="102" class="t" text-anchor="middle">4</text><text x="360" y="120" class="t sm mu" text-anchor="middle">e.m.f. reversed</text><rect x="426" y="24" width="8" height="52" class="soft" stroke-width="1.5" stroke="currentColor"/><rect x="486" y="24" width="8" height="52" class="soft" stroke-width="1.5" stroke="currentColor"/><line x1="460" y1="30" x2="460" y2="70" class="ac" stroke-width="2.5"/><text x="460" y="102" class="t" text-anchor="middle">5</text><text x="460" y="120" class="t sm mu" text-anchor="middle">e.m.f. zero</text><text x="260" y="142" class="t sm mu" text-anchor="middle">positions of the coil during one turn (end view, field from left to right)</text>
+</svg>

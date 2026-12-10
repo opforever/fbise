@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -18 582.4 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A cubical box of side l holds N molecules. One molecule of mass m moves with velocity v ; its x -component v x 1 carries it towards face-1. Face-2 is the opposite face, a distance l away (book Fig. 16.1).">
+<title>A cubical box of side l holds N molecules. One molecule of mass m moves with velocity v ; its x -component v x 1 carries it towards face-1. Face-2 is the opposite face, a distance l away (book Fig. 16.1).</title>
+<desc>Perspective drawing of a cube of side l with x, y, z axes. The right face is labelled face-1 and the left face face-2. A molecule of mass m has a velocity arrow v and a dashed x-component arrow labelled v x1 pointing towards face-1.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="u16-der-p-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="u16-der-p-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs>
+<polygon points="320,95 395,40 395,210 320,265" class="soft" stroke="currentColor" stroke-width="1.5"/>
+<rect x="150" y="95" width="170" height="170" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<polyline points="150,95 225,40 395,40 320,95" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<polyline points="150,265 225,210 225,40" fill="none" class="mu" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="225" y1="210" x2="395" y2="210" class="mu" stroke-width="1" stroke-dasharray="5 4"/>
+<circle cx="195" cy="128" r="3.5" class="muf"/>
+<circle cx="290" cy="232" r="3.5" class="muf"/>
+<circle cx="182" cy="218" r="3.5" class="muf"/>
+<circle cx="262" cy="112" r="3.5" class="muf"/>
+<line x1="240" y1="175" x2="300" y2="131" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-der-p-a)"/>
+<line x1="240" y1="175" x2="306" y2="175" class="ac" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#u16-der-p-b)"/>
+<circle cx="240" cy="175" r="6" class="acf"/>
+<text x="306" y="127" class="t" font-style="italic">v</text>
+<text x="262" y="196" class="t ac" font-style="italic">v<tspan class="t sm" dy="4">x1</tspan></text>
+<text x="231" y="196" class="t" font-style="italic">m</text>
+<text x="231" y="285" class="t" font-style="italic">l</text>
+<line x1="408" y1="112" x2="366" y2="126" class="mu" stroke-width="1"/>
+<text x="412" y="112" class="t">Face-1</text>
+<text x="412" y="128" class="t sm mu">(right face)</text>
+<line x1="66" y1="118" x2="186" y2="146" class="mu" stroke-width="1"/>
+<text x="12" y="116" class="t">Face-2</text>
+<text x="12" y="132" class="t sm mu">(left face)</text>
+<line x1="70" y1="250" x2="118" y2="250" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-der-p-a)"/>
+<line x1="70" y1="250" x2="70" y2="202" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-der-p-a)"/>
+<line x1="70" y1="250" x2="44" y2="276" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-der-p-a)"/>
+<text x="124" y="255" class="t">x</text>
+<text x="66" y="195" class="t">y</text>
+<text x="30" y="290" class="t">z</text>
+
+</svg>

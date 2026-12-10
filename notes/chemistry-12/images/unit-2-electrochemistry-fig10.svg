@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -20.64 582.4 385.28" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Electrolysis of silver nitrate solution with silver electrodes: silver dissolves at the anode and the same amount is deposited on the cathode.">
+<title>Electrolysis of silver nitrate solution with silver electrodes: silver dissolves at the anode and the same amount is deposited on the cathode.</title>
+<desc>Electrolytic cell with two silver electrodes in silver nitrate solution. The silver anode dissolves as silver ions and silver is deposited on the cathode.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="s-avog-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="s-avog-arri" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><line x1="252" y1="22" x2="252" y2="58" stroke="currentColor" stroke-width="1.5"/><line x1="270" y1="30" x2="270" y2="50" stroke="currentColor" stroke-width="4"/><text x="238" y="30" class="t" text-anchor="middle">+</text><text x="284" y="30" class="t" text-anchor="middle">−</text><text x="261" y="76" class="t mu" text-anchor="middle">battery (d.c.)</text><path d="M252,40 L110,40 L110,96 M270,40 L410,40 L410,96" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="150" y1="28" x2="215" y2="28" stroke="currentColor" stroke-width="1.5" marker-end="url(#s-avog-arri)"/><line x1="305" y1="28" x2="370" y2="28" stroke="currentColor" stroke-width="1.5" marker-end="url(#s-avog-arri)"/><text x="182" y="20" class="t" text-anchor="middle">e⁻</text><text x="338" y="20" class="t" text-anchor="middle">e⁻</text><rect x="52" y="140" width="416" height="148" class="soft"/><path d="M50,110 L50,290 L470,290 L470,110" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="100" y="96" width="20" height="160" class="muf"/><rect x="400" y="96" width="20" height="160" class="muf"/><text x="20" y="92" class="t">Anode (+)</text><text x="500" y="92" class="t" text-anchor="end">Cathode (−)</text><line x1="215" y1="176" x2="150" y2="176" stroke="currentColor" stroke-width="1.5" marker-end="url(#s-avog-arri)"/><text x="222" y="181" class="t">NO₃⁻</text><line x1="305" y1="214" x2="370" y2="214" stroke="currentColor" stroke-width="1.5" marker-end="url(#s-avog-arri)"/><text x="298" y="219" class="t" text-anchor="end">Ag⁺</text><text x="150" y="132" class="t ac">Ag dissolves</text><text x="370" y="132" class="t ac" text-anchor="end">Ag deposits</text><text x="260" y="262" class="t mu" text-anchor="middle">AgNO₃(aq) (Ag⁺ and NO₃⁻ ions)</text><text x="260" y="280" class="t sm mu" text-anchor="middle">electrodes: silver (active)</text><text x="260" y="314" class="t" text-anchor="middle">Anode (+), oxidation: Ag → Ag⁺ + e⁻</text><text x="260" y="334" class="t" text-anchor="middle">Cathode (−), reduction: Ag⁺ + e⁻ → Ag</text>
+</svg>

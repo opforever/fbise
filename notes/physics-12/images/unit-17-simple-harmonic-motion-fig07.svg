@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -17.4 537.6 324.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Car suspension: the spring carries the load and absorbs the jolt from a bump; the shock absorber (a piston moving through oil) removes the energy so the body does not keep bouncing.">
+<title>Car suspension: the spring carries the load and absorbs the jolt from a bump; the shock absorber (a piston moving through oil) removes the energy so the body does not keep bouncing.</title>
+<desc>Car body supported on a wheel through a coil spring and a shock absorber side by side, above a road with a bump</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="s178-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="s178-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="120" y="28" width="240" height="50" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="240.0" y="58.0" class="t" text-anchor="middle">car body</text><polyline points="195.0,78.0 195.0,86.0 207.0,89.2 183.0,95.5 207.0,101.8 183.0,108.2 207.0,114.5 183.0,120.8 207.0,127.2 183.0,133.5 207.0,139.8 183.0,146.2 207.0,152.5 183.0,158.8 195.0,162.0 195.0,170.0" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="172.0" y="128.0" class="t" text-anchor="end">spring</text><rect x="270" y="118" width="30" height="52" class="soft ac" stroke-width="2.5"/><line x1="285.0" y1="78.0" x2="285.0" y2="138.0" stroke="currentColor" stroke-width="1.5"/><line x1="274.0" y1="138.0" x2="296.0" y2="138.0" stroke="currentColor" stroke-width="3"/><text x="310.0" y="136.0" class="t">shock absorber</text><text x="310.0" y="153.0" class="t sm mu">(piston in oil)</text><line x1="185.0" y1="170.0" x2="300.0" y2="170.0" stroke="currentColor" stroke-width="3"/><line x1="240.0" y1="170.0" x2="240.0" y2="208.0" stroke="currentColor" stroke-width="3"/><circle cx="240" cy="226" r="34" fill="none" stroke="currentColor" stroke-width="3.5"/><circle cx="240" cy="226" r="5" class="ink"/><text x="290.0" y="238.0" class="t">wheel</text><path d="M40,262 L330,262 Q350,262 362,250 Q375,238 388,250 Q400,262 420,262 L450,262" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="70.0" y="280.0" class="t sm mu">road</text><text x="375.0" y="282.0" class="t sm mu" text-anchor="middle">bump</text><line x1="100.0" y1="130.0" x2="100.0" y2="60.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#s178-k)" marker-start="url(#s178-k)"/><text x="92.0" y="100.0" class="t sm" text-anchor="end">bounce</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -11.4 537.6 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A positive particle entering a velocity selector. The electric force qE (down) and the magnetic force qvB (up) are opposite, and they cancel only when v=E/B , so the particle follows the straight path (accent).">
+<title>A positive particle entering a velocity selector. The electric force qE (down) and the magnetic force qvB (up) are opposite, and they cancel only when v=E/B , so the particle follows the straight path (accent).</title>
+<desc>Charged particle moving straight between two plates with an electric force downwards and a magnetic force upwards.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u12-x3-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u12-x3-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p11u12-x3-mu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><line x1="90" y1="50" x2="420" y2="50" stroke="currentColor" stroke-width="2.5"/><line x1="90" y1="170" x2="420" y2="170" stroke="currentColor" stroke-width="2.5"/><text x="70" y="56" class="t" text-anchor="end">+</text><text x="70" y="176" class="t" text-anchor="end">−</text><line x1="110" y1="60" x2="110" y2="92" class="mu" stroke-width="1.5" marker-end="url(#p11u12-x3-mu)"/><line x1="400" y1="60" x2="400" y2="92" class="mu" stroke-width="1.5" marker-end="url(#p11u12-x3-mu)"/><text x="122" y="82" class="t mu" text-anchor="start">E</text><line x1="166" y1="80" x2="174" y2="88" class="mu" stroke-width="1"/><line x1="166" y1="88" x2="174" y2="80" class="mu" stroke-width="1"/><line x1="166" y1="132" x2="174" y2="140" class="mu" stroke-width="1"/><line x1="166" y1="140" x2="174" y2="132" class="mu" stroke-width="1"/><line x1="206" y1="80" x2="214" y2="88" class="mu" stroke-width="1"/><line x1="206" y1="88" x2="214" y2="80" class="mu" stroke-width="1"/><line x1="206" y1="132" x2="214" y2="140" class="mu" stroke-width="1"/><line x1="206" y1="140" x2="214" y2="132" class="mu" stroke-width="1"/><line x1="286" y1="80" x2="294" y2="88" class="mu" stroke-width="1"/><line x1="286" y1="88" x2="294" y2="80" class="mu" stroke-width="1"/><line x1="286" y1="132" x2="294" y2="140" class="mu" stroke-width="1"/><line x1="286" y1="140" x2="294" y2="132" class="mu" stroke-width="1"/><line x1="326" y1="80" x2="334" y2="88" class="mu" stroke-width="1"/><line x1="326" y1="88" x2="334" y2="80" class="mu" stroke-width="1"/><line x1="326" y1="132" x2="334" y2="140" class="mu" stroke-width="1"/><line x1="326" y1="140" x2="334" y2="132" class="mu" stroke-width="1"/><text x="360" y="100" class="t mu" text-anchor="start">B</text><line x1="40" y1="110" x2="440" y2="110" class="ac" stroke-width="1.5" marker-end="url(#p11u12-x3-ac)"/><text x="40" y="102" class="t" text-anchor="start">v</text><circle cx="250" cy="110" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="250" y="114" class="t sm" text-anchor="middle">+</text><line x1="250" y1="121" x2="250" y2="156" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u12-x3-ink)"/><text x="260" y="152" class="t" text-anchor="start">qE</text><line x1="250" y1="99" x2="250" y2="64" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u12-x3-ink)"/><text x="260" y="76" class="t" text-anchor="start">qvB</text>
+</svg>

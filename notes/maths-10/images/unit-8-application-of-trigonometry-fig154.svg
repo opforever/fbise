@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15.6 537.6 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The higher observer O and the lower observer L , 45 ft apart on the same wall, and the pipe P on the other building at horizontal distance h (accent). Figures are sketches and not drawn to scale.">
+<title>The higher observer O and the lower observer L , 45 ft apart on the same wall, and the pipe P on the other building at horizontal distance h (accent). Figures are sketches and not drawn to scale.</title>
+<desc>Two observers on a wall sighting a pipe at depression angles 55 and 20 degrees</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="177.0" y1="40.0" x2="177.0" y2="174.1" stroke="currentColor" stroke-width="1.5"/><line x1="303.0" y1="40.0" x2="303.0" y2="220.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" class="mu"/><line x1="177.0" y1="40.0" x2="303.0" y2="40.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" class="mu"/><line x1="177.0" y1="174.1" x2="303.0" y2="174.1" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" class="mu"/><line x1="177.0" y1="40.0" x2="303.0" y2="220.0" stroke="currentColor" stroke-width="1.5" class="ac"/><line x1="177.0" y1="174.1" x2="303.0" y2="220.0" stroke="currentColor" stroke-width="1.5" class="ac"/><circle cx="303.0" cy="220.0" r="3" fill="currentColor"/><text class="t" x="169.0" y="44.0" text-anchor="end">O</text><text class="t" x="169.0" y="178.1" text-anchor="end">L</text><text class="t" x="311.0" y="234.0" text-anchor="start">P (pipe)</text><text class="t" x="169.0" y="111.1" text-anchor="end">45 ft</text><text class="t ac" x="313.0" y="130.0" text-anchor="start">h</text><path d="M217.0,40.0 A40,40 0 0 1 199.9,72.8" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="230.2" y="71.7" text-anchor="middle">55°</text><path d="M237.0,174.1 A60,60 0 0 1 233.4,194.6" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="257.7" y="192.4" text-anchor="middle">20°</text>
+</svg>

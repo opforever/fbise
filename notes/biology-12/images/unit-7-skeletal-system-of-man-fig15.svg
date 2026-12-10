@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -18.24 604.8 340.48" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bone mass through life (idealised curves). Bone mass rises during growth to a peak at 20 to 25 years, then falls in both sexes because resorption exceeds deposition. The greater the peak, the greater the tolerance for bone loss later; the heavier line is the lower peak.">
+<title>Bone mass through life (idealised curves). Bone mass rises during growth to a peak at 20 to 25 years, then falls in both sexes because resorption exceeds deposition. The greater the peak, the greater the tolerance for bone loss later; the heavier line is the lower peak.</title>
+<desc>Graph of bone mass against age: two curves rise to a peak at 20 to 25 years and then decline, one with a higher peak and one with a lower peak</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u07-osteo-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><line x1="70" y1="250" x2="505" y2="250" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u07-osteo-k)"/><line x1="70" y1="250" x2="70" y2="30" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u07-osteo-k)"/><text x="78" y="24" class="t" text-anchor="start">Bone mass</text><text x="500" y="242" class="t" text-anchor="end">Age</text><rect x="190" y="56" width="30" height="194" class="soft"/><text x="205" y="46" class="t" text-anchor="middle">Peak at 20 to 25 years</text><path d="M70,238 C100,150 150,84 205,76 C300,72 400,104 492,152" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M70,240 C100,186 150,136 205,128 C300,126 400,160 492,206" fill="none" class="ac" stroke="currentColor" stroke-width="2.5"/><text x="300" y="60" class="t" text-anchor="start">Greater peak bone mass</text><line x1="330" y1="66" x2="330" y2="86" class="mu" stroke-width="1"/><text x="250" y="196" class="t ac" text-anchor="start">Lower peak bone mass</text><line x1="330" y1="180" x2="330" y2="142" class="mu" stroke-width="1"/><line x1="232" y1="266" x2="490" y2="266" class="mu" stroke-width="1"/><line x1="232" y1="260" x2="232" y2="272" class="mu" stroke-width="1"/><line x1="490" y1="260" x2="490" y2="272" class="mu" stroke-width="1"/><text x="361" y="288" class="t" text-anchor="middle">Bone resorption exceeds bone deposition</text><line x1="70" y1="266" x2="190" y2="266" class="mu" stroke-width="1"/><line x1="70" y1="260" x2="70" y2="272" class="mu" stroke-width="1"/><line x1="190" y1="260" x2="190" y2="272" class="mu" stroke-width="1"/><text x="130" y="288" class="t" text-anchor="middle">Bone mass rises</text>
+</svg>

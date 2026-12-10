@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -18.6 604.8 347.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Boiling ranges from Table 22.1. The three fractions whose ranges lie below 150 °C (accent) have boiled by then; kerosene and the heavier fractions have not.">
+<title>Boiling ranges from Table 22.1. The three fractions whose ranges lie below 150 °C (accent) have boiled by then; kerosene and the heavier fractions have not.</title>
+<desc>Horizontal bars showing the boiling range of each petroleum fraction against temperature, with a dashed line at 150 degrees Celsius.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u22-x1-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="c11u22-x1-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><text x="130" y="45" class="t" text-anchor="end">LPG</text><rect x="140.0" y="34" width="11.0" height="14" class="acf"/><text x="130" y="71" class="t" text-anchor="end">Petrol</text><rect x="159.25" y="60" width="19.25" height="14" class="acf"/><text x="130" y="97" class="t" text-anchor="end">Naphtha</text><rect x="178.5" y="86" width="27.500000000000004" height="14" class="acf"/><text x="130" y="123" class="t" text-anchor="end">Kerosene</text><rect x="233.5" y="112" width="44.0" height="14" class="muf"/><text x="130" y="149" class="t" text-anchor="end">Diesel</text><rect x="288.5" y="138" width="38.5" height="14" class="muf"/><text x="130" y="175" class="t" text-anchor="end">Lubricating oil</text><rect x="332.5" y="164" width="82.5" height="14" class="muf"/><text x="130" y="201" class="t" text-anchor="end">Fuel oil</text><rect x="415.0" y="190" width="55.00000000000001" height="14" class="muf"/><text x="130" y="227" class="t" text-anchor="end">Bitumen</text><rect x="415.0" y="216" width="55.00000000000001" height="14" class="muf"/><text x="474.0" y="227" class="t sm mu" text-anchor="start">above 500</text><line x1="222.5" y1="26" x2="222.5" y2="248" class="mu" stroke-width="1" stroke-dasharray="4 3"/><text x="222.5" y="18" class="t sm" text-anchor="middle">150 °C</text><line x1="140" y1="252" x2="470.0" y2="252" stroke="currentColor" stroke-width="1.5"/><line x1="140.0" y1="252" x2="140.0" y2="257" stroke="currentColor" stroke-width="1"/><text x="140.0" y="272" class="t sm" text-anchor="middle">0</text><line x1="195.0" y1="252" x2="195.0" y2="257" stroke="currentColor" stroke-width="1"/><text x="195.0" y="272" class="t sm" text-anchor="middle">100</text><line x1="250.0" y1="252" x2="250.0" y2="257" stroke="currentColor" stroke-width="1"/><text x="250.0" y="272" class="t sm" text-anchor="middle">200</text><line x1="305.0" y1="252" x2="305.0" y2="257" stroke="currentColor" stroke-width="1"/><text x="305.0" y="272" class="t sm" text-anchor="middle">300</text><line x1="360.0" y1="252" x2="360.0" y2="257" stroke="currentColor" stroke-width="1"/><text x="360.0" y="272" class="t sm" text-anchor="middle">400</text><line x1="415.0" y1="252" x2="415.0" y2="257" stroke="currentColor" stroke-width="1"/><text x="415.0" y="272" class="t sm" text-anchor="middle">500</text><line x1="470.0" y1="252" x2="470.0" y2="257" stroke="currentColor" stroke-width="1"/><text x="470.0" y="272" class="t sm" text-anchor="middle">600</text><text x="305.0" y="290" class="t sm mu" text-anchor="middle">boiling point range (°C)</text>
+</svg>

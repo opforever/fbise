@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -20.64 560 385.28" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Chain of events by which ocean acidification damages a coral reef.">
+<title>Chain of events by which ocean acidification damages a coral reef.</title>
+<desc>Flow chart of five boxes: burning fossil fuels raises CO2, the ocean absorbs it, CO2 forms carbonic acid and lowers pH, coral skeletons are harder to build (highlighted), the reef weakens and erodes, and the reef ecosystem declines.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u15-coral-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="40" y="10" width="420" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="250" y="30" class="t" text-anchor="middle">Burning fossil fuels and deforestation raise CO₂</text><text x="250" y="48" class="t sm mu" text-anchor="middle">Part of the extra CO₂ is absorbed by the ocean</text><line x1="250" y1="58" x2="250" y2="78" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u15-coral-arr)"/><rect x="40" y="78" width="420" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="250" y="98" class="t" text-anchor="middle">CO₂ combines with seawater to form carbonic acid</text><text x="250" y="116" class="t sm mu" text-anchor="middle">The pH of seawater falls; warmer water speeds this</text><line x1="250" y1="126" x2="250" y2="146" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u15-coral-arr)"/><rect x="40" y="146" width="420" height="48" rx="8" fill="none" class="ac" stroke-width="2.5"/><text x="250" y="166" class="t" text-anchor="middle">Calcium carbonate skeletons are harder to build</text><text x="250" y="184" class="t sm mu" text-anchor="middle">Corals and shellfish cannot maintain strong skeletons</text><line x1="250" y1="194" x2="250" y2="214" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u15-coral-arr)"/><rect x="40" y="214" width="420" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="250" y="234" class="t" text-anchor="middle">Reef structure weakens and erodes</text><text x="250" y="252" class="t sm mu" text-anchor="middle">More vulnerable to predation and disease</text><line x1="250" y1="262" x2="250" y2="282" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u15-coral-arr)"/><rect x="40" y="282" width="420" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="250" y="302" class="t" text-anchor="middle">Erosion outpaces rebuilding: reef habitat is lost</text><text x="250" y="320" class="t sm mu" text-anchor="middle">Food webs and the biodiversity they support decline</text>
+</svg>

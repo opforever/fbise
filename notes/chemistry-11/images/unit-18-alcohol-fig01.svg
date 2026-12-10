@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -11.4 582.4 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lucas test: the time for the oily layer to appear rises from tertiary to secondary to primary alcohols.">
+<title>Lucas test: the time for the oily layer to appear rises from tertiary to secondary to primary alcohols.</title>
+<desc>A time arrow with three points: tertiary alcohol turbid at once, secondary alcohol in 5 to 10 minutes, primary alcohol only on heating.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u18-xl" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="currentColor"/></marker></defs>
+<path d="M30 100 L500 100" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u18-xl)"/>
+<circle cx="110" cy="100" r="5" class="acf"/><circle cx="290" cy="100" r="5" class="acf"/><circle cx="440" cy="100" r="5" class="acf"/>
+<text class="t" x="110" y="76" text-anchor="middle">tertiary</text><text class="t sm mu" x="110" y="128" text-anchor="middle">turbid at once</text>
+<text class="t" x="290" y="76" text-anchor="middle">secondary</text><text class="t sm mu" x="290" y="128" text-anchor="middle">turbid in 5 to 10 min</text>
+<text class="t" x="440" y="76" text-anchor="middle">primary</text><text class="t sm mu" x="440" y="128" text-anchor="middle">turbid on heating</text>
+<text class="t sm mu" x="30" y="170">time taken for the oily layer of alkyl chloride to appear</text>
+
+</svg>

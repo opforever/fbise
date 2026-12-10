@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -2.64 560 273.28" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Solubility equilibrium: in a saturated solution, dissolving and precipitation go on at the same rate.">
+<title>Solubility equilibrium: in a saturated solution, dissolving and precipitation go on at the same rate.</title>
+<desc>Beaker with solid CaF2 at the bottom and Ca2+ and F- ions in the solution above; an up arrow shows dissolving and a down arrow shows precipitation.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="u3-ksp-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs>
+<path d="M31,56 L229,56 L229,200 Q229,211 218,211 L42,211 Q31,211 31,200 Z" class="soft"/>
+<path d="M30,26 L30,200 Q30,212 42,212 L218,212 Q230,212 230,200 L230,26" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<path d="M34,210 Q130,158 226,210 Z" class="muf"/>
+<line x1="130" y1="200" x2="130" y2="226" class="mu" stroke-width="1"/>
+<text x="130" y="242" text-anchor="middle" class="t">undissolved CaF₂(s)</text>
+<text x="50" y="88" class="t">Ca²⁺</text>
+<text x="112" y="80" class="t">F⁻</text>
+<text x="172" y="92" class="t">F⁻</text>
+<text x="62" y="130" class="t">F⁻</text>
+<text x="150" y="124" class="t">Ca²⁺</text>
+<text x="196" y="140" class="t">F⁻</text>
+<line x1="58" y1="182" x2="58" y2="152" class="ac" stroke-width="1.5" marker-end="url(#u3-ksp-arr)"/>
+<line x1="202" y1="152" x2="202" y2="182" class="ac" stroke-width="1.5" marker-end="url(#u3-ksp-arr)"/>
+<text x="250" y="70" class="t">Saturated solution in contact</text>
+<text x="250" y="88" class="t">with undissolved solid</text>
+<text x="66" y="164" class="t sm ac">dissolving</text>
+<text x="194" y="176" class="t sm ac" text-anchor="end">precipitating</text>
+<text x="250" y="124" class="t sm mu">at equilibrium the two rates are equal</text>
+<text x="250" y="186" class="t">CaF₂(s) ⇌ Ca²⁺ + 2F⁻</text>
+<text x="250" y="210" class="t">K<tspan font-size="11" dy="3">sp</tspan><tspan dy="-3"> = [Ca²⁺][F⁻]²</tspan></text>
+
+</svg>

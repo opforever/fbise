@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Energy cycle for the solution of \ce{SrF2(s)} , in the form of Figure 6.6: the reverse lattice enthalpy plus the hydration enthalpy equals the enthalpy of solution.">
+<title>Energy cycle for the solution of \ce{SrF2(s)} , in the form of Figure 6.6: the reverse lattice enthalpy plus the hydration enthalpy equals the enthalpy of solution.</title>
+<desc>Energy cycle with solid SrF2 at bottom left, gaseous Sr2+ and 2F- ions at the top and aqueous ions at bottom right. Arrows: reverse lattice +2492 kJ per mole up, hydration -2492 kJ per mole down, solution 0.0 kJ per mole across.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs>
+<marker id="c11u06-long-q2-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker>
+<marker id="c11u06-long-q2-acc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="acf" d="M0,0 L10,5 L0,10 z"/></marker>
+</defs>
+<line x1="30" y1="40" x2="330" y2="40" stroke="currentColor" stroke-width="1.5"/>
+<text class="t" x="30" y="28">Sr²⁺(g) + 2F⁻(g)</text>
+<line x1="30" y1="200" x2="150" y2="200" stroke="currentColor" stroke-width="1.5"/>
+<text class="t" x="30" y="188">SrF₂(s)</text>
+<line x1="350" y1="200" x2="500" y2="200" stroke="currentColor" stroke-width="1.5"/>
+<text class="t" x="350" y="222">Sr²⁺(aq) + 2F⁻(aq)</text>
+<line x1="80" y1="196" x2="80" y2="46" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u06-long-q2-ink)"/>
+<text class="t" x="92" y="112">ΔH reverse lattice</text>
+<text class="t" x="92" y="128">= +2492 kJ mol⁻¹</text>
+<line x1="380" y1="46" x2="380" y2="194" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u06-long-q2-ink)"/>
+<text class="t" x="392" y="112">ΔH hydration</text>
+<text class="t" x="392" y="128">= −2492 kJ mol⁻¹</text>
+<line class="ac" x1="165" y1="200" x2="335" y2="200" stroke-width="1.5" marker-end="url(#c11u06-long-q2-acc)"/>
+<text class="t" x="250" y="188" text-anchor="middle">ΔH solution = 0.0 kJ mol⁻¹</text>
+
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -18 627.2 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The colour wheel. The colour seen is the one opposite (complementary to) the colour absorbed.">
+<title>The colour wheel. The colour seen is the one opposite (complementary to) the colour absorbed.</title>
+<desc>A colour wheel with twelve colours; arrows join each colour to the complementary colour opposite it.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u6-wheel-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="u6-wheel-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><path d="M280,150 L256.2,61.1 A92,92 0 0 1 303.8,61.1 Z" stroke="currentColor" stroke-width="1" fill="none"/><text x="280.0" y="48.0" class="t" text-anchor="middle">violet</text><path d="M280,150 L303.8,61.1 A92,92 0 0 1 345.1,84.9 Z" stroke="currentColor" stroke-width="1" fill="none"/><text x="331.0" y="65.7" class="t" text-anchor="start">blue-violet</text><path d="M280,150 L345.1,84.9 A92,92 0 0 1 368.9,126.2 Z" stroke="currentColor" stroke-width="1" fill="none"/><text x="368.3" y="103.0" class="t" text-anchor="start">blue</text><path d="M280,150 L368.9,126.2 A92,92 0 0 1 368.9,173.8 Z" stroke="currentColor" stroke-width="1" fill="none"/><text x="382.0" y="154.0" class="t" text-anchor="start">blue-green</text><path d="M280,150 L368.9,173.8 A92,92 0 0 1 345.1,215.1 Z" stroke="currentColor" stroke-width="1" fill="none"/><text x="368.3" y="205.0" class="t" text-anchor="start">green</text><path d="M280,150 L345.1,215.1 A92,92 0 0 1 303.8,238.9 Z" stroke="currentColor" stroke-width="1" fill="none"/><text x="331.0" y="242.3" class="t" text-anchor="start">yellow-green</text><path d="M280,150 L303.8,238.9 A92,92 0 0 1 256.2,238.9 Z" stroke="currentColor" stroke-width="1" fill="none"/><text x="280.0" y="262.0" class="t" text-anchor="middle">yellow</text><path d="M280,150 L256.2,238.9 A92,92 0 0 1 214.9,215.1 Z" stroke="currentColor" stroke-width="1" fill="none"/><text x="229.0" y="242.3" class="t" text-anchor="end">yellow-orange</text><path d="M280,150 L214.9,215.1 A92,92 0 0 1 191.1,173.8 Z" stroke="currentColor" stroke-width="1" fill="none"/><text x="191.7" y="205.0" class="t" text-anchor="end">orange</text><path d="M280,150 L191.1,173.8 A92,92 0 0 1 191.1,126.2 Z" stroke="currentColor" stroke-width="1" fill="none"/><text x="178.0" y="154.0" class="t" text-anchor="end">red-orange</text><path d="M280,150 L191.1,126.2 A92,92 0 0 1 214.9,84.9 Z" stroke="currentColor" stroke-width="1" fill="none"/><text x="191.7" y="103.0" class="t" text-anchor="end">red</text><path d="M280,150 L214.9,84.9 A92,92 0 0 1 256.2,61.1 Z" stroke="currentColor" stroke-width="1" fill="none"/><text x="229.0" y="65.7" class="t" text-anchor="end">red-violet</text><line x1="347.5" y1="189.0" x2="212.5" y2="111.0" stroke="currentColor" stroke-width="1.5" class="ac" marker-end="url(#u6-wheel-b)" marker-start="url(#u6-wheel-b)"/><line x1="347.5" y1="111.0" x2="212.5" y2="189.0" stroke="currentColor" stroke-width="1.5" class="ac" marker-end="url(#u6-wheel-b)" marker-start="url(#u6-wheel-b)"/><line x1="319.0" y1="217.5" x2="241.0" y2="82.5" stroke="currentColor" stroke-width="1.5" class="ac" marker-end="url(#u6-wheel-b)" marker-start="url(#u6-wheel-b)"/>
+</svg>

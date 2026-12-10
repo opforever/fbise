@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -12 604.8 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rubbing a glass rod with silk. Electrons pass from the glass to the silk, so the rod becomes positive and the cloth becomes equally negative.">
+<title>Rubbing a glass rod with silk. Electrons pass from the glass to the silk, so the rod becomes positive and the cloth becomes equally negative.</title>
+<desc>Before rubbing, a glass rod and a silk cloth each show equal numbers of plus and minus signs. After rubbing the rod shows plus signs and the cloth shows minus signs, with an arrow for electrons moving from glass to silk.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u15-gs-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ac"/></marker><marker id="p10u15-gs-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="120.0" y="18.0" class="t" text-anchor="middle">before rubbing</text><rect x="40.0" y="30.0" width="160.0" height="18.0" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="62.0" y="43.0" class="t sm mu" text-anchor="middle">+ −</text><text x="100.0" y="43.0" class="t sm mu" text-anchor="middle">+ −</text><text x="138.0" y="43.0" class="t sm mu" text-anchor="middle">+ −</text><text x="176.0" y="43.0" class="t sm mu" text-anchor="middle">+ −</text><text x="120.0" y="66.0" class="t sm" text-anchor="middle">glass rod: neutral</text><rect x="40.0" y="104.0" width="160.0" height="30.0" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="62.0" y="124.0" class="t sm mu" text-anchor="middle">+ −</text><text x="100.0" y="124.0" class="t sm mu" text-anchor="middle">+ −</text><text x="138.0" y="124.0" class="t sm mu" text-anchor="middle">+ −</text><text x="176.0" y="124.0" class="t sm mu" text-anchor="middle">+ −</text><text x="120.0" y="152.0" class="t sm" text-anchor="middle">silk cloth: neutral</text><line x1="228.0" y1="88.0" x2="292.0" y2="88.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u15-gs-k)"/><text x="260.0" y="76.0" class="t sm" text-anchor="middle">rub</text><text x="420.0" y="18.0" class="t" text-anchor="middle">after rubbing</text><rect x="340.0" y="30.0" width="160.0" height="18.0" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="358.0" y="43.0" class="t" text-anchor="middle">+</text><text x="396.0" y="43.0" class="t" text-anchor="middle">+</text><text x="434.0" y="43.0" class="t" text-anchor="middle">+</text><text x="472.0" y="43.0" class="t" text-anchor="middle">+</text><text x="420.0" y="66.0" class="t sm" text-anchor="middle">glass rod: positive</text><line x1="420.0" y1="74.0" x2="420.0" y2="100.0" class="ac" stroke-width="1.5" marker-end="url(#p10u15-gs-a)"/><rect x="340.0" y="104.0" width="160.0" height="30.0" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="358.0" y="123.0" class="t" text-anchor="middle">−</text><text x="396.0" y="123.0" class="t" text-anchor="middle">−</text><text x="434.0" y="123.0" class="t" text-anchor="middle">−</text><text x="472.0" y="123.0" class="t" text-anchor="middle">−</text><text x="420.0" y="152.0" class="t sm" text-anchor="middle">silk cloth: negative</text><text x="420.0" y="184.0" class="t sm ac" text-anchor="middle">electrons moved from the glass to the silk</text>
+</svg>

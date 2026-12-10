@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -18 582.4 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A cell carries out all seven properties of life, so a cell is the smallest unit that is alive.">
+<title>A cell carries out all seven properties of life, so a cell is the smallest unit that is alive.</title>
+<desc>A cell in the centre with seven labels around it: movement, respiration, homeostasis, growth, reproduction, excretion and nutrition.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="260" cy="150" r="44" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="260" cy="144" r="13" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="180" class="t" text-anchor="middle">cell</text><line x1="260" y1="106" x2="260" y2="56.9" class="mu" stroke-width="1"/><text x="260" y="50.9" class="t" text-anchor="middle">Movement</text><line x1="294.2" y1="122.3" x2="336.2" y2="91.4" class="mu" stroke-width="1"/><text x="342.2" y="95.4" class="t">Respiration</text><line x1="302.9" y1="159.9" x2="355.5" y2="170.9" class="mu" stroke-width="1"/><text x="361.5" y="174.9" class="t">Homeostasis</text><line x1="279.3" y1="189.5" x2="303" y2="233.7" class="mu" stroke-width="1"/><text x="309" y="237.7" class="t">Growth</text><line x1="240.7" y1="189.5" x2="217" y2="233.7" class="mu" stroke-width="1"/><text x="211" y="237.7" class="t" text-anchor="end">Reproduction</text><line x1="217.1" y1="159.9" x2="164.5" y2="170.9" class="mu" stroke-width="1"/><text x="158.5" y="174.9" class="t" text-anchor="end">Excretion</text><line x1="225.8" y1="122.3" x2="183.8" y2="91.4" class="mu" stroke-width="1"/><text x="177.8" y="95.4" class="t" text-anchor="end">Nutrition</text>
+</svg>

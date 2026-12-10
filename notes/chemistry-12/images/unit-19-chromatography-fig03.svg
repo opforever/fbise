@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -19.2 604.8 358.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fig 19.3: R f calculations. The solvent front is 10 cm above the baseline; the blue, purple and red spots are 8 , 6 and 2 cm above it.">
+<title>Fig 19.3: R f calculations. The solvent front is 10 cm above the baseline; the blue, purple and red spots are 8 , 6 and 2 cm above it.</title>
+<desc>A paper chromatogram with a baseline at the bottom and a solvent front 10 cm above it. Three spots, blue at 8 cm, purple at 6 cm and red at 2 cm, with arrows showing each distance and the Rf values 0.80, 0.60 and 0.20.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="u19-rf-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<rect x="200" y="16" width="100" height="290" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="200" y1="40" x2="300" y2="40" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 4"/>
+<line x1="200" y1="280" x2="300" y2="280" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3"/>
+<circle cx="250" cy="88" r="8" class="ink"/>
+<circle cx="250" cy="136" r="8" fill="none" stroke="currentColor" stroke-width="2.5"/>
+<circle cx="250" cy="232" r="8" class="acf"/>
+<line x1="44" y1="40" x2="200" y2="40" class="mu" stroke-width="1" stroke-dasharray="2 3"/>
+<line x1="78" y1="88" x2="241" y2="88" class="mu" stroke-width="1" stroke-dasharray="2 3"/>
+<line x1="112" y1="136" x2="241" y2="136" class="mu" stroke-width="1" stroke-dasharray="2 3"/>
+<line x1="146" y1="232" x2="241" y2="232" class="mu" stroke-width="1" stroke-dasharray="2 3"/>
+<line x1="44" y1="280" x2="200" y2="280" class="mu" stroke-width="1" stroke-dasharray="2 3"/>
+<line x1="50" y1="279" x2="50" y2="41" stroke="currentColor" stroke-width="1" marker-start="url(#u19-rf-arr)" marker-end="url(#u19-rf-arr)"/>
+<line x1="84" y1="279" x2="84" y2="89" stroke="currentColor" stroke-width="1" marker-start="url(#u19-rf-arr)" marker-end="url(#u19-rf-arr)"/>
+<line x1="118" y1="279" x2="118" y2="137" stroke="currentColor" stroke-width="1" marker-start="url(#u19-rf-arr)" marker-end="url(#u19-rf-arr)"/>
+<line x1="152" y1="279" x2="152" y2="233" stroke="currentColor" stroke-width="1" marker-start="url(#u19-rf-arr)" marker-end="url(#u19-rf-arr)"/>
+<text x="46" y="164" class="t sm" text-anchor="end">10 cm</text>
+<text x="80" y="188" class="t sm" text-anchor="end">8 cm</text>
+<text x="114" y="212" class="t sm" text-anchor="end">6 cm</text>
+<text x="148" y="262" class="t sm" text-anchor="end">2 cm</text>
+<text x="310" y="44" class="t">solvent front</text>
+<text x="310" y="92" class="t">blue: R<tspan dy="3" font-size="11">f</tspan><tspan dy="-3"> = 8/10 = 0.80</tspan></text>
+<text x="310" y="140" class="t">purple: R<tspan dy="3" font-size="11">f</tspan><tspan dy="-3"> = 6/10 = 0.60</tspan></text>
+<text x="310" y="236" class="t">red: R<tspan dy="3" font-size="11">f</tspan><tspan dy="-3"> = 2/10 = 0.20</tspan></text>
+<text x="310" y="284" class="t">baseline (origin)</text>
+
+</svg>

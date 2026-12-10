@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -12.84 627.2 239.68" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The field between the plates speeds the proton up from u to v .">
+<title>The field between the plates speeds the proton up from u to v .</title>
+<desc>Two plates with holes 5.0 cm apart; a proton enters the left hole at 1.0 million m/s and leaves the right hole at 3.0 million m/s.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u19-prot-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="u19-prot-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker><marker id="u19-prot-d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="190" y="30" width="12" height="64" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="190" y="116" width="12" height="64" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="378" y="30" width="12" height="64" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="378" y="116" width="12" height="64" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="212" y="45" class="t sm" text-anchor="middle">+</text><text x="368" y="45" class="t sm" text-anchor="middle">−</text><text x="212" y="70" class="t sm" text-anchor="middle">+</text><text x="368" y="70" class="t sm" text-anchor="middle">−</text><text x="212" y="140" class="t sm" text-anchor="middle">+</text><text x="368" y="140" class="t sm" text-anchor="middle">−</text><text x="212" y="165" class="t sm" text-anchor="middle">+</text><text x="368" y="165" class="t sm" text-anchor="middle">−</text><line x1="30" y1="105" x2="188" y2="105" class="ac" stroke-width="1.5" marker-end="url(#u19-prot-a)"/><text x="30" y="95" class="t ac">u = 1.0×10⁶ m/s</text><circle cx="196" cy="105" r="6" class="acf"/><line x1="392" y1="105" x2="540" y2="105" class="ac" stroke-width="1.5" marker-end="url(#u19-prot-a)"/><text x="394" y="95" class="t ac">v = 3.0×10⁶ m/s</text><line x1="240" y1="120" x2="340" y2="120" class="mu" stroke-width="1" marker-end="url(#u19-prot-m)"/><text x="290" y="140" class="t" text-anchor="middle">E</text><text x="196" y="22" class="t sm" text-anchor="middle">hole</text><text x="384" y="22" class="t sm" text-anchor="middle">hole</text><line x1="202" y1="200" x2="378" y2="200" stroke="currentColor" stroke-width="1" marker-start="url(#u19-prot-d)" marker-end="url(#u19-prot-d)"/><text x="290.0" y="194" class="t" text-anchor="middle">d = 5.0 cm</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-34.8 -16.8 649.6 313.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.21: endomycorrhizae. Fungal hyphae enter the cortex cells of the host root and also extend into the soil, where they reach dead organic matter.">
+<title>Figure 7.21: endomycorrhizae. Fungal hyphae enter the cortex cells of the host root and also extend into the soil, where they reach dead organic matter.</title>
+<desc>Drawing of root cortex cells with fungal coils inside the cells and hyphae extending out into the soil among specks of dead organic matter.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u07-endo-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><g transform="translate(100,0)"><rect x="40" y="30" width="70" height="70" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="40" y="100" width="70" height="70" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="40" y="170" width="70" height="70" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="110" y="30" width="70" height="70" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="110" y="100" width="70" height="70" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="110" y="170" width="70" height="70" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="200" y1="20" x2="200" y2="250" class="mu" stroke-width="1"/><circle cx="75" cy="65" r="14" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M64,65 C70,59 80,71 86,65" fill="none" stroke="currentColor" stroke-width="1"/><path d="M89,65 L180,53" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="75" cy="135" r="14" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M64,135 C70,129 80,141 86,135" fill="none" stroke="currentColor" stroke-width="1"/><path d="M89,135 L180,135" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="75" cy="205" r="14" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M64,205 C70,199 80,211 86,205" fill="none" stroke="currentColor" stroke-width="1"/><path d="M89,205 L180,217" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M150,57 L168,51 L182,43 M168,51 L180,57" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M150,213 L168,219 L182,227 M168,219 L180,213" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M180,95 C200,92 230,110 260,100 C280,95 290,110 305,102" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M180,167 C210,175 240,160 270,172 C285,176 295,168 310,172" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M180,215 C205,222 235,210 262,222" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="225" cy="140" r="2.5" class="ink"/><circle cx="250" cy="195" r="2.5" class="ink"/><circle cx="285" cy="135" r="2.5" class="ink"/><circle cx="300" cy="205" r="2.5" class="ink"/><circle cx="235" cy="60" r="2.5" class="ink"/><circle cx="280" cy="70" r="2.5" class="ink"/><circle cx="215" cy="235" r="2.5" class="ink"/><circle cx="310" cy="150" r="2.5" class="ink"/></g><text x="124" y="62" class="t ac" text-anchor="end">Hyphae within</text><text x="124" y="76" class="t ac" text-anchor="end">host cortex cells</text><line x1="128" y1="66" x2="184" y2="66" class="mu" stroke-width="1"/><text x="440" y="100" class="t" text-anchor="start">Fungal hyphae</text><line x1="436" y1="97" x2="406" y2="101" class="mu" stroke-width="1"/><text x="440" y="215" class="t" text-anchor="start">Dead organic matter</text><text x="440" y="229" class="t" text-anchor="start">in the soil</text><line x1="436" y1="212" x2="403" y2="205" class="mu" stroke-width="1"/><text x="240" y="262" class="t sm" text-anchor="middle">Cortex cells of the host root</text>
+</svg>

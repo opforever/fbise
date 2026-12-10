@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.6 582.4 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Trophic levels of a food chain. Each higher level has less energy available and fewer organisms.">
+<title>Trophic levels of a food chain. Each higher level has less energy available and fewer organisms.</title>
+<desc>Five stacked boxes labelled T1 producer to T5 quaternary consumer with an arrow upwards showing decreasing energy.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u15-troph-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="20" y="6" width="60" height="38" rx="4" class="" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="50" y="30" class="t" text-anchor="middle">T5</text><rect x="96" y="6" width="230" height="38" rx="8" class="" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="108" y="22" class="t" text-anchor="start">Quaternary consumer</text><text x="108" y="37" class="t sm mu" text-anchor="start">(in some ecosystems)</text><rect x="20" y="54" width="60" height="38" rx="4" class="" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="50" y="78" class="t" text-anchor="middle">T4</text><rect x="96" y="54" width="230" height="38" rx="8" class="" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="108" y="70" class="t" text-anchor="start">Tertiary consumer</text><text x="108" y="85" class="t sm mu" text-anchor="start">carnivore on carnivores</text><rect x="20" y="102" width="60" height="38" rx="4" class="" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="50" y="126" class="t" text-anchor="middle">T3</text><rect x="96" y="102" width="230" height="38" rx="8" class="" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="108" y="118" class="t" text-anchor="start">Secondary consumer</text><text x="108" y="133" class="t sm mu" text-anchor="start">carnivore on herbivores</text><rect x="20" y="150" width="60" height="38" rx="4" class="" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="50" y="174" class="t" text-anchor="middle">T2</text><rect x="96" y="150" width="230" height="38" rx="8" class="" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="108" y="166" class="t" text-anchor="start">Primary consumer</text><text x="108" y="181" class="t sm mu" text-anchor="start">herbivore</text><rect x="20" y="198" width="60" height="38" rx="4" class="" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="50" y="222" class="t" text-anchor="middle">T1</text><rect x="96" y="198" width="230" height="38" rx="8" class="ac" fill="none" stroke-width="1.5"/><text x="108" y="214" class="t" text-anchor="start">Producer</text><text x="108" y="229" class="t sm mu" text-anchor="start">plant, alga, some bacteria</text><line x1="360" y1="236" x2="360" y2="24" class="mu" stroke-width="1.5" marker-end="url(#b11u15-troph-a)"/><text x="376" y="110" class="t sm mu" text-anchor="start">energy available</text><text x="376" y="126" class="t sm mu" text-anchor="start">decreases upwards</text><text x="376" y="170" class="t sm mu" text-anchor="start">fewer organisms</text><text x="376" y="186" class="t sm mu" text-anchor="start">at higher levels</text>
+</svg>

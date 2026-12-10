@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -12 627.2 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A polarimeter measures the angle \alpha through which a sample rotates the plane of polarized light.">
+<title>A polarimeter measures the angle \alpha through which a sample rotates the plane of polarized light.</title>
+<desc>Polarimeter: lamp, ordinary light, polarizer, plane-polarized light, sample tube, rotated plane at angle alpha, analyser, observer</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u7-pol-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker><marker id="u7-pol-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="u7-pol-c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><line x1="52.0" y1="100.0" x2="470.0" y2="100.0" class="mu" stroke-width="1" marker-end="url(#u7-pol-a)"/><circle cx="34" cy="100" r="14" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="34.0" y="136.0" class="t sm" text-anchor="middle">lamp</text><line x1="69.0" y1="100.0" x2="103.0" y2="100.0" stroke="currentColor" stroke-width="1.5"/><line x1="74.0" y1="88.0" x2="98.0" y2="112.0" stroke="currentColor" stroke-width="1.5"/><line x1="86.0" y1="83.0" x2="86.0" y2="117.0" stroke="currentColor" stroke-width="1.5"/><line x1="98.0" y1="88.0" x2="74.0" y2="112.0" stroke="currentColor" stroke-width="1.5"/><text x="84.0" y="54.0" class="t sm" text-anchor="middle">ordinary light</text><text x="86.0" y="136.0" class="t sm mu" text-anchor="middle">all planes</text><rect x="124" y="66" width="12" height="68" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="130.0" y="152.0" class="t sm" text-anchor="middle">polarizer</text><line x1="172.0" y1="78.0" x2="172.0" y2="122.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#u7-pol-c)" marker-start="url(#u7-pol-c)"/><text x="176.0" y="40.0" class="t sm" text-anchor="middle">plane-polarized</text><text x="176.0" y="54.0" class="t sm" text-anchor="middle">light</text><rect x="206" y="80" width="126" height="40" rx="12" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="269.0" y="142.0" class="t sm" text-anchor="middle">sample tube: solution of an</text><text x="269.0" y="156.0" class="t sm" text-anchor="middle">optically active compound</text><line x1="372.0" y1="74.0" x2="372.0" y2="126.0" class="mu" stroke-width="1" stroke-dasharray="3 3"/><line x1="359.0" y1="122.5" x2="385.0" y2="77.5" class="ac" stroke-width="1.5" marker-end="url(#u7-pol-b)" marker-start="url(#u7-pol-b)"/><path d="M372,80 A20,20 0 0 1 382,82.7" fill="none" class="ac" stroke-width="1.5"/><text x="384.0" y="72.0" class="t ac" text-anchor="start">α</text><text x="360.0" y="40.0" class="t sm" text-anchor="middle">plane rotated</text><text x="360.0" y="54.0" class="t sm" text-anchor="middle">by angle α</text><rect x="420" y="66" width="12" height="68" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="426.0" y="152.0" class="t sm" text-anchor="middle">analyser</text><text x="512.0" y="104.0" class="t sm" text-anchor="middle">observer</text><text x="280.0" y="190.0" class="t sm mu" text-anchor="middle">Clockwise rotation: dextrorotatory (+).  Anticlockwise rotation: levorotatory (−).</text>
+</svg>

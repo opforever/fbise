@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -10.56 537.6 197.12" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Wheel with centre O resting on the ground at B. The point A is on the ground 99 cm from B and 101 cm from O. The radius OB is perpendicular to the ground.">
+<title>Wheel with centre O resting on the ground at B. The point A is on the ground 99 cm from B and 101 cm from O. The radius OB is perpendicular to the ground.</title>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="116.6" cy="88.1" r="58.1" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="44" y1="146.1" x2="436" y2="146.1" stroke="currentColor" stroke-width="1.5"/><line x1="116.6" y1="88.1" x2="404.1" y2="146.1" stroke="currentColor" stroke-width="1.5"/><line x1="116.6" y1="88.1" x2="116.6" y2="146.1" stroke="currentColor" stroke-width="1.5"/><circle cx="116.6" cy="88.1" r="3" class="ink"/><polyline points="116.6,137.1 125.6,137.1 125.6,146.1" fill="none" stroke="currentColor" stroke-width="1"/><text x="114.9" y="82.7" class="t" text-anchor="middle">O</text><text x="116.6" y="162.6" class="t" text-anchor="middle">B</text><text x="404.1" y="162.6" class="t" text-anchor="middle">A</text><text x="260.3" y="163.6" class="t" text-anchor="middle">99 cm</text><text x="262.9" y="108.9" class="t" text-anchor="middle">101 cm</text><text x="126.6" y="121.6" class="t ac" text-anchor="start">r</text>
+</svg>

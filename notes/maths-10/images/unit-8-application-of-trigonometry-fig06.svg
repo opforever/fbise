@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.8 582.4 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="For sin θ = 5 3 in the second quadrant, the point on the terminal ray is ( − 4 , 3 ) at distance 5 from O. The reference angle is φ = 18 0 ∘ − θ .">
+<title>For sin θ = 5 3 in the second quadrant, the point on the terminal ray is ( − 4 , 3 ) at distance 5 from O. The reference angle is φ = 18 0 ∘ − θ .</title>
+<desc>Right triangle in the second quadrant with legs 4 and 3 and hypotenuse 5, point P at minus 4, 3.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="110" y1="150" x2="300" y2="150" stroke="currentColor" class="mu" stroke-width="1"/><line x1="240" y1="40" x2="240" y2="165" stroke="currentColor" class="mu" stroke-width="1"/><line x1="240" y1="150" x2="160" y2="90" stroke="currentColor" class="ac" stroke-width="1.5"/><line x1="160" y1="90" x2="160" y2="150" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/><path d="M170,150 L170,140 L160,140" fill="none" stroke="currentColor" class="mu" stroke-width="1"/><path d="M219.2,134.4 A26,26 0 0 0 214.0,150.0" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="152" y="84" class="t" text-anchor="end">P(−4, 3)</text><text x="214.0" y="108.0" class="t" text-anchor="middle">5</text><text x="200.0" y="168" class="t" text-anchor="middle">4</text><text x="152" y="124.0" class="t" text-anchor="end">3</text><text x="248" y="166" class="t" text-anchor="start">O</text><text x="300" y="144" class="t" text-anchor="end">x</text><text x="248" y="50" class="t" text-anchor="start">y</text><text x="196" y="141" class="t" text-anchor="middle">φ</text>
+</svg>

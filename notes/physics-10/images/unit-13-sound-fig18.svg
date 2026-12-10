@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15 537.6 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 13.4: Electric bell in an airtight bell jar, connected to a vacuum pump. The bell keeps working while the air is removed.">
+<title>Figure 13.4: Electric bell in an airtight bell jar, connected to a vacuum pump. The bell keeps working while the air is removed.</title>
+<desc>An electric bell hung inside a glass bell jar sealed by a cork, with a base plate connected to a vacuum pump.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M220 46 V14 H300" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M260 46 V24 H300" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="308" y="19" class="t sm" >to electric supply</text><rect x="200" y="46" width="80" height="16" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="20" y="58" class="t sm">cork</text><line x1="52" y1="54" x2="198" y2="54" class="mu" stroke-width="1"/><rect x="150" y="62" width="180" height="138" rx="14" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="20" y="128" class="t sm">bell jar</text><line x1="74" y1="124" x2="148" y2="124" class="mu" stroke-width="1"/><line x1="240" y1="62" x2="240" y2="140" stroke="currentColor" stroke-width="1.5"/><circle cx="240" cy="152" r="11" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="340" y="156" class="t sm">electric bell</text><line x1="254" y1="152" x2="336" y2="152" class="mu" stroke-width="1"/><rect x="120" y="200" width="240" height="12" fill="none" stroke="currentColor" stroke-width="2.5"/><line x1="360" y1="206" x2="430" y2="206" stroke="currentColor" stroke-width="1.5"/><rect x="430" y="190" width="36" height="32" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="446" y="240" class="t sm" text-anchor="middle">vacuum pump</text>
+</svg>

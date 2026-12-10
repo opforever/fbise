@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.76 582.4 275.52" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hydroponics and aeroponics compared: the plant is held above the roots in a support, with no soil in either method.">
+<title>Hydroponics and aeroponics compared: the plant is held above the roots in a support, with no soil in either method.</title>
+<desc>Two panels: in hydroponics the roots of the plant are submerged in a tank of nutrient-rich water; in aeroponics the roots hang in air inside a chamber and are sprayed with nutrient-rich mist.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="20" y="24" class="t">(a) Hydroponics</text><text x="290" y="24" class="t">(b) Aeroponics</text><line x1="40" y1="132" x2="220" y2="132" stroke="currentColor" stroke-width="2.5"/><circle cx="122" cy="86" r="9" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="138" cy="80" r="9" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="130" y1="94" x2="130" y2="124" stroke="currentColor" stroke-width="1.5"/><rect x="118" y="118" width="24" height="14" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="40" y="132" width="180" height="62" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="125.2" y1="132" x2="98" y2="176" class="mu" stroke-width="1.5"/><line x1="128.2" y1="132" x2="118" y2="176" class="mu" stroke-width="1.5"/><line x1="131.8" y1="132" x2="142" y2="176" class="mu" stroke-width="1.5"/><line x1="134.8" y1="132" x2="162" y2="176" class="mu" stroke-width="1.5"/><text x="130" y="216" class="t" text-anchor="middle">Roots submerged in</text><text x="130" y="233" class="t" text-anchor="middle">nutrient solution</text><line x1="300" y1="132" x2="480" y2="132" stroke="currentColor" stroke-width="2.5"/><circle cx="382" cy="86" r="9" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="398" cy="80" r="9" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="390" y1="94" x2="390" y2="124" stroke="currentColor" stroke-width="1.5"/><rect x="378" y="118" width="24" height="14" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="300" y="132" width="180" height="62" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="385.2" y1="132" x2="366.0" y2="176" class="mu" stroke-width="1.5"/><line x1="388.2" y1="132" x2="381.0" y2="176" class="mu" stroke-width="1.5"/><line x1="391.8" y1="132" x2="399.0" y2="176" class="mu" stroke-width="1.5"/><line x1="394.8" y1="132" x2="414.0" y2="176" class="mu" stroke-width="1.5"/><circle cx="330" cy="180" r="2" class="ink"/><circle cx="350" cy="170" r="2" class="ink"/><circle cx="432" cy="176" r="2" class="ink"/><circle cx="448" cy="165" r="2" class="ink"/><circle cx="415" cy="186" r="2" class="ink"/><circle cx="365" cy="186" r="2" class="ink"/><circle cx="312" cy="160" r="2" class="ink"/><circle cx="468" cy="185" r="2" class="ink"/><text x="390" y="216" class="t" text-anchor="middle">Roots hang in air, sprayed</text><text x="390" y="233" class="t" text-anchor="middle">with nutrient mist</text>
+</svg>

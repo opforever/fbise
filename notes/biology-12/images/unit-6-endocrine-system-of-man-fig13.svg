@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -14.4 604.8 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 6.5: Adrenal gland. The gland rests on the kidney. In section it has an outer capsule, a cortex and an inner medulla (accent).">
+<title>Figure 6.5: Adrenal gland. The gland rests on the kidney. In section it has an outer capsule, a cortex and an inner medulla (accent).</title>
+<desc>Left: a kidney with the adrenal gland sitting on its upper end. Right: a section of the adrenal gland showing the thin capsule outside, the cortex under it and the medulla in the centre, with blood vessels entering.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M120,48 C170,48 190,92 176,132 C172,150 152,152 150,168 C152,186 172,190 166,206 C150,226 92,226 82,172 C72,112 82,48 120,48 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M96,46 Q124,12 178,30 Q166,44 150,48 Q122,40 96,46 Z" class="acf"/><text x="84" y="24" class="t" text-anchor="end">Adrenal gland</text><line x1="90" y1="20" x2="112" y2="28" class="mu" stroke-width="1"/><text x="64" y="196" class="t" text-anchor="end">Kidney</text><line x1="70" y1="192" x2="84" y2="178" class="mu" stroke-width="1"/><ellipse cx="360" cy="120" rx="84" ry="72" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="360" cy="120" rx="80" ry="68" class="soft"/><ellipse cx="360" cy="120" rx="38" ry="30" class="acf"/><line x1="360" y1="48" x2="360" y2="88" stroke="currentColor" stroke-width="1.5"/><path d="M352,64 L360,72 L368,64" fill="none" stroke="currentColor" stroke-width="1"/><text x="454" y="60" class="t">Capsule</text><line x1="448" y1="56" x2="438" y2="76" class="mu" stroke-width="1"/><text x="454" y="110" class="t">Cortex</text><line x1="448" y1="106" x2="420" y2="106" class="mu" stroke-width="1"/><text x="454" y="150" class="t">Medulla</text><line x1="448" y1="146" x2="392" y2="134" class="mu" stroke-width="1"/><text x="454" y="24" class="t">Blood vessels</text><line x1="448" y1="20" x2="363" y2="52" class="mu" stroke-width="1"/>
+</svg>

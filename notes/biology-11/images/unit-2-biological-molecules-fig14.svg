@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -12.48 537.6 232.96" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 2.14: The carbonyl carbon (coloured) and the asymmetric carbons (dots) in the open-chain structure of glucose.">
+<title>Figure 2.14: The carbonyl carbon (coloured) and the asymmetric carbons (dots) in the open-chain structure of glucose.</title>
+<desc>Vertical open-chain glucose with a coloured dot on carbon 1 and dots on carbons 2 to 5.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u02-f214-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b11u02-f214-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="110" y1="44" x2="110" y2="168" stroke="currentColor" stroke-width="1.5"/><text x="110" y="38" class="t ac" text-anchor="middle">CHO</text><text x="110" y="184" class="t" text-anchor="middle">CH₂OH</text><line x1="92" y1="68" x2="128" y2="68" stroke="currentColor" stroke-width="1.5"/><text x="88" y="72" class="t" text-anchor="end">H</text><text x="132" y="72" class="t">OH</text><line x1="92" y1="96" x2="128" y2="96" stroke="currentColor" stroke-width="1.5"/><text x="88" y="100" class="t" text-anchor="end">HO</text><text x="132" y="100" class="t">H</text><line x1="92" y1="124" x2="128" y2="124" stroke="currentColor" stroke-width="1.5"/><text x="88" y="128" class="t" text-anchor="end">H</text><text x="132" y="128" class="t">OH</text><line x1="92" y1="152" x2="128" y2="152" stroke="currentColor" stroke-width="1.5"/><text x="88" y="156" class="t" text-anchor="end">H</text><text x="132" y="156" class="t">OH</text><text x="50" y="46" class="t sm mu" text-anchor="end">1</text><text x="50" y="72" class="t sm mu" text-anchor="end">2</text><text x="50" y="100" class="t sm mu" text-anchor="end">3</text><text x="50" y="128" class="t sm mu" text-anchor="end">4</text><text x="50" y="156" class="t sm mu" text-anchor="end">5</text><text x="50" y="184" class="t sm mu" text-anchor="end">6</text><circle cx="110" cy="44" r="3.5" class="acf"/><circle cx="110" cy="68" r="3.5" class="ink"/><circle cx="110" cy="96" r="3.5" class="ink"/><circle cx="110" cy="124" r="3.5" class="ink"/><circle cx="110" cy="152" r="3.5" class="ink"/><circle cx="250" cy="70" r="3.5" class="acf"/><text x="262" y="74" class="t">Carbonyl carbon (C1)</text><circle cx="250" cy="104" r="3.5" class="ink"/><text x="262" y="108" class="t">Asymmetric carbons</text><text x="262" y="125" class="t sm mu">(C2, C3, C4 and C5)</text><text x="250" y="168" class="t sm mu">C5 is the penultimate carbon</text>
+</svg>

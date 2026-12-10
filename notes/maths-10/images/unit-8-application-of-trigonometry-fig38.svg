@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -13.8 537.6 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="\beta=180^\circ-\theta (in accent): the reflection changes the sign of the x -coordinate, which is the cosine.">
+<title>\beta=180^\circ-\theta (in accent): the reflection changes the sign of the x -coordinate, which is the cosine.</title>
+<desc>Unit circle with a first quadrant angle of 87 degrees and its reflection in the y-axis</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="240" cy="115" r="90" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="130" y1="115" x2="350" y2="115" stroke="currentColor" stroke-width="1" class="mu"/><line x1="240" y1="11" x2="240" y2="219" stroke="currentColor" stroke-width="1" class="mu"/><text class="t sm mu" x="352" y="119">x</text><text class="t sm mu" x="244" y="8">y</text><line x1="240" y1="115" x2="244.7" y2="25.1" stroke="currentColor" stroke-width="1.5"/><line x1="244.7" y1="25.1" x2="244.7" y2="115" stroke="currentColor" stroke-width="1" class="mu" stroke-dasharray="4 3"/><line x1="240" y1="115" x2="235.3" y2="25.1" stroke="currentColor" stroke-width="2.5" class="ac"/><line x1="235.3" y1="25.1" x2="235.3" y2="115" stroke="currentColor" stroke-width="1" class="mu" stroke-dasharray="4 3"/><path d="M266,115 A26,26 0 0 0 241.4,89.0" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="274" y="109">87°</text><path d="M200,115 A40,40 0 0 1 237.9,75.1" fill="none" stroke="currentColor" stroke-width="1" class="ac"/><text class="t sm ac" x="194" y="107" text-anchor="end">β</text><text class="t" x="252.7" y="21.1">P</text><text class="t ac" x="227.3" y="21.1" text-anchor="end">P′</text><text class="t sm" x="234" y="131" text-anchor="end">O</text>
+</svg>

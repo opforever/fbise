@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15 537.6 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The base diagonal AC and the space diagonal AG ; \alpha=\angle CAG (accent) is the angle between them. Figures are sketches and not drawn to scale.">
+<title>The base diagonal AC and the space diagonal AG ; \alpha=\angle CAG (accent) is the angle between them. Figures are sketches and not drawn to scale.</title>
+<desc>Square prism 12 by 5 by 5 with the angle between the base diagonal AC and the space diagonal AG</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="53.3" y1="210.0" x2="53.3" y2="81.2" stroke="currentColor" stroke-width="1.5"/><line x1="117.7" y1="168.8" x2="117.7" y2="40.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" class="mu"/><line x1="362.3" y1="210.0" x2="362.3" y2="81.2" stroke="currentColor" stroke-width="1.5"/><line x1="426.7" y1="168.8" x2="426.7" y2="40.0" stroke="currentColor" stroke-width="1.5"/><line x1="53.3" y1="210.0" x2="362.3" y2="210.0" stroke="currentColor" stroke-width="1.5"/><line x1="53.3" y1="81.2" x2="362.3" y2="81.2" stroke="currentColor" stroke-width="1.5"/><line x1="117.7" y1="168.8" x2="426.7" y2="168.8" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" class="mu"/><line x1="117.7" y1="40.0" x2="426.7" y2="40.0" stroke="currentColor" stroke-width="1.5"/><line x1="53.3" y1="210.0" x2="117.7" y2="168.8" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" class="mu"/><line x1="53.3" y1="81.2" x2="117.7" y2="40.0" stroke="currentColor" stroke-width="1.5"/><line x1="362.3" y1="210.0" x2="426.7" y2="168.8" stroke="currentColor" stroke-width="1.5"/><line x1="362.3" y1="81.2" x2="426.7" y2="40.0" stroke="currentColor" stroke-width="1.5"/><text class="t" x="45.3" y="226.0" text-anchor="end">A</text><text class="t" x="370.3" y="226.0" text-anchor="start">B</text><text class="t" x="434.7" y="184.8" text-anchor="start">C</text><text class="t" x="45.3" y="75.2" text-anchor="end">E</text><text class="t" x="109.7" y="32.0" text-anchor="end">H</text><text class="t" x="434.7" y="32.0" text-anchor="start">G</text><text class="t" x="109.7" y="162.8" text-anchor="end">D</text><text class="t" x="372.3" y="97.2" text-anchor="start">F</text><line x1="53.3" y1="210.0" x2="426.7" y2="168.8" stroke="currentColor" stroke-width="1.5"/><line x1="53.3" y1="210.0" x2="426.7" y2="40.0" stroke="currentColor" stroke-width="2.5" class="ac"/><line x1="426.7" y1="168.8" x2="426.7" y2="40.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" class="mu"/><path d="M112.9,203.4 A60,60 0 0 0 107.9,185.1" fill="none" stroke="currentColor" stroke-width="1" class="ac"/><text class="t sm ac ac" x="132.3" y="192.2" text-anchor="middle">α</text><text class="t" x="207.8" y="228.0" text-anchor="middle">12 cm</text><text class="t" x="45.3" y="149.6" text-anchor="end">5 cm</text><text class="t" x="81.5" y="52.6" text-anchor="end">5 cm</text>
+</svg>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -16.5 582.4 308" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Each energy level can hold at most 2 electrons (spin up and spin down). In ordinary matter only the low levels are needed. When matter is squeezed to extreme density, the low levels are full, so extra electrons must go into high-energy states. These fast electrons resist compression: this is degeneracy pressure.">
+<title>Each energy level can hold at most 2 electrons (spin up and spin down). In ordinary matter only the low levels are needed. When matter is squeezed to extreme density, the low levels are full, so extra electrons must go into high-energy states. These fast electrons resist compression: this is degeneracy pressure.</title>
+<desc>Two energy-level ladders with an energy axis E. The left ladder, ordinary matter, has only the two lowest levels filled with an up and a down arrow each. The right ladder, degenerate matter, has all six levels filled with up and down arrow pairs.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="u16-lq6p-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<text x="72" y="24" class="t" font-weight="550">Ordinary matter</text>
+<text x="326" y="24" class="t" font-weight="550">Degenerate matter</text>
+<line x1="40" y1="228" x2="40" y2="44" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq6p-a)"/><text x="26" y="46" class="t">E</text><line x1="60" y1="214" x2="210" y2="214" class="mu" stroke-width="1.5"/><line x1="127" y1="212" x2="127" y2="196" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq6p-a)"/><line x1="139" y1="196" x2="139" y2="212" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq6p-a)"/><line x1="60" y1="184" x2="210" y2="184" class="mu" stroke-width="1.5"/><line x1="127" y1="182" x2="127" y2="166" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq6p-a)"/><line x1="139" y1="166" x2="139" y2="182" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq6p-a)"/><line x1="60" y1="154" x2="210" y2="154" class="mu" stroke-width="1.5"/><line x1="60" y1="124" x2="210" y2="124" class="mu" stroke-width="1.5"/><line x1="60" y1="94" x2="210" y2="94" class="mu" stroke-width="1.5"/><line x1="60" y1="64" x2="210" y2="64" class="mu" stroke-width="1.5"/><line x1="300" y1="228" x2="300" y2="44" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq6p-a)"/><text x="286" y="46" class="t">E</text><line x1="320" y1="214" x2="470" y2="214" class="mu" stroke-width="1.5"/><line x1="387" y1="212" x2="387" y2="196" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq6p-a)"/><line x1="399" y1="196" x2="399" y2="212" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq6p-a)"/><line x1="320" y1="184" x2="470" y2="184" class="mu" stroke-width="1.5"/><line x1="387" y1="182" x2="387" y2="166" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq6p-a)"/><line x1="399" y1="166" x2="399" y2="182" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq6p-a)"/><line x1="320" y1="154" x2="470" y2="154" class="mu" stroke-width="1.5"/><line x1="387" y1="152" x2="387" y2="136" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq6p-a)"/><line x1="399" y1="136" x2="399" y2="152" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq6p-a)"/><line x1="320" y1="124" x2="470" y2="124" class="mu" stroke-width="1.5"/><line x1="387" y1="122" x2="387" y2="106" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq6p-a)"/><line x1="399" y1="106" x2="399" y2="122" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq6p-a)"/><line x1="320" y1="94" x2="470" y2="94" class="mu" stroke-width="1.5"/><line x1="387" y1="92" x2="387" y2="76" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq6p-a)"/><line x1="399" y1="76" x2="399" y2="92" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq6p-a)"/><line x1="320" y1="64" x2="470" y2="64" class="mu" stroke-width="1.5"/><line x1="387" y1="62" x2="387" y2="46" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq6p-a)"/><line x1="399" y1="46" x2="399" y2="62" stroke="currentColor" stroke-width="1.5" marker-end="url(#u16-lq6p-a)"/>
+<text x="54" y="250" class="t sm mu">only low levels occupied</text>
+<text x="300" y="250" class="t sm mu">levels filled up to high energy</text>
+<text x="300" y="267" class="t sm mu">(electrons forced into high states)</text>
+<text x="222" y="140" class="t sm">2 per level</text>
+<text x="222" y="155" class="t sm">(spin up,</text>
+<text x="222" y="170" class="t sm">spin down)</text>
+
+</svg>

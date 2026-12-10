@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -12.9 604.8 240.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 23.4 (redrawn): (a) hydrogen lines from a laboratory source; (b) the same lines in the light from a distant galaxy. The pattern is the same, but every line has moved towards the red (longer wavelength) end.">
+<title>Figure 23.4 (redrawn): (a) hydrogen lines from a laboratory source; (b) the same lines in the light from a distant galaxy. The pattern is the same, but every line has moved towards the red (longer wavelength) end.</title>
+<desc>Two spectrum bands with four coloured lines each; in the lower band every line is shifted to the right, towards red</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="u23-rs-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="u23-rs-arm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs>
+<text x="8" y="44" class="t">(a) laboratory</text>
+<text x="8" y="60" class="t sm mu">hydrogen source</text>
+<text x="8" y="134" class="t">(b) distant galaxy</text>
+<text x="8" y="150" class="t sm mu">same pattern, shifted</text>
+<rect x="150" y="30" width="370" height="34" class="soft"/>
+<rect x="150" y="120" width="370" height="34" class="soft"/>
+<line x1="182.6" y1="32" x2="182.6" y2="62" class="ac" stroke-width="2.5"/>
+<line x1="205.0" y1="122" x2="205.0" y2="152" class="ac" stroke-width="2.5"/>
+<line x1="182.6" y1="67" x2="205.0" y2="116" class="mu" stroke-width="1" stroke-dasharray="3 3" marker-end="url(#u23-rs-arm)"/>
+<line x1="208.8" y1="32" x2="208.8" y2="62" class="ac" stroke-width="2.5"/>
+<line x1="232.4" y1="122" x2="232.4" y2="152" class="ac" stroke-width="2.5"/>
+<line x1="208.8" y1="67" x2="232.4" y2="116" class="mu" stroke-width="1" stroke-dasharray="3 3" marker-end="url(#u23-rs-arm)"/>
+<line x1="265.4" y1="32" x2="265.4" y2="62" class="ac" stroke-width="2.5"/>
+<line x1="291.8" y1="122" x2="291.8" y2="152" class="ac" stroke-width="2.5"/>
+<line x1="265.4" y1="67" x2="291.8" y2="116" class="mu" stroke-width="1" stroke-dasharray="3 3" marker-end="url(#u23-rs-arm)"/>
+<line x1="450.4" y1="32" x2="450.4" y2="62" class="ac" stroke-width="2.5"/>
+<line x1="486.0" y1="122" x2="486.0" y2="152" class="ac" stroke-width="2.5"/>
+<line x1="450.4" y1="67" x2="486.0" y2="116" class="mu" stroke-width="1" stroke-dasharray="3 3" marker-end="url(#u23-rs-arm)"/>
+<text x="450.4" y="24" class="t sm" text-anchor="middle">λ</text>
+<text x="486.0" y="168" class="t sm" text-anchor="middle">λ + Δλ</text>
+<text x="296" y="96" class="t sm">each line shifts towards red</text>
+<line x1="150" y1="185" x2="520" y2="185" stroke="currentColor" stroke-width="1" marker-end="url(#u23-rs-arr)"/>
+<text x="150" y="204" class="t sm">blue end</text>
+<text x="335" y="204" class="t sm" text-anchor="middle">wavelength increases</text>
+<text x="520" y="204" class="t sm" text-anchor="end">red end</text>
+
+</svg>

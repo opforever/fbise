@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -5.76 582.4 107.52" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 16.4: Circuit symbols. The DC symbol is a cell (long plate positive, short plate negative); the AC symbol is a circle with a wave.">
+<title>Figure 16.4: Circuit symbols. The DC symbol is a cell (long plate positive, short plate negative); the AC symbol is a circle with a wave.</title>
+<desc>Two circuit symbols: a cell for direct current and a circle containing a sine wave for alternating current.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="40" y1="40" x2="100" y2="40" stroke="currentColor" stroke-width="1.5"/><line x1="110" y1="26" x2="110" y2="54" stroke="currentColor" stroke-width="2.5"/><line x1="120" y1="32" x2="120" y2="48" stroke="currentColor" stroke-width="2.5"/><line x1="130" y1="40" x2="190" y2="40" stroke="currentColor" stroke-width="1.5"/><text x="104" y="22" class="t" text-anchor="middle">+</text><text x="136" y="26" class="t" text-anchor="middle">−</text><text x="115" y="80" class="t" text-anchor="middle">DC circuit symbol</text><line x1="290" y1="40" x2="336" y2="40" stroke="currentColor" stroke-width="1.5"/><circle cx="350" cy="40" r="14" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M342 40 C345 30 349 30 350 40 S355 50 358 40" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="364" y1="40" x2="410" y2="40" stroke="currentColor" stroke-width="1.5"/><text x="350" y="80" class="t" text-anchor="middle">AC circuit symbol</text>
+</svg>

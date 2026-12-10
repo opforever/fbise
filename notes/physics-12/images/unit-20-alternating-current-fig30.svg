@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -18.3 582.4 341.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Full-wave bridge rectifier: four diodes; AC input at A and B; load R across the other two corners.">
+<title>Full-wave bridge rectifier: four diodes; AC input at A and B; load R across the other two corners.</title>
+<desc>Four diodes arranged as a diamond with the AC source across the top and bottom corners and the load across the side corners</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="70" cy="150" r="17" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M61,150 c3,-10 6,-10 9,0 c3,10 6,10 9,0" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="70,133 70,40 250,40 250,70" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><polyline points="70,167 70,262 250,262 250,230" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><g transform="translate(250,70) rotate(45)"><path d="M0,0 H48.6 M64.6,0 H113.1" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M48.6,-8 L48.6,8 L64.6,0 Z" class="ink" stroke="currentColor" stroke-width="1" stroke-linejoin="round"/><path d="M64.6,-9 V9" fill="none" stroke="currentColor" stroke-width="2.5"/></g><g transform="translate(250,230) rotate(-45)"><path d="M0,0 H48.6 M64.6,0 H113.1" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M48.6,-8 L48.6,8 L64.6,0 Z" class="ink" stroke="currentColor" stroke-width="1" stroke-linejoin="round"/><path d="M64.6,-9 V9" fill="none" stroke="currentColor" stroke-width="2.5"/></g><g transform="translate(170,150) rotate(45)"><path d="M0,0 H48.6 M64.6,0 H113.1" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M48.6,-8 L48.6,8 L64.6,0 Z" class="ink" stroke="currentColor" stroke-width="1" stroke-linejoin="round"/><path d="M64.6,-9 V9" fill="none" stroke="currentColor" stroke-width="2.5"/></g><g transform="translate(170,150) rotate(-45)"><path d="M0,0 H48.6 M64.6,0 H113.1" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M48.6,-8 L48.6,8 L64.6,0 Z" class="ink" stroke="currentColor" stroke-width="1" stroke-linejoin="round"/><path d="M64.6,-9 V9" fill="none" stroke="currentColor" stroke-width="2.5"/></g><circle cx="250" cy="70" r="3" class="ink"/><circle cx="330" cy="150" r="3" class="ink"/><circle cx="250" cy="230" r="3" class="ink"/><circle cx="170" cy="150" r="3" class="ink"/><polyline points="330,150 440,150 440,160" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><g transform="translate(440,160) rotate(90)"><path d="M0,0 H39.5 l3,-7 l6,14 l6,-14 l6,14 l6,-14 l6,14 l3,-7 H115" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></g><polyline points="440,275 440,285 170,285 170,268" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M170,268 A6,6 0 0 1 170,256" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="170,256 170,150" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="262" y="66" class="t">A</text><text x="262" y="246" class="t">B</text><text x="302" y="100" class="t">D<tspan class="t sm" dy="4">1</tspan></text><text x="302" y="214" class="t">D<tspan class="t sm" dy="4">3</tspan></text><text x="196" y="214" class="t" text-anchor="end">D<tspan class="t sm" dy="4">2</tspan></text><text x="196" y="100" class="t" text-anchor="end">D<tspan class="t sm" dy="4">4</tspan></text><text x="456" y="214" class="t">load</text><text x="456" y="230" class="t">R</text>
+</svg>

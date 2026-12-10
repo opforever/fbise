@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -11.4 537.6 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="T is the top of the tower, F its foot and P the point on the ground. The angle of depression is measured down from the horizontal at T. Figures are sketches and not drawn to scale.">
+<title>T is the top of the tower, F its foot and P the point on the ground. The angle of depression is measured down from the horizontal at T. Figures are sketches and not drawn to scale.</title>
+<desc>Right triangle from a tower top with a 60 degree angle of depression to a point on the ground</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polygon points="205.0,36.0 205.0,154.0 275.0,154.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><polyline points="205.0,145.0 214.0,145.0 214.0,154.0" fill="none" stroke="currentColor" stroke-width="1"/><text class="t" x="197.0" y="30" text-anchor="end">T</text><text class="t" x="197.0" y="168" text-anchor="end">F</text><text class="t" x="283.0" y="168" text-anchor="start">P</text><text class="t" x="175.0" y="99" text-anchor="middle">20 m</text><text class="t" x="240.0" y="176" text-anchor="middle">d</text><line x1="205.0" y1="36.0" x2="291.0" y2="36.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" class="mu"/><path d="M239.0,36.0 A34,34 0 0 1 222.0,65.4" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="257.0" y="58.0" text-anchor="middle">60°</text>
+</svg>

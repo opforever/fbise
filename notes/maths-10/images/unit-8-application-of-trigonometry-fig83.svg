@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -11.4 537.6 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two sides and an angle opposite one of them (SSA).">
+<title>Two sides and an angle opposite one of them (SSA).</title>
+<desc>Triangle with b=20, c=14 and angle beta=70</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polygon points="324.2,150.0 281.7,40.0 155.8,150.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><text class="t" x="338.4" y="161.4" text-anchor="middle">A</text><text class="t" x="287.4" y="29.0" text-anchor="middle">B</text><text class="t" x="140.8" y="159.6" text-anchor="middle">C</text><text class="t ac" x="212.8" y="87.2" text-anchor="end">a</text><text class="t" x="240.0" y="169.0" text-anchor="middle">20</text><text class="t" x="311.4" y="95.8" text-anchor="start">14</text><path d="M316.3,129.5 A22,22 0 0 0 302.2,150.0" fill="none" stroke="currentColor" stroke-width="1" class="ac"/><text class="t sm ac" x="294.5" y="133.6" text-anchor="middle">α</text><path d="M265.2,54.5 A22,22 0 0 0 289.7,60.5" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="273.1" y="79.0" text-anchor="middle">70°</text><path d="M177.8,150.0 A22,22 0 0 0 172.3,135.5" fill="none" stroke="currentColor" stroke-width="1" class="ac"/><text class="t sm ac" x="189.5" y="141.4" text-anchor="middle">γ</text>
+</svg>

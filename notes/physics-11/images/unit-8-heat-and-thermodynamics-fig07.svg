@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.44 582.4 250.88" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 8.6: Work done on the system. The piston is pushed into the cylinder, the volume falls from V_1 to V_2 and W=-P\Delta V .">
+<title>Figure 8.6: Work done on the system. The piston is pushed into the cylinder, the volume falls from V_1 to V_2 and W=-P\Delta V .</title>
+<desc>Two cylinders showing a piston pushed inward so the volume decreases from V1 to V2</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u08-wb2-aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><text x="30" y="22" class="t">state 1 (initial)</text><rect x="30" y="80" width="100" height="120" class="soft" stroke-width="0"/><line x1="30" y1="50" x2="30" y2="200" stroke="currentColor" stroke-width="1.5"/><line x1="130" y1="50" x2="130" y2="200" stroke="currentColor" stroke-width="1.5"/><line x1="30" y1="200" x2="130" y2="200" stroke="currentColor" stroke-width="1.5"/><line x1="30" y1="80" x2="130" y2="80" stroke="currentColor" stroke-width="2.5"/><line x1="80.0" y1="42" x2="80.0" y2="80" stroke="currentColor" stroke-width="1.5"/><text x="80" y="160" class="t" text-anchor="middle">V₁</text><text x="210" y="22" class="t">state 2 (final)</text><rect x="210" y="130" width="100" height="70" class="soft" stroke-width="0"/><line x1="210" y1="50" x2="210" y2="200" stroke="currentColor" stroke-width="1.5"/><line x1="310" y1="50" x2="310" y2="200" stroke="currentColor" stroke-width="1.5"/><line x1="210" y1="200" x2="310" y2="200" stroke="currentColor" stroke-width="1.5"/><line x1="210" y1="130" x2="310" y2="130" stroke="currentColor" stroke-width="2.5"/><line x1="260.0" y1="42" x2="260.0" y2="130" stroke="currentColor" stroke-width="1.5"/><text x="260" y="176" class="t" text-anchor="middle">V₂</text><line x1="260" y1="62" x2="260" y2="118" class="ac" stroke-width="1.5" marker-end="url(#p11u08-wb2-aa)"/><text x="272" y="46" class="t ac">piston pushed in</text><text x="335" y="100" class="t">work is done on the system</text><text x="335" y="126" class="t ac">W = −PΔV</text>
+</svg>

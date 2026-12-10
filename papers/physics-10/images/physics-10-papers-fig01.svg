@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 18.6 (a): a forward-biased diode. Positive terminal to the p-side, negative terminal to the n-side; the depletion region is narrow.">
+<title>Figure 18.6 (a): a forward-biased diode. Positive terminal to the p-side, negative terminal to the n-side; the depletion region is narrow.</title>
+<desc>A p-n block with the battery positive terminal joined to the p side. Holes move right and electrons move left towards a narrow depletion region.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u18-ppM2-f186a-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="120" y="44" width="280" height="72" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="251" y1="44" x2="251" y2="116" class="ac" stroke-width="1" stroke-dasharray="4 4"/><line x1="269" y1="44" x2="269" y2="116" class="ac" stroke-width="1" stroke-dasharray="4 4"/><text x="124" y="38" class="t sm mu">P</text><text x="396" y="38" class="t sm mu" text-anchor="end">N</text><circle cx="134" cy="58" r="3.5" fill="none" class="mu" stroke-width="1"/><circle cx="160" cy="84" r="3.5" fill="none" class="mu" stroke-width="1"/><circle cx="186" cy="60" r="3.5" fill="none" class="mu" stroke-width="1"/><circle cx="142" cy="104" r="3.5" fill="none" class="mu" stroke-width="1"/><circle cx="212" cy="96" r="3.5" fill="none" class="mu" stroke-width="1"/><circle cx="386" cy="58" r="3" class="ink"/><circle cx="360" cy="84" r="3" class="ink"/><circle cx="334" cy="60" r="3" class="ink"/><circle cx="378" cy="104" r="3" class="ink"/><circle cx="308" cy="96" r="3" class="ink"/><line x1="230" y1="74" x2="246" y2="74" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u18-ppM2-f186a-ink)"/><line x1="290" y1="88" x2="274" y2="88" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u18-ppM2-f186a-ink)"/><polyline points="120,80 80,80 80,196 250,196" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="262,196 440,196 440,80 400,80" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="253" y1="183" x2="253" y2="209" stroke="currentColor" stroke-width="1.5"/><line x1="259" y1="189" x2="259" y2="203" stroke="currentColor" stroke-width="2.5"/><text x="243" y="179" class="t sm" text-anchor="middle">+</text><text x="269" y="179" class="t sm" text-anchor="middle">−</text><text x="260" y="134" class="t ac" text-anchor="middle">narrow depletion region</text><line x1="260" y1="116" x2="260" y2="122" class="ac" stroke-width="1"/><text x="112" y="150" class="t sm mu">holes pushed to</text><text x="112" y="164" class="t sm mu">the junction</text><text x="408" y="150" class="t sm mu" text-anchor="end">electrons pushed to</text><text x="408" y="164" class="t sm mu" text-anchor="end">the junction</text><text x="260" y="232" class="t" text-anchor="middle">+ to P, − to N</text>
+</svg>

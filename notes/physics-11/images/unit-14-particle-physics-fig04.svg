@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 14.2: Hydrogen and anti-hydrogen. Anti-hydrogen is built from the anti-particles: an antiproton (made of anti-quarks) and a positron.">
+<title>Figure 14.2: Hydrogen and anti-hydrogen. Anti-hydrogen is built from the anti-particles: an antiproton (made of anti-quarks) and a positron.</title>
+<desc>A hydrogen atom with a proton at the centre and an electron on an orbit, next to an anti-hydrogen atom with an antiproton at the centre and a positron on the orbit.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="130" y="22" class="t" text-anchor="middle" font-weight="550">Hydrogen</text><circle cx="130" cy="120" r="70" fill="none" class="mu" stroke-width="1"/><circle cx="130" cy="120" r="13" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="130" y="124" class="t" text-anchor="middle">+</text><circle cx="72.7" cy="160.2" r="10" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="72.7" y="164.2" class="t" text-anchor="middle">−</text><text x="57.7" y="154.2" class="t" text-anchor="end">electron</text><text x="130" y="156" class="t" text-anchor="middle">proton</text><text x="130" y="222" class="t" text-anchor="middle">u u d</text><text x="130" y="240" class="t sm mu" text-anchor="middle">quarks of the proton</text><text x="390" y="22" class="t" text-anchor="middle" font-weight="550">Anti-hydrogen</text><circle cx="390" cy="120" r="70" fill="none" class="mu" stroke-width="1"/><circle cx="390" cy="120" r="13" class="soft ac" stroke-width="1.5"/><text x="390" y="124" class="t" text-anchor="middle">−</text><circle cx="332.7" cy="160.2" r="10" class="soft ac" stroke-width="1.5"/><text x="332.7" y="164.2" class="t" text-anchor="middle">+</text><text x="317.7" y="154.2" class="t ac" text-anchor="end">positron</text><text x="390" y="156" class="t ac" text-anchor="middle">antiproton</text><text x="390" y="222" class="t ac" text-anchor="middle">ū ū d̄</text><text x="390" y="240" class="t sm mu" text-anchor="middle">quarks of the antiproton</text>
+</svg>

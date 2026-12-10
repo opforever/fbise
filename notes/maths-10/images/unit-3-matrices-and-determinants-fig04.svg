@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -11.4 537.6 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3.4: for A of order 2\times3 and B of order 3\times2 , the inner numbers (3 and 3) match, so AB exists, and the outer numbers give its order, 2\times2 .">
+<title>Figure 3.4: for A of order 2\times3 and B of order 3\times2 , the inner numbers (3 and 3) match, so AB exists, and the outer numbers give its order, 2\times2 .</title>
+<desc>Two boxes labelled A, 2 by 3, and B, 3 by 2, multiplied to give a box AB of order 2 by 2. The two inner threes are marked and a note says they must be equal.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="30" y="50" width="90" height="60" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="75" y="84" class="t" text-anchor="middle">A</text><text x="75" y="102" class="t sm" text-anchor="middle">2 × <tspan class="ac">3</tspan></text><text x="142" y="84" class="t" text-anchor="middle">×</text><rect x="162" y="35" width="60" height="90" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="192" y="79" class="t" text-anchor="middle">B</text><text x="192" y="97" class="t sm" text-anchor="middle"><tspan class="ac">3</tspan> × 2</text><text x="244" y="84" class="t" text-anchor="middle">=</text><rect x="266" y="50" width="60" height="60" fill="none" stroke="currentColor" stroke-width="2.5" class="ac"/><text x="296" y="84" class="t" text-anchor="middle">AB</text><text x="296" y="102" class="t sm" text-anchor="middle">2 × 2</text><line x1="75" y1="116" x2="75" y2="140" stroke="currentColor" stroke-width="1" class="mu"/><line x1="192" y1="130" x2="192" y2="140" stroke="currentColor" stroke-width="1" class="mu"/><line x1="75" y1="140" x2="192" y2="140" stroke="currentColor" stroke-width="1" class="mu"/><text x="133" y="160" class="t sm ac" text-anchor="middle">inner numbers equal (3 = 3): product exists</text><text x="346" y="84" class="t sm mu">outer numbers</text><text x="346" y="102" class="t sm mu">give the order</text>
+</svg>

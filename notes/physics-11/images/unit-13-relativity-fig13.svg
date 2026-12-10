@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -13.2 560 246.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 13.1: Two persons A and B seated in a bus moving with a velocity v. Person C stands on the road.">
+<title>Figure 13.1: Two persons A and B seated in a bus moving with a velocity v. Person C stands on the road.</title>
+<desc>Diagram of a bus with persons A and B inside, an arrow labelled v pointing right above the bus, and person C standing at the roadside on the left.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u13-long-q1-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="20" y1="192" x2="480" y2="192" class="mu" stroke-width="1"/><rect x="150" y="112" width="200" height="62" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="190" cy="184" r="7" class="ink"/><circle cx="310" cy="184" r="7" class="ink"/><text x="208" y="148" class="t">A</text><text x="282" y="148" class="t">B</text><line x1="150" y1="96" x2="260" y2="96" class="ac" stroke-width="1.5" marker-end="url(#p11u13-long-q1-a)"/><text x="200" y="86" class="t ac">v</text><circle cx="60" cy="128" r="7" class="ink"/><line x1="60" y1="135" x2="60" y2="165" stroke="currentColor" stroke-width="1.5"/><line x1="60" y1="165" x2="50" y2="190" stroke="currentColor" stroke-width="1.5"/><line x1="60" y1="165" x2="70" y2="190" stroke="currentColor" stroke-width="1.5"/><text x="36" y="116" class="t">C</text>
+</svg>

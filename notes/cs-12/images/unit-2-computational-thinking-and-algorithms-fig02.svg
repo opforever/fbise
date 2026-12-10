@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -7.8 537.6 145.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fig. 2.2: A one-dimensional (1-D) array. One index is enough to reach an element, for example marks[3] is 12.">
+<title>Fig. 2.2: A one-dimensional (1-D) array. One index is enough to reach an element, for example marks[3] is 12.</title>
+<desc>Six boxes holding 2, 4, 8, 12, 16, 18 with indexes 0 to 5 below.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="20" y="30" class="t" text-anchor="start">marks</text><rect x="90" y="40" width="60" height="38" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="120" y="65" class="t" text-anchor="middle">2</text><text x="120" y="98" class="t mu" text-anchor="middle">0</text><rect x="150" y="40" width="60" height="38" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="180" y="65" class="t" text-anchor="middle">4</text><text x="180" y="98" class="t mu" text-anchor="middle">1</text><rect x="210" y="40" width="60" height="38" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="240" y="65" class="t" text-anchor="middle">8</text><text x="240" y="98" class="t mu" text-anchor="middle">2</text><rect x="270" y="40" width="60" height="38" fill="none" stroke="currentColor" stroke-width="1.5" /><rect x="273" y="43" width="54" height="32" class="ac" fill="none" stroke-width="2.5"/><text x="300" y="65" class="t ac" text-anchor="middle">12</text><text x="300" y="98" class="t ac" text-anchor="middle">3</text><rect x="330" y="40" width="60" height="38" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="360" y="65" class="t" text-anchor="middle">16</text><text x="360" y="98" class="t mu" text-anchor="middle">4</text><rect x="390" y="40" width="60" height="38" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="420" y="65" class="t" text-anchor="middle">18</text><text x="420" y="98" class="t mu" text-anchor="middle">5</text><text x="90" y="120" class="t sm mu" text-anchor="start">index (one number reaches each element)</text>
+</svg>

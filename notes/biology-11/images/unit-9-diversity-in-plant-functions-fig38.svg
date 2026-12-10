@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -14.4 560 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Conducting cells: tracheid, a stack of vessel elements, and a sieve tube element with its companion cell.">
+<title>Conducting cells: tracheid, a stack of vessel elements, and a sieve tube element with its companion cell.</title>
+<desc>Three cell drawings: a tapering tracheid with pits, a stack of three vessel elements with open ends, and a sieve tube element with a sieve plate beside a smaller companion cell containing a nucleus.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs></defs><path d="M90,30 Q112,70 112,115 Q112,160 90,200 Q68,160 68,115 Q68,70 90,30 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="84" cy="60" r="2.5" fill="currentColor"/><circle cx="96" cy="70" r="2.5" fill="currentColor"/><circle cx="84" cy="90" r="2.5" fill="currentColor"/><circle cx="96" cy="100" r="2.5" fill="currentColor"/><circle cx="84" cy="120" r="2.5" fill="currentColor"/><circle cx="96" cy="130" r="2.5" fill="currentColor"/><circle cx="84" cy="150" r="2.5" fill="currentColor"/><circle cx="96" cy="160" r="2.5" fill="currentColor"/><text x="90" y="224" class="t" text-anchor="middle">tracheid</text><rect x="190" y="30" width="50" height="48" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="190" y="84" width="50" height="48" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="190" y="138" width="50" height="48" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="190" y1="84" x2="240" y2="84" class="mu" stroke-width="1"/><text x="215" y="224" class="t" text-anchor="middle">vessel elements</text><rect x="330" y="30" width="40" height="150" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="330" y1="80" x2="370" y2="80" class="mu" stroke-width="1"/><line x1="330" y1="140" x2="370" y2="140" class="mu" stroke-width="1"/><circle cx="350" cy="74" r="1.8" fill="currentColor"/><circle cx="350" cy="86" r="1.8" fill="currentColor"/><circle cx="350" cy="134" r="1.8" fill="currentColor"/><circle cx="350" cy="146" r="1.8" fill="currentColor"/><rect x="374" y="30" width="26" height="150" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="387" cy="60" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="350" y="224" class="t" text-anchor="middle">sieve tube element</text><line x1="387" y1="54" x2="420" y2="40" class="mu" stroke-width="1"/><text x="424" y="44" class="t sm">companion cell</text><line x1="350" y1="34" x2="350" y2="22" class="mu" stroke-width="1"/><text x="350" y="18" class="t sm" text-anchor="middle">sieve plate</text>
+</svg>

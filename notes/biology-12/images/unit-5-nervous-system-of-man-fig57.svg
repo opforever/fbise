@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -19.8 604.8 369.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 5.29: Principle of a CT scan">
+<title>Figure 5.29: Principle of a CT scan</title>
+<desc>Top view: an X-ray source on a rotating ring emits a fan-shaped beam through a circular section of the body to detectors on the opposite side. A computer combines the signals into cross-sectional slices.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u05-f9-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><circle cx="270" cy="165" r="100" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 4"/><path d="M199.3,94.3 L351.9,222.4 L327.4,246.9 Z" class="soft"/><circle cx="270" cy="165" r="60" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M351.9,222.4 A100,100 0 0,1 327.4,246.9" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="199.3" cy="94.3" r="5" class="ink"/><path d="M235.8,71.0 A100,100 0 0,1 320.0,78.4" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u05-f9-arr)"/><text x="270" y="40" class="t" text-anchor="middle">Direction of rotation</text><text x="170" y="78" class="t" text-anchor="end">Rotating X-ray source</text><line x1="174" y1="80" x2="193" y2="91" class="mu" stroke-width="1"/><text x="412" y="196" class="t" text-anchor="start">X-ray detectors</text><line x1="410" y1="196" x2="356" y2="224" class="mu" stroke-width="1"/><text x="412" y="296" class="t" text-anchor="start">X-ray beam</text><line x1="410" y1="292" x2="340" y2="252" class="mu" stroke-width="1"/><text x="146" y="172" class="t" text-anchor="end">Patient</text><line x1="150" y1="168" x2="210" y2="168" class="mu" stroke-width="1"/><text x="270" y="320" class="t sm" text-anchor="middle">Detector signals are combined by a computer into cross-sectional slices</text>
+</svg>

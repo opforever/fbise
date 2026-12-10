@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -16.2 537.6 302.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The arc of radius b=8 about C (accent) falls short of the line BA because the height h=a\sin\beta=9.85 is greater than 8 .">
+<title>The arc of radius b=8 about C (accent) falls short of the line BA because the height h=a\sin\beta=9.85 is greater than 8 .</title>
+<desc>Ambiguous case: side b too short to reach the ray BA</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="144.6" y1="155.2" x2="250.6" y2="155.2" stroke="currentColor" stroke-width="1.5"/><line x1="144.6" y1="155.2" x2="166.7" y2="30.0" stroke="currentColor" stroke-width="1.5"/><line x1="250.6" y1="155.2" x2="147.8" y2="137.1" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" class="mu"/><circle cx="250.6" cy="155.2" r="84.8" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" class="ac"/><path d="M174.6,155.2 A30,30 0 0 0 149.8,125.7" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="181.4" y="128.4" text-anchor="middle">80°</text><text class="t" x="136.6" y="171.2" text-anchor="end">B</text><text class="t" x="258.6" y="171.2" text-anchor="start">C</text><text class="t" x="174.7" y="28.0" text-anchor="start">A?</text><text class="t" x="197.6" y="173.2" text-anchor="middle">a = 10</text><text class="t" x="209.2" y="146.2" text-anchor="start">h = 9.85</text><text class="t ac" x="343.4" y="147.2" text-anchor="start">b = 8</text>
+</svg>

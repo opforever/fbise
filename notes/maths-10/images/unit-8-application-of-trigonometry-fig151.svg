@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -11.4 537.6 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Isosceles triangle with base c=14.5 and vertex angle \gamma=110^\circ ; the equal sides a=b (accent) are to be found. Figures are sketches and not drawn to scale.">
+<title>Isosceles triangle with base c=14.5 and vertex angle \gamma=110^\circ ; the equal sides a=b (accent) are to be found. Figures are sketches and not drawn to scale.</title>
+<desc>Isosceles triangle with base 14.5 cm and vertex angle 110 degrees</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polygon points="82.9,150.0 397.1,150.0 240.0,40.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><text class="t" x="67.3" y="157.6" text-anchor="middle">A</text><text class="t" x="412.7" y="157.6" text-anchor="middle">B</text><text class="t" x="240.0" y="28.0" text-anchor="middle">C</text><text class="t ac" x="323.7" y="86.6" text-anchor="start">a</text><text class="t ac" x="156.3" y="86.6" text-anchor="end">b</text><text class="t" x="240.0" y="169.0" text-anchor="middle">14.5 cm</text><path d="M104.9,150.0 A22,22 0 0 0 100.9,137.4" fill="none" stroke="currentColor" stroke-width="1" class="ac"/><text class="t sm ac" x="117.2" y="143.2" text-anchor="middle">α</text><path d="M379.1,137.4 A22,22 0 0 0 375.1,150.0" fill="none" stroke="currentColor" stroke-width="1" class="ac"/><text class="t sm ac" x="362.8" y="143.2" text-anchor="middle">β</text><path d="M222.0,52.6 A22,22 0 0 0 258.0,52.6" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="240.0" y="80.0" text-anchor="middle">110°</text>
+</svg>

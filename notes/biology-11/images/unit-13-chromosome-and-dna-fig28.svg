@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -10.8 604.8 201.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Classification of mutations used in this chapter: by how they arise (natural or induced) and by where they occur and how far (point or chromosomal).">
+<title>Classification of mutations used in this chapter: by how they arise (natural or induced) and by where they occur and how far (point or chromosomal).</title>
+<desc>A tree with Mutations at the top, splitting into based on mutagenesis (natural and induced mutations) and based on place and extent (point mutations and chromosomal mutations).</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u13-cl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="200" y="8" width="140" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270" y="30" class="t" text-anchor="middle">Mutations</text><path d="M270,42 L270,56 L130,56 L130,70" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u13-cl)"/><path d="M270,42 L270,56 L410,56 L410,70" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u13-cl)"/><rect x="40" y="70" width="180" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="130" y="92" class="t" text-anchor="middle">Based on mutagenesis</text><rect x="320" y="70" width="180" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="410" y="92" class="t" text-anchor="middle">Based on place and extent</text><path d="M130,104 L130,116 L70,116 L70,130" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u13-cl)"/><path d="M130,104 L130,116 L190,116 L190,130" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u13-cl)"/><path d="M410,104 L410,116 L350,116 L350,130" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u13-cl)"/><path d="M410,104 L410,116 L470,116 L470,130" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u13-cl)"/><rect x="18" y="130" width="104" height="38" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="70" y="146" class="t" text-anchor="middle">Natural</text><text x="70" y="161" class="t" text-anchor="middle">mutations</text><rect x="138" y="130" width="104" height="38" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="190" y="146" class="t" text-anchor="middle">Induced</text><text x="190" y="161" class="t" text-anchor="middle">mutations</text><rect x="298" y="130" width="104" height="38" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="350" y="146" class="t" text-anchor="middle">Point</text><text x="350" y="161" class="t" text-anchor="middle">mutations</text><rect x="418" y="130" width="104" height="38" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="470" y="146" class="t" text-anchor="middle">Chromosomal</text><text x="470" y="161" class="t" text-anchor="middle">mutations</text>
+</svg>

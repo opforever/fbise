@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -17.4 604.8 324.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The amniote egg of a reptile: a shell protects the egg; the chorion, allantois and amnion are the three embryonic membranes; the amnion is a fluid-filled sac (a private pond) around the embryo; the large yolk is the food store.">
+<title>The amniote egg of a reptile: a shell protects the egg; the chorion, allantois and amnion are the three embryonic membranes; the amnion is a fluid-filled sac (a private pond) around the embryo; the large yolk is the food store.</title>
+<desc>A cross-section of an egg with a hard outer shell, an inner chorion membrane, an amnion enclosing the embryo in fluid, an allantois sac and a large yolk below.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<ellipse cx="200" cy="150" rx="92" ry="118" fill="none" stroke="currentColor" stroke-width="2.5"/><ellipse cx="200" cy="150" rx="84" ry="110" fill="none" stroke="currentColor" stroke-width="1"/><ellipse cx="200" cy="218" rx="52" ry="34" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M226,60 C284,80 284,170 240,180 C260,140 256,100 226,60 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="186" cy="116" rx="46" ry="50" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="186" cy="116" rx="20" ry="26" class="muf" stroke="currentColor" stroke-width="1.5"/><line x1="246.0" y1="47.80900235343624" x2="340" y2="40" class="mu" stroke-width="1"/><text x="346" y="44" class="t sm" text-anchor="start">Shell</text><line x1="268.80877172027533" y1="86.90659200138494" x2="340" y2="74" class="mu" stroke-width="1"/><text x="346" y="78" class="t sm" text-anchor="start">Chorion</text><line x1="272" y1="130" x2="340" y2="110" class="mu" stroke-width="1"/><text x="346" y="114" class="t sm" text-anchor="start">Allantois</text><line x1="225.8371685740842" y1="91.0" x2="340" y2="150" class="mu" stroke-width="1"/><text x="346" y="154" class="t sm" text-anchor="start">Amnion (fluid-filled sac,</text><text x="346" y="167" class="t sm" text-anchor="start">the "private pond")</text><line x1="186" y1="116" x2="340" y2="196" class="mu" stroke-width="1"/><text x="346" y="200" class="t sm" text-anchor="start">Embryo</text><line x1="240" y1="228" x2="340" y2="236" class="mu" stroke-width="1"/><text x="346" y="240" class="t sm" text-anchor="start">Yolk</text>
+</svg>

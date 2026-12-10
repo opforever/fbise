@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -14.1 537.6 263.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.12: Microscopic view of a ferrofluid.">
+<title>Figure 10.12: Microscopic view of a ferrofluid.</title>
+<desc>Several small dark particles, each with a faint ring around it, scattered through the liquid. Three labels with horizontal leader lines name the surfactant, the magnetic particle and the carrier liquid.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="60" cy="60" r="11" class="mu" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="60" cy="60" r="5" class="ink"/><circle cx="120" cy="100" r="11" class="mu" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="120" cy="100" r="5" class="ink"/><circle cx="70" cy="150" r="11" class="mu" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="70" cy="150" r="5" class="ink"/><circle cx="150" cy="175" r="11" class="mu" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="150" cy="175" r="5" class="ink"/><circle cx="215" cy="60" r="11" class="mu" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="215" cy="60" r="5" class="ink"/><circle cx="235" cy="135" r="11" class="mu" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="235" cy="135" r="5" class="ink"/><circle cx="120" cy="215" r="11" class="mu" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="120" cy="215" r="5" class="ink"/><line x1="226" y1="60" x2="370" y2="60" class="mu" stroke-width="1"/><text x="378" y="64" class="t">Surfactant</text><line x1="246" y1="135" x2="370" y2="135" class="mu" stroke-width="1"/><text x="378" y="139" class="t">Magnetic particle</text><line x1="300" y1="200" x2="370" y2="200" class="mu" stroke-width="1"/><text x="378" y="204" class="t">Carrier liquid</text>
+</svg>

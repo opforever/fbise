@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-34.8 -15.72 649.6 293.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figures 7.6 and 7.7: a dinoflagellate with cellulose plates and two flagella, and a diatom whose cell wall is a box with a larger half as the lid.">
+<title>Figures 7.6 and 7.7: a dinoflagellate with cellulose plates and two flagella, and a diatom whose cell wall is a box with a larger half as the lid.</title>
+<desc>Two outline drawings: a round dinoflagellate with plates, a groove and two flagella, and a diatom drawn as a small box with a larger lid.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u07-dinodiatom-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="110" y="22" class="t" font-weight="550" text-anchor="middle">Dinoflagellate</text><text x="390" y="22" class="t" font-weight="550" text-anchor="middle">Diatom</text><circle cx="110" cy="125" r="55" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M56,122 C90,140 130,140 164,122" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M110,134 L110,180" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M66,82 Q80,90 94,82" fill="none" stroke="currentColor" stroke-width="1"/><path d="M126,82 Q140,90 154,82" fill="none" stroke="currentColor" stroke-width="1"/><path d="M70,160 Q110,172 150,160" fill="none" stroke="currentColor" stroke-width="1"/><path d="M110,180 C100,205 122,222 108,245" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M164,122 C186,118 196,102 208,98" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="340" y="145" width="100" height="70" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="332" y="100" width="116" height="62" rx="0" class="soft" stroke="currentColor" stroke-width="2.5"/><circle cx="352" cy="180" r="2" class="muf"/><circle cx="352" cy="196" r="2" class="muf"/><circle cx="368" cy="180" r="2" class="muf"/><circle cx="368" cy="196" r="2" class="muf"/><circle cx="384" cy="180" r="2" class="muf"/><circle cx="384" cy="196" r="2" class="muf"/><circle cx="400" cy="180" r="2" class="muf"/><circle cx="400" cy="196" r="2" class="muf"/><circle cx="416" cy="180" r="2" class="muf"/><circle cx="416" cy="196" r="2" class="muf"/><circle cx="432" cy="180" r="2" class="muf"/><circle cx="432" cy="196" r="2" class="muf"/><circle cx="348" cy="118" r="2" class="muf"/><circle cx="348" cy="138" r="2" class="muf"/><circle cx="364" cy="118" r="2" class="muf"/><circle cx="364" cy="138" r="2" class="muf"/><circle cx="380" cy="118" r="2" class="muf"/><circle cx="380" cy="138" r="2" class="muf"/><circle cx="396" cy="118" r="2" class="muf"/><circle cx="396" cy="138" r="2" class="muf"/><circle cx="412" cy="118" r="2" class="muf"/><circle cx="412" cy="138" r="2" class="muf"/><circle cx="428" cy="118" r="2" class="muf"/><circle cx="428" cy="138" r="2" class="muf"/><circle cx="444" cy="118" r="2" class="muf"/><circle cx="444" cy="138" r="2" class="muf"/><text x="185" y="60" class="t" text-anchor="start">Cellulose plates</text><line x1="181" y1="57" x2="150" y2="85" class="mu" stroke-width="1"/><text x="185" y="175" class="t" text-anchor="start">Groove</text><line x1="181" y1="172" x2="147" y2="130" class="mu" stroke-width="1"/><text x="215" y="100" class="t ac" text-anchor="start">Flagella</text><line x1="211" y1="97" x2="207" y2="98" class="mu" stroke-width="1"/><text x="185" y="235" class="t ac" text-anchor="start">Flagella</text><line x1="181" y1="232" x2="114" y2="235" class="mu" stroke-width="1"/><text x="462" y="128" class="t ac" text-anchor="start">Larger half (lid)</text><line x1="458" y1="125" x2="449" y2="125" class="mu" stroke-width="1"/><text x="462" y="190" class="t" text-anchor="start">Smaller half (box)</text><line x1="458" y1="187" x2="441" y2="187" class="mu" stroke-width="1"/>
+</svg>

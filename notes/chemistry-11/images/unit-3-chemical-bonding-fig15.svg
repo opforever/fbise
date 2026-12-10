@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -11.1 604.8 207.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lewis structure and shape of NH₃: three bonding pairs and one lone pair (accent), trigonal pyramidal, 107°.">
+<title>Lewis structure and shape of NH₃: three bonding pairs and one lone pair (accent), trigonal pyramidal, 107°.</title>
+<desc>Left: Lewis structure of ammonia with one lone pair on nitrogen. Right: ball model of a pyramid with nitrogen at the top, three hydrogen atoms below and a lone pair drawn above nitrogen.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="135" y="18" class="t mu" text-anchor="middle">Lewis structure</text><text x="400" y="18" class="t mu" text-anchor="middle">Shape</text><text x="135" y="99.5" class="t" text-anchor="middle">N</text><text x="91" y="99.5" class="t" text-anchor="middle">H</text><text x="179" y="99.5" class="t" text-anchor="middle">H</text><text x="135" y="143.5" class="t" text-anchor="middle">H</text><line x1="125" y1="95" x2="101" y2="95" stroke="currentColor" stroke-width="1.5"/><line x1="145" y1="95" x2="169" y2="95" stroke="currentColor" stroke-width="1.5"/><line x1="135" y1="105" x2="135" y2="129" stroke="currentColor" stroke-width="1.5"/><circle cx="131.8" cy="82" r="1.7" class="ink"/><circle cx="138.2" cy="82" r="1.7" class="ink"/><line x1="388.97" y1="96.727" x2="353.191" y2="112.061" stroke="currentColor" stroke-width="1.5"/><line x1="411.03" y1="96.727" x2="446.809" y2="112.061" stroke="currentColor" stroke-width="1.5"/><path d="M400,98 L396.5,138 L403.5,138 Z" class="ink"/><path d="M400.0,80.0 C412.6,74.4 412.6,52.0 400.0,52.0 C387.4,52.0 387.4,74.4 400.0,80.0 Z" class="ac" fill="none" stroke-width="1.5"/><circle cx="403" cy="63.2" r="1.8" class="acf"/><circle cx="397" cy="63.2" r="1.8" class="acf"/><circle cx="400" cy="92" r="12" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="400" y="96.5" class="t" text-anchor="middle">N</text><circle cx="344" cy="116" r="10" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="344" y="120.5" class="t" text-anchor="middle">H</text><circle cx="456" cy="116" r="10" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="456" y="120.5" class="t" text-anchor="middle">H</text><circle cx="400" cy="148" r="10" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="400" y="152.5" class="t" text-anchor="middle">H</text><text x="424" y="64" class="t sm ac" text-anchor="start">lone pair</text><text x="400" y="172" class="t sm" text-anchor="middle">107°</text>
+</svg>

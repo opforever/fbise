@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -18 582.4 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.31: Volcanic eruption. Magma rises from the magma chamber through the conduit and the vents. Gases, ash and lava leave through the crater, and the hot magma that flows out is lava (coloured).">
+<title>Figure 10.31: Volcanic eruption. Magma rises from the magma chamber through the conduit and the vents. Gases, ash and lava leave through the crater, and the hot magma that flows out is lava (coloured).</title>
+<desc>A volcano in cross-section with a magma chamber at the bottom, a central conduit rising to the crater at the top, a secondary vent on the side, a lava flow down the slope and a cloud of ash and gas above the crater.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u10-vol-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><path d="M60,246 L206,112 L216,120 L244,120 L254,112 L400,246 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="226" y="122" width="12" height="98" class="soft" stroke-width="0"/><ellipse cx="232" cy="236" rx="66" ry="22" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M238,172 L326,178" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="254" y1="110" x2="298" y2="148" class="ac" stroke-width="2.5"/><circle cx="226" cy="60" r="18" fill="none" class="mu" stroke-width="1"/><circle cx="252" cy="50" r="22" fill="none" class="mu" stroke-width="1"/><circle cx="280" cy="62" r="18" fill="none" class="mu" stroke-width="1"/><circle cx="238" cy="76" r="14" fill="none" class="mu" stroke-width="1"/><line x1="232" y1="114" x2="232" y2="92" class="ac" stroke-width="1.5" marker-end="url(#p10u10-vol-a)"/><text x="152" y="114" class="t" text-anchor="end">crater</text><line x1="156" y1="111" x2="208" y2="111" class="mu" stroke-width="1"/><text x="246" y="206" class="t">conduit</text><text x="232" y="240" class="t" text-anchor="middle">magma chamber</text><text x="350" y="68" class="t">ash and gas cloud</text><line x1="300" y1="64" x2="344" y2="64" class="mu" stroke-width="1"/><text x="350" y="168" class="t">secondary vent</text><line x1="328" y1="170" x2="344" y2="166" class="mu" stroke-width="1"/><text x="350" y="128" class="t ac">lava flow</text><line x1="300" y1="128" x2="344" y2="128" class="mu" stroke-width="1"/><text x="232" y="284" class="t sm" text-anchor="middle">rock layers of the Earth’s crust</text>
+</svg>

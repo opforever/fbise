@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -11.76 582.4 219.52" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A virus has its nucleic acid inside a protein coat. A viroid is only a short circle of single stranded RNA, with no coat at all.">
+<title>A virus has its nucleic acid inside a protein coat. A viroid is only a short circle of single stranded RNA, with no coat at all.</title>
+<desc>Left: a virus drawn as a circle with a coiled nucleic acid inside a coat. Right: a viroid drawn as a bare small ring.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u05-vir-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="130" y="22" class="t" text-anchor="middle" font-weight="550">Virus</text><text x="390" y="22" class="t" text-anchor="middle" font-weight="550">Viroid</text><circle cx="130" cy="100" r="42" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M112 100 q5.0 -10 10 0 t10 0 t10 0" fill="none" class="ac" stroke-width="1.5"/><text x="130" y="170" class="t sm" text-anchor="middle">nucleic acid inside a protein coat</text><circle cx="390" cy="100" r="30" fill="none" class="ac" stroke-width="2.5"/><text x="390" y="170" class="t sm" text-anchor="middle">short circular single stranded RNA</text><text x="390" y="186" class="t sm" text-anchor="middle">no protein coat or envelope</text>
+</svg>

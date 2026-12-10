@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -24 604.8 448" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.15 (part): Ultra-structure of a relaxed sarcomere: Z lines, M line, thin (actin) and thick (myosin) filaments, and the I band, A band and H zone. The cross section shows six thin filaments around each thick filament.">
+<title>Figure 7.15 (part): Ultra-structure of a relaxed sarcomere: Z lines, M line, thin (actin) and thick (myosin) filaments, and the I band, A band and H zone. The cross section shows six thin filaments around each thick filament.</title>
+<desc>Diagram of a sarcomere between two Z lines with actin and myosin filaments, M line, and I band, A band and H zone marked below, plus a cross section with six thin filaments around one thick filament</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="80" y1="70" x2="170" y2="70" class="ac" stroke-width="2.5"/><line x1="420" y1="70" x2="330" y2="70" class="ac" stroke-width="2.5"/><line x1="80" y1="120" x2="170" y2="120" class="ac" stroke-width="2.5"/><line x1="420" y1="120" x2="330" y2="120" class="ac" stroke-width="2.5"/><line x1="80" y1="170" x2="170" y2="170" class="ac" stroke-width="2.5"/><line x1="420" y1="170" x2="330" y2="170" class="ac" stroke-width="2.5"/><rect x="150" y="90" width="200" height="10" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="150" y="140" width="200" height="10" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="250" y1="52" x2="250" y2="188" stroke="currentColor" stroke-width="1"/><line x1="80" y1="46" x2="80" y2="194" stroke="currentColor" stroke-width="2.5"/><line x1="420" y1="46" x2="420" y2="194" stroke="currentColor" stroke-width="2.5"/><text x="80" y="34" class="t" text-anchor="middle">Z line</text><text x="420" y="34" class="t" text-anchor="middle">Z line</text><text x="250" y="34" class="t" text-anchor="middle">M line</text><line x1="390" y1="70" x2="428" y2="66" class="mu" stroke-width="1"/><text x="434" y="70" class="t">Actin filament</text><line x1="340" y1="145" x2="428" y2="140" class="mu" stroke-width="1"/><text x="434" y="144" class="t">Myosin filament</text><path d="M80,200 V206 H150 V200" stroke="currentColor" stroke-width="1" fill="none"/><text x="115" y="222" class="t" text-anchor="middle">I band</text><path d="M350,200 V206 H420 V200" stroke="currentColor" stroke-width="1" fill="none"/><text x="385" y="222" class="t" text-anchor="middle">I band</text><path d="M150,200 V206 H350 V200" stroke="currentColor" stroke-width="1" fill="none"/><text x="250" y="222" class="t" text-anchor="middle">A band</text><path d="M170,242 V248 H330 V242" stroke="currentColor" stroke-width="1" fill="none"/><text x="250" y="264" class="t" text-anchor="middle">H zone</text><path d="M80,284 V290 H420 V284" stroke="currentColor" stroke-width="1" fill="none"/><text x="250" y="306" class="t" text-anchor="middle">Sarcomere (Z line to Z line)</text><ellipse cx="250" cy="356" rx="12" ry="12" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="280" cy="356" rx="5" ry="5" class="acf" stroke="none"/><ellipse cx="265" cy="382" rx="5" ry="5" class="acf" stroke="none"/><ellipse cx="235" cy="382" rx="5" ry="5" class="acf" stroke="none"/><ellipse cx="220" cy="356" rx="5" ry="5" class="acf" stroke="none"/><ellipse cx="235" cy="330" rx="5" ry="5" class="acf" stroke="none"/><ellipse cx="265" cy="330" rx="5" ry="5" class="acf" stroke="none"/><line x1="262" y1="356" x2="316" y2="340" class="mu" stroke-width="1"/><text x="322" y="344" class="t">Myosin (thick)</text><line x1="280" y1="356" x2="316" y2="366" class="mu" stroke-width="1"/><text x="322" y="370" class="t">Actin (thin)</text><text x="190" y="350" class="t" text-anchor="end">Cross section</text><text x="190" y="368" class="t sm mu" text-anchor="end">of the overlap</text>
+</svg>

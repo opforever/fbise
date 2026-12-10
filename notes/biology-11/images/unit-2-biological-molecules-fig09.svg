@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -11.4 560 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 2.9: Ionisation of water into a hydrogen ion and a hydroxyl ion.">
+<title>Figure 2.9: Ionisation of water into a hydrogen ion and a hydroxyl ion.</title>
+<desc>A water molecule on the left with a reversible arrow pointing to a hydroxyl ion and a hydrogen ion on the right.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u02-f29-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b11u02-f29-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="80" y1="90" x2="103" y2="70.7" stroke="currentColor" stroke-width="1.5"/><line x1="80" y1="90" x2="57" y2="70.7" stroke="currentColor" stroke-width="1.5"/><circle cx="80" cy="90" r="12" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="80" y="94" class="t" text-anchor="middle">O</text><circle cx="103" cy="70.7" r="7" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="57" cy="70.7" r="7" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="80" y="158" class="t" text-anchor="middle">Water molecule</text><text x="80" y="176" class="t" text-anchor="middle">H₂O</text><line x1="150" y1="82" x2="230" y2="82" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u02-f29-k)"/><line x1="230" y1="98" x2="150" y2="98" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u02-f29-k)"/><text x="190" y="68" class="t" text-anchor="middle">ionisation</text><circle cx="300" cy="95" r="12" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="300" y="99" class="t" text-anchor="middle">O</text><circle cx="327" cy="114" r="7" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="300" y1="95" x2="327" y2="114" stroke="currentColor" stroke-width="1.5"/><text x="310" y="150" class="t" text-anchor="middle">Hydroxyl ion</text><text x="310" y="168" class="t" text-anchor="middle">OH⁻</text><text x="375" y="100" class="t" text-anchor="middle">+</text><circle cx="430" cy="95" r="8" class="acf"/><text x="430" y="150" class="t" text-anchor="middle">Hydrogen ion</text><text x="430" y="168" class="t" text-anchor="middle">H⁺</text>
+</svg>

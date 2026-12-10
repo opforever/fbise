@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12.6 582.4 235.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 21.5: Nuclear representation. A (top left) is the mass number, Z (bottom left) is the atomic number. The example is the nuclide carbon-12, 6 12 C .">
+<title>Figure 21.5: Nuclear representation. A (top left) is the mass number, Z (bottom left) is the atomic number. The example is the nuclide carbon-12, 6 12 C .</title>
+<desc>The symbol X with mass number A above and atomic number Z below on its left, and the same layout for carbon-12 with 12 above and 6 below</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="22.0" y="46.0" class="t sm">A</text><text x="22.0" y="88.0" class="t sm">Z</text><text x="38" y="80" class="t" style="font-size:28px">X</text><line x1="32.0" y1="40.0" x2="150.0" y2="30.0" class="mu" stroke-width="1"/><text x="156.0" y="34.0" class="t">A: mass number (number of nucleons)</text><line x1="68.0" y1="64.0" x2="150.0" y2="64.0" class="mu" stroke-width="1"/><text x="156.0" y="68.0" class="t">X: chemical symbol of the element</text><line x1="32.0" y1="86.0" x2="150.0" y2="100.0" class="mu" stroke-width="1"/><text x="156.0" y="104.0" class="t">Z: atomic number (number of protons)</text><text x="22.0" y="146.0" class="t sm">12</text><text x="22.0" y="188.0" class="t sm">6</text><text x="38" y="180" class="t ac" style="font-size:28px">C</text><text x="84.0" y="170.0" class="t">Carbon-12: 12 nucleons, 6 protons,</text><text x="84.0" y="188.0" class="t">so 12 - 6 = 6 neutrons</text>
+</svg>

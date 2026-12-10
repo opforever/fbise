@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -7.44 582.4 138.88" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fig. 2.6: A singly linked list. Each node points to the next one; the last node points to NULL.">
+<title>Fig. 2.6: A singly linked list. Each node points to the next one; the last node points to NULL.</title>
+<desc>Head arrow into node A, then arrows from A to B to C to D, and from D to the word NULL.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u2-sll-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="42" y="22" class="t" text-anchor="middle">head</text><line x1="42" y1="28" x2="42" y2="50" stroke="currentColor" stroke-width="1.5" marker-end="url(#u2-sll-arr)"/><rect x="20" y="54" width="44" height="36" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="42" y="78" class="t" text-anchor="middle">A</text><rect x="64" y="54" width="26" height="36" fill="none" stroke="currentColor" stroke-width="1.5" /><circle cx="77" cy="72" r="3" class="ink"/><line x1="77" y1="72" x2="128" y2="72" stroke="currentColor" stroke-width="1.5" marker-end="url(#u2-sll-arr)"/><rect x="130" y="54" width="44" height="36" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="152" y="78" class="t" text-anchor="middle">B</text><rect x="174" y="54" width="26" height="36" fill="none" stroke="currentColor" stroke-width="1.5" /><circle cx="187" cy="72" r="3" class="ink"/><line x1="187" y1="72" x2="238" y2="72" stroke="currentColor" stroke-width="1.5" marker-end="url(#u2-sll-arr)"/><rect x="240" y="54" width="44" height="36" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="262" y="78" class="t" text-anchor="middle">C</text><rect x="284" y="54" width="26" height="36" fill="none" stroke="currentColor" stroke-width="1.5" /><circle cx="297" cy="72" r="3" class="ink"/><line x1="297" y1="72" x2="348" y2="72" stroke="currentColor" stroke-width="1.5" marker-end="url(#u2-sll-arr)"/><rect x="350" y="54" width="44" height="36" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="372" y="78" class="t" text-anchor="middle">D</text><rect x="394" y="54" width="26" height="36" fill="none" stroke="currentColor" stroke-width="1.5" /><circle cx="407" cy="72" r="3" class="ink"/><line x1="407" y1="72" x2="458" y2="72" stroke="currentColor" stroke-width="1.5" marker-end="url(#u2-sll-arr)"/><text x="466" y="77" class="t" text-anchor="start">NULL</text><text x="42" y="112" class="t sm mu" text-anchor="middle">data</text><text x="77" y="112" class="t sm mu" text-anchor="middle">next</text>
+</svg>

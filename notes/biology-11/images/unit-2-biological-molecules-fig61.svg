@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -15.72 560 293.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="General structure of RNA: a single strand whose complementary regions pair (A with U, G with C) to form a stem, with an unpaired loop.">
+<title>General structure of RNA: a single strand whose complementary regions pair (A with U, G with C) to form a stem, with an unpaired loop.</title>
+<desc>A single strand drawn horizontally with four base boxes on top (A, U, G, C) and four below (U, A, C, G), joined by dashed lines to show base pairing. The strand continues in a loop on the right, which is unpaired.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u02-ex-long-q22-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="40" y="40" class="t">5′</text><rect x="74" y="60" width="32" height="28" rx="6" fill="none" stroke="currentColor" stroke-width="1"/><text x="90" y="79" class="t" text-anchor="middle">A</text><rect x="134" y="60" width="32" height="28" rx="6" fill="none" stroke="currentColor" stroke-width="1"/><text x="150" y="79" class="t" text-anchor="middle">U</text><rect x="194" y="60" width="32" height="28" rx="6" fill="none" stroke="currentColor" stroke-width="1"/><text x="210" y="79" class="t" text-anchor="middle">G</text><rect x="254" y="60" width="32" height="28" rx="6" fill="none" stroke="currentColor" stroke-width="1"/><text x="270" y="79" class="t" text-anchor="middle">C</text><rect x="74" y="140" width="32" height="28" rx="6" fill="none" stroke="currentColor" stroke-width="1"/><text x="90" y="159" class="t" text-anchor="middle">U</text><rect x="134" y="140" width="32" height="28" rx="6" fill="none" stroke="currentColor" stroke-width="1"/><text x="150" y="159" class="t" text-anchor="middle">A</text><rect x="194" y="140" width="32" height="28" rx="6" fill="none" stroke="currentColor" stroke-width="1"/><text x="210" y="159" class="t" text-anchor="middle">C</text><rect x="254" y="140" width="32" height="28" rx="6" fill="none" stroke="currentColor" stroke-width="1"/><text x="270" y="159" class="t" text-anchor="middle">G</text><line x1="90" y1="88" x2="90" y2="140" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3" class="mu"/><line x1="150" y1="88" x2="150" y2="140" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3" class="mu"/><line x1="210" y1="88" x2="210" y2="140" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3" class="mu"/><line x1="270" y1="88" x2="270" y2="140" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3" class="mu"/><path d="M 286,74 C 350,20 430,40 420,120 C 412,160 340,170 286,154" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="360" y="118" class="t sm mu" text-anchor="middle">loop</text><text x="40" y="200" class="t">3′</text><text x="40" y="232" class="t sm">Single strand folds back: complementary bases pair (A with U, G with C) in the stem.</text><text x="40" y="248" class="t sm">The unpaired loop does not pair. The backbone is sugar (ribose) and phosphate.</text>
+</svg>

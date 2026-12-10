@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.12 582.4 282.24" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 13.4: Propagation of sound. The bell is hung inside an airtight bell jar connected to a vacuum pump.">
+<title>Figure 13.4: Propagation of sound. The bell is hung inside an airtight bell jar connected to a vacuum pump.</title>
+<desc>An electric bell hanging from a cork inside a bell jar standing on a plate, with a pipe from the plate to a vacuum pump.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="215" y="22" width="40" height="22" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M222 44 L222 62 Q160 82 160 132 L160 205 L310 205 L310 132 Q310 82 248 62 L248 44" stroke="currentColor" fill="none" stroke-width="1.5"/><line x1="140" y1="205" x2="330" y2="205" stroke="currentColor" stroke-width="2.5"/><line x1="228" y1="22" x2="228" y2="10" stroke="currentColor" stroke-width="1.5"/><line x1="244" y1="22" x2="244" y2="10" stroke="currentColor" stroke-width="1.5"/><line x1="228" y1="44" x2="228" y2="100" stroke="currentColor" stroke-width="1.5"/><line x1="244" y1="44" x2="244" y2="100" stroke="currentColor" stroke-width="1.5"/><rect x="222" y="100" width="28" height="14" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="236" cy="126" r="6" class="acf" stroke="currentColor" stroke-width="1.5"/><line x1="236" y1="114" x2="236" y2="120" stroke="currentColor" stroke-width="1.5"/><line x1="235" y1="205" x2="235" y2="236" stroke="currentColor" stroke-width="1.5"/><line x1="235" y1="236" x2="330" y2="236" stroke="currentColor" stroke-width="1.5"/><path d="M222 205 L222 190 M248 205 L248 190" class="mu" fill="none" stroke-width="1"/><line x1="244" y1="12" x2="339" y2="12" class="mu" stroke-width="1"/><text x="345" y="16" class="t" text-anchor="start">To electric connection</text><line x1="255" y1="33" x2="339" y2="33" class="mu" stroke-width="1"/><text x="345" y="37" class="t" text-anchor="start">Cork</text><line x1="310" y1="110" x2="339" y2="110" class="mu" stroke-width="1"/><text x="345" y="114" class="t" text-anchor="start">Bell jar</text><line x1="242" y1="126" x2="339" y2="126" class="mu" stroke-width="1"/><text x="345" y="142" class="t" text-anchor="start">Electric bell</text><line x1="330" y1="236" x2="339" y2="236" class="mu" stroke-width="1"/><text x="345" y="240" class="t" text-anchor="start">To vacuum pump</text>
+</svg>

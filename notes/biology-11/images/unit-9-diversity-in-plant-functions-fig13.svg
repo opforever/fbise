@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -16.2 627.2 302.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 9.6: Phloem. Two sieve tube elements are separated by a sieve plate; each has a companion cell beside it.">
+<title>Figure 9.6: Phloem. Two sieve tube elements are separated by a sieve plate; each has a companion cell beside it.</title>
+<desc>Two sieve tube elements one above the other separated by a sieve plate with pores, each with a narrow companion cell containing a nucleus.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="190" y="30" width="40" height="100" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="236" y="30" width="20" height="100" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="246" cy="80" r="6" class="muf" stroke="currentColor" stroke-width="1"/><rect x="190" y="130" width="40" height="100" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="236" y="130" width="20" height="100" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="246" cy="180" r="6" class="muf" stroke="currentColor" stroke-width="1"/><line x1="190" y1="130" x2="230" y2="130" stroke="currentColor" stroke-width="2.5"/><rect x="194.5" y="127" width="3" height="6" rx="0" class="soft" stroke="currentColor" stroke-width="0"/><rect x="203.5" y="127" width="3" height="6" rx="0" class="soft" stroke="currentColor" stroke-width="0"/><rect x="213.5" y="127" width="3" height="6" rx="0" class="soft" stroke="currentColor" stroke-width="0"/><rect x="222.5" y="127" width="3" height="6" rx="0" class="soft" stroke="currentColor" stroke-width="0"/><line x1="190" y1="80" x2="150" y2="80" class="mu" stroke-width="1"/><text x="144" y="84" class="t" text-anchor="end">Sieve tube element</text><line x1="190" y1="130" x2="150" y2="130" class="mu" stroke-width="1"/><text x="144" y="134" class="t" text-anchor="end">Sieve plate</text><line x1="256" y1="180" x2="276" y2="180" class="mu" stroke-width="1"/><text x="282" y="184" class="t" text-anchor="start">Companion cell</text><line x1="252" y1="80" x2="276" y2="80" class="mu" stroke-width="1"/><text x="282" y="84" class="t" text-anchor="start">Nucleus of companion cell</text><text x="210" y="254" class="t mu" text-anchor="middle">Sieve tube elements joined end to end</text>
+</svg>

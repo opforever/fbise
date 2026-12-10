@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15 537.6 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The cuboid with the diagonal HF of the back face and the required diagonal CF of the right face (accent). Figures are sketches and not drawn to scale.">
+<title>The cuboid with the diagonal HF of the back face and the required diagonal CF of the right face (accent). Figures are sketches and not drawn to scale.</title>
+<desc>Cuboid ABCDEFGH with DC 24 cm, CG 8 cm and angle FHG 30 degrees</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="95.0" y1="210.0" x2="95.0" y2="66.5" stroke="currentColor" stroke-width="1.5"/><line x1="136.4" y1="183.5" x2="136.4" y2="40.0" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" class="mu"/><line x1="343.6" y1="210.0" x2="343.6" y2="66.5" stroke="currentColor" stroke-width="1.5"/><line x1="385.0" y1="183.5" x2="385.0" y2="40.0" stroke="currentColor" stroke-width="1.5"/><line x1="95.0" y1="210.0" x2="343.6" y2="210.0" stroke="currentColor" stroke-width="1.5"/><line x1="95.0" y1="66.5" x2="343.6" y2="66.5" stroke="currentColor" stroke-width="1.5"/><line x1="136.4" y1="183.5" x2="385.0" y2="183.5" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" class="mu"/><line x1="136.4" y1="40.0" x2="385.0" y2="40.0" stroke="currentColor" stroke-width="1.5"/><line x1="95.0" y1="210.0" x2="136.4" y2="183.5" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" class="mu"/><line x1="95.0" y1="66.5" x2="136.4" y2="40.0" stroke="currentColor" stroke-width="1.5"/><line x1="343.6" y1="210.0" x2="385.0" y2="183.5" stroke="currentColor" stroke-width="1.5"/><line x1="343.6" y1="66.5" x2="385.0" y2="40.0" stroke="currentColor" stroke-width="1.5"/><text class="t" x="87.0" y="60.5" text-anchor="end">A</text><text class="t" x="351.6" y="60.5" text-anchor="start">B</text><text class="t" x="351.6" y="226.0" text-anchor="start">C</text><text class="t" x="87.0" y="226.0" text-anchor="end">D</text><text class="t" x="128.4" y="32.0" text-anchor="end">E</text><text class="t" x="393.0" y="32.0" text-anchor="start">F</text><text class="t" x="393.0" y="199.5" text-anchor="start">G</text><text class="t" x="128.4" y="199.5" text-anchor="end">H</text><line x1="136.4" y1="183.5" x2="385.0" y2="40.0" stroke="currentColor" stroke-width="1.5"/><line x1="343.6" y1="210.0" x2="385.0" y2="40.0" stroke="currentColor" stroke-width="2.5" class="ac"/><path d="M170.4,183.5 A34,34 0 0 0 165.9,166.5" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="186.7" y="174.0" text-anchor="middle">30°</text><text class="t" x="219.3" y="228.0" text-anchor="middle">24 cm</text><text class="t" x="374.3" y="210.7" text-anchor="start">8 cm</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -9 627.2 168" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3.5: finding \operatorname{adj}A . Step 1 swaps the primary diagonal elements 5 and -2 (coloured). Step 2 changes the signs of the secondary diagonal elements -3 and 4 (coloured).">
+<title>Figure 3.5: finding \operatorname{adj}A . Step 1 swaps the primary diagonal elements 5 and -2 (coloured). Step 2 changes the signs of the secondary diagonal elements -3 and 4 (coloured).</title>
+<desc>Three matrices in a row. The first is 5, minus 3, 4, minus 2. After swapping the primary diagonal it is minus 2, minus 3, 4, 5. After changing the signs of the secondary diagonal it is minus 2, 3, minus 4, 5, which is adj A.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M23,28 H16 V84 H23" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M77,28 H84 V84 H77" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="33" y="54" class="t" text-anchor="middle">5</text><text x="67" y="54" class="t" text-anchor="middle">−3</text><text x="33" y="78" class="t" text-anchor="middle">4</text><text x="67" y="78" class="t" text-anchor="middle">−2</text><path d="M243,28 H236 V84 H243" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M297,28 H304 V84 H297" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="253" y="54" class="t ac" text-anchor="middle">−2</text><text x="287" y="54" class="t" text-anchor="middle">−3</text><text x="253" y="78" class="t" text-anchor="middle">4</text><text x="287" y="78" class="t ac" text-anchor="middle">5</text><path d="M463,28 H456 V84 H463" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M517,28 H524 V84 H517" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="473" y="54" class="t" text-anchor="middle">−2</text><text x="507" y="54" class="t ac" text-anchor="middle">3</text><text x="473" y="78" class="t ac" text-anchor="middle">−4</text><text x="507" y="78" class="t" text-anchor="middle">5</text><defs><marker id="m10u03-adj-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><line x1="94" y1="62" x2="216" y2="62" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u03-adj-a)"/><line x1="324" y1="62" x2="436" y2="62" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u03-adj-a)"/><text x="155" y="86" class="t sm mu" text-anchor="middle">swap the primary</text><text x="155" y="100" class="t sm mu" text-anchor="middle">diagonal elements</text><text x="380" y="86" class="t sm mu" text-anchor="middle">change the signs of</text><text x="380" y="100" class="t sm mu" text-anchor="middle">secondary elements</text><text x="50" y="132" class="t" text-anchor="middle">A</text><text x="270" y="132" class="t sm mu" text-anchor="middle">step 1</text><text x="490" y="132" class="t" text-anchor="middle">adj A</text>
+</svg>

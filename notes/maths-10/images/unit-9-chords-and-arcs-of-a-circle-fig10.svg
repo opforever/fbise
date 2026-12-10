@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.6 582.4 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 9.10: the chords are on opposite sides of O , so the distance between them is OE+OF .">
+<title>Figure 9.10: the chords are on opposite sides of O , so the distance between them is OE+OF .</title>
+<desc>A circle with centre O and two parallel horizontal chords AB above and CD below the centre, joined by a dashed vertical line EF through O. AE is 8 cm, CF is 6 cm and OA is 10 cm. OE and OF are marked as unknowns.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<circle cx="260" cy="130" r="90" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="188" y1="76" x2="332" y2="76" stroke="currentColor" stroke-width="1.5"/>
+<line x1="206" y1="202" x2="314" y2="202" stroke="currentColor" stroke-width="1.5"/>
+<line x1="260" y1="76" x2="260" y2="202" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="260" y1="130" x2="188" y2="76" stroke="currentColor" stroke-width="1.5"/>
+<line x1="260" y1="130" x2="206" y2="202" stroke="currentColor" stroke-width="1.5"/>
+<polyline points="260,85 269,85 269,76" fill="none" stroke="currentColor" stroke-width="1"/>
+<polyline points="260,193 269,193 269,202" fill="none" stroke="currentColor" stroke-width="1"/>
+<line x1="224" y1="71" x2="224" y2="81" stroke="currentColor" stroke-width="1.5"/>
+<line x1="296" y1="71" x2="296" y2="81" stroke="currentColor" stroke-width="1.5"/>
+<line x1="233" y1="197" x2="233" y2="207" stroke="currentColor" stroke-width="1.5"/>
+<line x1="287" y1="197" x2="287" y2="207" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="188" cy="76" r="3" class="ink"/>
+<circle cx="332" cy="76" r="3" class="ink"/>
+<circle cx="206" cy="202" r="3" class="ink"/>
+<circle cx="314" cy="202" r="3" class="ink"/>
+<circle cx="260" cy="76" r="3" class="ink"/>
+<circle cx="260" cy="202" r="3" class="ink"/>
+<circle cx="260" cy="130" r="3" class="ink"/>
+<text x="181.2" y="71.5" class="t" text-anchor="end">A</text>
+<text x="338.8" y="71.5" class="t" text-anchor="start">B</text>
+<text x="202.2" y="218.5" class="t" text-anchor="end">C</text>
+<text x="317.8" y="218.5" class="t" text-anchor="start">D</text>
+<text x="252" y="70" class="t" text-anchor="end">E</text>
+<text x="252" y="196" class="t" text-anchor="end">F</text>
+<text x="268" y="134" class="t" text-anchor="start">O</text>
+<text x="296" y="64" class="t sm" text-anchor="middle">8 cm</text>
+<text x="287" y="190" class="t sm" text-anchor="middle">6 cm</text>
+<text x="218" y="119" class="t sm" text-anchor="end">10 cm</text>
+<text x="268" y="107" class="t ac" text-anchor="start">OE</text>
+<text x="268" y="170" class="t ac" text-anchor="start">OF</text>
+
+</svg>

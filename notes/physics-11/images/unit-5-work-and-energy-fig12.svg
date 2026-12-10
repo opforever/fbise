@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -7.8 604.8 145.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure: the 600 J of work splits into kinetic energy gained and work spent against the resistive force (accent).">
+<title>Figure: the 600 J of work splits into kinetic energy gained and work spent against the resistive force (accent).</title>
+<desc>A bar of 600 joules divided into 240 joules of kinetic energy and 360 joules of work against resistance.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u05-x11-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u05-x11-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><text x="270" y="30" class="t" text-anchor="middle">work done by the push: 600 J</text><line x1="40" y1="42" x2="500" y2="42" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u05-x11-k)" marker-start="url(#p11u05-x11-k)"/><rect x="40" y="62" width="184.0" height="50" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="224.0" y="62" width="276.0" height="50" class="soft ac" stroke-width="1.5"/><text x="132.0" y="92" class="t" text-anchor="middle">K.E. gained: 240 J</text><text x="362.0" y="92" class="t ac" text-anchor="middle">against resistance: 360 J</text>
+</svg>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-34.8 -13.8 649.6 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.9: Human female reproductive cycle, with the ovarian and uterine cycles aligned over 28 days (schematic)">
+<title>Figure 11.9: Human female reproductive cycle, with the ovarian and uterine cycles aligned over 28 days (schematic)</title>
+<desc>Timeline of days 1 to 28 with the menstrual, proliferative and secretory phases; the ovarian row shows follicle growth, ovulation at day 14 and the corpus luteum; the uterine row shows shedding, rebuilding and the glandular secretory layer.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<text class="t" x="10" y="47">Phase</text>
+<rect x="122" y="28" width="75" height="28" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="197" y="28" width="135" height="28" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="332" y="28" width="211" height="28" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text class="t" x="159" y="47" text-anchor="middle">Menstrual</text>
+<text class="t" x="264" y="47" text-anchor="middle">Proliferative</text>
+<text class="t" x="437" y="47" text-anchor="middle">Secretory</text>
+<text class="t" x="10" y="88">Day</text>
+<path d="M130 74 V80 M190 74 V80 M205 74 V80 M325 74 V80 M340 74 V80 M535 74 V80" fill="none" class="mu" stroke-width="1"/>
+<text class="t sm" x="130" y="71" text-anchor="middle">1</text>
+<text class="t sm" x="190" y="71" text-anchor="middle">5</text>
+<text class="t sm" x="205" y="71" text-anchor="middle">6</text>
+<text class="t sm" x="325" y="71" text-anchor="middle">14</text>
+<text class="t sm" x="340" y="71" text-anchor="middle">15</text>
+<text class="t sm" x="535" y="71" text-anchor="middle">28</text>
+<text class="t" x="10" y="113">Ovary</text>
+<rect x="130" y="98" width="188" height="24" class="soft" stroke="currentColor" stroke-width="1.5"/>
+<text class="t sm" x="224" y="114" text-anchor="middle">Follicle growth (FSH)</text>
+<circle cx="325" cy="110" r="6" class="acf"/>
+<rect x="340" y="98" width="203" height="24" class="soft" stroke="currentColor" stroke-width="1.5"/>
+<text class="t sm" x="441" y="114" text-anchor="middle">Corpus luteum (progesterone)</text>
+<text class="t sm" x="325" y="144" text-anchor="middle">Ovulation, day 14</text>
+<text class="t" x="10" y="167">Uterus</text>
+<rect x="130" y="152" width="67" height="24" class="soft" stroke="currentColor" stroke-width="1.5"/>
+<text class="t sm" x="163" y="168" text-anchor="middle">Sheds</text>
+<rect x="197" y="152" width="135" height="24" class="soft" stroke="currentColor" stroke-width="1.5"/>
+<text class="t sm" x="264" y="168" text-anchor="middle">Rebuilt (estrogen)</text>
+<rect x="332" y="152" width="211" height="24" class="soft" stroke="currentColor" stroke-width="1.5"/>
+<text class="t sm" x="437" y="168" text-anchor="middle">Glandular, for implantation</text>
+<text class="t sm" x="10" y="210">Filled bars show each stage. The circle marks ovulation (LH surge) at the end of the proliferative phase.</text>
+
+</svg>

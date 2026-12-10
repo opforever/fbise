@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -19.2 604.8 358.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Trade winds and westerlies drive the surface water; the Coriolis effect bends the currents into gyres, clockwise in the Northern Hemisphere and anticlockwise in the Southern Hemisphere.">
+<title>Trade winds and westerlies drive the surface water; the Coriolis effect bends the currents into gyres, clockwise in the Northern Hemisphere and anticlockwise in the Southern Hemisphere.</title>
+<desc>A globe with latitude lines at 30 and 60 degrees, arrows for the westerlies and trade winds on the right, a clockwise loop of current north of the equator and an anticlockwise loop south of it.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="fgy-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="fgy-aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><circle cx="220.0" cy="160.0" r="140" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="98.8" y1="90.0" x2="341.2" y2="90.0" class="mu" stroke-width="1" stroke-dasharray="4 4"/><text x="93.8" y="94.0" class="t sm mu" text-anchor="end">30° N</text><line x1="150.0" y1="38.8" x2="290.0" y2="38.8" class="mu" stroke-width="1" stroke-dasharray="4 4"/><text x="145.0" y="42.8" class="t sm mu" text-anchor="end">60° N</text><line x1="98.8" y1="230.0" x2="341.2" y2="230.0" class="mu" stroke-width="1" stroke-dasharray="4 4"/><text x="93.8" y="234.0" class="t sm mu" text-anchor="end">30° S</text><line x1="150.0" y1="281.2" x2="290.0" y2="281.2" class="mu" stroke-width="1" stroke-dasharray="4 4"/><text x="145.0" y="285.2" class="t sm mu" text-anchor="end">60° S</text><line x1="80.0" y1="160.0" x2="360.0" y2="160.0" stroke="currentColor" stroke-width="1"/><text x="75.0" y="164.0" class="t sm mu" text-anchor="end">0°</text><ellipse cx="185" cy="118" rx="72" ry="24" fill="none" class="ac" stroke-width="1.5"/><line x1="178.0" y1="94.0" x2="192.0" y2="94.0" class="ac" stroke-width="1.5" marker-end="url(#fgy-aa)"/><line x1="192.0" y1="142.0" x2="178.0" y2="142.0" class="ac" stroke-width="1.5" marker-end="url(#fgy-aa)"/><text x="185.0" y="122.0" class="t sm ac" text-anchor="middle">clockwise gyre</text><ellipse cx="185" cy="202" rx="72" ry="24" fill="none" class="ac" stroke-width="1.5"/><line x1="192.0" y1="178.0" x2="178.0" y2="178.0" class="ac" stroke-width="1.5" marker-end="url(#fgy-aa)"/><line x1="178.0" y1="226.0" x2="192.0" y2="226.0" class="ac" stroke-width="1.5" marker-end="url(#fgy-aa)"/><text x="185.0" y="206.0" class="t sm ac" text-anchor="middle">anticlockwise gyre</text><line x1="345.0" y1="112.0" x2="297.0" y2="132.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#fgy-a)"/><line x1="345.0" y1="208.0" x2="297.0" y2="188.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#fgy-a)"/><line x1="268.0" y1="76.0" x2="316.0" y2="58.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#fgy-a)"/><line x1="268.0" y1="244.0" x2="316.0" y2="262.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#fgy-a)"/><text x="372.0" y="70.0" class="t sm">westerlies</text><text x="372.0" y="124.0" class="t sm">NE trade winds</text><text x="372.0" y="164.0" class="t sm">equator</text><text x="372.0" y="204.0" class="t sm">SE trade winds</text><text x="372.0" y="258.0" class="t sm">westerlies</text><text x="8.0" y="18.0" class="t sm mu">Northern Hemisphere</text><text x="8.0" y="312.0" class="t sm mu">Southern Hemisphere</text>
+</svg>

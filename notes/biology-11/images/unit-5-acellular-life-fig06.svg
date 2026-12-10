@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -11.76 582.4 219.52" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The capsid protects the viral genome from host nucleases. A naked genome would be broken down; the genome inside the capsid is not reached.">
+<title>The capsid protects the viral genome from host nucleases. A naked genome would be broken down; the genome inside the capsid is not reached.</title>
+<desc>Two panels. In the first a nuclease arrow reaches a bare genome and breaks it down. In the second a nuclease arrow is stopped by the capsid that surrounds the genome.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u05-nuc-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="130" y="24" class="t" text-anchor="middle" font-weight="550">Naked genome</text><text x="390" y="24" class="t" text-anchor="middle" font-weight="550">Genome inside a capsid</text><path d="M92 120 q4.0 -12 8 0 t8 0 t8 0 t8 0 t8 0" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="130" y="46" class="t sm" text-anchor="middle">nuclease</text><line x1="130" y1="52" x2="130" y2="100" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u05-nuc-arr)"/><text x="130" y="152" class="t sm" text-anchor="middle">genome is broken down</text><circle cx="390" cy="112" r="36" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M372 114 q4.0 -10 8 0 t8 0 t8 0 t8 0" fill="none" class="ac" stroke-width="1.5"/><text x="390" y="46" class="t sm" text-anchor="middle">nuclease</text><line x1="390" y1="52" x2="390" y2="68" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u05-nuc-arr)"/><line x1="376" y1="73" x2="404" y2="73" stroke="currentColor" stroke-width="2.5"/><text x="390" y="164" class="t sm" text-anchor="middle">capsid blocks the enzyme</text><line x1="426" y1="98" x2="452" y2="80" class="mu" stroke-width="1"/><text x="456" y="84" class="t sm" text-anchor="start">Capsid</text><text x="390" y="180" class="t sm" text-anchor="middle">genome stays intact</text>
+</svg>

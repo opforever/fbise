@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -19.2 604.8 358.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 8.7: Blood clotting mechanism during positive feedback system. Steps 2 and 3 repeat (accent) until the break is sealed.">
+<title>Figure 8.7: Blood clotting mechanism during positive feedback system. Steps 2 and 3 repeat (accent) until the break is sealed.</title>
+<desc>Four numbered steps: break in blood vessel, platelets adhere and release chemicals, released chemicals attract more platelets in a repeating loop, and clotting proceeds until the break is sealed.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u08-clot-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b12u08-clot-ara" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="170" y="10" width="200" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="182" y="32" class="t" text-anchor="start">1  Break or tear</text><text x="182" y="50" class="t sm" text-anchor="start">in the blood vessel wall</text><rect x="20" y="100" width="200" height="66" rx="8" fill="none" stroke-width="1.5" class="ac"/><text x="32" y="122" class="t" text-anchor="start">3  Released chemicals</text><text x="32" y="140" class="t sm" text-anchor="start">attract more platelets</text><rect x="320" y="100" width="200" height="66" rx="8" fill="none" stroke-width="1.5" class="ac"/><text x="332" y="122" class="t" text-anchor="start">2  Clotting occurs</text><text x="332" y="140" class="t sm" text-anchor="start">as platelets adhere to the site</text><text x="332" y="154" class="t sm" text-anchor="start">and release chemicals</text><line x1="320" y1="133" x2="220" y2="133" class="ac" stroke-width="1.5" marker-end="url(#b12u08-clot-ara)"/><path d="M420,166 C420,215 120,215 120,166" fill="none" class="ac" stroke-width="1.5" marker-end="url(#b12u08-clot-ara)"/><line x1="270" y1="60" x2="270" y2="122" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u08-clot-ar)"/><text x="278" y="92" class="t sm" text-anchor="start">Feedback cycle initiated</text><text x="270" y="152" class="t sm" text-anchor="middle">More platelets</text><text x="270" y="166" class="t sm" text-anchor="middle">drawn in</text><line x1="270" y1="207" x2="270" y2="246" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u08-clot-ar)"/><rect x="130" y="246" width="280" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="142" y="268" class="t" text-anchor="start">4  Clotting proceeds</text><text x="142" y="286" class="t sm" text-anchor="start">until the break is sealed by the new clot</text><text x="142" y="300" class="t sm" text-anchor="start">(feedback cycle ends)</text>
+</svg>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-36 -11.4 672 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="\mathrm{S_N2} : attack from the back, a five-coordinate transition state, and inversion of the three groups like an umbrella turned inside out.">
+<title>\mathrm{S_N2} : attack from the back, a five-coordinate transition state, and inversion of the three groups like an umbrella turned inside out.</title>
+<desc>Hydroxide attacking the back of a carbon bonded to bromine, the transition state with partial bonds to OH and Br, and the inverted product</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="u9ts-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="u9ts-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs>
+<text x="6" y="105" class="t">HO</text><text x="27" y="95" class="t sm">−</text>
+<path d="M36,94 Q58,72 80,94" fill="none" class="ac" stroke-width="1.5" marker-end="url(#u9ts-b)"/>
+<text x="86" y="105" class="t">C</text>
+<line x1="98" y1="100" x2="126" y2="100" stroke="currentColor" stroke-width="1.5"/>
+<text x="129" y="105" class="t">Br</text>
+<line x1="90" y1="93" x2="78" y2="70" stroke="currentColor" stroke-width="1.5"/><text x="70" y="66" class="t">H</text>
+<line x1="90" y1="108" x2="78" y2="130" stroke="currentColor" stroke-width="1.5"/><text x="70" y="145" class="t">H</text>
+<line x1="94" y1="109" x2="104" y2="131" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"/><text x="102" y="145" class="t">H</text>
+<line x1="156" y1="100" x2="186" y2="100" stroke="currentColor" stroke-width="1" marker-end="url(#u9ts-a)"/>
+<path d="M204,48 L196,48 L196,152 L204,152" fill="none" stroke="currentColor" stroke-width="1"/>
+<text x="204" y="105" class="t">HO</text><text x="206" y="84" class="t sm ac">δ−</text>
+<line x1="228" y1="100" x2="266" y2="100" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="268" y="105" class="t">C</text>
+<line x1="282" y1="100" x2="318" y2="100" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="321" y="105" class="t">Br</text><text x="323" y="84" class="t sm ac">δ−</text>
+<line x1="273" y1="92" x2="273" y2="66" stroke="currentColor" stroke-width="1.5"/><text x="268" y="61" class="t">H</text>
+<line x1="270" y1="108" x2="256" y2="130" stroke="currentColor" stroke-width="1.5"/><text x="246" y="145" class="t">H</text>
+<line x1="277" y1="108" x2="291" y2="130" stroke="currentColor" stroke-width="1.5"/><text x="291" y="145" class="t">H</text>
+<path d="M342,48 L350,48 L350,152 L342,152" fill="none" stroke="currentColor" stroke-width="1"/>
+<text x="354" y="58" class="t">‡</text>
+<line x1="366" y1="100" x2="398" y2="100" stroke="currentColor" stroke-width="1" marker-end="url(#u9ts-a)"/>
+<text x="408" y="105" class="t">HO</text>
+<line x1="430" y1="100" x2="458" y2="100" stroke="currentColor" stroke-width="1.5"/>
+<text x="461" y="105" class="t">C</text>
+<line x1="472" y1="93" x2="484" y2="70" stroke="currentColor" stroke-width="1.5"/><text x="484" y="66" class="t">H</text>
+<line x1="472" y1="108" x2="484" y2="130" stroke="currentColor" stroke-width="1.5"/><text x="484" y="145" class="t">H</text>
+<line x1="467" y1="109" x2="457" y2="131" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"/><text x="449" y="145" class="t">H</text>
+<text x="508" y="105" class="t">+ Br</text><text x="539" y="95" class="t sm">−</text>
+<text x="78" y="178" class="t sm" text-anchor="middle">attack from the back</text>
+<text x="273" y="178" class="t sm" text-anchor="middle">transition state</text>
+<text x="478" y="178" class="t sm" text-anchor="middle">configuration inverted</text>
+
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15 604.8 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The diagram of the question: brackets i to iv mark regions of one sarcomere and its neighbours.">
+<title>The diagram of the question: brackets i to iv mark regions of one sarcomere and its neighbours.</title>
+<desc>A sarcomere between two Z lines. Thin filaments run in from each Z line and three thick filaments lie in the middle. Bracket i spans Z line to Z line, brackets ii and iv span the regions of thin filaments only, and bracket iii spans the length of the thick filaments.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="130" y1="90" x2="235" y2="90" stroke="currentColor" stroke-width="1.5"/><line x1="410" y1="90" x2="305" y2="90" stroke="currentColor" stroke-width="1.5"/><line x1="130" y1="125" x2="235" y2="125" stroke="currentColor" stroke-width="1.5"/><line x1="410" y1="125" x2="305" y2="125" stroke="currentColor" stroke-width="1.5"/><line x1="130" y1="160" x2="235" y2="160" stroke="currentColor" stroke-width="1.5"/><line x1="410" y1="160" x2="305" y2="160" stroke="currentColor" stroke-width="1.5"/><line x1="50" y1="108" x2="130" y2="108" stroke="currentColor" stroke-width="1.5"/><line x1="410" y1="108" x2="490" y2="108" stroke="currentColor" stroke-width="1.5"/><rect x="205" y="103" width="130" height="10" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="50" y1="143" x2="130" y2="143" stroke="currentColor" stroke-width="1.5"/><line x1="410" y1="143" x2="490" y2="143" stroke="currentColor" stroke-width="1.5"/><rect x="205" y="138" width="130" height="10" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="50" y1="178" x2="130" y2="178" stroke="currentColor" stroke-width="1.5"/><line x1="410" y1="178" x2="490" y2="178" stroke="currentColor" stroke-width="1.5"/><rect x="205" y="173" width="130" height="10" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="130" y1="70" x2="130" y2="195" stroke="currentColor" stroke-width="2.5"/><line x1="410" y1="70" x2="410" y2="195" stroke="currentColor" stroke-width="2.5"/><path d="M130,58 V52 H410 V58" stroke="currentColor" stroke-width="1" fill="none"/><text x="270" y="40" class="t" text-anchor="middle">i</text><path d="M58,208 V214 H202 V208" class="mu" stroke-width="1.5" fill="none"/><text x="130" y="236" class="t" text-anchor="middle">ii</text><path d="M208,208 V214 H332 V208" class="ac" stroke-width="1.5" fill="none"/><text x="270" y="236" class="t" text-anchor="middle">iii</text><path d="M338,208 V214 H482 V208" class="mu" stroke-width="1.5" fill="none"/><text x="410" y="236" class="t" text-anchor="middle">iv</text>
+</svg>

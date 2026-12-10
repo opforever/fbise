@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -13.92 537.6 259.84" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 23.1 (redrawn): an ideal black body. Radiation entering the small hole is reflected many times and absorbed, so it almost never comes back out.">
+<title>Figure 23.1 (redrawn): an ideal black body. Radiation entering the small hole is reflected many times and absorbed, so it almost never comes back out.</title>
+<desc>A hollow sphere with a thick wall and a small hole on the left; a ray enters the hole and bounces many times inside</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="u23-bb-arra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs>
+<path d="M135.9,138.2 A95,95 0 1 0 135.9,111.8" class="soft" stroke="currentColor" stroke-width="8"/>
+<line x1="24" y1="125" x2="128" y2="125" class="ac" stroke-width="1.5" marker-end="url(#u23-bb-arra)"/>
+<polyline points="136,125 275.5,203.8 261.1,39.5 155.5,177.2 317.9,101.4 184.5,203.8 222,150" fill="none" class="ac" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#u23-bb-arra)"/>
+<text x="20" y="114" class="t sm">incoming radiation</text>
+<text x="52" y="72" class="t">small hole</text>
+<line x1="104" y1="78" x2="132" y2="108" class="mu" stroke-width="1"/>
+<text x="336" y="40" class="t">cavity with dull</text>
+<text x="336" y="56" class="t">black inner wall</text>
+<line x1="330" y1="52" x2="306" y2="64" class="mu" stroke-width="1"/>
+<text x="330" y="186" class="t sm">many reflections:</text>
+<text x="330" y="200" class="t sm">almost all radiation</text>
+<text x="330" y="214" class="t sm">is absorbed</text>
+
+
+</svg>

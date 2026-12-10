@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -19.2 537.6 358.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The TACT forces in a plant: transpiration pull at the leaf, cohesion holding the water column, adhesion to the xylem walls, and tension along the column.">
+<title>The TACT forces in a plant: transpiration pull at the leaf, cohesion holding the water column, adhesion to the xylem walls, and tension along the column.</title>
+<desc>Vertical plant schematic: a leaf at the top, a xylem column of water molecules linked by hydrogen bonds, and a root at the bottom. Four numbered labels point to the transpiration pull, cohesion, adhesion and tension.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u09-l7-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><ellipse cx="170" cy="40" rx="56" ry="22" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="170" y="44" class="t sm" text-anchor="middle">leaf</text><rect x="160" y="66" width="20" height="200" rx="0" fill="none" class="ac" stroke-width="1.5"/><circle cx="170" cy="84" r="3.5" fill="currentColor"/><circle cx="170" cy="102" r="3.5" fill="currentColor"/><circle cx="170" cy="120" r="3.5" fill="currentColor"/><circle cx="170" cy="138" r="3.5" fill="currentColor"/><circle cx="170" cy="156" r="3.5" fill="currentColor"/><circle cx="170" cy="174" r="3.5" fill="currentColor"/><circle cx="170" cy="192" r="3.5" fill="currentColor"/><circle cx="170" cy="210" r="3.5" fill="currentColor"/><circle cx="170" cy="228" r="3.5" fill="currentColor"/><circle cx="170" cy="246" r="3.5" fill="currentColor"/><ellipse cx="170" cy="280" rx="44" ry="12" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="170" y="306" class="t sm" text-anchor="middle">root</text><line x1="170" y1="128" x2="170" y2="96" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u09-l7-arr)"/><line x1="184" y1="110" x2="242" y2="84" class="mu" stroke-width="1"/><text x="246" y="88" class="t">1 transpiration pull</text><line x1="180" y1="170" x2="242" y2="150" class="mu" stroke-width="1"/><text x="246" y="154" class="t">2 cohesion (H-bonds)</text><line x1="160" y1="214" x2="242" y2="214" class="mu" stroke-width="1"/><text x="246" y="218" class="t">3 adhesion to walls</text><line x1="190" y1="250" x2="242" y2="280" class="mu" stroke-width="1"/><text x="246" y="284" class="t">4 tension (water column)</text>
+</svg>

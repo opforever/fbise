@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -17.16 582.4 320.32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.16: the dotted circles on AC and BC as diameters cut the given circles at F , I and H , G . FG and HI are the transverse common tangents; they cross at C .">
+<title>Figure 11.16: the dotted circles on AC and BC as diameters cut the given circles at F , I and H , G . FG and HI are the transverse common tangents; they cross at C .</title>
+<desc>Two equal circles with centres A and B, 7 cm apart, and C the midpoint of AB. Two smaller dotted circles with centres D and E, the midpoints of AC and CB, cut the given circles at F, I and H, G. Two tangents FG and HI cross at C in an X shape, drawn in the accent colour.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="m10u11-teq-ac" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs>
+<circle cx="144.6" cy="144.6" r="98.9" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="375.4" cy="144.6" r="98.9" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="202.3" cy="144.6" r="57.7" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<circle cx="317.7" cy="144.6" r="57.7" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="144.6" y1="144.6" x2="375.4" y2="144.6" class="mu" stroke-width="1"/>
+<line x1="217.5" y1="73.9" x2="302.5" y2="215.4" class="ac" stroke-width="2.5" marker-end="url(#m10u11-teq-ac)" marker-start="url(#m10u11-teq-ac)"/>
+<line x1="302.5" y1="73.9" x2="217.5" y2="215.4" class="ac" stroke-width="2.5" marker-end="url(#m10u11-teq-ac)" marker-start="url(#m10u11-teq-ac)"/>
+<line x1="144.6" y1="144.6" x2="229.4" y2="93.7" class="mu" stroke-width="1"/>
+<line x1="144.6" y1="144.6" x2="229.4" y2="195.6" class="mu" stroke-width="1"/>
+<line x1="375.4" y1="144.6" x2="290.6" y2="93.7" class="mu" stroke-width="1"/>
+<line x1="375.4" y1="144.6" x2="290.6" y2="195.6" class="mu" stroke-width="1"/>
+<circle cx="144.6" cy="144.6" r="3" class="ink"/>
+<text x="139.6" y="157.6" class="t" text-anchor="end">A</text>
+<circle cx="375.4" cy="144.6" r="3" class="ink"/>
+<text x="380.4" y="157.6" class="t" text-anchor="start">B</text>
+<circle cx="260" cy="144.6" r="3" class="acf"/>
+<text x="266" y="160.6" class="t" text-anchor="start">C</text>
+<circle cx="202.3" cy="144.6" r="3" class="ink"/>
+<text x="202.3" y="159.6" class="t" text-anchor="middle">D</text>
+<circle cx="317.7" cy="144.6" r="3" class="ink"/>
+<text x="317.7" y="159.6" class="t" text-anchor="middle">E</text>
+<circle cx="229.4" cy="93.7" r="3" class="acf"/>
+<text x="236.4" y="86.7" class="t" text-anchor="start">F</text>
+<circle cx="229.4" cy="195.6" r="3" class="acf"/>
+<text x="236.4" y="210.6" class="t" text-anchor="start">I</text>
+<circle cx="290.6" cy="93.7" r="3" class="acf"/>
+<text x="283.6" y="86.7" class="t" text-anchor="end">H</text>
+<circle cx="290.6" cy="195.6" r="3" class="acf"/>
+<text x="283.6" y="210.6" class="t" text-anchor="end">G</text>
+
+</svg>

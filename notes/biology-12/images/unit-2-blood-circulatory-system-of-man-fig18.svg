@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-34.8 -7.8 649.6 145.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Coronary circulation: the heart wall is supplied by the coronary arteries and drained by the cardiac veins and coronary sinus.">
+<title>Coronary circulation: the heart wall is supplied by the coronary arteries and drained by the cardiac veins and coronary sinus.</title>
+<desc>Chain from aorta to coronary arteries, heart tissue, cardiac veins, coronary sinus and right atrium</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u02-cor-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b12u02-cor-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="10" y="30" width="80" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="50.0" y="59.5" class="t" text-anchor="middle">Aorta</text><line x1="91" y1="55" x2="109" y2="55" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u02-cor-a)"/><rect x="110" y="30" width="80" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="150.0" y="52.0" class="t" text-anchor="middle">Coronary</text><text x="150.0" y="67.0" class="t" text-anchor="middle">arteries</text><line x1="191" y1="55" x2="209" y2="55" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u02-cor-a)"/><rect x="210" y="30" width="80" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="250.0" y="52.0" class="t" text-anchor="middle">Heart</text><text x="250.0" y="67.0" class="t" text-anchor="middle">tissue</text><line x1="291" y1="55" x2="309" y2="55" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u02-cor-a)"/><rect x="310" y="30" width="80" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="350.0" y="52.0" class="t" text-anchor="middle">Cardiac</text><text x="350.0" y="67.0" class="t" text-anchor="middle">veins</text><line x1="391" y1="55" x2="409" y2="55" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u02-cor-a)"/><rect x="410" y="30" width="80" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="450.0" y="52.0" class="t" text-anchor="middle">Coronary</text><text x="450.0" y="67.0" class="t" text-anchor="middle">sinus</text><line x1="491" y1="55" x2="509" y2="55" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u02-cor-a)"/><rect x="510" y="30" width="80" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="550.0" y="52.0" class="t" text-anchor="middle">Right</text><text x="550.0" y="67.0" class="t" text-anchor="middle">atrium</text><text x="290" y="112" class="t sm mu" text-anchor="middle">Blood supply of the heart wall itself</text>
+</svg>

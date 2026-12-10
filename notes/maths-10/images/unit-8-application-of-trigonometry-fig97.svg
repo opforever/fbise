@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -12 537.6 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The distance AF (accent) is wanted. Figures are sketches and not drawn to scale.">
+<title>The distance AF (accent) is wanted. Figures are sketches and not drawn to scale.</title>
+<desc>Two fire towers 10 miles apart sighting the same fire at 42 and 64 degrees</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="134.5" y1="166.0" x2="345.5" y2="166.0" stroke="currentColor" stroke-width="1.5"/><line x1="345.5" y1="166.0" x2="281.1" y2="34.0" stroke="currentColor" stroke-width="1.5"/><line x1="134.5" y1="166.0" x2="281.1" y2="34.0" stroke="currentColor" stroke-width="2.5" class="ac"/><text class="t" x="134.5" y="184.0" text-anchor="middle">Tower A</text><text class="t" x="345.5" y="184.0" text-anchor="middle">Tower B</text><text class="t" x="281.1" y="26.0" text-anchor="middle">Fire F</text><text class="t" x="240.0" y="200.0" text-anchor="middle">10 miles</text><path d="M178.5,166.0 A44,44 0 0 0 167.2,136.6" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="194.3" y="147.1" text-anchor="middle">42°</text><path d="M305.5,166.0 A40,40 0 0 1 328.0,130.0" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="296.3" y="139.3" text-anchor="middle">64°</text><text class="t ac" x="199.8" y="96.0" text-anchor="end">AF</text>
+</svg>

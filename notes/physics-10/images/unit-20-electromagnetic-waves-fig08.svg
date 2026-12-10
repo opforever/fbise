@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.16 582.4 264.32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 20.2 (radio transmission): Process of radio signal transmission. The microphone gives an audio-frequency signal. The mixer combines it with the radio-frequency output of the oscillator, and the transmitting antenna sends the result out as radio waves to the reception antenna and radio.">
+<title>Figure 20.2 (radio transmission): Process of radio signal transmission. The microphone gives an audio-frequency signal. The mixer combines it with the radio-frequency output of the oscillator, and the transmitting antenna sends the result out as radio waves to the reception antenna and radio.</title>
+<desc>Block diagram: a microphone sends an audio signal to a mixer fed by an oscillator, the mixer output goes to a transmitting antenna that sends radio waves to a reception antenna connected to a radio</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u20-rt-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="14" y="96" width="80" height="36" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="54" y="119" class="t" text-anchor="middle">Microphone</text><line x1="94" y1="114" x2="174" y2="114" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u20-rt-a)"/><text x="134" y="70" class="t sm" text-anchor="middle">input signal</text><text x="134" y="82" class="t sm" text-anchor="middle">(audio frequency)</text><circle cx="200" cy="114" r="26" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="200" y="119" class="t" text-anchor="middle">Mixer</text><rect x="164" y="172" width="72" height="34" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="200" y="194" class="t" text-anchor="middle">Oscillator</text><line x1="200" y1="172" x2="200" y2="140" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u20-rt-a)"/><line x1="226" y1="114" x2="310" y2="114" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u20-rt-a)"/><text x="268" y="70" class="t sm" text-anchor="middle">output signal</text><text x="268" y="82" class="t sm" text-anchor="middle">(radio frequency)</text><path d="M322 140 L334 84 L346 140" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="327" y1="117.6" x2="341" y2="117.6" stroke="currentColor" stroke-width="1"/><circle cx="334" cy="80" r="3" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="334" y="160" class="t sm" text-anchor="middle">transmitting</text><text x="334" y="172" class="t sm" text-anchor="middle">antenna</text><path d="M356.2 97.4 A14 14 0 0 1 356.2 122.6" fill="none" class="ac" stroke-width="1.5"/><path d="M360.4 84.8 A28 28 0 0 1 360.4 135.2" fill="none" class="ac" stroke-width="1.5"/><path d="M364.6 72.2 A42 42 0 0 1 364.6 147.8" fill="none" class="ac" stroke-width="1.5"/><text x="392" y="184" class="t ac" text-anchor="middle">radio waves</text><path d="M428 140 L440 84 L452 140" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="433" y1="117.6" x2="447" y2="117.6" stroke="currentColor" stroke-width="1"/><circle cx="440" cy="80" r="3" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="456" y="122" class="t sm" text-anchor="start">receiving</text><text x="456" y="134" class="t sm" text-anchor="start">antenna</text><line x1="440" y1="140" x2="440" y2="190" stroke="currentColor" stroke-width="1.5"/><rect x="416" y="190" width="92" height="34" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="462" y="212" class="t" text-anchor="middle">Radio</text>
+</svg>

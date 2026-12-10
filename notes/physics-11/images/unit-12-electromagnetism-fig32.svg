@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -11.4 537.6 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The south pole of a magnet is pulled away from a coil. The flux (towards the magnet) falls, so the coil makes a field in the same direction: its near face becomes a north pole (accent) that attracts the receding south pole.">
+<title>The south pole of a magnet is pulled away from a coil. The flux (towards the magnet) falls, so the coil makes a field in the same direction: its near face becomes a north pole (accent) that attracts the receding south pole.</title>
+<desc>Bar magnet moving away from a coil whose near face becomes a north pole.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u12-x5-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u12-x5-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p11u12-x5-mu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><rect x="40" y="90" width="120" height="40" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="100" y1="90" x2="100" y2="130" stroke="currentColor" stroke-width="1.5"/><text x="70" y="116" class="t" text-anchor="middle">N</text><text x="130" y="116" class="t" text-anchor="middle">S</text><line x1="150" y1="64" x2="70" y2="64" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u12-x5-ink)"/><text x="110" y="52" class="t sm" text-anchor="middle">magnet moves away</text><ellipse cx="250" cy="110" rx="10" ry="34" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="270" cy="110" rx="10" ry="34" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="290" cy="110" rx="10" ry="34" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="232" y="115" class="t ac" text-anchor="end">N</text><text x="310" y="115" class="t ac" text-anchor="start">S</text><line x1="288" y1="110" x2="256" y2="110" class="ac" stroke-width="1.5" marker-end="url(#p11u12-x5-ac)"/><text x="270" y="170" class="t sm" text-anchor="middle">induced field in the coil</text>
+</svg>

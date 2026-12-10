@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -12.6 604.8 235.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="How oxygen and carbon dioxide are carried in the blood. Bar lengths show the share of each gas in each form.">
+<title>How oxygen and carbon dioxide are carried in the blood. Bar lengths show the share of each gas in each form.</title>
+<desc>Two horizontal bars. Oxygen: 97 percent as oxyhaemoglobin in the red blood cells and 3 percent dissolved in plasma. Carbon dioxide: 70 percent as bicarbonate ions, 23 percent as carbaminohaemoglobin and 7 percent dissolved in plasma.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs></defs><text x="10" y="55.5" class="t" text-anchor="start">Oxygen</text><rect x="110" y="36" width="388" height="30" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="498" y="36" width="12" height="30" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="304.0" y="26.5" class="t" text-anchor="middle">Oxyhaemoglobin in the red cells 97%</text><line x1="504" y1="66" x2="504" y2="82" class="mu" stroke-width="1"/><text x="510" y="100.5" class="t" text-anchor="end">Dissolved in plasma 3%</text><text x="10" y="155.5" class="t" text-anchor="start">Carbon dioxide</text><rect x="110" y="136" width="280" height="30" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="390" y="136" width="92" height="30" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="482" y="136" width="28" height="30" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="250" y="126.5" class="t" text-anchor="middle">Bicarbonate ions 70%</text><text x="436.0" y="126.5" class="t" text-anchor="middle">Carbaminohaemoglobin 23%</text><line x1="496" y1="166" x2="496" y2="182" class="mu" stroke-width="1"/><text x="510" y="200.5" class="t" text-anchor="end">Dissolved in plasma 7%</text>
+</svg>

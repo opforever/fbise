@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 9.2: the diagonals of the square meet at O , the centre of the circle through A , B , C , D .">
+<title>Figure 9.2: the diagonals of the square meet at O , the centre of the circle through A , B , C , D .</title>
+<desc>A square ABCD with side 6 cm inscribed in a dashed circle. The diagonals AC and BD cross at the centre O.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<circle cx="260" cy="125" r="104" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/>
+<polygon points="186.5,198.5 333.5,198.5 333.5,51.5 186.5,51.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="186.5" y1="198.5" x2="333.5" y2="51.5" stroke="currentColor" stroke-width="1.5"/>
+<line x1="333.5" y1="198.5" x2="186.5" y2="51.5" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="186.5" cy="198.5" r="3" class="ink"/>
+<circle cx="333.5" cy="198.5" r="3" class="ink"/>
+<circle cx="333.5" cy="51.5" r="3" class="ink"/>
+<circle cx="186.5" cy="51.5" r="3" class="ink"/>
+<circle cx="260" cy="125" r="3" class="acf"/>
+<text x="181.1" y="213.6" class="t" text-anchor="end">A</text>
+<text x="338.9" y="213.6" class="t" text-anchor="start">B</text>
+<text x="338.9" y="45.4" class="t" text-anchor="start">C</text>
+<text x="181.1" y="45.4" class="t" text-anchor="end">D</text>
+<text x="272" y="123" class="t" text-anchor="start">O</text>
+<text x="260" y="220.5" class="t" text-anchor="middle">6 cm</text>
+<text x="312.8" y="102.2" class="t sm" text-anchor="start">3√2 cm</text>
+
+</svg>

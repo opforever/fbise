@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -16.8 537.6 313.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Forces on C: F_CA (repulsion from A) and F_CB (attraction towards B) add to the resultant, which is parallel to AB.">
+<title>Forces on C: F_CA (repulsion from A) and F_CB (attraction towards B) add to the resultant, which is parallel to AB.</title>
+<desc>Triangle ABC with A and B at the bottom and C at the top. Two forces leave C, one up and to the right and one down and to the right. The accent resultant points horizontally to the right, parallel to AB.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u10-ex-n10-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u10-ex-n10-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="50" y1="230" x2="250" y2="230" stroke="currentColor" stroke-width="1.5"/><line x1="50" y1="230" x2="150" y2="57" stroke="currentColor" stroke-width="1.5"/><line x1="250" y1="230" x2="150" y2="57" stroke="currentColor" stroke-width="1.5"/><text x="40" y="246" class="t" text-anchor="end">A (+q)</text><text x="258" y="246" class="t" text-anchor="start">B (−q)</text><text x="150" y="46" class="t" text-anchor="middle">C (+q)</text><text x="150" y="256" class="t sm" text-anchor="middle">4 m</text><text x="370" y="36" class="t sm" text-anchor="middle">forces on C</text><circle cx="370" cy="150" r="2.5" class="ink"/><line x1="370" y1="150" x2="400" y2="98" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u10-ex-n10-a)"/><line x1="370" y1="150" x2="400" y2="202" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u10-ex-n10-a)"/><line x1="370" y1="150" x2="432" y2="150" class="ac" stroke-width="2.5" marker-end="url(#p11u10-ex-n10-b)"/><text x="408" y="90" class="t" text-anchor="start">F</text><text x="408" y="218" class="t" text-anchor="start">F</text><text x="438" y="154" class="t" text-anchor="start">F</text><text x="370" y="262" class="t sm" text-anchor="middle">resultant parallel to AB</text>
+</svg>

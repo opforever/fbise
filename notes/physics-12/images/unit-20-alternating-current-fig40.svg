@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-13.2 -10.2 246.4 190.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Phasor diagram: V leads I by 90^\circ .">
+<title>Phasor diagram: V leads I by 90^\circ .</title>
+<desc>Arrow I to the right and arrow V upward at 90 degrees</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u20-lq5p-arr-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="u20-lq5p-arr-acf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="50" y1="120" x2="185" y2="120" stroke="currentColor" stroke-width="1.5" marker-end="url(#u20-lq5p-arr-ink)"/><line x1="50" y1="120" x2="50" y2="20" stroke="currentColor" class="ac" stroke-width="2.5" marker-end="url(#u20-lq5p-arr-acf)"/><polyline points="62,120 62,108 50,108" fill="none" stroke="currentColor" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/><text x="191" y="124" class="t">I</text><text x="58" y="26" class="t ac">V</text><text x="67" y="102" class="t sm">90°</text><text x="110" y="160" class="t mu" text-anchor="middle">inductor: V leads I</text>
+</svg>

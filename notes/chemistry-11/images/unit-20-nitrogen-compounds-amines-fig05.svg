@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15.48 604.8 288.96" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Routes to amines: starting groups on the left, the amine on the right. The alkyl halide route gives a mixture of primary, secondary and tertiary amines and a quaternary salt.">
+<title>Routes to amines: starting groups on the left, the amine on the right. The alkyl halide route gives a mixture of primary, secondary and tertiary amines and a quaternary salt.</title>
+<desc>Four boxes on the left, each naming a starting group and its reagent: alkyl halide with ammonia, nitrile with LiAlH4 or hydrogen and a catalyst, nitro compound with tin and HCl, iron and H2SO4, or hydrogen and Pd, and amide with LiAlH4 or bromine and KOH. Arrows lead to one box on the right, amine R-NH2.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u20-q1-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="12" y="14" width="200" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="112" y="33" class="t" text-anchor="middle">Alkyl halide, R–X</text><text x="112" y="49" class="t sm" text-anchor="middle">NH₃ in a sealed tube, 100 °C</text><line x1="212" y1="37" x2="340" y2="123" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u20-q1-arr)"/><rect x="12" y="76" width="200" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="112" y="95" class="t" text-anchor="middle">Nitrile, R–C≡N</text><text x="112" y="111" class="t sm" text-anchor="middle">LiAlH₄, or H₂ with Ni, Pt, Rh</text><line x1="212" y1="99" x2="340" y2="123" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u20-q1-arr)"/><rect x="12" y="138" width="200" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="112" y="157" class="t" text-anchor="middle">Nitro compound, Ar–NO₂</text><text x="112" y="173" class="t sm" text-anchor="middle">Sn + HCl, Fe + H₂SO₄, or H₂/Pd</text><line x1="212" y1="161" x2="340" y2="123" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u20-q1-arr)"/><rect x="12" y="200" width="200" height="46" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="112" y="219" class="t" text-anchor="middle">Amide, R–CO–NH₂</text><text x="112" y="235" class="t sm" text-anchor="middle">LiAlH₄, or Br₂ + KOH</text><line x1="212" y1="223" x2="340" y2="123" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u20-q1-arr)"/><rect x="340" y="96" width="180" height="54" rx="8" fill="none" class="ac" stroke-width="2.5"/><text x="430" y="118" class="t" text-anchor="middle">Amine, R–NH₂</text><text x="430" y="136" class="t sm" text-anchor="middle">alkyl halide gives a mixture</text>
+</svg>

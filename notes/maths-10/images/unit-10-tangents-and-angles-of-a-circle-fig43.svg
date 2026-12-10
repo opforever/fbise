@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -16.2 537.6 302.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The centres form triangle ABC . When circles touch externally the distance between centres is the sum of the radii. Sides are marked in cm.">
+<title>The centres form triangle ABC . When circles touch externally the distance between centres is the sum of the radii. Sides are marked in cm.</title>
+<desc>Three circles touching one another externally, with centres A, B and C. The sides of triangle ABC are 8, 12 and 16 units, so the radii are 2, 6 and 10 units.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="192.8" cy="74" r="21" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="135" cy="135" r="63" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="303" cy="135" r="105" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="192.8" y1="74" x2="135" y2="135" stroke="currentColor" stroke-width="1.5"/><line x1="135" y1="135" x2="303" y2="135" stroke="currentColor" stroke-width="1.5"/><line x1="303" y1="135" x2="192.8" y2="74" stroke="currentColor" stroke-width="1.5"/><circle cx="192.8" cy="74" r="3" class="ink"/><circle cx="135" cy="135" r="3" class="ink"/><circle cx="303" cy="135" r="3" class="ink"/><text x="192.8" y="54.5" class="t" text-anchor="middle">A</text><text x="126.5" y="148" class="t" text-anchor="end">B</text><text x="311.5" y="148" class="t" text-anchor="start">C</text><text x="171.1" y="115.9" class="t" text-anchor="start">8</text><text x="243" y="117.8" class="t" text-anchor="end">12</text><text x="219" y="149.5" class="t" text-anchor="middle">16</text>
+</svg>

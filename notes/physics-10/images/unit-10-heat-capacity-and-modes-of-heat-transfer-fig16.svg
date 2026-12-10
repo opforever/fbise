@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.16 582.4 264.32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.18: Solar spectrum (sketch). The Sun’s radiation spreads over the ultraviolet, visible and infrared regions. The book marks 47\,\% of it as visible light and 2\,\% as ultraviolet.">
+<title>Figure 10.18: Solar spectrum (sketch). The Sun’s radiation spreads over the ultraviolet, visible and infrared regions. The book marks 47\,\% of it as visible light and 2\,\% as ultraviolet.</title>
+<desc>A sketch graph of intensity against wavelength with a curve rising to a peak in the visible region and falling through the infrared region. Vertical dashed lines mark the ultraviolet, visible and infrared regions.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u10-spec-i" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><line x1="40" y1="200" x2="500" y2="200" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u10-spec-i)"/><line x1="40" y1="200" x2="40" y2="34" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u10-spec-i)"/><text x="500" y="222" class="t sm" text-anchor="end">wavelength</text><text x="48" y="40" class="t sm">intensity</text><line x1="110" y1="60" x2="110" y2="200" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="240" y1="60" x2="240" y2="200" class="mu" stroke-width="1" stroke-dasharray="4 3"/><path d="M40,200 C70,190 100,70 150,62 C190,58 215,90 235,112 C255,130 270,126 290,140 C310,156 330,150 350,166 C380,184 420,186 480,194 L480,200 Z" class="soft" stroke-width="0"/><path d="M40,200 C70,190 100,70 150,62 C190,58 215,90 235,112 C255,130 270,126 290,140 C310,156 330,150 350,166 C380,184 420,186 480,194" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="75" y="222" class="t" text-anchor="middle">UV</text><text x="175" y="222" class="t" text-anchor="middle">visible light</text><text x="360" y="222" class="t ac" text-anchor="middle">infrared (heat)</text><text x="300" y="98" class="t sm">47 % of the Sun’s radiation is visible light</text><text x="300" y="114" class="t sm">2 % is ultraviolet</text>
+</svg>

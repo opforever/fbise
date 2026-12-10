@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.6 582.4 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 18.21: NAND gate. (a) description; (b) circuit symbol.">
+<title>Figure 18.21: NAND gate. (a) description; (b) circuit symbol.</title>
+<desc>(a) An AND gate whose output goes into a NOT gate. (b) The NAND gate symbol: an AND shape with a small circle at the output.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="20" y="22" class="t" font-weight="550">(a) AND followed by NOT</text><text x="20" y="152" class="t" font-weight="550">(b) NAND symbol</text><path d="M120,40 H158 A22,22 0 0 1 158,84 H120 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="100" y1="53.2" x2="120" y2="53.2" stroke="currentColor" stroke-width="1.5"/><line x1="100" y1="70.8" x2="120" y2="70.8" stroke="currentColor" stroke-width="1.5"/><line x1="180" y1="62" x2="200" y2="62" stroke="currentColor" stroke-width="1.5"/><text x="94" y="57.2" class="t" text-anchor="end">A</text><text x="94" y="74.8" class="t" text-anchor="end">B</text><line x1="200" y1="62" x2="270" y2="62" stroke="currentColor" stroke-width="1.5"/><path d="M270,44 L312,62 L270,80 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="316" cy="62" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="270" y1="62" x2="270" y2="62" stroke="currentColor" stroke-width="1.5"/><line x1="320" y1="62" x2="320" y2="62" stroke="currentColor" stroke-width="1.5"/><line x1="320" y1="62" x2="350" y2="62" stroke="currentColor" stroke-width="1.5"/><text x="358" y="66" class="t">X = </text><text x="388" y="66.0" class="t"><tspan text-decoration="overline">A·B</tspan></text><text x="232" y="54" class="t sm" text-anchor="middle">A·B</text><path d="M150,176 H180 A22,22 0 0 1 180,220 H150 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="206" cy="198" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="130" y1="189.2" x2="150" y2="189.2" stroke="currentColor" stroke-width="1.5"/><line x1="130" y1="206.8" x2="150" y2="206.8" stroke="currentColor" stroke-width="1.5"/><line x1="210" y1="198" x2="230" y2="198" stroke="currentColor" stroke-width="1.5"/><text x="124" y="193.2" class="t" text-anchor="end">A</text><text x="124" y="210.8" class="t" text-anchor="end">B</text><text x="238" y="202" class="t">X = </text><text x="268" y="202.0" class="t"><tspan text-decoration="overline">A·B</tspan></text>
+</svg>

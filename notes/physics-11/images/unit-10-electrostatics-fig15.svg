@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.64 582.4 273.28" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.10 (b): A charged particle +q in an electric field E between two plates a distance d apart with a potential difference V .">
+<title>Figure 10.10 (b): A charged particle +q in an electric field E between two plates a distance d apart with a potential difference V .</title>
+<desc>Two vertical parallel plates, positive on the left and negative on the right, with field lines pointing right. A positive charge plus q between them has a force arrow F pointing right. The plate separation d and the potential difference V are marked below.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u10-mp-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p11u10-mp-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="mu"/></marker></defs><line x1="120" y1="30" x2="120" y2="178" stroke="currentColor" stroke-width="2.5"/><line x1="400" y1="30" x2="400" y2="178" stroke="currentColor" stroke-width="2.5"/><line x1="124" y1="50" x2="396" y2="50" class="ac" stroke-width="1.5" marker-end="url(#p11u10-mp-a)"/><line x1="124" y1="86" x2="396" y2="86" class="ac" stroke-width="1.5" marker-end="url(#p11u10-mp-a)"/><line x1="124" y1="122" x2="396" y2="122" class="ac" stroke-width="1.5" marker-end="url(#p11u10-mp-a)"/><line x1="124" y1="158" x2="396" y2="158" class="ac" stroke-width="1.5" marker-end="url(#p11u10-mp-a)"/><text x="104" y="48.5" class="t" text-anchor="middle">+</text><text x="416" y="48.5" class="t" text-anchor="middle">−</text><text x="104" y="72.5" class="t" text-anchor="middle">+</text><text x="416" y="72.5" class="t" text-anchor="middle">−</text><text x="104" y="96.5" class="t" text-anchor="middle">+</text><text x="416" y="96.5" class="t" text-anchor="middle">−</text><text x="104" y="120.5" class="t" text-anchor="middle">+</text><text x="416" y="120.5" class="t" text-anchor="middle">−</text><text x="104" y="144.5" class="t" text-anchor="middle">+</text><text x="416" y="144.5" class="t" text-anchor="middle">−</text><text x="104" y="168.5" class="t" text-anchor="middle">+</text><text x="416" y="168.5" class="t" text-anchor="middle">−</text><circle cx="180" cy="104" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="180" y="108.5" class="t" text-anchor="middle">+</text><line x1="194" y1="104" x2="250" y2="104" class="ac" stroke-width="1.5" marker-end="url(#p11u10-mp-a)"/><text x="262" y="108" class="t ac" text-anchor="start">F</text><line x1="124" y1="200" x2="396" y2="200" class="mu" stroke-width="1" stroke-dasharray="4 3" marker-end="url(#p11u10-mp-k)" marker-start="url(#p11u10-mp-k)"/><text x="260" y="192" class="t mu" text-anchor="middle">d</text><line x1="124" y1="226" x2="396" y2="226" class="mu" stroke-width="1" stroke-dasharray="4 3" marker-end="url(#p11u10-mp-k)" marker-start="url(#p11u10-mp-k)"/><text x="260" y="218" class="t mu" text-anchor="middle">potential difference V</text><text x="260" y="22" class="t ac" text-anchor="middle">E</text>
+</svg>

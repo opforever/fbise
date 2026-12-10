@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -18 604.8 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Top view of a turntable turning anticlockwise. The ball travels straight from O to B, but the mark A has moved to A ′ , so the rider sees the ball curve to the right by the arc s .">
+<title>Top view of a turntable turning anticlockwise. The ball travels straight from O to B, but the mark A has moved to A ′ , so the rider sees the ball curve to the right by the arc s .</title>
+<desc>A circle representing a turntable with centre O, a straight arrow from O to the ball B, the original direction OA and the turned line OA-prime, the arc s between them, and a dashed curved path bending to the right.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="ftt-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="ftt-aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><circle cx="160.0" cy="175.0" r="125" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M272.2,253.6 A137,137 0 0,0 296.5,163.1" stroke="currentColor" fill="none" stroke-width="1.5" marker-end="url(#ftt-a)"/><text x="284.0" y="267.0" class="t">ω</text><line x1="160.0" y1="80.0" x2="160.0" y2="50.0" class="mu" stroke-width="1" stroke-dasharray="4 4"/><text x="166.0" y="44.0" class="t">A</text><line x1="160.0" y1="175.0" x2="97.5" y2="66.7" class="mu" stroke-width="1.5"/><text x="91.5" y="62.7" class="t" text-anchor="end">A′</text><line x1="160.0" y1="175.0" x2="160.0" y2="87.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#ftt-a)"/><circle cx="160.0" cy="80.0" r="5" class="acf ac" stroke-width="1.5"/><text x="169.0" y="82.0" class="t sm">B (ball)</text><text x="167.0" y="135.0" class="t sm">r = vt</text><circle cx="112.5" cy="92.7" r="4" fill="none" stroke="currentColor" stroke-width="1"/><path d="M112.5,92.7 A95,95 0 0,1 154.0,80.2" class="ac" fill="none" stroke-width="1.5"/><text x="131.8" y="69.7" class="t ac" text-anchor="middle">s</text><path d="M160.0,141.0 A34,34 0 0,0 143.0,145.6" stroke="currentColor" fill="none" stroke-width="1"/><text x="138.0" y="131.0" class="t sm" text-anchor="end">ωt</text><polyline points="160.0,175.0 158.8,172.9 157.7,170.8 156.7,168.7 155.7,166.5 154.7,164.3 153.9,162.1 153.0,159.9 152.3,157.6 151.6,155.4 150.9,153.1 150.3,150.7 149.8,148.4 149.3,146.0 148.9,143.7 148.5,141.3 148.3,138.9 148.0,136.4 147.9,134.0 147.8,131.6 147.7,129.1 147.7,126.7 147.8,124.2 147.9,121.7 148.1,119.2 148.4,116.8 148.7,114.3 149.1,111.8 149.6,109.3 150.1,106.8 150.7,104.4 151.3,101.9 152.1,99.4 152.8,97.0 153.7,94.5 154.6,92.1 155.5,89.6 156.6,87.2 157.6,84.8" fill="none" class="ac" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#ftt-aa)"/><circle cx="160.0" cy="175.0" r="3" class="ink" stroke="currentColor" stroke-width="1.5"/><text x="152.0" y="191.0" class="t">O</text><line x1="318.0" y1="60.0" x2="348.0" y2="60.0" stroke="currentColor" stroke-width="1.5"/><text x="356.0" y="64.0" class="t sm">path seen from above: straight</text><line x1="318.0" y1="86.0" x2="348.0" y2="86.0" class="ac" stroke-width="1.5" stroke-dasharray="5 3"/><text x="356.0" y="90.0" class="t sm">path seen on the table:</text><text x="356.0" y="104.0" class="t sm">curves to the right</text><text x="318.0" y="146.0" class="t sm">In time t the table turns through ωt,</text><text x="318.0" y="162.0" class="t sm">so B is off the line OA′ by the arc</text><text x="318.0" y="186.0" class="t">s = rωt = vωt² = ½(2vω)t²</text><text x="318.0" y="212.0" class="t ac">so a = 2vω and F = 2mvω</text>
+</svg>

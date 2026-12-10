@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 17.12: Series and parallel combinations of light bulbs. In (a) one blown bulb breaks the only path, so all the bulbs go off. In (b) the other branches still carry current, so the other bulbs stay on.">
+<title>Figure 17.12: Series and parallel combinations of light bulbs. In (a) one blown bulb breaks the only path, so all the bulbs go off. In (b) the other branches still carry current, so the other bulbs stay on.</title>
+<desc>Two circuits with three bulbs each. In the series circuit the middle bulb is blown and the whole loop is open. In the parallel circuit the middle bulb is blown and the other two bulbs stay lit.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="20" y="24" class="t">(a) bulbs in series</text><text x="280" y="24" class="t">(b) bulbs in parallel</text><polyline points="30,70 68,70" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="92,70 123,70" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="147,70 178,70" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="202,70 240,70 240,190 139,190" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="131,190 30,190 30,70" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="131" y1="177" x2="131" y2="203" stroke="currentColor" stroke-width="1.5"/><line x1="139" y1="183" x2="139" y2="197" stroke="currentColor" stroke-width="2.5"/><circle cx="80" cy="70" r="12" fill="none" class="ac" stroke-width="1.5"/><line x1="71.5" y1="61.5" x2="88.5" y2="78.5" class="ac" stroke-width="1.5"/><line x1="71.5" y1="78.5" x2="88.5" y2="61.5" class="ac" stroke-width="1.5"/><circle cx="135" cy="70" r="12" fill="none" class="mu" stroke-width="1.5"/><circle cx="190" cy="70" r="12" fill="none" class="ac" stroke-width="1.5"/><line x1="181.5" y1="61.5" x2="198.5" y2="78.5" class="ac" stroke-width="1.5"/><line x1="181.5" y1="78.5" x2="198.5" y2="61.5" class="ac" stroke-width="1.5"/><text x="135" y="108" class="t sm mu" text-anchor="middle">blown</text><text x="135" y="222" class="t sm" text-anchor="middle">one blown bulb breaks the loop: all go off</text><polyline points="300,70 300,190 391,190" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="399,190 490,190 490,70" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="399" y1="177" x2="399" y2="203" stroke="currentColor" stroke-width="1.5"/><line x1="391" y1="183" x2="391" y2="197" stroke="currentColor" stroke-width="2.5"/><line x1="300" y1="70" x2="383" y2="70" stroke="currentColor" stroke-width="1.5"/><line x1="407" y1="70" x2="490" y2="70" stroke="currentColor" stroke-width="1.5"/><circle cx="395" cy="70" r="12" fill="none" class="ac" stroke-width="1.5"/><line x1="386.5" y1="61.5" x2="403.5" y2="78.5" class="ac" stroke-width="1.5"/><line x1="386.5" y1="78.5" x2="403.5" y2="61.5" class="ac" stroke-width="1.5"/><line x1="300" y1="110" x2="383" y2="110" stroke="currentColor" stroke-width="1.5"/><line x1="407" y1="110" x2="490" y2="110" stroke="currentColor" stroke-width="1.5"/><circle cx="395" cy="110" r="12" fill="none" class="mu" stroke-width="1.5"/><line x1="300" y1="150" x2="383" y2="150" stroke="currentColor" stroke-width="1.5"/><line x1="407" y1="150" x2="490" y2="150" stroke="currentColor" stroke-width="1.5"/><circle cx="395" cy="150" r="12" fill="none" class="ac" stroke-width="1.5"/><line x1="386.5" y1="141.5" x2="403.5" y2="158.5" class="ac" stroke-width="1.5"/><line x1="386.5" y1="158.5" x2="403.5" y2="141.5" class="ac" stroke-width="1.5"/><circle cx="300" cy="110" r="3" class="ink"/><circle cx="300" cy="150" r="3" class="ink"/><circle cx="490" cy="110" r="3" class="ink"/><circle cx="490" cy="150" r="3" class="ink"/><text x="345" y="104" class="t sm mu" text-anchor="middle">blown</text><text x="395" y="222" class="t sm" text-anchor="middle">the other bulbs stay on</text>
+</svg>

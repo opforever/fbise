@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15 537.6 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Charging by induction: (a) the spheres touch with the negative strip nearby; (b) after separation and removal of the strip, X is positive and Y is negative.">
+<title>Charging by induction: (a) the spheres touch with the negative strip nearby; (b) after separation and removal of the strip, X is positive and Y is negative.</title>
+<desc>Two panels of two spheres. In panel a the spheres touch and a negative strip is on the left; in panel b the spheres are apart and X shows plus signs, Y minus signs.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="22" y="70" width="12" height="100" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="28" y="126" class="t" text-anchor="middle">−</text><circle cx="95" cy="120" r="30" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="95" y1="150" x2="95" y2="192" class="mu" stroke-width="1.5"/><line x1="75" y1="192" x2="115" y2="192" stroke="currentColor" stroke-width="2.5"/><circle cx="155" cy="120" r="30" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="155" y1="150" x2="155" y2="192" class="mu" stroke-width="1.5"/><line x1="135" y1="192" x2="175" y2="192" stroke="currentColor" stroke-width="2.5"/><text x="74" y="116" class="t" text-anchor="middle">+</text><text x="72" y="132" class="t" text-anchor="middle">+</text><text x="80" y="146" class="t" text-anchor="middle">+</text><text x="176" y="116" class="t" text-anchor="middle">−</text><text x="178" y="132" class="t" text-anchor="middle">−</text><text x="170" y="146" class="t" text-anchor="middle">−</text><text x="95" y="212" class="t" text-anchor="middle">X</text><text x="155" y="212" class="t" text-anchor="middle">Y</text><text x="110" y="234" class="t" text-anchor="middle">(a) Touching, strip nearby</text><circle cx="305" cy="120" r="30" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="305" y1="150" x2="305" y2="192" class="mu" stroke-width="1.5"/><line x1="285" y1="192" x2="325" y2="192" stroke="currentColor" stroke-width="2.5"/><text x="290" y="112" class="t" text-anchor="middle">+</text><text x="305" y="129" class="t" text-anchor="middle">+</text><text x="318" y="112" class="t" text-anchor="middle">+</text><circle cx="385" cy="120" r="30" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="385" y1="150" x2="385" y2="192" class="mu" stroke-width="1.5"/><line x1="365" y1="192" x2="405" y2="192" stroke="currentColor" stroke-width="2.5"/><text x="370" y="112" class="t" text-anchor="middle">−</text><text x="385" y="129" class="t" text-anchor="middle">−</text><text x="398" y="112" class="t" text-anchor="middle">−</text><text x="305" y="212" class="t" text-anchor="middle">X</text><text x="385" y="212" class="t" text-anchor="middle">Y</text><text x="345" y="234" class="t" text-anchor="middle">(b) Separated, strip removed</text>
+</svg>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -16.2 582.4 302.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 9.9: the parallel chords AB and CD lie on opposite sides of the centre P , with PE=x and PF=17-x .">
+<title>Figure 9.9: the parallel chords AB and CD lie on opposite sides of the centre P , with PE=x and PF=17-x .</title>
+<desc>A circle with centre P and two horizontal parallel chords AB above and CD below P. Perpendicular PE and PF lie along one vertical line through P. Lengths 12 cm and 5 cm mark BE and CF, radii PB and PC are drawn.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<circle cx="260" cy="135" r="91" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="176" y1="100" x2="344" y2="100" stroke="currentColor" stroke-width="1.5"/>
+<line x1="225" y1="219" x2="295" y2="219" stroke="currentColor" stroke-width="1.5"/>
+<line x1="260" y1="100" x2="260" y2="219" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="260" y1="135" x2="344" y2="100" stroke="currentColor" stroke-width="1.5"/>
+<line x1="260" y1="135" x2="225" y2="219" stroke="currentColor" stroke-width="1.5"/>
+<polyline points="260,109 269,109 269,100" fill="none" stroke="currentColor" stroke-width="1"/>
+<polyline points="260,210 269,210 269,219" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="176" cy="100" r="3" class="ink"/>
+<circle cx="344" cy="100" r="3" class="ink"/>
+<circle cx="225" cy="219" r="3" class="ink"/>
+<circle cx="295" cy="219" r="3" class="ink"/>
+<circle cx="260" cy="100" r="3" class="ink"/>
+<circle cx="260" cy="219" r="3" class="ink"/>
+<circle cx="260" cy="135" r="3" class="ink"/>
+<text x="167.4" y="98.7" class="t" text-anchor="end">A</text>
+<text x="352.6" y="98.7" class="t" text-anchor="start">B</text>
+<text x="224.5" y="237.3" class="t" text-anchor="end">C</text>
+<text x="295.5" y="237.3" class="t" text-anchor="start">D</text>
+<text x="252" y="94" class="t" text-anchor="end">E</text>
+<text x="252" y="213" class="t" text-anchor="end">F</text>
+<text x="252" y="139" class="t" text-anchor="end">P</text>
+<text x="302" y="91" class="t sm" text-anchor="middle">12 cm</text>
+<text x="277.5" y="210" class="t sm" text-anchor="middle">5 cm</text>
+<text x="300" y="109.5" class="t sm" text-anchor="middle">r</text>
+<text x="234.5" y="179" class="t sm" text-anchor="end">r</text>
+<text x="268" y="117.5" class="t ac" text-anchor="start">x</text>
+<text x="268" y="181" class="t ac" text-anchor="start">17 − x</text>
+
+</svg>

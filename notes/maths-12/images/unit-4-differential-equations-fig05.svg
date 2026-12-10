@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15 537.6 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Series RL circuit. When the switch S is closed, the e.m.f. E drives a current i through R and L .">
+<title>Series RL circuit. When the switch S is closed, the e.m.f. E drives a current i through R and L .</title>
+<desc>A series circuit with battery E, switch S, resistor R and inductor L, with current i flowing round the loop</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="u4-rl-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="u4-rl-arr-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs>
+<path d="M60,116 L60,50 L110,50 M150,50 L200,50 M296,50 L420,50 L420,88 M420,168 L420,205 L60,205 L60,132" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="42" y1="116" x2="78" y2="116" stroke="currentColor" stroke-width="1.5"/>
+<line x1="51" y1="132" x2="69" y2="132" stroke="currentColor" stroke-width="3.2"/>
+<text x="84" y="114" class="t">+</text>
+<text x="84" y="140" class="t">−</text>
+<text x="18" y="129" class="t">E</text>
+<circle cx="110" cy="50" r="3" class="ink"/>
+<circle cx="150" cy="50" r="3" class="ink"/>
+<line x1="110" y1="50" x2="146" y2="34" stroke="currentColor" stroke-width="1.5"/>
+<text x="120" y="24" class="t">S</text>
+<path d="M200,50 L206,40 L218,60 L230,40 L242,60 L254,40 L266,60 L278,40 L290,60 L296,50" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="243" y="28" class="t">R</text>
+<text x="226" y="82" class="t sm mu">voltage Ri</text>
+<path d="M420,88 a10,10 0 0,1 0,20 a10,10 0 0,1 0,20 a10,10 0 0,1 0,20 a10,10 0 0,1 0,20" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="442" y="132" class="t">L</text>
+<text x="322" y="132" class="t sm mu">voltage L di/dt</text>
+<line x1="330" y1="50" x2="385" y2="50" class="ac" stroke-width="1.5" marker-end="url(#u4-rl-arr-ac)"/>
+<text x="350" y="40" class="t ac">i</text>
+<line x1="250" y1="205" x2="200" y2="205" class="ac" stroke-width="1.5" marker-end="url(#u4-rl-arr-ac)"/>
+<text x="222" y="226" class="t ac">i</text>
+
+</svg>

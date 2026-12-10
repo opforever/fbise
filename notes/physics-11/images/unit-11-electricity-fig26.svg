@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -14.4 604.8 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The resistance of the fibres through the concrete shows the state of the bridge: a continuous fibre path has a low resistance; cracks separate the fibres and the measured resistance rises.">
+<title>The resistance of the fibres through the concrete shows the state of the bridge: a continuous fibre path has a low resistance; cracks separate the fibres and the measured resistance rises.</title>
+<desc>Two concrete beams, each with a resistance meter connected across its ends. In the first the fibres run unbroken from end to end; in the second a crack cuts across the beam and breaks most of the fibres.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="30" y="80" width="200" height="50" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><polyline points="30,92 90,95 150,89 230,92" class="ac" fill="none" stroke-width="1.5"/><polyline points="30,105 90,108 150,102 230,105" class="ac" fill="none" stroke-width="1.5"/><polyline points="30,118 90,121 150,115 230,118" class="ac" fill="none" stroke-width="1.5"/><polyline points="30,105 16,105 16,36 100,36" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="115" cy="36" r="15" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="115" y="41" class="t" text-anchor="middle">Ω</text><polyline points="130,36 244,36 244,105 230,105" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="130" y="160" class="t" text-anchor="middle">no crack: fibres conduct end to end</text><text x="130" y="178" class="t sm mu" text-anchor="middle">resistance stays low</text><rect x="310" y="80" width="200" height="50" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><polyline points="310,92 370,95 402,91" class="ac" fill="none" stroke-width="1.5"/><polyline points="418,92 430,89 510,92" class="ac" fill="none" stroke-width="1.5"/><polyline points="310,105 370,108 402,104" class="ac" fill="none" stroke-width="1.5"/><polyline points="418,105 430,102 510,105" class="ac" fill="none" stroke-width="1.5"/><polyline points="310,118 370,121 402,117" class="ac" fill="none" stroke-width="1.5"/><polyline points="418,118 430,115 510,118" class="ac" fill="none" stroke-width="1.5"/><polyline points="410,80 405,95 415,108 408,130" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="310,105 296,105 296,36 380,36" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="395" cy="36" r="15" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="395" y="41" class="t" text-anchor="middle">Ω</text><polyline points="410,36 524,36 524,105 510,105" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="410" y="160" class="t" text-anchor="middle">crack: fibres separate</text><text x="410" y="178" class="t sm mu" text-anchor="middle">resistance reading rises</text>
+</svg>

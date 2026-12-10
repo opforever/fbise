@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15 537.6 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Circle with centre P, tangent line through A, diameter BD through P, angle between chord AB and the tangent equal to 75 degrees, angle BAD equal to 90 degrees, and a equal to angle ABD. The book also letters the right end of the tangent B.">
+<title>Circle with centre P, tangent line through A, diameter BD through P, angle between chord AB and the tangent equal to 75 degrees, angle BAD equal to 90 degrees, and a equal to angle ABD. The book also letters the right end of the tangent B.</title>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="240" cy="125" r="95" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="78.5" y1="220" x2="401.5" y2="220" stroke="currentColor" stroke-width="1.5"/><line x1="192.5" y1="42.7" x2="240" y2="220" stroke="currentColor" stroke-width="1.5"/><line x1="192.5" y1="42.7" x2="287.5" y2="207.3" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="220" x2="287.5" y2="207.3" stroke="currentColor" stroke-width="1.5"/><circle cx="240" cy="125" r="3" class="ink"/><text x="250" y="129.5" class="t" text-anchor="start">P</text><text x="189.1" y="37.8" class="t" text-anchor="middle">B</text><text x="240" y="236.5" class="t" text-anchor="middle">A</text><text x="296.9" y="215.2" class="t" text-anchor="start">D</text><text x="68.5" y="224.5" class="t" text-anchor="end">C</text><path d="M210 220 A30 30 0 0 1 232.2 191" fill="none" stroke="currentColor" stroke-width="1"/><text x="203.5" y="196.5" class="t" text-anchor="middle">75°</text><path d="M234.8 200.7 A20 20 0 0 1 259.3 214.8" fill="none" stroke="currentColor" stroke-width="1"/><text x="259" y="191.6" class="t" text-anchor="middle">90°</text><path d="M201.3 75.6 A34 34 0 0 0 209.5 72.2" fill="none" stroke="currentColor" stroke-width="1.5" class="t ac"/><text x="210.1" y="89.7" class="t ac" text-anchor="middle">a</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -5.04 582.4 94.08" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 4.8: the solution set of ( x − 6 ) ( x + 2 ) &gt; 0 is x &lt; − 2 or x &gt; 6 .">
+<title>Figure 4.8: the solution set of ( x − 6 ) ( x + 2 ) &gt; 0 is x &lt; − 2 or x &gt; 6 .</title>
+<desc>Number line with open circles at minus 2 and 6, rays to the left of minus 2 and to the right of 6.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="m10u04-q2-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="m10u04-q2-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3.4" markerHeight="3.4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="12" y1="52" x2="112.45" y2="52" stroke="currentColor" stroke-width="1.5" marker-start="url(#m10u04-q2-a)"/><line x1="122.45" y1="52" x2="438.27" y2="52" stroke="currentColor" stroke-width="1.5"/><line x1="448.27" y1="52" x2="508" y2="52" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u04-q2-a)"/><line x1="36" y1="48" x2="36" y2="56" stroke="currentColor" stroke-width="1"/><text x="36" y="72" class="t sm" text-anchor="middle">−4</text><line x1="76.73" y1="48" x2="76.73" y2="56" stroke="currentColor" stroke-width="1"/><text x="76.73" y="72" class="t sm" text-anchor="middle">−3</text><text x="117.45" y="72" class="t sm" text-anchor="middle">−2</text><line x1="158.18" y1="48" x2="158.18" y2="56" stroke="currentColor" stroke-width="1"/><text x="158.18" y="72" class="t sm" text-anchor="middle">−1</text><line x1="198.91" y1="48" x2="198.91" y2="56" stroke="currentColor" stroke-width="1"/><text x="198.91" y="72" class="t sm" text-anchor="middle">0</text><line x1="239.64" y1="48" x2="239.64" y2="56" stroke="currentColor" stroke-width="1"/><text x="239.64" y="72" class="t sm" text-anchor="middle">1</text><line x1="280.36" y1="48" x2="280.36" y2="56" stroke="currentColor" stroke-width="1"/><text x="280.36" y="72" class="t sm" text-anchor="middle">2</text><line x1="321.09" y1="48" x2="321.09" y2="56" stroke="currentColor" stroke-width="1"/><text x="321.09" y="72" class="t sm" text-anchor="middle">3</text><line x1="361.82" y1="48" x2="361.82" y2="56" stroke="currentColor" stroke-width="1"/><text x="361.82" y="72" class="t sm" text-anchor="middle">4</text><line x1="402.55" y1="48" x2="402.55" y2="56" stroke="currentColor" stroke-width="1"/><text x="402.55" y="72" class="t sm" text-anchor="middle">5</text><text x="443.27" y="72" class="t sm" text-anchor="middle">6</text><line x1="484" y1="48" x2="484" y2="56" stroke="currentColor" stroke-width="1"/><text x="484" y="72" class="t sm" text-anchor="middle">7</text><line x1="12" y1="52" x2="112.45" y2="52" class="ac" stroke-width="2.5" marker-start="url(#m10u04-q2-b)"/><circle cx="117.45" cy="52" r="4.5" fill="none" class="ac" stroke-width="1.5"/><line x1="448.27" y1="52" x2="508" y2="52" class="ac" stroke-width="2.5" marker-end="url(#m10u04-q2-b)"/><circle cx="443.27" cy="52" r="4.5" fill="none" class="ac" stroke-width="1.5"/><text x="76.73" y="24" class="t ac" text-anchor="middle">x&lt;−2</text><text x="475.85" y="24" class="t ac" text-anchor="middle">x&gt;6</text>
+</svg>

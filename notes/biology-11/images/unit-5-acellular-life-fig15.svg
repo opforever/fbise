@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.36 582.4 286.72" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Helper T cells switch on B cells and cytotoxic T cells. HIV destroys helper T cells, so neither can be activated and immunity falls.">
+<title>Helper T cells switch on B cells and cytotoxic T cells. HIV destroys helper T cells, so neither can be activated and immunity falls.</title>
+<desc>Diagram: HIV with a thick arrow to helper T cells; helper T cells with arrows to B cells which secrete antibodies and to cytotoxic T cells which kill infected and cancerous cells.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u05-nam-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="10" y="100" width="110" height="56" rx="8" fill="none" class="ac" stroke-width="2.5"/><text x="65.0" y="124.0" class="t" text-anchor="middle" font-weight="550">HIV</text><text x="65.0" y="140.0" class="t sm" text-anchor="middle">destroys</text><rect x="190" y="100" width="130" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="255.0" y="124.0" class="t" text-anchor="middle" font-weight="550">Helper T cells</text><text x="255.0" y="140.0" class="t sm" text-anchor="middle">regulate immunity</text><line x1="120" y1="128" x2="188" y2="128" class="ac" stroke-width="2.5" marker-end="url(#b11u05-nam-arr)"/><rect x="380" y="24" width="130" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="445.0" y="48.0" class="t sm" text-anchor="middle">B cells</text><text x="445.0" y="64.0" class="t sm" text-anchor="middle">secrete antibodies</text><rect x="380" y="176" width="130" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="445.0" y="192.0" class="t sm" text-anchor="middle">Cytotoxic T cells</text><text x="445.0" y="208.0" class="t sm" text-anchor="middle">kill infected and</text><text x="445.0" y="224.0" class="t sm" text-anchor="middle">cancerous cells</text><line x1="320" y1="114" x2="378" y2="60" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u05-nam-arr)"/><line x1="320" y1="142" x2="378" y2="196" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u05-nam-arr)"/><text x="330" y="84" class="t sm" text-anchor="end">activate</text><text x="330" y="194" class="t sm" text-anchor="end">activate</text>
+</svg>

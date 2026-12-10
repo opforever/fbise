@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.4 582.4 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 12.3: The field round a current-carrying conductor is circular. (a) Current out of the page gives an anticlockwise field. (b) Reversing the current gives a clockwise field.">
+<title>Figure 12.3: The field round a current-carrying conductor is circular. (a) Current out of the page gives an anticlockwise field. (b) Reversing the current gives a clockwise field.</title>
+<desc>Two panels showing a wire in cross-section with concentric circles of field. In panel a the current is out of the page, shown by a dot, and arrows run anticlockwise. In panel b the current is into the page, shown by a cross, and arrows run clockwise.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u12-wire-top-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><circle cx="130" cy="105" r="30" fill="none" class="mu" stroke-width="1"/><line x1="151.6" y1="84.1" x2="150.9" y2="83.4" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u12-wire-top-k)"/><line x1="109.1" y1="83.4" x2="108.4" y2="84.1" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u12-wire-top-k)"/><line x1="108.4" y1="125.9" x2="109.1" y2="126.6" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u12-wire-top-k)"/><line x1="150.9" y1="126.6" x2="151.6" y2="125.9" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u12-wire-top-k)"/><circle cx="130" cy="105" r="60" fill="none" class="mu" stroke-width="1"/><line x1="172.8" y1="62.9" x2="172.1" y2="62.2" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u12-wire-top-k)"/><line x1="87.9" y1="62.2" x2="87.2" y2="62.9" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u12-wire-top-k)"/><line x1="87.2" y1="147.1" x2="87.9" y2="147.8" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u12-wire-top-k)"/><line x1="172.1" y1="147.8" x2="172.8" y2="147.1" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u12-wire-top-k)"/><circle cx="130" cy="105" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="130" cy="105" r="2.2" class="ink"/><text x="194" y="41" class="t" text-anchor="start">B</text><text x="130" y="208" class="t" text-anchor="middle">(a) current out of the page</text><circle cx="390" cy="105" r="30" fill="none" class="mu" stroke-width="1"/><line x1="410.9" y1="83.4" x2="411.6" y2="84.1" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u12-wire-top-k)"/><line x1="368.4" y1="84.1" x2="369.1" y2="83.4" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u12-wire-top-k)"/><line x1="369.1" y1="126.6" x2="368.4" y2="125.9" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u12-wire-top-k)"/><line x1="411.6" y1="125.9" x2="410.9" y2="126.6" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u12-wire-top-k)"/><circle cx="390" cy="105" r="60" fill="none" class="mu" stroke-width="1"/><line x1="432.1" y1="62.2" x2="432.8" y2="62.9" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u12-wire-top-k)"/><line x1="347.2" y1="62.9" x2="347.9" y2="62.2" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u12-wire-top-k)"/><line x1="347.9" y1="147.8" x2="347.2" y2="147.1" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u12-wire-top-k)"/><line x1="432.8" y1="147.1" x2="432.1" y2="147.8" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u12-wire-top-k)"/><circle cx="390" cy="105" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="384.6" y1="99.6" x2="395.4" y2="110.4" stroke="currentColor" stroke-width="1.5"/><line x1="384.6" y1="110.4" x2="395.4" y2="99.6" stroke="currentColor" stroke-width="1.5"/><text x="454" y="41" class="t" text-anchor="start">B</text><text x="390" y="208" class="t" text-anchor="middle">(b) current into the page</text>
+</svg>

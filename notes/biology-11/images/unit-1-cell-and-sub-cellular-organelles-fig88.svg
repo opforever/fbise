@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -18 560 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Role of the Golgi complex: protein from the rough ER enters at the cis face, passes through the cisternae, and leaves in secretory vesicles from the trans face (after Fig. 1.19).">
+<title>Role of the Golgi complex: protein from the rough ER enters at the cis face, passes through the cisternae, and leaves in secretory vesicles from the trans face (after Fig. 1.19).</title>
+<desc>Stack of cisternae with a transport vesicle entering the cis face, a secretory vesicle leaving the trans face and carried to the plasma membrane.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u01-pp-26-D-q5-or-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><circle cx="60" cy="150" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="67" y1="150" x2="152" y2="150" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u01-pp-26-D-q5-or-a)"/><text x="40" y="110" class="t">From rough ER</text><rect x="160" y="112" width="140" height="12" rx="6" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="168" y="134" width="124" height="12" rx="6" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="176" y="156" width="108" height="12" rx="6" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="184" y="178" width="92" height="12" rx="6" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="235" y1="112" x2="235" y2="72" class="mu" stroke-width="1"/><text x="235" y="84" class="t" text-anchor="middle">Cisternae</text><circle cx="235" cy="112" r="2" class="ink"/><line x1="168" y1="200" x2="168" y2="244" class="mu" stroke-width="1"/><text x="168" y="240" class="t" text-anchor="middle">Cis (forming) face</text><circle cx="168" cy="200" r="2" class="ink"/><line x1="300" y1="182" x2="300" y2="244" class="mu" stroke-width="1"/><text x="300" y="240" class="t" text-anchor="middle">Trans (maturing) face</text><circle cx="300" cy="182" r="2" class="ink"/><circle cx="330" cy="170" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="358" cy="124" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="336" y1="166" x2="352" y2="150" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u01-pp-26-D-q5-or-a)"/><circle cx="392" cy="150" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="399" y1="150" x2="430" y2="150" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u01-pp-26-D-q5-or-a)"/><line x1="452" y1="60" x2="452" y2="250" stroke="currentColor" stroke-width="2.5"/><line x1="392" y1="143" x2="392" y2="78" class="mu" stroke-width="1"/><text x="392" y="90" class="t" text-anchor="middle">Secretory vesicle</text><circle cx="392" cy="143" r="2" class="ink"/><text x="452" y="46" class="t" text-anchor="middle">Plasma membrane</text>
+</svg>

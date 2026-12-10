@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -20.4 582.4 380.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Secretin and CCK control the secretion of bile and pancreatic juice (schematic, not in the book)">
+<title>Secretin and CCK control the secretion of bile and pancreatic juice (schematic, not in the book)</title>
+<desc>Two columns of boxes joined by arrows. Left column: fatty acids in the duodenum, endocrine cells release CCK, CCK makes the gall bladder contract, bile is released into the duodenum. Right column: acidic chyme in the duodenum, endocrine cells release secretin, liver releases bicarbonate into bile and pancreatic duct cells secrete water and bicarbonate, acinar cells release enzymes that are flushed into the duodenum.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u01-long-q7-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="10" y="20" width="230" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="125.0" y="54" class="t" text-anchor="middle">Fatty acids in the duodenum</text><line x1="125.0" y1="80" x2="125.0" y2="104" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u01-long-q7-arr)"/><rect x="10" y="104" width="230" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="125.0" y="130" class="t" text-anchor="middle">Endocrine cells of the duodenum</text><text x="125.0" y="146" class="t sm" text-anchor="middle">release CCK into the blood</text><line x1="125.0" y1="164" x2="125.0" y2="188" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u01-long-q7-arr)"/><rect x="10" y="188" width="230" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="125.0" y="214" class="t" text-anchor="middle">CCK makes the smooth muscle</text><text x="125.0" y="230" class="t sm" text-anchor="middle">of the gall bladder contract</text><line x1="125.0" y1="248" x2="125.0" y2="272" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u01-long-q7-arr)"/><rect x="10" y="272" width="230" height="60" rx="8" fill="none" class="ac" stroke="currentColor" stroke-width="1.5"/><text x="125.0" y="298" class="t ac" text-anchor="middle">Bile is released into the</text><text x="125.0" y="314" class="t sm" text-anchor="middle">duodenum</text><rect x="280" y="20" width="230" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="395.0" y="54" class="t" text-anchor="middle">Acidic chyme in the duodenum</text><line x1="395.0" y1="80" x2="395.0" y2="104" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u01-long-q7-arr)"/><rect x="280" y="104" width="230" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="395.0" y="130" class="t" text-anchor="middle">Endocrine cells of the duodenum</text><text x="395.0" y="146" class="t sm" text-anchor="middle">release secretin into the blood</text><line x1="395.0" y1="164" x2="395.0" y2="188" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u01-long-q7-arr)"/><rect x="280" y="188" width="230" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="395.0" y="206" class="t" text-anchor="middle">Liver releases bicarbonate into bile;</text><text x="395.0" y="222" class="t sm" text-anchor="middle">pancreatic duct cells secrete</text><text x="395.0" y="238" class="t sm" text-anchor="middle">water and bicarbonate</text><line x1="395.0" y1="248" x2="395.0" y2="272" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u01-long-q7-arr)"/><rect x="280" y="272" width="230" height="60" rx="8" fill="none" class="ac" stroke="currentColor" stroke-width="1.5"/><text x="395.0" y="298" class="t ac" text-anchor="middle">Acinar cells release enzymes</text><text x="395.0" y="314" class="t sm" text-anchor="middle">flushed into the duodenum</text>
+</svg>

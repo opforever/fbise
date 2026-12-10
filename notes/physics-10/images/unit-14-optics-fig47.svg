@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.8 582.4 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A massive body bends the light from a distant source along two paths, so the observer sees two images of the source.">
+<title>A massive body bends the light from a distant source along two paths, so the observer sees two images of the source.</title>
+<desc>Distant source on the left, a massive galaxy in the middle and an observer on the right, with two curved light paths</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u14-lq19-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><path d="M46,108 Q260,20 474,108" fill="none" class="ac" stroke-width="1.5" marker-end="url(#p10u14-lq19-a)"/><path d="M46,122 Q260,210 474,122" fill="none" class="ac" stroke-width="1.5" marker-end="url(#p10u14-lq19-a)"/><circle cx="260" cy="115" r="30" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="40" cy="115" r="6" class="ink"/><circle cx="480" cy="115" r="5" class="ink"/><line x1="480" y1="115" x2="380" y2="69" class="mu" stroke-width="1" stroke-dasharray="4 4"/><line x1="480" y1="115" x2="380" y2="161" class="mu" stroke-width="1" stroke-dasharray="4 4"/><circle cx="380" cy="69" r="3" class="ink"/><circle cx="380" cy="161" r="3" class="ink"/><text x="40" y="96" class="t" text-anchor="middle">Source</text><text x="260" y="196" class="t" text-anchor="middle">Massive galaxy</text><text x="480" y="148" class="t" text-anchor="middle">Observer</text><text x="380" y="58" class="t" text-anchor="middle">Image</text><text x="380" y="182" class="t" text-anchor="middle">Image</text>
+</svg>

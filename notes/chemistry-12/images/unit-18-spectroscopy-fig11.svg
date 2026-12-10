@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15 604.8 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shielding. The induced field of the electrons opposes B_0 . Nuclei in electron-rich surroundings are shielded (right, upfield); nuclei whose electrons are pulled away are deshielded (left, downfield).">
+<title>Shielding. The induced field of the electrons opposes B_0 . Nuclei in electron-rich surroundings are shielded (right, upfield); nuclei whose electrons are pulled away are deshielded (left, downfield).</title>
+<desc>A nucleus inside an electron cloud in an applied field, with the induced field opposing the applied field; below, a delta scale from 12 on the left to 0 on the right</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u18-shield-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="u18-shield-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="40" y1="150" x2="40" y2="30" stroke="currentColor" stroke-width="1.5" marker-end="url(#u18-shield-arr)"/><text x="50" y="40" class="t">B₀ (applied)</text><circle cx="150" cy="95" r="46" class="soft" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3"/><circle cx="150" cy="95" r="6" class="acf"/><text x="198" y="140" class="t sm mu">electron cloud</text><text x="202" y="99" class="t sm">nucleus</text><line x1="158" y1="95" x2="196" y2="95" class="mu" stroke-width="1"/><line x1="130" y1="70" x2="130" y2="120" class="ac" stroke-width="1.5" marker-end="url(#u18-shield-ac)"/><text x="84" y="164" class="t sm">induced field opposes B₀</text><text x="250" y="52" class="t">field felt by the nucleus:</text><text x="250" y="74" class="t">B(effective) = B₀ − B(induced)</text><text x="250" y="100" class="t sm">more electron density → more shielding</text><text x="250" y="118" class="t sm">less electron density → deshielding</text><line x1="40" y1="204" x2="500" y2="204" stroke="currentColor" stroke-width="1"/><line x1="500.0" y1="200" x2="500.0" y2="208" stroke="currentColor"/><text x="500.0" y="222" class="t sm" text-anchor="middle">0</text><line x1="423.3" y1="200" x2="423.3" y2="208" stroke="currentColor"/><text x="423.3" y="222" class="t sm" text-anchor="middle">2</text><line x1="346.7" y1="200" x2="346.7" y2="208" stroke="currentColor"/><text x="346.7" y="222" class="t sm" text-anchor="middle">4</text><line x1="270.0" y1="200" x2="270.0" y2="208" stroke="currentColor"/><text x="270.0" y="222" class="t sm" text-anchor="middle">6</text><line x1="193.3" y1="200" x2="193.3" y2="208" stroke="currentColor"/><text x="193.3" y="222" class="t sm" text-anchor="middle">8</text><line x1="116.7" y1="200" x2="116.7" y2="208" stroke="currentColor"/><text x="116.7" y="222" class="t sm" text-anchor="middle">10</text><line x1="40.0" y1="200" x2="40.0" y2="208" stroke="currentColor"/><text x="40.0" y="222" class="t sm" text-anchor="middle">12</text><text x="500" y="192" class="t sm" text-anchor="end">shielded, upfield (TMS at 0)</text><text x="40" y="192" class="t sm">deshielded, downfield</text><text x="270" y="244" class="t sm" text-anchor="middle">δ / ppm (increases to the left)</text>
+</svg>

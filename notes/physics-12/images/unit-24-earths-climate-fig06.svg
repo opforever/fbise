@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -18 604.8 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The carbon cycle. Photosynthesis takes C O 2 out of the air; respiration, decay and the burning of fossil fuels put it back.">
+<title>The carbon cycle. Photosynthesis takes C O 2 out of the air; respiration, decay and the burning of fossil fuels put it back.</title>
+<desc>Boxes for carbon dioxide in the air, plants, animals, vehicles and factories, dead organisms and waste, and fossil fuels, linked by arrows labelled photosynthesis, respiration, food, death and waste, decay, buried for millions of years, burning and releases carbon dioxide.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="fcb-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="fcb-aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="150.0" y="13.0" width="240.0" height="34.0" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270.0" y="34.0" class="t sm" text-anchor="middle">carbon dioxide in the air (CO₂)</text><rect x="40.0" y="133.0" width="110.0" height="34.0" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="95.0" y="154.0" class="t" text-anchor="middle">plants</text><rect x="200.0" y="133.0" width="110.0" height="34.0" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="255.0" y="154.0" class="t" text-anchor="middle">animals</text><rect x="370.0" y="133.0" width="160.0" height="34.0" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="450.0" y="154.0" class="t sm" text-anchor="middle">vehicles and factories</text><rect x="60.0" y="245.0" width="200.0" height="34.0" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="160.0" y="266.0" class="t sm" text-anchor="middle">dead organisms and waste</text><rect x="320.0" y="245.0" width="200.0" height="34.0" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="420.0" y="266.0" class="t sm" text-anchor="middle">fossil fuels (coal, oil, gas)</text><line x1="195.0" y1="48.0" x2="105.0" y2="132.0" class="ac" stroke-width="1.5" marker-end="url(#fcb-aa)"/><text x="28.0" y="92.0" class="t sm ac">photosynthesis</text><line x1="128.0" y1="132.0" x2="212.0" y2="48.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#fcb-a)"/><text x="170.0" y="104.0" class="t sm">respiration</text><line x1="262.0" y1="132.0" x2="268.0" y2="48.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#fcb-a)"/><text x="272.0" y="96.0" class="t sm">respiration</text><line x1="151.0" y1="150.0" x2="199.0" y2="150.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#fcb-a)"/><text x="175.0" y="142.0" class="t sm" text-anchor="middle">food</text><line x1="95.0" y1="168.0" x2="108.0" y2="244.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#fcb-a)"/><line x1="240.0" y1="168.0" x2="205.0" y2="244.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#fcb-a)"/><text x="158.0" y="212.0" class="t sm" text-anchor="middle">death, waste</text><path d="M60,262 L22,262 L22,30 L147,30" stroke="currentColor" fill="none" stroke-width="1.5" marker-end="url(#fcb-a)"/><text x="28.0" y="206.0" class="t sm">decay</text><line x1="261.0" y1="262.0" x2="319.0" y2="262.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#fcb-a)"/><text x="290.0" y="294.0" class="t sm" text-anchor="middle">buried for millions of years</text><line x1="450.0" y1="244.0" x2="450.0" y2="168.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#fcb-a)"/><text x="456.0" y="212.0" class="t sm">burning</text><line x1="430.0" y1="132.0" x2="345.0" y2="48.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#fcb-a)"/><text x="402.0" y="90.0" class="t sm">releases CO₂</text>
+</svg>

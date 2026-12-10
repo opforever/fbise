@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.8 582.4 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.24: P divides AB internally in the ratio m:n . \overrightarrow{OA}=\vec a , \overrightarrow{OB}=\vec b and \overrightarrow{OP}=\vec r .">
+<title>Figure 7.24: P divides AB internally in the ratio m:n . \overrightarrow{OA}=\vec a , \overrightarrow{OB}=\vec b and \overrightarrow{OP}=\vec r .</title>
+<desc>Triangle OAB with a on OA, b on OB, the point P on AB marked with m on the AP part and n on the PB part, and the highlighted vector r from O to P.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="m10u07-ratio-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="m10u07-ratio-a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs>
+<line x1="60" y1="200" x2="396" y2="200" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u07-ratio-a)"/><line x1="60" y1="200" x2="196" y2="50" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u07-ratio-a)"/><line x1="60" y1="200" x2="296" y2="116" class="ac" stroke-width="2.5" marker-end="url(#m10u07-ratio-a2)"/><line x1="400" y1="200" x2="200" y2="50" stroke="currentColor" stroke-width="1.5"/><circle cx="60" cy="200" r="3.5" class="ink"/><circle cx="400" cy="200" r="3.5" class="ink"/><circle cx="200" cy="50" r="3.5" class="ink"/><circle cx="300" cy="115" r="3.5" class="acf"/><text x="40" y="220" class="t" text-anchor="start">O</text><text x="408" y="208" class="t" text-anchor="start">A</text><text x="190" y="44" class="t" text-anchor="end">B</text><text x="312" y="110" class="t" text-anchor="start">P</text><text x="230" y="222" class="t" text-anchor="middle" font-style="italic">a</text><text x="104" y="110" class="t" text-anchor="end" font-style="italic">b</text><text x="180" y="170" class="t ac" text-anchor="end" font-style="italic">r</text><text x="364" y="150" class="t" text-anchor="start">m</text><text x="264" y="76" class="t" text-anchor="end">n</text>
+
+</svg>

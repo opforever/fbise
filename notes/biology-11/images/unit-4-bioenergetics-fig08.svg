@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -19.8 604.8 369.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 4.6: An overview of photosynthesis in a chloroplast. The light reactions in the thylakoids supply ATP and NADPH (accent) to the Calvin cycle in the stroma, which returns ADP, Pi and NADP ^+ .">
+<title>Figure 4.6: An overview of photosynthesis in a chloroplast. The light reactions in the thylakoids supply ATP and NADPH (accent) to the Calvin cycle in the stroma, which returns ADP, Pi and NADP ^+ .</title>
+<desc>Chloroplast diagram: light and water enter the thylakoid stack, oxygen leaves. ATP and NADPH pass from the thylakoids to the Calvin cycle in the stroma, and ADP plus Pi and NADP plus return. Carbon dioxide enters the Calvin cycle and G3P leaves to make sugars used for respiration, cellulose, starch and other organic compounds.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u04d-ar-bbe3e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b11u04d-ac-bbe3e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><ellipse cx="270" cy="150" rx="250" ry="125" class="soft"/><ellipse cx="105" cy="102" rx="42" ry="8" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="105" cy="120" rx="42" ry="8" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="105" cy="138" rx="42" ry="8" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="105" cy="156" rx="42" ry="8" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="105" y="196" class="t" text-anchor="middle">thylakoids</text><text x="105" y="212" class="t sm" text-anchor="middle">(light reactions)</text><circle cx="395" cy="140" r="50" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="395" y="136" class="t" text-anchor="middle">Calvin cycle</text><text x="395" y="153" class="t sm" text-anchor="middle">(in stroma)</text><path d="M10.0,40.0 L16.9,51.9 L33.1,52.1 L36.9,67.9 L53.1,68.1 L56.9,83.9 L70.0,88.0" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04d-ar-bbe3e)"/><text x="12" y="30" class="t" text-anchor="start">light</text><line x1="115" y1="8" x2="115" y2="88" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04d-ar-bbe3e)"/><text x="122" y="22" class="t" text-anchor="start">H₂O (input)</text><line x1="105" y1="226" x2="105" y2="290" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04d-ar-bbe3e)"/><text x="112" y="284" class="t" text-anchor="start">O₂ (output)</text><line x1="395" y1="8" x2="395" y2="86" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04d-ar-bbe3e)"/><text x="402" y="22" class="t" text-anchor="start">CO₂ (input)</text><line x1="152" y1="110" x2="342" y2="125" class="ac" stroke-width="1.5" marker-end="url(#b11u04d-ac-bbe3e)"/><text x="246" y="98" class="t ac" text-anchor="middle">ATP, NADPH</text><line x1="342" y1="160" x2="152" y2="168" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04d-ar-bbe3e)"/><text x="246" y="188" class="t" text-anchor="middle">ADP + Pi, NADP⁺</text><line x1="395" y1="192" x2="395" y2="250" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04d-ar-bbe3e)"/><text x="402" y="214" class="t" text-anchor="start">G3P (output)</text><rect x="355" y="252" width="80" height="28" fill="none" stroke="currentColor" stroke-width="1.5" rx="4"/><text x="395" y="271" class="t" text-anchor="middle">sugars</text><text x="395" y="300" class="t sm" text-anchor="middle">cellular respiration, cellulose,</text><text x="395" y="316" class="t sm" text-anchor="middle">starch, other organic compounds</text><text x="270" y="62" class="t mu" text-anchor="middle">chloroplast</text>
+</svg>

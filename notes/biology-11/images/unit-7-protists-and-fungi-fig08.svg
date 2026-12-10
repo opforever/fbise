@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -19.2 582.4 358.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.5: Euglena . The chloroplasts and pyrenoid make food; the eyespot and photoreceptor detect light; the long flagellum moves the cell.">
+<title>Figure 7.5: Euglena . The chloroplasts and pyrenoid make food; the eyespot and photoreceptor detect light; the long flagellum moves the cell.</title>
+<desc>Labelled drawing of Euglena: spindle-shaped cell with a long and a short flagellum, eyespot, photoreceptor, contractile vacuole, nucleus with nucleolus, chloroplasts, pyrenoid, starch granules and pellicle.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u07-euglena-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><path d="M240,53 C295,53 295,230 240,302 C185,230 185,53 240,53 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M236,54 C232,15 300,0 310,60 C316,110 312,160 305,200" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M233,62 C224,52 214,50 206,53" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="252" cy="74" rx="5" ry="3.5" class="ink"/><circle cx="230" cy="86" r="5" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="222" cy="116" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="240" cy="178" r="16" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="240" cy="178" r="4" class="ink"/><ellipse cx="262" cy="135" rx="15" ry="8" fill="none" class="" stroke="currentColor" stroke-width="1.5"/><ellipse cx="222" cy="215" rx="16" ry="8" fill="none" class="" stroke="currentColor" stroke-width="1.5"/><ellipse cx="262" cy="232" rx="12" ry="7" fill="none" class="" stroke="currentColor" stroke-width="1.5"/><circle cx="262" cy="232" r="4" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="238" cy="255" r="2.5" class="ink"/><circle cx="246" cy="265" r="2.5" class="ink"/><circle cx="236" cy="270" r="2.5" class="ink"/><text x="160" y="48" class="t" text-anchor="end">Short flagellum</text><line x1="164" y1="45" x2="203" y2="52" class="mu" stroke-width="1"/><text x="160" y="92" class="t" text-anchor="end">Photoreceptor</text><line x1="164" y1="90" x2="225" y2="87" class="mu" stroke-width="1"/><text x="160" y="122" class="t" text-anchor="end">Contractile vacuole</text><line x1="164" y1="119" x2="211" y2="117" class="mu" stroke-width="1"/><text x="160" y="170" class="t" text-anchor="end">Nucleus</text><line x1="164" y1="168" x2="224" y2="174" class="mu" stroke-width="1"/><text x="160" y="200" class="t" text-anchor="end">Nucleolus</text><line x1="164" y1="197" x2="238" y2="180" class="mu" stroke-width="1"/><text x="160" y="262" class="t" text-anchor="end">Starch granules</text><line x1="164" y1="259" x2="234" y2="257" class="mu" stroke-width="1"/><text x="335" y="28" class="t" text-anchor="start">Long flagellum</text><line x1="331" y1="25" x2="306" y2="25" class="mu" stroke-width="1"/><text x="335" y="76" class="t" text-anchor="start">Eyespot</text><line x1="331" y1="73" x2="258" y2="74" class="mu" stroke-width="1"/><text x="335" y="132" class="t" text-anchor="start">Chloroplast</text><line x1="331" y1="129" x2="278" y2="132" class="mu" stroke-width="1"/><text x="335" y="190" class="t" text-anchor="start">Pyrenoid</text><line x1="331" y1="187" x2="267" y2="229" class="mu" stroke-width="1"/><text x="335" y="260" class="t" text-anchor="start">Pellicle</text><line x1="331" y1="257" x2="262" y2="255" class="mu" stroke-width="1"/>
+</svg>

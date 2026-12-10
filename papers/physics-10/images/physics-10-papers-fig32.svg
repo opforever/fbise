@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.8 582.4 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two resistors in series. The same current I flows through both, and the potential differences add: V=V_1+V_2 .">
+<title>Two resistors in series. The same current I flows through both, and the potential differences add: V=V_1+V_2 .</title>
+<desc>A battery connected to two resistors R1 and R2 in a single loop with the same current I marked and the voltages V1 and V2 marked below each resistor.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u17-ppD5b-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><polyline points="60,70 110,70" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="200" y1="70" x2="240" y2="70" stroke="currentColor" stroke-width="1.5"/><polyline points="330,70 400,70 400,170 264,170" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="256,170 60,170 60,70" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="256" y1="157" x2="256" y2="183" stroke="currentColor" stroke-width="1.5"/><line x1="264" y1="163" x2="264" y2="177" stroke="currentColor" stroke-width="2.5"/><polyline points="110,70 124,70 127.9,63 135.6,77 143.4,63 151.1,77 158.9,63 166.6,77 174.4,63 182.1,77 186,70 200,70" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="155" y="48" class="t" text-anchor="middle">R₁</text><polyline points="240,70 254,70 257.9,63 265.6,77 273.4,63 281.1,77 288.9,63 296.6,77 304.4,63 312.1,77 316,70 330,70" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="285" y="48" class="t" text-anchor="middle">R₂</text><line x1="112" y1="94" x2="198" y2="94" class="mu" stroke-width="1"/><line x1="112" y1="90" x2="112" y2="98" class="mu" stroke-width="1"/><line x1="198" y1="90" x2="198" y2="98" class="mu" stroke-width="1"/><text x="155" y="114" class="t" text-anchor="middle">V₁</text><line x1="242" y1="94" x2="328" y2="94" class="mu" stroke-width="1"/><line x1="242" y1="90" x2="242" y2="98" class="mu" stroke-width="1"/><line x1="328" y1="90" x2="328" y2="98" class="mu" stroke-width="1"/><text x="285" y="114" class="t" text-anchor="middle">V₂</text><line x1="400" y1="105" x2="400" y2="135" class="ac" stroke-width="1.5" marker-end="url(#p10u17-ppD5b-a)"/><text x="418" y="124" class="t ac" text-anchor="start">I</text><line x1="60" y1="135" x2="60" y2="105" class="ac" stroke-width="1.5" marker-end="url(#p10u17-ppD5b-a)"/><text x="44" y="124" class="t ac" text-anchor="end">I</text><text x="260" y="204" class="t sm mu" text-anchor="middle">battery, potential difference V</text><text x="265" y="150" class="t" text-anchor="middle">V = V₁ + V₂</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-58.8 -10.44 537.6 194.88" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bridges for Example 2.3: P loses 5 electrons, N gains 3; multiplying by 3 and 5 makes both 15.">
+<title>Bridges for Example 2.3: P loses 5 electrons, N gains 3; multiplying by 3 and 5 makes both 15.</title>
+<desc>Skeleton equation P plus HNO3 plus H2O gives H3PO4 plus NO, with a bracket above from P (0) to P in H3PO4 (+5) and a bracket below from N in HNO3 (+5) to N in NO (+2).</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="s-onm-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="60" y="96" class="t" text-anchor="middle">P</text><text x="88" y="96" class="t" text-anchor="middle">+</text><text x="128" y="96" class="t" text-anchor="middle">HNO₃</text><text x="168" y="96" class="t" text-anchor="middle">+</text><text x="200" y="96" class="t" text-anchor="middle">H₂O</text><text x="240" y="96" class="t" text-anchor="middle">→</text><text x="290" y="96" class="t" text-anchor="middle">H₃PO₄</text><text x="336" y="96" class="t" text-anchor="middle">+</text><text x="366" y="96" class="t" text-anchor="middle">NO</text><text x="60" y="76" class="t ac" text-anchor="middle">0</text><text x="128" y="116" class="t ac" text-anchor="middle">+5</text><text x="288" y="76" class="t ac" text-anchor="middle">+5</text><text x="362" y="116" class="t ac" text-anchor="middle">+2</text><path d="M60,62 L60,44 L288,44 L288,60" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#s-onm-arr)"/><text x="174" y="34" class="t" text-anchor="middle">P: 0 → +5, increase of 5 (loses 5e⁻), × 3 = 15e⁻</text><path d="M128,124 L128,142 L362,142 L362,126" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#s-onm-arr)"/><text x="245" y="162" class="t" text-anchor="middle">N: +5 → +2, decrease of 3 (gains 3e⁻), × 5 = 15e⁻</text>
+</svg>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15.96 604.8 297.92" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bessemer converter (Fig 20.8). Air blown through the tuyères oxidises the matte; slag floats on top and SO X 2 escapes.">
+<title>Bessemer converter (Fig 20.8). Air blown through the tuyères oxidises the matte; slag floats on top and SO X 2 escapes.</title>
+<desc>Pear-shaped converter with air pipe entering tuyeres at the bottom, molten matte layer, slag layer on top, and SO2 leaving through the mouth.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs>
+<marker id="u20-bess-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="u20-bess-a-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker>
+</defs>
+<g transform="translate(0,12)">
+<rect x="150" y="150" width="180" height="60" class="soft"/>
+<rect x="150" y="130" width="180" height="20" class="muf"/>
+<path d="M200,25 L200,50 L150,110 L150,210 L330,210 L330,110 L280,50 L280,25" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="170" y1="228" x2="170" y2="208" stroke="currentColor" stroke-width="3"/>
+<line x1="170" y1="204" x2="170" y2="172" class="ac" stroke-width="1.5" marker-end="url(#u20-bess-a-ac)"/>
+<line x1="194" y1="228" x2="194" y2="208" stroke="currentColor" stroke-width="3"/>
+<line x1="194" y1="204" x2="194" y2="172" class="ac" stroke-width="1.5" marker-end="url(#u20-bess-a-ac)"/>
+<line x1="218" y1="228" x2="218" y2="208" stroke="currentColor" stroke-width="3"/>
+<line x1="218" y1="204" x2="218" y2="172" class="ac" stroke-width="1.5" marker-end="url(#u20-bess-a-ac)"/>
+<line x1="242" y1="228" x2="242" y2="208" stroke="currentColor" stroke-width="3"/>
+<line x1="242" y1="204" x2="242" y2="172" class="ac" stroke-width="1.5" marker-end="url(#u20-bess-a-ac)"/>
+<line x1="266" y1="228" x2="266" y2="208" stroke="currentColor" stroke-width="3"/>
+<line x1="266" y1="204" x2="266" y2="172" class="ac" stroke-width="1.5" marker-end="url(#u20-bess-a-ac)"/>
+<line x1="290" y1="228" x2="290" y2="208" stroke="currentColor" stroke-width="3"/>
+<line x1="290" y1="204" x2="290" y2="172" class="ac" stroke-width="1.5" marker-end="url(#u20-bess-a-ac)"/>
+<line x1="314" y1="228" x2="314" y2="208" stroke="currentColor" stroke-width="3"/>
+<line x1="314" y1="204" x2="314" y2="172" class="ac" stroke-width="1.5" marker-end="url(#u20-bess-a-ac)"/>
+<rect x="150" y="210" width="180" height="18" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="60" y1="219" x2="148" y2="219" stroke="currentColor" stroke-width="1.5" marker-end="url(#u20-bess-a)"/>
+<text x="60" y="211" class="t">air in</text>
+<line x1="240" y1="22" x2="240" y2="2" stroke="currentColor" stroke-width="1.5" marker-end="url(#u20-bess-a)"/>
+<text x="250" y="14" class="t">SO<tspan class="t sm" dy="3.5">2</tspan><tspan dy="-3.5"> out</tspan></text>
+<line x1="330" y1="140" x2="380" y2="140" class="mu" stroke-width="1"/>
+<text x="385" y="145" class="t">slag (FeSiO<tspan class="t sm" dy="3.5">3</tspan><tspan dy="-3.5">)</tspan></text>
+<line x1="330" y1="185" x2="380" y2="185" class="mu" stroke-width="1"/>
+<text x="385" y="182" class="t">molten matte</text>
+<text x="385" y="198" class="t">(Cu<tspan class="t sm" dy="3.5">2</tspan><tspan dy="-3.5">S + FeS)</tspan></text>
+<line x1="330" y1="219" x2="380" y2="219" class="mu" stroke-width="1"/>
+<text x="385" y="224" class="t">tuyères (air pipes)</text>
+</g>
+
+</svg>

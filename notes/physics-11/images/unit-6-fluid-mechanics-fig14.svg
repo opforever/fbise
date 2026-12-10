@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -16.32 582.4 304.64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 6.14: Cross-section of an aeroplane&#x27;s wing. The air over the top travels faster (low pressure) than the air below (high pressure), giving a net upward force, the lift.">
+<title>Figure 6.14: Cross-section of an aeroplane&#x27;s wing. The air over the top travels faster (low pressure) than the air below (high pressure), giving a net upward force, the lift.</title>
+<desc>The cross-section of a wing shaped like an aerofoil with streamlines. The streamlines above the wing are closer together, meaning faster air and low pressure, and those below are wider apart, meaning slower air and high pressure. An upward arrow marks the lift.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u06-aero-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u06-aero-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><path d="M150,160 C170,118 270,112 380,148 L430,160 C320,170 210,178 150,160 Z" class="soft" stroke="currentColor" stroke-width="2.5"/><text x="290" y="150" class="t" text-anchor="middle">Aerofoil</text><path d="M30,98 C140,98 200,70 290,72 C380,74 440,100 500,100" fill="none" class="ac" stroke-width="1.5" marker-end="url(#p11u06-aero-a)"/><path d="M30,118 C130,118 190,96 290,96 C380,98 440,116 500,116" fill="none" class="ac" stroke-width="1.5" marker-end="url(#p11u06-aero-a)"/><path d="M30,176 C130,176 180,196 290,198 C380,198 440,186 500,186" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u06-aero-k)"/><path d="M30,200 C130,200 190,218 290,220 C380,220 440,206 500,206" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u06-aero-k)"/><line x1="290" y1="60" x2="290" y2="22" class="ac" stroke-width="1.5" marker-end="url(#p11u06-aero-a)"/><text x="300" y="38" class="t ac">Lift</text><text x="30" y="44" class="t">Top: fast air, low pressure</text><text x="30" y="258" class="t">Bottom: slow air, high pressure</text>
+</svg>

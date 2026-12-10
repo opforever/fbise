@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -16.8 604.8 313.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The same power passes through areas A , 4A and 9A at distances r , 2r and 3r .">
+<title>The same power passes through areas A , 4A and 9A at distances r , 2r and 3r .</title>
+<desc>A star with rays spreading through squares of area A, 4A and 9A at distances r, 2r and 3r</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="u23-ppb6-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<path d="M151.9,72.9 A120,120 0 0 1 151.9,227.1" fill="none" class="mu" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="40" y="62" class="t sm">sphere of radius r: area 4πr²</text>
+<line x1="60" y1="150" x2="490" y2="92.7" stroke="currentColor" stroke-width="1"/>
+<line x1="60" y1="150" x2="490" y2="207.3" stroke="currentColor" stroke-width="1"/>
+<rect x="164" y="134" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="200" y="146" class="t ac">F</text>
+<text x="196" y="190" class="t sm">area A</text>
+<rect x="268" y="118" width="64" height="64" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="300" y1="118" x2="300" y2="182" class="mu" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="268" y1="150" x2="332" y2="150" class="mu" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="336" y="130" class="t ac">F/4</text>
+<text x="300" y="197" class="t sm" text-anchor="middle">area 4A</text>
+<rect x="372" y="102" width="96" height="96" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="404" y1="102" x2="404" y2="198" class="mu" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="372" y1="134" x2="468" y2="134" class="mu" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="436" y1="102" x2="436" y2="198" class="mu" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="372" y1="166" x2="468" y2="166" class="mu" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="472" y="114" class="t ac">F/9</text>
+<text x="420" y="213" class="t sm" text-anchor="middle">area 9A</text>
+<polygon points="75.0,150.0 65.5,152.3 70.6,160.6 62.3,155.5 60.0,165.0 57.7,155.5 49.4,160.6 54.5,152.3 45.0,150.0 54.5,147.7 49.4,139.4 57.7,144.5 60.0,135.0 62.3,144.5 70.6,139.4 65.5,147.7" class="ink"/>
+<text x="60" y="184" class="t sm" text-anchor="middle">star (L)</text>
+<text x="300" y="36" class="t">F = L / 4πd²,  so  F ∝ 1/d²</text>
+<line x1="60" y1="244" x2="505" y2="244" stroke="currentColor" stroke-width="1" marker-end="url(#u23-ppb6-arr)"/>
+<line x1="60" y1="239" x2="60" y2="249" stroke="currentColor" stroke-width="1"/>
+<text x="60" y="265" class="t" text-anchor="middle">0</text>
+<line x1="180" y1="239" x2="180" y2="249" stroke="currentColor" stroke-width="1"/>
+<text x="180" y="265" class="t" text-anchor="middle">r</text>
+<line x1="300" y1="239" x2="300" y2="249" stroke="currentColor" stroke-width="1"/>
+<text x="300" y="265" class="t" text-anchor="middle">2r</text>
+<line x1="420" y1="239" x2="420" y2="249" stroke="currentColor" stroke-width="1"/>
+<text x="420" y="265" class="t" text-anchor="middle">3r</text>
+<text x="505" y="236" class="t sm" text-anchor="end">distance from star</text>
+
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -14.1 537.6 263.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PQ is a diameter. RS is perpendicular to it at U , so RU=US=5\,\text{cm} .">
+<title>PQ is a diameter. RS is perpendicular to it at U , so RU=US=5\,\text{cm} .</title>
+<desc>Circle with horizontal diameter PQ and vertical chord RS meeting PQ at U, with centre O and radius OR labelled r.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="240" cy="117" r="100" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="140" y1="117" x2="340" y2="117" stroke="currentColor" stroke-width="1.5"/><line x1="320" y1="57" x2="320" y2="177" class="ac" stroke-width="2.5"/><line x1="240" y1="117" x2="320" y2="57" class="mu" stroke-width="1"/><circle cx="240" cy="117" r="3" class="ink"/><polyline points="326,117 326,111 320,111" fill="none" stroke="currentColor" stroke-width="1"/><text x="234" y="133" class="t" text-anchor="end">O</text><text x="132" y="121" class="t" text-anchor="end">P</text><text x="348" y="121" class="t" text-anchor="start">Q</text><text x="326" y="133" class="t" text-anchor="start">U</text><text x="326" y="55" class="t" text-anchor="start">R</text><text x="326" y="189" class="t" text-anchor="start">S</text><text x="274" y="85" class="t" text-anchor="end">r</text>
+</svg>

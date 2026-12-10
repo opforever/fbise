@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12.6 582.4 235.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Inductive reasoning moves from specific observations to a general conclusion. Deductive reasoning moves from a general statement to a specific conclusion.">
+<title>Inductive reasoning moves from specific observations to a general conclusion. Deductive reasoning moves from a general statement to a specific conclusion.</title>
+<desc>Two rows of boxes joined by arrows. Inductive reasoning goes from specific observations to a general conclusion. Deductive reasoning goes from a general statement to a specific conclusion.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="c11u01-reasoning-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<text x="40" y="30" class="t" font-weight="550">Inductive reasoning</text>
+<rect x="40" y="40" width="180" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="130" y="70" class="t" text-anchor="middle">Specific observations</text>
+<line x1="226" y1="65" x2="294" y2="65" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u01-reasoning-arr)"/>
+<rect x="300" y="40" width="180" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="390" y="70" class="t" text-anchor="middle">General conclusion</text>
+<text x="40" y="126" class="t" font-weight="550">Deductive reasoning</text>
+<rect x="40" y="136" width="180" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="130" y="166" class="t" text-anchor="middle">General statement</text>
+<line x1="226" y1="161" x2="294" y2="161" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u01-reasoning-arr)"/>
+<rect x="300" y="136" width="180" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="390" y="166" class="t" text-anchor="middle">Specific conclusion</text>
+
+</svg>

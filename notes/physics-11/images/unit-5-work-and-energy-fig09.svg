@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15.12 537.6 282.24" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 5.6: (a) an object moves between points A and B via two different paths I and II. (b) The object makes a round trip back to A.">
+<title>Figure 5.6: (a) an object moves between points A and B via two different paths I and II. (b) The object makes a round trip back to A.</title>
+<desc>Panel a shows two different curved paths from point A to point B; panel b shows a closed loop that starts and ends at A</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u05-cons-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="20.0" y="22.0" class="t">(a)</text><text x="290.0" y="22.0" class="t">(b)</text><path d="M110,200 C40,170 40,70 110,40" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u05-cons-a)"/><path d="M110,200 C185,170 185,70 110,40" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u05-cons-a)"/><circle cx="110" cy="200" r="4" class="ink"/><circle cx="110" cy="40" r="4" class="ink"/><text x="122.0" y="212.0" class="t">A</text><text x="122.0" y="36.0" class="t">B</text><text x="34.0" y="125.0" class="t">I</text><text x="184.0" y="125.0" class="t">II</text><text x="60.0" y="240.0" class="t sm mu">two paths from A to B</text><path d="M370,200 C300,170 300,55 365,42 C440,28 470,150 378,197" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u05-cons-a)"/><circle cx="370" cy="200" r="4" class="ink"/><text x="384.0" y="214.0" class="t">A</text><text x="330.0" y="240.0" class="t sm mu">round trip A to A</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -17.4 582.4 324.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 9.13: Shoot apex in longitudinal section (a drawing of the book&#x27;s photomicrograph): the apical meristem lies between the leaf primordia.">
+<title>Figure 9.13: Shoot apex in longitudinal section (a drawing of the book&#x27;s photomicrograph): the apical meristem lies between the leaf primordia.</title>
+<desc>Longitudinal section of a shoot tip with a dome-shaped apical meristem between two leaf primordia and a lateral branch bud on the stem below.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u09-shoot-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b11u09-shoot-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><path d="M200,190 L200,120 C200,80 230,60 260,60 C290,60 320,80 320,120 L320,190 Z" class="soft" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M200,140 C190,100 186,60 196,30 C210,60 216,100 218,130" class="soft" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M320,138 C332,96 338,60 328,28 C316,60 310,100 306,130" class="soft" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M320,240 C320,214 330,200 346,200 C362,200 372,214 372,238" class="soft" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="200" y="190" width="120" height="80" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="200" y1="210" x2="320" y2="210" class="mu" stroke-width="1"/><line x1="200" y1="230" x2="320" y2="230" class="mu" stroke-width="1"/><line x1="200" y1="250" x2="320" y2="250" class="mu" stroke-width="1"/><line x1="230" y1="190" x2="230" y2="270" class="mu" stroke-width="1"/><line x1="260" y1="190" x2="260" y2="270" class="mu" stroke-width="1"/><line x1="290" y1="190" x2="290" y2="270" class="mu" stroke-width="1"/><line x1="197" y1="50" x2="164" y2="50" class="mu" stroke-width="1"/><text x="158" y="54" class="t" text-anchor="end">Leaf primordium</text><line x1="210" y1="110" x2="164" y2="110" class="mu" stroke-width="1"/><text x="158" y="114" class="t" text-anchor="end">Apical meristem</text><line x1="366" y1="222" x2="392" y2="222" class="mu" stroke-width="1"/><text x="398" y="226" class="t" text-anchor="start">Lateral branch bud</text>
+</svg>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -17.16 604.8 320.32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Preparing benzoic acid from methylbenzene (toluene).">
+<title>Preparing benzoic acid from methylbenzene (toluene).</title>
+<desc>Flow chart: methylbenzene with alkaline KMnO4 is refluxed, MnO2 is filtered off, the filtrate is acidified and benzoic acid crystallises</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="u11-l1-ca" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="u11-l1-ra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<rect x="30.0" y="10" width="480" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="270.0" y="32.0" class="t" text-anchor="middle">Methylbenzene + alkaline KMnO₄(aq) in a round-bottom flask</text>
+<line x1="270.0" y1="46" x2="270.0" y2="65" stroke="currentColor" stroke-width="1.5" marker-end="url(#u11-l1-ra)"/>
+<rect x="30.0" y="68" width="480" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="270.0" y="90.0" class="t" text-anchor="middle">Heat under reflux: purple colour fades, brown MnO₂ forms</text>
+<line x1="270.0" y1="104" x2="270.0" y2="123" stroke="currentColor" stroke-width="1.5" marker-end="url(#u11-l1-ra)"/>
+<rect x="30.0" y="126" width="480" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="270.0" y="148.0" class="t" text-anchor="middle">Filter while hot: MnO₂ stays on the filter paper</text>
+<line x1="270.0" y1="162" x2="270.0" y2="181" stroke="currentColor" stroke-width="1.5" marker-end="url(#u11-l1-ra)"/>
+<rect x="30.0" y="184" width="480" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="270.0" y="206.0" class="t" text-anchor="middle">Filtrate (potassium benzoate solution): cool, add dilute HCl</text>
+<line x1="270.0" y1="220" x2="270.0" y2="239" stroke="currentColor" stroke-width="1.5" marker-end="url(#u11-l1-ra)"/>
+<rect x="30.0" y="242" width="480" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="270.0" y="264.0" class="t" text-anchor="middle">White crystals of benzoic acid: filter, wash, recrystallise</text>
+
+</svg>

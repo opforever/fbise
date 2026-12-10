@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -17.4 604.8 324.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A complete chart: title, labelled axes with units, equal scale from zero, two shaded series and a legend.">
+<title>A complete chart: title, labelled axes with units, equal scale from zero, two shaded series and a legend.</title>
+<desc>Grouped bar chart for light intensities 100, 50 and 10 percent. After 2 weeks heights are 6, 5 and 3 cm and after 4 weeks they are 14, 10 and 5 cm. A legend explains the two shadings.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="82" y="234" class="t sm" text-anchor="end">0</text><line x1="90" y1="186.5" x2="400" y2="186.5" class="mu" stroke-width="1"/><text x="82" y="190.5" class="t sm" text-anchor="end">4</text><line x1="90" y1="143" x2="400" y2="143" class="mu" stroke-width="1"/><text x="82" y="147" class="t sm" text-anchor="end">8</text><line x1="90" y1="99.5" x2="400" y2="99.5" class="mu" stroke-width="1"/><text x="82" y="103.5" class="t sm" text-anchor="end">12</text><line x1="90" y1="56" x2="400" y2="56" class="mu" stroke-width="1"/><text x="82" y="60" class="t sm" text-anchor="end">16</text><line x1="90" y1="56" x2="90" y2="230" stroke="currentColor" stroke-width="1.5"/><line x1="90" y1="230" x2="400" y2="230" stroke="currentColor" stroke-width="1.5"/><text x="141.667" y="248" class="t sm" text-anchor="middle">100%</text><text x="245" y="248" class="t sm" text-anchor="middle">50%</text><text x="348.333" y="248" class="t sm" text-anchor="middle">10%</text><text transform="rotate(-90 40 143)" x="40" y="143" class="t" text-anchor="middle">Mean plant height (cm)</text><text x="245" y="270" class="t" text-anchor="middle">Light intensity (% of full light)</text><rect x="109.667" y="164.75" width="31" height="65.25" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="213" y="175.625" width="31" height="54.375" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="316.333" y="197.375" width="31" height="32.625" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="142.667" y="77.75" width="31" height="152.25" rx="0" class="ink" stroke="currentColor" stroke-width="1.5"/><rect x="246" y="121.25" width="31" height="108.75" rx="0" class="ink" stroke="currentColor" stroke-width="1.5"/><rect x="349.333" y="175.625" width="31" height="54.375" rx="0" class="ink" stroke="currentColor" stroke-width="1.5"/><text x="125.167" y="158.75" class="t sm" text-anchor="middle">6</text><text x="158.167" y="71.75" class="t sm" text-anchor="middle">14</text><text x="228.5" y="169.625" class="t sm" text-anchor="middle">5</text><text x="261.5" y="115.25" class="t sm" text-anchor="middle">10</text><text x="331.833" y="191.375" class="t sm" text-anchor="middle">3</text><text x="364.833" y="169.625" class="t sm" text-anchor="middle">5</text><text x="245" y="22" class="t" text-anchor="middle">Effect of light intensity on bean plant height</text><text x="418" y="100" class="t" text-anchor="start">Legend</text><rect x="418" y="112" width="16" height="12" rx="0" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="442" y="123" class="t sm" text-anchor="start">After 2 weeks</text><rect x="418" y="134" width="16" height="12" rx="0" class="ink" stroke="currentColor" stroke-width="1.5"/><text x="442" y="145" class="t sm" text-anchor="start">After 4 weeks</text>
+</svg>

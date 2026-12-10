@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.12 582.4 282.24" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.25: Reducing thermal energy transfer in buildings. (a) A double glazing window has an air space (or vacuum) between two panes of glass, held by a spacer that contains desiccant. (b) A false ceiling traps a layer of air between the roof and the room.">
+<title>Figure 10.25: Reducing thermal energy transfer in buildings. (a) A double glazing window has an air space (or vacuum) between two panes of glass, held by a spacer that contains desiccant. (b) A false ceiling traps a layer of air between the roof and the room.</title>
+<desc>Two drawings. On the left a cross-section of a window with two glass panes, an air space between them, and a spacer with desiccant at the top and bottom. On the right a roof, a layer of trapped air and a false ceiling above a room.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="92" y="50" width="50" height="150" class="soft" stroke-width="0"/><rect x="86" y="40" width="8" height="170" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="140" y="40" width="8" height="170" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="94" y="30" width="46" height="10" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="94" y="210" width="46" height="10" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="240" y="70" class="t">glass</text><line x1="150" y1="66" x2="232" y2="66" class="mu" stroke-width="1"/><text x="240" y="120" class="t">air space</text><line x1="144" y1="116" x2="232" y2="116" class="mu" stroke-width="1"/><text x="240" y="36" class="t">spacer</text><line x1="144" y1="35" x2="232" y2="35" class="mu" stroke-width="1"/><text x="240" y="222" class="t">desiccant (in the spacer)</text><line x1="144" y1="217" x2="232" y2="217" class="mu" stroke-width="1"/><text x="117" y="248" class="t" text-anchor="middle">(a) double glazing window</text><rect x="330" y="40" width="170" height="10" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="415" y="32" class="t sm" text-anchor="middle">roof</text><rect x="330" y="50" width="170" height="70" class="soft" stroke-width="0"/><rect x="330" y="120" width="170" height="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="415" y="90" class="t" text-anchor="middle">trapped air</text><text x="415" y="150" class="t sm" text-anchor="middle">false ceiling</text><text x="415" y="200" class="t" text-anchor="middle">room</text><text x="415" y="248" class="t" text-anchor="middle">(b) false ceiling</text>
+</svg>

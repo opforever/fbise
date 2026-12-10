@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -19.2 627.2 358.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.8: The human female reproductive cycle (about 28 days), drawn as a wheel. Day 1 is the first day of bleeding; ovulation comes at the end of day 14.">
+<title>Figure 11.8: The human female reproductive cycle (about 28 days), drawn as a wheel. Day 1 is the first day of bleeding; ovulation comes at the end of day 14.</title>
+<desc>Circular chart of the 28-day cycle: menstrual phase days 1 to 5, proliferative phase days 6 to 14, ovulation at day 14 and secretory phase days 15 to 28</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u11-f118-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><path d="M250.0,50.0 A110,110 0 0 1 349.1,112.3 L314.9,128.8 A72,72 0 0 0 250.0,88.0 Z" class="acf" stroke="currentColor" stroke-width="1.5"/><path d="M349.1,112.3 A110,110 0 0 1 250.0,270.0 L250.0,232.0 A72,72 0 0 0 314.9,128.8 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M250.0,270.0 A110,110 0 0 1 250.0,50.0 L250.0,88.0 A72,72 0 0 0 250.0,232.0 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="250" y="156" class="t" text-anchor="middle">28-day</text><text x="250" y="174" class="t" text-anchor="middle">cycle</text><line x1="250.0" y1="226.0" x2="250.0" y2="280.0" class="" stroke-width="2.5" stroke="currentColor"/><text x="263.9" y="40.8" class="t sm" text-anchor="middle">1</text><text x="355.0" y="98.0" class="t sm" text-anchor="middle">5</text><text x="355.0" y="230.0" class="t sm" text-anchor="middle">10</text><text x="263.9" y="287.2" class="t sm" text-anchor="middle">14</text><text x="133.0" y="205.0" class="t sm" text-anchor="middle">20</text><text x="236.1" y="40.8" class="t sm" text-anchor="middle">28</text><line x1="302.1" y1="63.1" x2="400" y2="60" class="mu" stroke-width="1"/><text x="406" y="56" class="t ac">Menstrual phase</text><text x="406" y="71" class="t sm mu">days 1 to 5</text><line x1="349.1" y1="207.7" x2="400" y2="208" class="mu" stroke-width="1"/><text x="406" y="204" class="t">Proliferative phase</text><text x="406" y="219" class="t sm mu">days 6 to 14</text><line x1="142.8" y1="184.5" x2="110" y2="176" class="mu" stroke-width="1"/><text x="104" y="172" class="t" text-anchor="end">Secretory phase</text><text x="104" y="187" class="t sm mu" text-anchor="end">days 15 to 28</text><line x1="250.0" y1="280.0" x2="400" y2="290" class="mu" stroke-width="1"/><text x="406" y="294" class="t">Ovulation (day 14)</text>
+</svg>

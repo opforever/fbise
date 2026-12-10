@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12.84 582.4 239.68" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The ammeter connected across the bulb. Its very low resistance makes the coloured branch an easy path, so most of the current bypasses the bulb. The correct connections are in Figures 16.12 and 16.14.">
+<title>The ammeter connected across the bulb. Its very low resistance makes the coloured branch an easy path, so most of the current bypasses the bulb. The correct connections are in Figures 16.12 and 16.14.</title>
+<desc>A circuit with a cell, resistor and bulb and a branch in colour across the bulb containing an ammeter.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="100" y1="50" x2="100" y2="105" stroke="currentColor" stroke-width="1.5"/><line x1="86" y1="105" x2="114" y2="105" stroke="currentColor" stroke-width="2.5"/><line x1="92" y1="115" x2="108" y2="115" stroke="currentColor" stroke-width="2.5"/><line x1="100" y1="115" x2="100" y2="170" stroke="currentColor" stroke-width="1.5"/><line x1="100" y1="50" x2="220" y2="50" stroke="currentColor" stroke-width="1.5"/><polyline points="220,50 226.0,50 232.0,42 241.0,58 250.0,42 259.0,58 268.0,42 274.0,50 280,50" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="280" y1="50" x2="400" y2="50" stroke="currentColor" stroke-width="1.5"/><line x1="400" y1="50" x2="400" y2="96" stroke="currentColor" stroke-width="1.5"/><circle cx="400" cy="110" r="14" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="390" y1="100" x2="410" y2="120" stroke="currentColor" stroke-width="1.5"/><line x1="390" y1="120" x2="410" y2="100" stroke="currentColor" stroke-width="1.5"/><line x1="400" y1="124" x2="400" y2="170" stroke="currentColor" stroke-width="1.5"/><line x1="400" y1="170" x2="100" y2="170" stroke="currentColor" stroke-width="1.5"/><line x1="400" y1="76" x2="450" y2="76" class="ac" stroke-width="1.5"/><line x1="450" y1="76" x2="450" y2="97" class="ac" stroke-width="1.5"/><circle cx="450" cy="110" r="13" fill="none" class="ac" stroke-width="1.5"/><text x="450" y="114.5" class="t" text-anchor="middle">A</text><line x1="450" y1="123" x2="450" y2="144" class="ac" stroke-width="1.5"/><line x1="450" y1="144" x2="400" y2="144" class="ac" stroke-width="1.5"/><circle cx="400" cy="76" r="3" class="ink"/><circle cx="400" cy="144" r="3" class="ink"/><text x="90" y="98" class="t" text-anchor="end">+</text><text x="250" y="34" class="t" text-anchor="middle">resistor</text><text x="376" y="114" class="t" text-anchor="end">bulb</text><text x="510" y="200" class="t ac" text-anchor="end">ammeter wrongly in parallel with the bulb</text>
+</svg>

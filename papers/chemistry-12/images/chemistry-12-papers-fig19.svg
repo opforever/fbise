@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -14.7 627.2 274.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Different-sized atoms in an alloy stop the layers from sliding.">
+<title>Different-sized atoms in an alloy stop the layers from sliding.</title>
+<desc>Pure metal layers slide under a force; alloy layers with larger atoms do not.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs>
+<marker id="pp-d-xiv-alloy-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" class="ink"/>
+</marker>
+</defs>
+<text x="135.0" y="22.0" text-anchor="middle" class="t" font-weight="550">Pure metal</text>
+<circle cx="55" cy="50" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="77" cy="50" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="99" cy="50" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="121" cy="50" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="143" cy="50" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="165" cy="50" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="187" cy="50" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="209" cy="50" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="231" cy="50" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="55" cy="72" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="77" cy="72" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="99" cy="72" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="121" cy="72" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="143" cy="72" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="165" cy="72" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="187" cy="72" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="209" cy="72" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="231" cy="72" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="41" cy="94" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="63" cy="94" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="85" cy="94" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="107" cy="94" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="129" cy="94" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="151" cy="94" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="173" cy="94" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="195" cy="94" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="217" cy="94" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="41" cy="116" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="63" cy="116" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="85" cy="116" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="107" cy="116" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="129" cy="116" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="151" cy="116" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="173" cy="116" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="195" cy="116" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="217" cy="116" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<line x1="40" y1="158" x2="140" y2="158" stroke="currentColor" stroke-width="1.5" marker-end="url(#pp-d-xiv-alloy-a)"/>
+<text x="90.0" y="176.0" text-anchor="middle" class="t sm">force</text>
+<text x="405.0" y="22.0" text-anchor="middle" class="t" font-weight="550">Alloy</text>
+<circle cx="325" cy="50" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="347" cy="50" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="369" cy="50" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="391" cy="50" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="413" cy="50" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="435" cy="50" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="457" cy="50" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="479" cy="50" r="16" class="acf" stroke="currentColor" stroke-width="1"/>
+<circle cx="501" cy="50" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="325" cy="72" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="347" cy="72" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="369" cy="72" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="391" cy="72" r="16" class="acf" stroke="currentColor" stroke-width="1"/>
+<circle cx="413" cy="72" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="435" cy="72" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="457" cy="72" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="479" cy="72" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="501" cy="72" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="311" cy="94" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="333" cy="94" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="355" cy="94" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="377" cy="94" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="399" cy="94" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="421" cy="94" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="443" cy="94" r="16" class="acf" stroke="currentColor" stroke-width="1"/>
+<circle cx="465" cy="94" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="487" cy="94" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="311" cy="116" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="333" cy="116" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="355" cy="116" r="16" class="acf" stroke="currentColor" stroke-width="1"/>
+<circle cx="377" cy="116" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="399" cy="116" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="421" cy="116" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="443" cy="116" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="465" cy="116" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<circle cx="487" cy="116" r="10.5" class="soft" stroke="currentColor" stroke-width="1"/>
+<line x1="310" y1="158" x2="410" y2="158" stroke="currentColor" stroke-width="1.5" marker-end="url(#pp-d-xiv-alloy-a)"/>
+<text x="360.0" y="176.0" text-anchor="middle" class="t sm">force</text>
+<text x="135.0" y="200.0" text-anchor="middle" class="t mu">layers slide easily: soft, malleable</text>
+<text x="405.0" y="200.0" text-anchor="middle" class="t mu">larger atoms block sliding: harder, stronger</text>
+<circle cx="190" cy="226" r="8" class="soft" stroke="currentColor"/>
+<text x="204.0" y="231.0" text-anchor="start" class="t">host metal atom</text>
+<circle cx="340" cy="226" r="11" class="acf" stroke="currentColor"/>
+<text x="358.0" y="231.0" text-anchor="start" class="t">atom of added element</text>
+
+</svg>

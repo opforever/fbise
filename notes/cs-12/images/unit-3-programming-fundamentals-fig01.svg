@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-25.2 -13.8 470.4 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Output: the Simple Adder window after typing 1234 and 4321 and clicking Add.">
+<title>Output: the Simple Adder window after typing 1234 and 4321 and clicking Add.</title>
+<desc>A window titled Simple Adder with two text boxes containing 1234 and 4321, Add and Clear buttons, and the label Sum: 5555, arranged in rows 0 to 2 and columns 0 and 1</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<rect x="60" y="20" width="300" height="190" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="60" y1="50" x2="360" y2="50" stroke="currentColor" stroke-width="1"/>
+<text x="75" y="40" class="t">Simple Adder</text>
+<text x="290" y="40" class="t">–  □  ×</text>
+<rect x="85" y="68" width="110" height="28" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="92" y="87" class="t">1234</text>
+<rect x="225" y="68" width="110" height="28" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="232" y="87" class="t">4321</text>
+<rect x="110" y="112" width="60" height="30" rx="4" fill="none" class="ac" stroke-width="1.5"/>
+<text x="140" y="132" class="t" text-anchor="middle">Add</text>
+<rect x="248" y="112" width="64" height="30" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="280" y="132" class="t" text-anchor="middle">Clear</text>
+<text x="210" y="178" class="t ac" text-anchor="middle">Sum: 5555</text>
+<text x="20" y="87" class="t sm mu">row 0</text>
+<text x="20" y="132" class="t sm mu">row 1</text>
+<text x="20" y="178" class="t sm mu">row 2</text>
+<text x="112" y="224" class="t sm mu">column 0</text>
+<text x="252" y="224" class="t sm mu">column 1</text>
+
+</svg>

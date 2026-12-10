@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -16.8 627.2 313.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A strong field ligand gives a larger splitting \Delta E than a weak field ligand.">
+<title>A strong field ligand gives a larger splitting \Delta E than a weak field ligand.</title>
+<desc>Two splitting diagrams: a large gap between t2g and eg for a strong field ligand and a smaller gap for a weak field ligand.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u6-sw-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="u6-sw-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="24.0" y1="236.0" x2="24.0" y2="24.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#u6-sw-a)"/><text x="14.0" y="130.0" class="t" text-anchor="middle" transform="rotate(-90 14.0 130.0)">energy</text><rect x="126.0" y="26.0" width="24.0" height="24.0" stroke="currentColor" stroke-width="1" fill="none"/><rect x="150.0" y="26.0" width="24.0" height="24.0" stroke="currentColor" stroke-width="1" fill="none"/><rect x="114.0" y="176.0" width="24.0" height="24.0" stroke="currentColor" stroke-width="1" fill="none"/><rect x="138.0" y="176.0" width="24.0" height="24.0" stroke="currentColor" stroke-width="1" fill="none"/><rect x="162.0" y="176.0" width="24.0" height="24.0" stroke="currentColor" stroke-width="1" fill="none"/><text x="182.0" y="43.0" class="t">e<tspan style="font-size:11px" baseline-shift="sub">g</tspan></text><text x="194.0" y="193.0" class="t">t<tspan style="font-size:11px" baseline-shift="sub">2g</tspan></text><line x1="95.0" y1="40.0" x2="95.0" y2="186.0" stroke="currentColor" stroke-width="1.5" class="ac" marker-end="url(#u6-sw-b)" marker-start="url(#u6-sw-b)"/><text x="89.0" y="118.0" class="t ac" text-anchor="end">ΔE</text><text x="150.0" y="238.0" class="t" text-anchor="middle" font-weight="550">strong field ligand</text><text x="150.0" y="254.0" class="t sm" text-anchor="middle">e.g. CN⁻, NH₃</text><text x="150.0" y="270.0" class="t sm ac" text-anchor="middle">large ΔE: absorbs higher frequency</text><rect x="376.0" y="68.0" width="24.0" height="24.0" stroke="currentColor" stroke-width="1" fill="none"/><rect x="400.0" y="68.0" width="24.0" height="24.0" stroke="currentColor" stroke-width="1" fill="none"/><rect x="364.0" y="148.0" width="24.0" height="24.0" stroke="currentColor" stroke-width="1" fill="none"/><rect x="388.0" y="148.0" width="24.0" height="24.0" stroke="currentColor" stroke-width="1" fill="none"/><rect x="412.0" y="148.0" width="24.0" height="24.0" stroke="currentColor" stroke-width="1" fill="none"/><text x="432.0" y="85.0" class="t">e<tspan style="font-size:11px" baseline-shift="sub">g</tspan></text><text x="444.0" y="165.0" class="t">t<tspan style="font-size:11px" baseline-shift="sub">2g</tspan></text><line x1="345.0" y1="82.0" x2="345.0" y2="158.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#u6-sw-a)" marker-start="url(#u6-sw-a)"/><text x="339.0" y="125.0" class="t" text-anchor="end">ΔE</text><text x="400.0" y="238.0" class="t" text-anchor="middle" font-weight="550">weak field ligand</text><text x="400.0" y="254.0" class="t sm" text-anchor="middle">e.g. Cl⁻, Br⁻</text><text x="400.0" y="270.0" class="t sm" text-anchor="middle">small ΔE: absorbs lower frequency</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.8 582.4 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The circuit: R_1 in series with the parallel pair R_2 and R_3 .">
+<title>The circuit: R_1 in series with the parallel pair R_2 and R_3 .</title>
+<desc>A battery of 12 V connected to a 4 ohm resistor in series with two resistors, 6 ohm and 12 ohm, joined in parallel.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polyline points="60,60 110,60" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="110,60 124.4,60 128.2,53 135.9,67 143.5,53 151.2,67 158.8,53 166.5,67 174.1,53 181.8,67 185.6,60 200,60" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="155" y="38" class="t" text-anchor="middle">R₁ = 4 Ω</text><polyline points="200,60 300,60 300,40 330,40" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="300,60 300,140 330,140" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="330,40 344.4,40 348.2,33 355.9,47 363.5,33 371.2,47 378.8,33 386.5,47 394.1,33 401.8,47 405.6,40 420,40" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="330,140 344.4,140 348.2,133 355.9,147 363.5,133 371.2,147 378.8,133 386.5,147 394.1,133 401.8,147 405.6,140 420,140" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="420,40 450,40 450,190" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="420,140 450,140" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="300" cy="60" r="3" class="ink"/><circle cx="450" cy="140" r="3" class="ink"/><text x="375" y="20" class="t" text-anchor="middle">R₂ = 6 Ω</text><text x="375" y="168" class="t" text-anchor="middle">R₃ = 12 Ω</text><polyline points="450,190 264,190" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="256,190 60,190 60,60" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="256" y1="177" x2="256" y2="203" stroke="currentColor" stroke-width="1.5"/><line x1="264" y1="183" x2="264" y2="197" stroke="currentColor" stroke-width="2.5"/><text x="260" y="220" class="t sm mu" text-anchor="middle">battery 12 V</text>
+</svg>

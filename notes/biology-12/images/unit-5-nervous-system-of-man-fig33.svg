@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -18 627.2 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 5.23: Formation of a spinal nerve from the dorsal and ventral roots. Outside the vertebral column the spinal nerve divides into a dorsal ramus and a ventral ramus.">
+<title>Figure 5.23: Formation of a spinal nerve from the dorsal and ventral roots. Outside the vertebral column the spinal nerve divides into a dorsal ramus and a ventral ramus.</title>
+<desc>Cross-section of the spinal cord with a dorsal root bearing a ganglion and a ventral root joining to form the spinal nerve, which divides into dorsal and ventral rami; white and gray rami link the ventral ramus to a ganglion</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u05-sn523-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b12u05-sn523-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="b12u05-sn523-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><ellipse cx="480" cy="130" rx="69.0" ry="60.0" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M480.0,119.5 L471.0,119.5 L462.0,85.0 L454.5,79.0 L447.0,85.0 L451.5,110.5 L439.5,119.5 L432.0,133.0 L424.5,146.5 L424.5,161.5 L436.5,166.0 L450.0,161.5 L465.0,151.0 L474.0,143.5 L480.0,143.5 L480.0,143.5 L486.0,143.5 L495.0,151.0 L510.0,161.5 L523.5,166.0 L535.5,161.5 L535.5,146.5 L528.0,133.0 L520.5,119.5 L508.5,110.5 L513.0,85.0 L505.5,79.0 L498.0,85.0 L489.0,119.5 L480.0,119.5 Z" class="muf" stroke-linejoin="round"/><circle cx="480" cy="127.75" r="2.625" class="soft" stroke="currentColor" stroke-width="1"/><path d="M454.5,79.0 L400,52 L330,112" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="392" cy="56" rx="14" ry="9" class="soft" stroke="currentColor" stroke-width="1.5" transform="rotate(-25 392 56)"/><path d="M424.5,164.5 L370,160 L330,112" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="330" y1="112" x2="230" y2="112" stroke="currentColor" stroke-width="2.5"/><path d="M230,112 L150,72 L70,44" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M230,112 L150,150 L70,184" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="190" cy="238" r="10" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="152" y1="152" x2="178" y2="230" stroke="currentColor" stroke-width="1"/><line x1="176" y1="150" x2="198" y2="229" stroke="currentColor" stroke-width="1"/><text x="14" y="32" class="t" text-anchor="start">Dorsal ramus</text><line x1="66" y1="38" x2="84" y2="50" class="mu" stroke-width="1"/><text x="14" y="214" class="t" text-anchor="start">Ventral ramus</text><line x1="76" y1="200" x2="76" y2="188" class="mu" stroke-width="1"/><text x="250" y="84" class="t" text-anchor="start">Spinal nerve</text><line x1="284" y1="90" x2="284" y2="108" class="mu" stroke-width="1"/><text x="360" y="24" class="t" text-anchor="start">Dorsal root</text><line x1="380" y1="30" x2="368" y2="66" class="mu" stroke-width="1"/><text x="300" y="206" class="t" text-anchor="start">Ventral root</text><line x1="344" y1="194" x2="356" y2="158" class="mu" stroke-width="1"/><text x="14" y="262" class="t" text-anchor="start">White ramus</text><line x1="70" y1="254" x2="162" y2="196" class="mu" stroke-width="1"/><text x="230" y="270" class="t" text-anchor="start">Gray ramus</text><line x1="262" y1="260" x2="190" y2="196" class="mu" stroke-width="1"/><text x="476" y="236" class="t" text-anchor="middle">Spinal cord</text><line x1="476" y1="222" x2="476" y2="200" class="mu" stroke-width="1"/>
+</svg>

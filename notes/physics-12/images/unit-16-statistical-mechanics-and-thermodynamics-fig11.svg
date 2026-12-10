@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -13.5 604.8 252" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Volume correction. In an ideal gas the molecules are points, so all of V is free. Real molecules have a size; packed together they would fill a volume b per mole, so only V-b is free for motion (book Fig. 16.2).">
+<title>Volume correction. In an ideal gas the molecules are points, so all of V is free. Real molecules have a size; packed together they would fill a volume b per mole, so only V-b is free for motion (book Fig. 16.2).</title>
+<desc>Three boxes. The first shows point molecules with the label volume V. The second shows molecules as small spheres with the label free volume V minus b. The third shows the spheres packed into one corner, the excluded volume b, with the rest of the box labelled V minus b.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<rect x="15" y="40" width="150" height="130" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="195" y="40" width="150" height="130" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="375" y="40" width="150" height="130" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="40" cy="70" r="2.6" class="ink"/><circle cx="92" cy="60" r="2.6" class="ink"/><circle cx="132" cy="86" r="2.6" class="ink"/><circle cx="56" cy="120" r="2.6" class="ink"/><circle cx="102" cy="108" r="2.6" class="ink"/><circle cx="146" cy="142" r="2.6" class="ink"/><circle cx="34" cy="152" r="2.6" class="ink"/><circle cx="84" cy="150" r="2.6" class="ink"/><circle cx="124" cy="124" r="2.6" class="ink"/><circle cx="220" cy="70" r="9" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="272" cy="60" r="9" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="312" cy="86" r="9" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="236" cy="120" r="9" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="282" cy="108" r="9" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="326" cy="142" r="9" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="214" cy="152" r="9" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="264" cy="150" r="9" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="304" cy="124" r="9" class="soft" stroke="currentColor" stroke-width="1"/>
+<rect x="383" y="105" width="58" height="58" fill="none" class="ac" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="394" cy="116" r="9" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="394" cy="134" r="9" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="394" cy="152" r="9" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="412" cy="116" r="9" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="412" cy="134" r="9" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="412" cy="152" r="9" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="430" cy="116" r="9" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="430" cy="134" r="9" class="soft" stroke="currentColor" stroke-width="1"/><circle cx="430" cy="152" r="9" class="soft" stroke="currentColor" stroke-width="1"/>
+<text x="44" y="30" class="t">Volume = V</text>
+<text x="200" y="30" class="t">Free volume = V &#8722; b</text>
+<text x="380" y="30" class="t">Excluded volume = b</text>
+<text x="470" y="92" class="t">V &#8722; b</text>
+<text x="448" y="150" class="t ac">b</text>
+<text x="62" y="192" class="t">Ideal gas</text>
+<text x="34" y="208" class="t sm mu">molecules are points</text>
+<text x="244" y="192" class="t">Real gas</text>
+<text x="212" y="208" class="t sm mu">molecules have a size</text>
+<text x="398" y="192" class="t">Packed together</text>
+<text x="394" y="208" class="t sm mu">space they cannot use</text>
+
+</svg>

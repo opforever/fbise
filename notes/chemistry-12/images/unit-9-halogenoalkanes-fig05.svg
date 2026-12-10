@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -14.7 537.6 274.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The flat carbocation can be attacked from either face with equal chance.">
+<title>The flat carbocation can be attacked from either face with equal chance.</title>
+<desc>A planar carbocation with its empty p orbital above and below, and a nucleophile approaching from above and from below</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="u9rc-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs>
+<ellipse cx="200" cy="78" rx="13" ry="28" class="soft" stroke="currentColor" stroke-width="1"/>
+<ellipse cx="200" cy="162" rx="13" ry="28" class="soft" stroke="currentColor" stroke-width="1"/>
+<text x="194" y="125" class="t">C</text><text x="206" y="114" class="t sm">+</text>
+<line x1="189" y1="117" x2="140" y2="106" stroke="currentColor" stroke-width="1.5"/><text x="112" y="108" class="t">R<tspan baseline-shift="sub" font-size="11">1</tspan></text>
+<line x1="211" y1="117" x2="260" y2="106" stroke="currentColor" stroke-width="1.5"/><text x="264" y="108" class="t">R<tspan baseline-shift="sub" font-size="11">2</tspan></text>
+<line x1="190" y1="125" x2="150" y2="143" stroke="currentColor" stroke-width="1.5"/><text x="124" y="154" class="t">R<tspan baseline-shift="sub" font-size="11">3</tspan></text>
+<text x="188" y="18" class="t">Nu</text><text x="208" y="10" class="t sm">−</text>
+<line x1="200" y1="24" x2="200" y2="46" class="ac" stroke-width="1.5" marker-end="url(#u9rc-a)"/>
+<line x1="200" y1="222" x2="200" y2="194" class="ac" stroke-width="1.5" marker-end="url(#u9rc-a)"/>
+<text x="188" y="238" class="t">Nu</text><text x="208" y="230" class="t sm">−</text>
+<text x="300" y="46" class="t sm">attack from above</text>
+<text x="300" y="62" class="t sm mu">gives one enantiomer</text>
+<text x="300" y="196" class="t sm">attack from below</text>
+<text x="300" y="212" class="t sm mu">gives its mirror image</text>
+<text x="300" y="124" class="t sm ac">equal chance (50 : 50)</text>
+<text x="300" y="140" class="t sm ac">racemic mixture</text>
+<text x="14" y="30" class="t sm mu">flat sp<tspan baseline-shift="super" font-size="11">2</tspan> carbocation</text>
+<text x="14" y="46" class="t sm mu">with an empty 2p orbital</text>
+<text x="14" y="62" class="t sm mu">above and below the plane</text>
+
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -15 560 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Chladni plate: a metal plate fixed at its centre is made to vibrate (with a bow or a speaker). Sand is thrown off the vibrating antinodes and settles on the still nodal lines, drawing a symmetric pattern.">
+<title>Chladni plate: a metal plate fixed at its centre is made to vibrate (with a bow or a speaker). Sand is thrown off the vibrating antinodes and settles on the still nodal lines, drawing a symmetric pattern.</title>
+<desc>Side view of a metal plate on a central stalk being bowed, and a top view of a square plate with sand lines along both diagonals and a circle</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="s179c-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="s179c-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="40" y="70" width="170" height="8" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="125.0" y1="78.0" x2="125.0" y2="188.0" stroke="currentColor" stroke-width="4"/><rect x="80" y="188" width="90" height="16" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="205.0" y1="40.0" x2="222.0" y2="130.0" stroke="currentColor" stroke-width="2.5"/><text x="228.0" y="110.0" class="t sm">violin bow</text><text x="125.0" y="222.0" class="t sm mu" text-anchor="middle">side view: plate on a central stalk</text><text x="40.0" y="60.0" class="t sm">metal plate</text><rect x="300" y="40" width="160" height="160" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="306.0" y1="46.0" x2="454.0" y2="194.0" class="ac" stroke-width="3.5" stroke-dasharray="1.5 3"/><line x1="454.0" y1="46.0" x2="306.0" y2="194.0" class="ac" stroke-width="3.5" stroke-dasharray="1.5 3"/><circle cx="380.0" cy="120.0" r="46" fill="none" class="ac" stroke-width="3.5" stroke-dasharray="1.5 3"/><circle cx="380.0" cy="120.0" r="4" class="ink"/><text x="380.0" y="222.0" class="t sm mu" text-anchor="middle">top view: sand collects on the nodal lines</text>
+</svg>

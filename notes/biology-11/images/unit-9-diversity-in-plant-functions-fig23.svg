@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -14.16 604.8 264.32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Arrangement of vascular bundles (diagrammatic transverse sections of stems). The bundles are shown in the accent colour.">
+<title>Arrangement of vascular bundles (diagrammatic transverse sections of stems). The bundles are shown in the accent colour.</title>
+<desc>Two circles representing stem sections: in the dicot stem the vascular bundles lie in a ring near the edge, in the monocot stem they are scattered through the section.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u09-vb-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b11u09-vb-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><circle cx="140" cy="110" r="80" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="196.0" cy="110.0" rx="7" ry="9" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="179.6" cy="149.6" rx="7" ry="9" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="140.0" cy="166.0" rx="7" ry="9" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="100.4" cy="149.6" rx="7" ry="9" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="84.0" cy="110.0" rx="7" ry="9" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="100.4" cy="70.4" rx="7" ry="9" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="140.0" cy="54.0" rx="7" ry="9" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="179.6" cy="70.4" rx="7" ry="9" class="acf" stroke="currentColor" stroke-width="1"/><circle cx="400" cy="110" r="80" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="355" cy="80" rx="7" ry="9" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="380" cy="60" rx="7" ry="9" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="410" cy="75" rx="7" ry="9" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="442" cy="70" rx="7" ry="9" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="345" cy="115" rx="7" ry="9" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="375" cy="105" rx="7" ry="9" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="408" cy="112" rx="7" ry="9" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="440" cy="108" rx="7" ry="9" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="358" cy="148" rx="7" ry="9" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="388" cy="142" rx="7" ry="9" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="422" cy="150" rx="7" ry="9" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="450" cy="138" rx="7" ry="9" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="390" cy="95" rx="7" ry="9" class="acf" stroke="currentColor" stroke-width="1"/><ellipse cx="425" cy="132" rx="7" ry="9" class="acf" stroke="currentColor" stroke-width="1"/><text x="140" y="220" class="t" text-anchor="middle">Dicot stem: bundles in a ring</text><text x="400" y="220" class="t" text-anchor="middle">Monocot stem: bundles scattered</text>
+</svg>

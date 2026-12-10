@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15 604.8 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lettered bacterial cell.">
+<title>Lettered bacterial cell.</title>
+<desc>A rod-shaped bacterium with five leader lines lettered A to E: A the outermost layer, B the thick layer outside the membrane, C the coiled DNA in the middle, D a small ring, E a thread leaving the cell.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<g transform="translate(0,-48)"><rect x="96" y="100" width="270" height="140" rx="70" fill="none" stroke="currentColor" stroke-width="1"/><rect x="108" y="112" width="246" height="116" rx="58" fill="none" stroke="currentColor" stroke-width="2.5"/><rect x="115" y="119" width="232" height="102" rx="51" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M190,168 C200,150 220,148 230,160 C240,172 255,150 268,162 C278,172 270,190 252,188 C238,186 232,200 214,192 C200,186 205,176 194,182 C184,188 180,178 190,168 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="300" cy="182" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M326,233 C334,254 346,262 360,252 S384,238 402,252 S428,266 446,254" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="341" y1="116" x2="396" y2="116" class="mu" stroke-width="1"/><text x="402" y="120" class="t">A</text><line x1="346" y1="141" x2="396" y2="141" class="mu" stroke-width="1"/><text x="402" y="145" class="t">B</text><line x1="235" y1="168" x2="235" y2="64" class="mu" stroke-width="1"/><text x="235" y="58" class="t" text-anchor="middle">C</text><line x1="300" y1="190" x2="300" y2="262" class="mu" stroke-width="1"/><text x="300" y="277" class="t" text-anchor="middle">D</text><line x1="402" y1="252" x2="452" y2="262" class="mu" stroke-width="1"/><text x="458" y="266" class="t">E</text></g>
+</svg>

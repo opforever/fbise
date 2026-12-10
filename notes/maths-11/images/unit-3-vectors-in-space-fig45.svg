@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -14.4 537.6 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A cube of side a with one corner at the origin. Two of its four diagonals (heavy), from O to (a,a,a) and from A to (0,a,a) , join opposite corners.">
+<title>A cube of side a with one corner at the origin. Two of its four diagonals (heavy), from O to (a,a,a) and from A to (0,a,a) , join opposite corners.</title>
+<desc>Cube with edges along the axes, with the diagonals from (0,0,0) to (a,a,a) and from (a,0,0) to (0,a,a) drawn heavy.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="m11u03-e32q4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<line x1="60.0" y1="190.0" x2="160.0" y2="190.0" stroke="currentColor" stroke-width="1.5"/>
+<line x1="160.0" y1="190.0" x2="160.0" y2="90.0" stroke="currentColor" stroke-width="1.5"/>
+<line x1="160.0" y1="90.0" x2="60.0" y2="90.0" stroke="currentColor" stroke-width="1.5"/>
+<line x1="60.0" y1="90.0" x2="60.0" y2="190.0" stroke="currentColor" stroke-width="1.5"/>
+<line x1="110.0" y1="150.0" x2="210.0" y2="150.0" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="210.0" y1="150.0" x2="210.0" y2="50.0" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="210.0" y1="50.0" x2="110.0" y2="50.0" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="110.0" y1="50.0" x2="110.0" y2="150.0" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="60.0" y1="190.0" x2="110.0" y2="150.0" stroke="currentColor" stroke-width="1.5"/>
+<line x1="160.0" y1="190.0" x2="210.0" y2="150.0" stroke="currentColor" stroke-width="1.5"/>
+<line x1="160.0" y1="90.0" x2="210.0" y2="50.0" stroke="currentColor" stroke-width="1.5"/>
+<line x1="60.0" y1="90.0" x2="110.0" y2="50.0" stroke="currentColor" stroke-width="1.5"/>
+<line x1="60.0" y1="190.0" x2="210.0" y2="50.0" class="ac" stroke-width="2.5"/>
+<line x1="160.0" y1="190.0" x2="110.0" y2="50.0" class="ac" stroke-width="2.5"/>
+<text x="52.0" y="204.0" class="t" text-anchor="end">O</text>
+<text x="168.0" y="204.0" class="t" text-anchor="start">A</text>
+<text x="218.0" y="54.0" class="t" text-anchor="start">(a, a, a)</text>
+<text x="102.0" y="46.0" class="t" text-anchor="end">(0, a, a)</text>
+<text x="168.0" y="220.0" class="t" text-anchor="start">(a, 0, 0)</text>
+<text x="52.0" y="220.0" class="t" text-anchor="end">(0, 0, 0)</text>
+
+</svg>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-37.84 -9.56 631.68 365.12" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="How the six parts of an argument fit together. Premises support the claim; a counterclaim opposes it; a rebuttal answers the counterclaim, so the claim stands and leads to the conclusion. Assumptions are the unstated base under the premises.">
+<title>How the six parts of an argument fit together. Premises support the claim; a counterclaim opposes it; a rebuttal answers the counterclaim, so the claim stands and leads to the conclusion. Assumptions are the unstated base under the premises.</title>
+<desc>Flow diagram: premises support the claim, which leads to the conclusion; a counterclaim opposes the claim; a rebuttal answers the counterclaim; assumptions sit under the premises as a hidden base.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="u01-arg-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<rect x="8" y="30" width="140" height="70" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="78.0" y="52" class="t" text-anchor="middle" font-weight="550">Premises</text>
+<text x="78.0" y="70" class="t sm" text-anchor="middle">reasons and evidence</text>
+<text x="278.0" y="52" class="t" text-anchor="middle" font-weight="550">Claim</text>
+<text x="278.0" y="70" class="t sm" text-anchor="middle">main point to prove</text>
+<rect x="208" y="30" width="140" height="70" rx="8" fill="none" class="ac" stroke-width="2.5"/>
+<rect x="408" y="30" width="140" height="70" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="478.0" y="52" class="t" text-anchor="middle" font-weight="550">Conclusion</text>
+<text x="478.0" y="70" class="t sm" text-anchor="middle">final statement that</text>
+<text x="478.0" y="86" class="t sm" text-anchor="middle">follows from the rest</text>
+<rect x="8" y="170" width="140" height="70" rx="8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="78.0" y="192" class="t" text-anchor="middle" font-weight="550">Assumptions</text>
+<text x="78.0" y="210" class="t sm" text-anchor="middle">beliefs taken as true,</text>
+<text x="78.0" y="226" class="t sm" text-anchor="middle">not stated</text>
+<rect x="208" y="140" width="140" height="70" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="278.0" y="162" class="t" text-anchor="middle" font-weight="550">Counterclaim</text>
+<text x="278.0" y="180" class="t sm" text-anchor="middle">opposing viewpoint</text>
+<text x="278.0" y="196" class="t sm" text-anchor="middle">or objection</text>
+<rect x="208" y="252" width="140" height="70" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="278.0" y="274" class="t" text-anchor="middle" font-weight="550">Rebuttal</text>
+<text x="278.0" y="292" class="t sm" text-anchor="middle">proof or logic against</text>
+<text x="278.0" y="308" class="t sm" text-anchor="middle">the counterclaim</text>
+<line x1="148" y1="65.0" x2="206" y2="65.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#u01-arg-arr)"/>
+<text x="178.0" y="58.0" class="t sm mu" text-anchor="middle">support</text>
+<line x1="348" y1="65.0" x2="406" y2="65.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#u01-arg-arr)"/>
+<text x="378.0" y="58.0" class="t sm mu" text-anchor="middle">leads to</text>
+<line x1="278.0" y1="140" x2="278.0" y2="102" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#u01-arg-arr)"/>
+<text x="286.0" y="124" class="t sm mu">opposes</text>
+<line x1="278.0" y1="252" x2="278.0" y2="212" stroke="currentColor" stroke-width="1.5" marker-end="url(#u01-arg-arr)"/>
+<text x="286.0" y="236" class="t sm mu">answers</text>
+<path d="M348,287 L478.0,287 L478.0,102" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#u01-arg-arr)"/>
+<text x="417.0" y="279" class="t sm mu" text-anchor="middle">claim stands</text>
+<line x1="78.0" y1="170" x2="78.0" y2="102" class="mu" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#u01-arg-arr)"/>
+<text x="86.0" y="140" class="t sm mu">hidden base</text>
+
+</svg>

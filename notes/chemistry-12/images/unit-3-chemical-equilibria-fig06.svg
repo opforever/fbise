@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -14.76 627.2 275.52" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The bicarbonate buffer system of blood plasma. Added acid is taken up by \ce{HCO3-} ; added base is neutralised by \ce{H2CO3} .">
+<title>The bicarbonate buffer system of blood plasma. Added acid is taken up by \ce{HCO3-} ; added base is neutralised by \ce{H2CO3} .</title>
+<desc>Chain CO2 + H2O, H2CO3, H+ + HCO3- joined by reversible arrows, carbonic anhydrase over the first step. Extra acid pushes the chain left; extra base pushes it right. Lungs control CO2, kidneys control HCO3-.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="u3-bl-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<text x="280" y="22" text-anchor="middle" class="t">extra acid (H⁺): HCO₃⁻ + H⁺ → H₂CO₃</text>
+<line x1="470" y1="36" x2="90" y2="36" class="ac" stroke-width="1.5" marker-end="url(#u3-bl-arr)"/>
+<text x="280" y="56" text-anchor="middle" class="t sm mu">equilibria shift to the left; CO₂ is breathed out</text>
+<rect x="15" y="92" width="130" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="80" y="122" text-anchor="middle" class="t">CO₂ + H₂O</text>
+<rect x="215" y="92" width="120" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="275" y="122" text-anchor="middle" class="t">H₂CO₃</text>
+<rect x="405" y="92" width="140" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="475" y="122" text-anchor="middle" class="t">H⁺ + HCO₃⁻</text>
+<line x1="149" y1="109" x2="211" y2="109" stroke="currentColor" stroke-width="1.5" marker-end="url(#u3-bl-arr)"/>
+<line x1="211" y1="125" x2="149" y2="125" stroke="currentColor" stroke-width="1.5" marker-end="url(#u3-bl-arr)"/>
+<line x1="339" y1="109" x2="401" y2="109" stroke="currentColor" stroke-width="1.5" marker-end="url(#u3-bl-arr)"/>
+<line x1="401" y1="125" x2="339" y2="125" stroke="currentColor" stroke-width="1.5" marker-end="url(#u3-bl-arr)"/>
+<text x="180" y="84" text-anchor="middle" class="t sm">carbonic anhydrase</text>
+<text x="80" y="162" text-anchor="middle" class="t sm mu">lungs control CO₂</text>
+<text x="475" y="162" text-anchor="middle" class="t sm mu">kidneys control HCO₃⁻</text>
+<line x1="90" y1="192" x2="470" y2="192" class="ac" stroke-width="1.5" marker-end="url(#u3-bl-arr)"/>
+<text x="280" y="214" text-anchor="middle" class="t">extra base (OH⁻): H₂CO₃ + OH⁻ → HCO₃⁻ + H₂O</text>
+<text x="280" y="233" text-anchor="middle" class="t sm mu">H₂CO₃ ionizes further to replace the H⁺ used up</text>
+
+</svg>

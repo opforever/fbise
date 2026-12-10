@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -18 582.4 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.19: direct tangent. AC=r_1-r_2=2\,\mathrm{cm} and EG=CB .">
+<title>Figure 11.19: direct tangent. AC=r_1-r_2=2\,\mathrm{cm} and EG=CB .</title>
+<desc>Circles of radii 3 cm and 1 cm with centres A and B, 6 cm apart. A thin circle of radius 2 cm round A. A right triangle ACB with a right angle at C. The direct common tangent EG in the accent colour is parallel to CB.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="m10u11-exd-ac" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs>
+<circle cx="184.2" cy="150" r="103.3" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="390.9" cy="150" r="34.4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="184.2" y1="150" x2="390.9" y2="150" class="mu" stroke-width="1"/>
+<circle cx="184.2" cy="150" r="68.9" fill="none" class="mu" stroke-width="1"/>
+<line x1="184.2" y1="150" x2="218.7" y2="52.6" class="mu" stroke-width="1"/>
+<line x1="390.9" y1="150" x2="402.4" y2="117.5" class="mu" stroke-width="1"/>
+<line x1="390.9" y1="150" x2="207.2" y2="85.1" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="207.2" y1="85.1" x2="218.7" y2="52.6" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="200.8" y1="46.3" x2="420.2" y2="123.8" class="ac" stroke-width="2.5" marker-end="url(#m10u11-exd-ac)" marker-start="url(#m10u11-exd-ac)"/>
+<line x1="207.2" y1="85.1" x2="184.2" y2="150" class="mu" stroke-width="1"/>
+<polyline points="204.9,91.7 211.5,94 213.8,87.4" fill="none" stroke="currentColor" stroke-width="1"/>
+<polyline points="400,124.1 393.4,121.8 395.8,115.2" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="184.2" cy="150" r="3" class="ink"/>
+<text x="176.2" y="163" class="t" text-anchor="end">A</text>
+<circle cx="390.9" cy="150" r="3" class="ink"/>
+<text x="396.9" y="163" class="t" text-anchor="start">B</text>
+<circle cx="207.2" cy="85.1" r="3" class="ink"/>
+<text x="202.2" y="76.1" class="t" text-anchor="end">C</text>
+<circle cx="218.7" cy="52.6" r="3" class="acf"/>
+<text x="211.7" y="45.6" class="t" text-anchor="end">E</text>
+<circle cx="402.4" cy="117.5" r="3" class="acf"/>
+<text x="409.4" y="110.5" class="t" text-anchor="start">G</text>
+<text x="342.7" y="166" class="t sm" text-anchor="middle">6 cm</text>
+<text x="191.7" y="131.5" class="t sm" text-anchor="end">2 cm</text>
+<text x="303" y="111.5" class="t sm" text-anchor="middle">BC</text>
+
+</svg>

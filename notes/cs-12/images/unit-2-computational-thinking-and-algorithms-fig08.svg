@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -12.84 604.8 239.68" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fig. 2.11: Stack operations. push(C) places C on the top; pop() removes the top element C, so B becomes the new top. Both work only at the top (LIFO).">
+<title>Fig. 2.11: Stack operations. push(C) places C on the top; pop() removes the top element C, so B becomes the new top. Both work only at the top (LIFO).</title>
+<desc>Left stack holds A, B, C with C just pushed on top. Right stack holds A, B after C has been popped out; B is now the top.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u2-stk-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="110" y="20" class="t" text-anchor="middle">After push(C)</text><path d="M60,40 L60,200 L160,200 L160,40" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="75" y="160" width="70" height="32" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="110" y="181" class="t" text-anchor="middle">A</text><rect x="75" y="120" width="70" height="32" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="110" y="141" class="t" text-anchor="middle">B</text><text x="110" y="101" class="t" text-anchor="middle">C</text><rect x="75" y="80" width="70" height="32" class="ac" fill="none" stroke-width="2.5"/><rect x="10" y="40" width="40" height="30" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="30" y="60" class="t" text-anchor="middle">C</text><path d="M30,40 L30,30 L110,30 L110,74" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#u2-stk-arr)"/><text x="190" y="101" class="t ac" text-anchor="start">top</text><line x1="188" y1="96" x2="150" y2="96" stroke="currentColor" stroke-width="1.5" marker-end="url(#u2-stk-arr)"/><text x="350" y="20" class="t" text-anchor="middle">After pop()</text><path d="M300,40 L300,200 L400,200 L400,40" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="315" y="160" width="70" height="32" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="350" y="181" class="t" text-anchor="middle">A</text><text x="350" y="141" class="t" text-anchor="middle">B</text><rect x="315" y="120" width="70" height="32" class="ac" fill="none" stroke-width="2.5"/><rect x="315" y="80" width="70" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/><text x="350" y="101" class="t mu" text-anchor="middle">C</text><path d="M350,80 L350,34 L440,34 L440,54" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#u2-stk-arr)"/><rect x="420" y="58" width="40" height="30" fill="none" stroke="currentColor" stroke-width="1.5" /><text x="440" y="78" class="t" text-anchor="middle">C</text><text x="430" y="141" class="t ac" text-anchor="start">top</text><line x1="428" y1="136" x2="390" y2="136" stroke="currentColor" stroke-width="1.5" marker-end="url(#u2-stk-arr)"/><text x="470" y="78" class="t sm mu" text-anchor="start">removed</text>
+</svg>

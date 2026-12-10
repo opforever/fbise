@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.8 582.4 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 14.18: Up and anti-up quark annihilation. The energy is carried by a gluon and produces a top quark and an anti-top quark.">
+<title>Figure 14.18: Up and anti-up quark annihilation. The energy is carried by a gluon and produces a top quark and an anti-top quark.</title>
+<desc>An up quark and an anti-up quark arrive from the left and annihilate; a gluon carries the energy to the right, where it produces a top quark and an anti-top quark.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u14-qq-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u14-qq-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="40" y1="40" x2="140" y2="100" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u14-qq-k)"/><text x="34" y="36" class="t" text-anchor="end">u</text><line x1="40" y1="190" x2="140" y2="130" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u14-qq-k)"/><text x="34" y="196" class="t" text-anchor="end">ū</text><circle cx="160" cy="115" r="26" fill="none" class="mu" stroke-width="1" stroke-dasharray="3 3"/><text x="160" y="168" class="t sm" text-anchor="middle">annihilation</text><polyline points="188,115 190,115.7 192,116.7 194,116.1 196,113.5 198,110.8 200,111 202,115 204,119.7 206,120.8 208,117.6 210,112.4 212,109.2 214,110.3 216,115 218,119.7 220,120.8 222,117.6 224,112.4 226,109.2 228,110.3 230,115 232,119.7 234,120.8 236,117.6 238,112.4 240,109.2 242,110.3 244,115 246,119.7 248,120.8 250,117.6 252,112.4 254,109.2 256,110.3 258,115 260,119.7 262,120.8 264,117.6 266,112.4 268,109.2 270,110.3 272,115 274,119.7 276,120.8 278,117.6 280,112.4 282,109.2 284,110.3 286,115 288,119.7 290,120.8 292,117.6 294,112.4 296,109.2 298,110.3 300,115 302,119.7 304,120.8 306,117.6 308,112.4 310,109.2 312,110.3 314,115 316,119.7 318,120.8 320,117.6 322,112.4 324,109.2 326,110.3 328,115 330,119.7 332,120.8 334,117.6 336,112.4 338,110 340,111.6 342,115 344,117 346,116.7 348,115.4 350,115" class="ac" stroke-width="1.5" fill="none"/><text x="269" y="94" class="t ac" text-anchor="middle">gluon</text><line x1="350" y1="115" x2="440" y2="50" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u14-qq-k)"/><text x="446" y="46" class="t" text-anchor="start">t</text><line x1="350" y1="115" x2="440" y2="180" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u14-qq-k)"/><text x="446" y="190" class="t" text-anchor="start">t̄</text>
+</svg>

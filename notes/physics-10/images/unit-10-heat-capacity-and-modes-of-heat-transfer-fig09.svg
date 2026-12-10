@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15 604.8 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.8: Good and bad conductors. The rods are heated together at the common end. The heat flows along each rod and melts the wax, so the drawing pin drops. The shorter the time for a pin to drop, the better the conductor.">
+<title>Figure 10.8: Good and bad conductors. The rods are heated together at the common end. The heat flows along each rod and melts the wax, so the drawing pin drops. The shorter the time for a pin to drop, the better the conductor.</title>
+<desc>Plan view of three metal rods of copper, aluminium and iron joined at one end over a Bunsen burner flame, with a wax dot and a hanging drawing pin at the free end of each rod.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="90" y="150" width="20" height="50" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M100,148 C92,138 96,132 100,124 C106,132 108,140 100,148" class="ac" fill="none" stroke-width="1.5"/><line x1="100" y1="118" x2="410" y2="50" stroke="currentColor" stroke-width="2.5"/><circle cx="410" cy="50" r="4" class="ink"/><line x1="410" y1="54" x2="410" y2="66" stroke="currentColor" stroke-width="1.5"/><circle cx="410" cy="69" r="2.5" class="ink"/><text x="432" y="48" class="t">Copper rod</text><text x="432" y="63" class="t sm mu">pin falls first</text><line x1="100" y1="118" x2="430" y2="118" stroke="currentColor" stroke-width="2.5"/><circle cx="430" cy="118" r="4" class="ink"/><line x1="430" y1="122" x2="430" y2="134" stroke="currentColor" stroke-width="1.5"/><circle cx="430" cy="137" r="2.5" class="ink"/><text x="452" y="116" class="t">Aluminium rod</text><text x="452" y="131" class="t sm mu">pin falls second</text><line x1="100" y1="118" x2="410" y2="186" stroke="currentColor" stroke-width="2.5"/><circle cx="410" cy="186" r="4" class="ink"/><line x1="410" y1="190" x2="410" y2="202" stroke="currentColor" stroke-width="1.5"/><circle cx="410" cy="205" r="2.5" class="ink"/><text x="432" y="184" class="t">Iron rod</text><text x="432" y="199" class="t sm mu">pin falls last</text><text x="100" y="226" class="t sm mu" text-anchor="middle">Bunsen burner</text><text x="100" y="100" class="t sm mu" text-anchor="middle">rods touch here</text><text x="270" y="242" class="t sm mu" text-anchor="middle">a dot of wax holds a drawing pin at the free end of each rod</text>
+</svg>

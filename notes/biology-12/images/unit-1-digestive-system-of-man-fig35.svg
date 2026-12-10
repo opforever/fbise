@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -18 560 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 1.15: Structure of the pancreas (schematic)">
+<title>Figure 1.15: Structure of the pancreas (schematic)</title>
+<desc>The pancreas drawn as a band from the head, inside the C-shaped duodenum, through the neck and body to the tail. The pancreatic duct runs through the gland and enters the duodenum. Islets of Langerhans are drawn as small dots in the body.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u01-long-q9-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><path d="M180,40 C110,40 70,80 70,150 C70,215 105,250 180,250 L180,228 C135,228 110,200 110,150 C110,100 135,62 180,62 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M128,128 C160,112 200,118 240,126 C300,136 350,112 410,84 C436,72 462,76 468,92 C472,106 452,116 428,124 C372,146 312,168 244,180 C204,188 160,192 128,184 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M452,104 C380,130 320,150 250,160 C214,166 190,166 116,166" fill="none" class="ac" stroke="currentColor" stroke-width="1.5"/><circle cx="270" cy="150" r="4" class="ink"/><circle cx="322" cy="146" r="4" class="ink"/><circle cx="372" cy="130" r="4" class="ink"/><circle cx="196" cy="146" r="4" class="ink"/><text x="24" y="36" class="t">Duodenum</text><line x1="92" y1="32" x2="150" y2="40" class="mu" stroke="currentColor" stroke-width="1"/><text x="240" y="96" class="t" text-anchor="middle">Neck</text><line x1="240" y1="102" x2="240" y2="122" class="mu" stroke="currentColor" stroke-width="1"/><text x="330" y="70" class="t" text-anchor="middle">Body</text><line x1="330" y1="76" x2="330" y2="120" class="mu" stroke="currentColor" stroke-width="1"/><text x="440" y="40" class="t" text-anchor="middle">Tail</text><line x1="440" y1="46" x2="440" y2="90" class="mu" stroke="currentColor" stroke-width="1"/><text x="140" y="282" class="t" text-anchor="middle">Head</text><line x1="140" y1="270" x2="150" y2="216" class="mu" stroke="currentColor" stroke-width="1"/><text x="290" y="246" class="t" text-anchor="middle">Pancreatic duct</text><line x1="290" y1="228" x2="290" y2="170" class="mu" stroke="currentColor" stroke-width="1"/><text x="420" y="226" class="t" text-anchor="middle">Islets of Langerhans</text><line x1="420" y1="214" x2="372" y2="136" class="mu" stroke="currentColor" stroke-width="1"/>
+</svg>

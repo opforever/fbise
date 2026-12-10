@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -21.6 582.4 403.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.8: P E = P H (arc with centre P ) and H G = E H . The line P G is the tangent at P .">
+<title>Figure 11.8: P E = P H (arc with centre P ) and H G = E H . The line P G is the tangent at P .</title>
+<desc>An arc PQ above its chord. A dashed right bisector of the chord meets the arc at F. The line PF cuts a small arc centred at P at H, and G is the point on that arc beyond H. The line PG, drawn in the accent colour with an arrowhead, is the tangent at P.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="m10u11-tend-ac" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs>
+<path d="M410.6 236.7 A162.1 162.1 0 0 0 101.3 236.7" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="101.3" y1="236.7" x2="410.6" y2="236.7" class="mu" stroke-width="1"/>
+<path d="M267.1 186.8 A173.2 173.2 0 0 0 240.1 133.1" fill="none" class="mu" stroke-width="1"/>
+<path d="M240.1 340.4 A173.2 173.2 0 0 0 267.1 286.7" fill="none" class="mu" stroke-width="1"/>
+<path d="M271.8 133.1 A173.2 173.2 0 0 0 244.8 186.8" fill="none" class="mu" stroke-width="1"/>
+<path d="M244.8 286.7 A173.2 173.2 0 0 0 271.8 340.4" fill="none" class="mu" stroke-width="1"/>
+<line x1="255.9" y1="325.9" x2="255.9" y2="94.9" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="101.3" y1="236.7" x2="255.9" y2="123.3" class="mu" stroke-width="1"/>
+<path d="M255.9 236.7 A154.6 154.6 0 0 0 116 82.8" fill="none" class="mu" stroke-width="1"/>
+<line x1="255.9" y1="236.7" x2="226" y2="145.3" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="226" y1="145.3" x2="147.7" y2="89.2" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="101.3" y1="236.7" x2="168.6" y2="22.8" class="ac" stroke-width="2.5" marker-end="url(#m10u11-tend-ac)"/>
+<circle cx="101.3" cy="236.7" r="3" class="ink"/>
+<text x="94.3" y="251.7" class="t" text-anchor="end">P</text>
+<circle cx="410.6" cy="236.7" r="3" class="ink"/>
+<text x="417.6" y="251.7" class="t" text-anchor="start">Q</text>
+<circle cx="255.9" cy="236.7" r="3" class="ink"/>
+<text x="261.9" y="253.7" class="t" text-anchor="start">E</text>
+<circle cx="255.9" cy="123.3" r="3" class="ink"/>
+<text x="262.9" y="116.3" class="t" text-anchor="start">F</text>
+<circle cx="226" cy="145.3" r="3" class="ink"/>
+<text x="221" y="162.3" class="t" text-anchor="end">H</text>
+<circle cx="147.7" cy="89.2" r="3" class="acf"/>
+<text x="138.7" y="93.2" class="t" text-anchor="end">G</text>
+
+</svg>

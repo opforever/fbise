@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -19.2 627.2 358.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 9.6: Neutrophils immune response: phagocytosis, extracellular degranulation and release of an extracellular trap.">
+<title>Figure 9.6: Neutrophils immune response: phagocytosis, extracellular degranulation and release of an extracellular trap.</title>
+<desc>A neutrophil with a lobed nucleus has three outcomes: phagocytosis forming a phagosome for intracellular degradation, extracellular degranulation, and release of an extracellular trap (NET).</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u09-neut-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><circle cx="280" cy="44" r="30" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="270" cy="40" r="7" class="ink"/><circle cx="282" cy="34" r="7" class="ink"/><circle cx="290" cy="48" r="7" class="ink"/><text x="280" y="96" class="t" text-anchor="middle">Neutrophil</text><line x1="256" y1="70" x2="110" y2="128" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-neut-a)"/><line x1="280" y1="104" x2="280" y2="128" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-neut-a)"/><line x1="304" y1="70" x2="450" y2="128" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-neut-a)"/><circle cx="100" cy="160" r="30" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="100" cy="160" r="9" class="ink"/><circle cx="78" cy="152" r="6" class="acf"/><text x="100" y="208" class="t" text-anchor="middle">Phagocytosis</text><line x1="100" y1="216" x2="100" y2="232" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-neut-a)"/><circle cx="100" cy="258" r="26" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="104" cy="258" r="8" class="ink"/><circle cx="90" cy="252" r="9" class="acf" stroke="currentColor" stroke-width="1"/><text x="100" y="302" class="t sm" text-anchor="middle">Phagosome:</text><text x="100" y="316" class="t sm" text-anchor="middle">intracellular degradation</text><circle cx="280" cy="160" r="30" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="280" cy="160" r="9" class="ink"/><circle cx="320" cy="150" r="2.5" class="acf"/><circle cx="330" cy="166" r="2.5" class="acf"/><circle cx="338" cy="152" r="2.5" class="acf"/><text x="280" y="208" class="t" text-anchor="middle">Extracellular</text><text x="280" y="224" class="t" text-anchor="middle">degranulation</text><text x="280" y="246" class="t sm" text-anchor="middle">lysosomal enzymes</text><text x="280" y="260" class="t sm" text-anchor="middle">are released</text><circle cx="460" cy="160" r="30" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="460" cy="160" r="9" class="ink"/><line x1="494" y1="160" x2="508" y2="160" class="mu" stroke-width="1"/><line x1="486" y1="181.9" x2="496.8" y2="190.9" class="mu" stroke-width="1"/><line x1="465.9" y1="193.5" x2="468.3" y2="207.3" class="mu" stroke-width="1"/><line x1="443" y1="189.4" x2="436" y2="201.6" class="mu" stroke-width="1"/><line x1="428.1" y1="171.6" x2="414.9" y2="176.4" class="mu" stroke-width="1"/><line x1="428.1" y1="148.4" x2="414.9" y2="143.6" class="mu" stroke-width="1"/><line x1="443" y1="130.6" x2="436" y2="118.4" class="mu" stroke-width="1"/><line x1="465.9" y1="126.5" x2="468.3" y2="112.7" class="mu" stroke-width="1"/><line x1="486" y1="138.1" x2="496.8" y2="129.1" class="mu" stroke-width="1"/><text x="460" y="226" class="t" text-anchor="middle">Extracellular</text><text x="460" y="242" class="t" text-anchor="middle">trap (NET)</text><text x="460" y="264" class="t sm" text-anchor="middle">traps and</text><text x="460" y="278" class="t sm" text-anchor="middle">kills microbes</text>
+</svg>

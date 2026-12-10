@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.88 -9 613.76 168" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Eutrophication of a pond: the highlighted algal bloom is the stage that covers the water.">
+<title>Eutrophication of a pond: the highlighted algal bloom is the stage that covers the water.</title>
+<desc>Four boxes joined by arrows: fertiliser runoff, nutrients in the water, algal bloom, water body lost.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u14-x2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<rect x="12" y="40" width="104" height="52" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="152" y="40" width="104" height="52" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="292" y="40" width="104" height="52" fill="none" class="ac" stroke-width="2.5"/>
+<rect x="432" y="40" width="104" height="52" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="64" y="63" class="t" text-anchor="middle">Fertiliser</text><text x="64" y="80" class="t" text-anchor="middle">runoff</text>
+<text x="204" y="63" class="t" text-anchor="middle">Nutrients in</text><text x="204" y="80" class="t" text-anchor="middle">the water</text>
+<text x="344" y="63" class="t" text-anchor="middle">Algal bloom</text><text x="344" y="80" class="t" text-anchor="middle">(dense algae)</text>
+<text x="484" y="63" class="t" text-anchor="middle">Water body</text><text x="484" y="80" class="t" text-anchor="middle">lost</text>
+<path d="M120,66 L148,66" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u14-x2)"/>
+<path d="M260,66 L288,66" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u14-x2)"/>
+<path d="M400,66 L428,66" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u14-x2)"/>
+<text x="274" y="124" class="t sm mu" text-anchor="middle">Rain carries the fertiliser from the fields</text>
+
+</svg>

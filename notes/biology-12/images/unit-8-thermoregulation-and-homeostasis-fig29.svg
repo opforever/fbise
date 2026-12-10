@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -18.96 582.4 353.92" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Blood glucose is kept near its set point by negative feedback: insulin lowers a high level and glucagon raises a low level.">
+<title>Blood glucose is kept near its set point by negative feedback: insulin lowers a high level and glucagon raises a low level.</title>
+<desc>Two columns of steps. The left column shows blood glucose rising above the set point, insulin released by the pancreas, glucose removed and stored as glycogen, and glucose falling back. The right column shows blood glucose falling below the set point, glucagon released, glycogen broken down and glucose released, and glucose rising back.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="pp-26-D-q3-or2-b12u08-long-q5-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="10" y="20" width="220" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="120" y="41" class="t" text-anchor="middle">Blood glucose rises</text><text x="120" y="58" class="t sm" text-anchor="middle">above the set point</text><line x1="120" y1="72" x2="120" y2="96" stroke="currentColor" stroke-width="1.5" fill="none" marker-end="url(#pp-26-D-q3-or2-b12u08-long-q5-arr)"/><rect x="10" y="96" width="220" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="120" y="117" class="t ac" text-anchor="middle">Pancreas releases insulin</text><text x="120" y="134" class="t sm" text-anchor="middle">from pancreatic cells</text><line x1="120" y1="148" x2="120" y2="172" stroke="currentColor" stroke-width="1.5" fill="none" marker-end="url(#pp-26-D-q3-or2-b12u08-long-q5-arr)"/><rect x="10" y="172" width="220" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="120" y="193" class="t" text-anchor="middle">Glucose is removed</text><text x="120" y="210" class="t sm" text-anchor="middle">stored as glycogen</text><line x1="120" y1="224" x2="120" y2="248" stroke="currentColor" stroke-width="1.5" fill="none" marker-end="url(#pp-26-D-q3-or2-b12u08-long-q5-arr)"/><rect x="10" y="248" width="220" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="120" y="269" class="t" text-anchor="middle">Blood glucose falls</text><text x="120" y="286" class="t sm" text-anchor="middle">back to the set point</text><rect x="290" y="20" width="220" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="400" y="41" class="t" text-anchor="middle">Blood glucose falls</text><text x="400" y="58" class="t sm" text-anchor="middle">below the set point</text><line x1="400" y1="72" x2="400" y2="96" stroke="currentColor" stroke-width="1.5" fill="none" marker-end="url(#pp-26-D-q3-or2-b12u08-long-q5-arr)"/><rect x="290" y="96" width="220" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="400" y="117" class="t ac" text-anchor="middle">Pancreas releases glucagon</text><text x="400" y="134" class="t sm" text-anchor="middle">from pancreatic cells</text><line x1="400" y1="148" x2="400" y2="172" stroke="currentColor" stroke-width="1.5" fill="none" marker-end="url(#pp-26-D-q3-or2-b12u08-long-q5-arr)"/><rect x="290" y="172" width="220" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="400" y="193" class="t" text-anchor="middle">Glycogen is broken down</text><text x="400" y="210" class="t sm" text-anchor="middle">liver releases glucose</text><line x1="400" y1="224" x2="400" y2="248" stroke="currentColor" stroke-width="1.5" fill="none" marker-end="url(#pp-26-D-q3-or2-b12u08-long-q5-arr)"/><rect x="290" y="248" width="220" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="400" y="269" class="t" text-anchor="middle">Blood glucose rises</text><text x="400" y="286" class="t sm" text-anchor="middle">back to the set point</text>
+</svg>

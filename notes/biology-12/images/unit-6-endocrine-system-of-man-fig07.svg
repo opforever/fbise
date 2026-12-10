@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -14.76 627.2 275.52" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The three growth hormone disorders: the condition depends on how much GH is made and on whether the bones can still lengthen.">
+<title>The three growth hormone disorders: the condition depends on how much GH is made and on whether the bones can still lengthen.</title>
+<desc>Growth hormone at the left leads to three causes: too little in childhood gives dwarfism, too much in childhood gives gigantism, and too much in adult life gives acromegaly, each with its main sign.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u06-gh-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="12" y="64" width="120" height="64" rx="8" fill="none" class="ac" stroke-width="1.5"/><text x="72" y="85" class="t sm" text-anchor="middle">Growth hormone</text><text x="72" y="100" class="t sm" text-anchor="middle">(GH) from the</text><text x="72" y="115" class="t sm" text-anchor="middle">anterior pituitary</text><line x1="134" y1="96" x2="166" y2="44" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-gh-arr)"/><rect x="168" y="14" width="120" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="228" y="40.5" class="t sm" text-anchor="middle">Too little GH</text><text x="228" y="55.5" class="t sm" text-anchor="middle">in childhood</text><line x1="290" y1="44" x2="316" y2="44" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-gh-arr)"/><rect x="318" y="14" width="232" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="330" y="33" class="t">Dwarfism</text><text x="330" y="48" class="t sm">short, body parts in proportion,</text><text x="330" y="63" class="t sm">normal brain development and IQ</text><line x1="134" y1="96" x2="166" y2="124" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-gh-arr)"/><rect x="168" y="94" width="120" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="228" y="120.5" class="t sm" text-anchor="middle">Too much GH</text><text x="228" y="135.5" class="t sm" text-anchor="middle">in childhood</text><line x1="290" y1="124" x2="316" y2="124" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-gh-arr)"/><rect x="318" y="94" width="232" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="330" y="113" class="t">Gigantism</text><text x="330" y="128" class="t sm">bones still grow, so height</text><text x="330" y="143" class="t sm">increases abnormally</text><line x1="134" y1="96" x2="166" y2="204" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-gh-arr)"/><rect x="168" y="174" width="120" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="228" y="200.5" class="t sm" text-anchor="middle">Too much GH</text><text x="228" y="215.5" class="t sm" text-anchor="middle">in adult life</text><line x1="290" y1="204" x2="316" y2="204" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-gh-arr)"/><rect x="318" y="174" width="232" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="330" y="193" class="t">Acromegaly</text><text x="330" y="208" class="t sm">bones thicken; hands, feet, skull,</text><text x="330" y="223" class="t sm">nose and jawbone enlarge</text>
+</svg>

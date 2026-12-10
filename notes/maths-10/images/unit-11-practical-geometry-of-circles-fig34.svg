@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-19.644 -22.308 366.688 416.416" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The right bisector of the chord AB cuts the arc at its midpoint M .">
+<title>The right bisector of the chord AB cuts the arc at its midpoint M .</title>
+<desc>An arc AB with its chord, compass arcs from A and B meeting at X and Y, and the right bisector XY cutting the arc at its midpoint M.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M297.4,185.9 A163.2,163.2 0 0 0 30,185.9" fill="none" stroke="currentColor" stroke-width="2.5"/><line x1="297.4" y1="185.9" x2="30" y2="185.9" stroke="currentColor" stroke-width="1.5"/><path d="M193.8,30 A187.2,187.2 0 0 0 193.8,341.8" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 3"/><path d="M133.5,341.8 A187.2,187.2 0 0 0 133.5,30" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="163.7" y1="316.9" x2="163.7" y2="94.7" class="mu" stroke-width="1" stroke-dasharray="4 3"/><polyline points="169.7,185.9 169.7,179.9 163.7,179.9" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="297.4" cy="185.9" r="3" class="ink"/><text x="307.7" y="194.2" class="t" text-anchor="start">A</text><circle cx="30" cy="185.9" r="3" class="ink"/><text x="19.7" y="194.2" class="t" text-anchor="end">B</text><circle cx="163.7" cy="185.9" r="3" class="ink"/><text x="169.7" y="200.8" class="t" text-anchor="start">N</text><circle cx="163.7" cy="116.3" r="3" class="ink"/><text x="163.7" y="108.8" class="t" text-anchor="middle">M</text><text x="170" y="53.1" class="t" text-anchor="start">X</text><text x="163.7" y="333.4" class="t" text-anchor="middle">Y</text>
+</svg>

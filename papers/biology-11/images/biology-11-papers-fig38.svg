@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -19.8 604.8 369.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Section through a testis with the four labelled parts. A, outer coat; B, lobules with coiled seminiferous tubules; C, rete testis; D, epididymis.">
+<title>Section through a testis with the four labelled parts. A, outer coat; B, lobules with coiled seminiferous tubules; C, rete testis; D, epididymis.</title>
+<desc>Section through a testis with outer coat A, lobules B, rete testis C and epididymis D on the outer surface</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<ellipse cx="230" cy="170" rx="98" ry="130" class="soft" stroke="currentColor" stroke-width="2.5"/><ellipse cx="230" cy="170" rx="88" ry="120" fill="none" stroke="currentColor" stroke-width="1"/><g stroke="currentColor" stroke-width="1" fill="none"><line x1="250" y1="95" x2="222" y2="55"/><line x1="250" y1="95" x2="268" y2="54"/><line x1="250" y1="95" x2="305" y2="76"/><line x1="250" y1="95" x2="318" y2="120"/><line x1="250" y1="95" x2="180" y2="66"/><line x1="250" y1="95" x2="152" y2="115"/><path d="M170,190 C190,160 205,215 225,185 C240,165 255,210 275,185"/><path d="M165,235 C185,205 200,260 220,230 C238,210 252,255 272,230"/><path d="M185,280 C200,255 215,295 235,272 C250,255 262,290 280,268"/><path d="M265,150 C285,128 295,175 305,150"/><path d="M290,205 C305,185 312,230 320,205"/></g><circle cx="250" cy="95" r="8" class="ink"/><path d="M332,70 C352,110 346,150 330,175 C352,190 350,215 330,232 C350,248 340,275 312,290" fill="none" class="ac" stroke-width="2.5"/><line x1="300" y1="79" x2="430" y2="42" class="mu" stroke-width="1"/><circle cx="300" cy="79" r="2" class="ink"/><text x="436" y="46" class="t">A</text><line x1="190" y1="205" x2="100" y2="228" class="mu" stroke-width="1"/><text x="86" y="232" class="t" text-anchor="end">B</text><line x1="244" y1="95" x2="100" y2="95" class="mu" stroke-width="1"/><text x="86" y="99" class="t" text-anchor="end">C</text><line x1="348" y1="200" x2="430" y2="200" class="mu" stroke-width="1"/><text x="436" y="204" class="t">D</text>
+</svg>

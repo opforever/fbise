@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -16.2 604.8 302.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 9.11: the same two chords drawn in both arrangements. The accent line is the distance between them: 17\,\mathrm{cm} in (a) and 31\,\mathrm{cm} in (b).">
+<title>Figure 9.11: the same two chords drawn in both arrangements. The accent line is the distance between them: 17\,\mathrm{cm} in (a) and 31\,\mathrm{cm} in (b).</title>
+<desc>Two circles with centre O. In panel (a) both parallel chords of 48 cm and 14 cm are above the centre and the distance between them is 17. In panel (b) the 48 cm chord is above and the 14 cm chord below the centre and the distance between them is 31.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<circle cx="135" cy="140" r="90" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="48.6" y1="114.8" x2="221.4" y2="114.8" stroke="currentColor" stroke-width="1.5"/>
+<line x1="109.8" y1="53.6" x2="160.2" y2="53.6" stroke="currentColor" stroke-width="1.5"/>
+<line x1="135" y1="114.8" x2="135" y2="53.6" class="ac" stroke-width="2.5"/>
+<line x1="135" y1="140" x2="48.6" y2="114.8" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="135" y1="140" x2="109.8" y2="53.6" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<polyline points="135,122.8 143,122.8 143,114.8" fill="none" stroke="currentColor" stroke-width="1"/>
+<polyline points="135,61.6 143,61.6 143,53.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="48.6" cy="114.8" r="2.5" class="ink"/>
+<circle cx="221.4" cy="114.8" r="2.5" class="ink"/>
+<circle cx="109.8" cy="53.6" r="2.5" class="ink"/>
+<circle cx="160.2" cy="53.6" r="2.5" class="ink"/>
+<circle cx="135" cy="114.8" r="2.5" class="ink"/>
+<circle cx="135" cy="53.6" r="2.5" class="ink"/>
+<circle cx="135" cy="140" r="3" class="ink"/>
+<text x="127" y="156" class="t" text-anchor="end">O</text>
+<text x="229.4" y="110.8" class="t sm" text-anchor="start">48 cm</text>
+<text x="135" y="38" class="t sm" text-anchor="middle">14 cm</text>
+<text x="135" y="18" class="t" text-anchor="middle">(a) same side</text>
+<text x="143" y="88.2" class="t ac" text-anchor="start">17 cm</text>
+<circle cx="405" cy="140" r="90" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="318.6" y1="114.8" x2="491.4" y2="114.8" stroke="currentColor" stroke-width="1.5"/>
+<line x1="379.8" y1="226.4" x2="430.2" y2="226.4" stroke="currentColor" stroke-width="1.5"/>
+<line x1="405" y1="114.8" x2="405" y2="226.4" class="ac" stroke-width="2.5"/>
+<line x1="405" y1="140" x2="318.6" y2="114.8" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="405" y1="140" x2="379.8" y2="226.4" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<polyline points="405,122.8 413,122.8 413,114.8" fill="none" stroke="currentColor" stroke-width="1"/>
+<polyline points="405,218.4 413,218.4 413,226.4" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="318.6" cy="114.8" r="2.5" class="ink"/>
+<circle cx="491.4" cy="114.8" r="2.5" class="ink"/>
+<circle cx="379.8" cy="226.4" r="2.5" class="ink"/>
+<circle cx="430.2" cy="226.4" r="2.5" class="ink"/>
+<circle cx="405" cy="114.8" r="2.5" class="ink"/>
+<circle cx="405" cy="226.4" r="2.5" class="ink"/>
+<circle cx="405" cy="140" r="3" class="ink"/>
+<text x="397" y="156" class="t" text-anchor="end">O</text>
+<text x="499.4" y="110.8" class="t sm" text-anchor="start">48 cm</text>
+<text x="405" y="258" class="t sm" text-anchor="middle">14 cm</text>
+<text x="405" y="18" class="t" text-anchor="middle">(b) opposite sides</text>
+<text x="413" y="174.6" class="t ac" text-anchor="start">31 cm</text>
+
+</svg>

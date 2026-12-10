@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -22.2 582.4 414.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 6.2: Anterior pituitary hormones and their target organs (simplified). The pituitary sends six hormones, shown here by the target each one acts on.">
+<title>Figure 6.2: Anterior pituitary hormones and their target organs (simplified). The pituitary sends six hormones, shown here by the target each one acts on.</title>
+<desc>The anterior pituitary on the left with arrows to five targets on the right: bones and body tissues (GH), thyroid gland (TSH), adrenal cortex (ACTH), ovaries or testes (FSH and LH), mammary glands (prolactin).</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u06-long-q4-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="ink" stroke="none"/></marker></defs><rect x="20" y="150" width="120" height="80" rx="8" fill="none" stroke="currentColor" stroke-width="2.5" class="ac"/><text x="80" y="184" class="t" text-anchor="middle">Pituitary gland</text><text x="80" y="202" class="t sm" text-anchor="middle">anterior lobe</text><text x="80" y="136" class="t sm" text-anchor="middle">controlled by hypothalamus</text><line x1="140" y1="190" x2="298" y2="50" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-long-q4-arr)"/><rect x="300" y="30" width="200" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="400" y="55" class="t" text-anchor="middle">Bones and body tissues: GH</text><line x1="140" y1="190" x2="298" y2="120" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-long-q4-arr)"/><rect x="300" y="100" width="200" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="400" y="125" class="t" text-anchor="middle">Thyroid gland: TSH</text><line x1="140" y1="190" x2="298" y2="190" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-long-q4-arr)"/><rect x="300" y="170" width="200" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="400" y="195" class="t" text-anchor="middle">Adrenal cortex: ACTH</text><line x1="140" y1="190" x2="298" y2="260" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-long-q4-arr)"/><rect x="300" y="240" width="200" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="400" y="265" class="t" text-anchor="middle">Ovaries or testes: FSH and LH</text><line x1="140" y1="190" x2="298" y2="330" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u06-long-q4-arr)"/><rect x="300" y="310" width="200" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="400" y="335" class="t" text-anchor="middle">Mammary glands: prolactin</text>
+</svg>

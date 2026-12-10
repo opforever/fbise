@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -16.2 582.4 302.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Water in a basin (lake or pond) and in a channel (stream or river) stands at the level of the water table.">
+<title>Water in a basin (lake or pond) and in a channel (stream or river) stands at the level of the water table.</title>
+<desc>Cross-section of ground with a basin holding a lake or pond and a channel holding a stream or river, with the water table as a dashed line at the water surface in both.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polygon points="20,100 160,100 185,150 235,150 260,100 380,100 380,150 420,150 420,100 500,100 500,250 20,250" class="muf" stroke="currentColor" stroke-width="1.5"/><polygon points="169,118 251,118 235,150 185,150" class="soft" stroke="currentColor" stroke-width="1"/><polygon points="380,118 420,118 420,150 380,150" class="soft" stroke="currentColor" stroke-width="1"/><line x1="20" y1="118" x2="500" y2="118" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 4"/><line x1="210" y1="46" x2="210" y2="114" class="mu" stroke-width="1"/><line x1="400" y1="46" x2="400" y2="114" class="mu" stroke-width="1"/><text x="210" y="40" class="t ac" text-anchor="middle">Lake or pond</text><text x="400" y="40" class="t" text-anchor="middle">Stream or river</text><text x="24" y="140" class="t">Water table</text><text x="24" y="200" class="t sm">Saturated zone</text>
+</svg>

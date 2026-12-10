@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 9.23: the chord AB at distance d from the centre. AC is half of AB .">
+<title>Figure 9.23: the chord AB at distance d from the centre. AC is half of AB .</title>
+<desc>A circle with centre O, chord AB in accent colour below the centre, the perpendicular OC of length d with a right angle at C and the radius OA of length r. AC is labelled half of AB.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<circle cx="260" cy="105" r="95" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="179.2" y1="155" x2="340.8" y2="155" class="ac" stroke-width="2.5"/>
+<line x1="260" y1="105" x2="179.2" y2="155" stroke="currentColor" stroke-width="1.5"/>
+<line x1="260" y1="105" x2="260" y2="155" stroke="currentColor" stroke-width="1.5"/>
+<polyline points="260,146 269,146 269,155" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="179.2" cy="155" r="3" class="ink"/>
+<circle cx="340.8" cy="155" r="3" class="ink"/>
+<circle cx="260" cy="155" r="3" class="ink"/>
+<circle cx="260" cy="105" r="3" class="ink"/>
+<text x="171.7" y="167.4" class="t" text-anchor="end">A</text>
+<text x="348.3" y="167.4" class="t" text-anchor="start">B</text>
+<text x="268" y="172" class="t" text-anchor="start">C</text>
+<text x="252" y="97" class="t" text-anchor="end">O</text>
+<text x="215.6" y="122" class="t" text-anchor="end">r</text>
+<text x="252" y="134" class="t" text-anchor="end">d</text>
+<text x="219.6" y="173" class="t sm" text-anchor="middle">AC = ½AB</text>
+
+</svg>

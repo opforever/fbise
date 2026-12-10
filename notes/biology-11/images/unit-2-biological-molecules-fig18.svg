@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -11.76 537.6 219.52" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Open-chain fructose. The three dots (coloured) mark the asymmetric carbons C3, C4 and C5.">
+<title>Open-chain fructose. The three dots (coloured) mark the asymmetric carbons C3, C4 and C5.</title>
+<desc>Vertical open-chain fructose with a ketone group at carbon 2 and dots on carbons 3, 4 and 5.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u02-fx-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b11u02-fx-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="100" y1="38" x2="100" y2="162" stroke="currentColor" stroke-width="1.5"/><text x="100" y="32" class="t" text-anchor="middle">CH₂OH</text><text x="100" y="178" class="t" text-anchor="middle">CH₂OH</text><line x1="98" y1="62" x2="118" y2="62" class="ac" stroke-width="1.5"/><line x1="98" y1="58" x2="118" y2="58" class="ac" stroke-width="1.5"/><text x="122" y="62" class="t ac">O</text><line x1="82" y1="90" x2="118" y2="90" stroke="currentColor" stroke-width="1.5"/><text x="78" y="94" class="t" text-anchor="end">HO</text><text x="122" y="94" class="t">H</text><line x1="82" y1="118" x2="118" y2="118" stroke="currentColor" stroke-width="1.5"/><text x="78" y="122" class="t" text-anchor="end">H</text><text x="122" y="122" class="t">OH</text><line x1="82" y1="146" x2="118" y2="146" stroke="currentColor" stroke-width="1.5"/><text x="78" y="150" class="t" text-anchor="end">H</text><text x="122" y="150" class="t">OH</text><text x="40" y="66" class="t sm mu" text-anchor="end">2</text><text x="40" y="94" class="t sm mu" text-anchor="end">3</text><text x="40" y="122" class="t sm mu" text-anchor="end">4</text><text x="40" y="150" class="t sm mu" text-anchor="end">5</text><text x="40" y="38" class="t sm mu" text-anchor="end">1</text><text x="40" y="178" class="t sm mu" text-anchor="end">6</text><circle cx="100" cy="90" r="3.5" class="acf"/><circle cx="100" cy="118" r="3.5" class="acf"/><circle cx="100" cy="146" r="3.5" class="acf"/><text x="190" y="94" class="t">← asymmetric: C3, C4, C5</text><text x="190" y="66" class="t sm mu">C2 is the carbonyl carbon</text><text x="190" y="38" class="t sm mu">C1 and C6 carry two H: not asymmetric</text>
+</svg>

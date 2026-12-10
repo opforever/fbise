@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -17.4 582.4 324.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.8: Real and apparent expansion of a liquid. On heating, the level first falls from V_1 to V_2 (the flask expands) and then rises to V_3 . Real expansion = apparent expansion + expansion of the flask. The sizes are exaggerated.">
+<title>Figure 11.8: Real and apparent expansion of a liquid. On heating, the level first falls from V_1 to V_2 (the flask expands) and then rises to V_3 . Real expansion = apparent expansion + expansion of the flask. The sizes are exaggerated.</title>
+<desc>A glass flask with a long neck filled with coloured liquid, with level marks V1, V2 and V3 and brackets showing the apparent expansion from V1 to V3, the flask expansion from V1 to V2 and the real expansion from V2 to V3</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u11-liq-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p10u11-liq-i" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><path d="M190,153.05 A48,48 0 1 0 210,153.05 L210,40 L190,40 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="190" y1="20" x2="190" y2="40" stroke="currentColor" stroke-width="1.5"/><line x1="210" y1="20" x2="210" y2="40" stroke="currentColor" stroke-width="1.5"/><line x1="130" y1="40" x2="270" y2="40" class="mu" stroke-width="1" stroke-dasharray="3 3"/><text x="216" y="34" class="t sm">V₃</text><line x1="130" y1="90" x2="270" y2="90" class="mu" stroke-width="1" stroke-dasharray="3 3"/><text x="216" y="84" class="t sm">V₁</text><line x1="130" y1="120" x2="270" y2="120" class="mu" stroke-width="1" stroke-dasharray="3 3"/><text x="216" y="114" class="t sm">V₂</text><line x1="150" y1="40" x2="150" y2="120" class="ac" stroke-width="1.5" marker-end="url(#p10u11-liq-a)" marker-start="url(#p10u11-liq-a)"/><text x="142" y="84" class="t ac" text-anchor="end">real expansion</text><line x1="262" y1="40" x2="262" y2="90" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u11-liq-i)" marker-start="url(#p10u11-liq-i)"/><text x="274" y="69" class="t">apparent expansion</text><line x1="262" y1="90" x2="262" y2="120" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u11-liq-i)" marker-start="url(#p10u11-liq-i)"/><text x="274" y="109" class="t">flask expansion</text><line x1="264" y1="200" x2="250" y2="200" class="mu" stroke-width="1"/><text x="270" y="205" class="t">coloured liquid</text><line x1="136" y1="200" x2="150" y2="200" class="mu" stroke-width="1"/><text x="130" y="205" class="t" text-anchor="end">glass flask</text><line x1="200" y1="278" x2="200" y2="254" class="ac" stroke-width="1.5" marker-end="url(#p10u11-liq-a)"/><text x="212" y="272" class="t ac">heat</text>
+</svg>

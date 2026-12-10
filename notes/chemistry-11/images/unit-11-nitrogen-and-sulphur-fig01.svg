@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -7.2 582.4 134.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Orbital diagram of nitrogen: the three unpaired electrons in 2p are the ones that form the three shared pairs.">
+<title>Orbital diagram of nitrogen: the three unpaired electrons in 2p are the ones that form the three shared pairs.</title>
+<desc>Three boxes for 1s and 2s each hold a pair of arrows; three 2p boxes each hold one arrow.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="30" y="28" width="56" height="56" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="58" y="62" class="t" text-anchor="middle">↑↓</text><text x="58" y="106" class="t sm" text-anchor="middle">1s</text><rect x="102" y="28" width="56" height="56" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="130" y="62" class="t" text-anchor="middle">↑↓</text><text x="130" y="106" class="t sm" text-anchor="middle">2s</text><rect x="214" y="28" width="56" height="56" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="242" y="62" class="t ac" text-anchor="middle">↑</text><text x="242" y="106" class="t sm" text-anchor="middle">2p</text><rect x="286" y="28" width="56" height="56" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="314" y="62" class="t ac" text-anchor="middle">↑</text><text x="314" y="106" class="t sm" text-anchor="middle">2p</text><rect x="358" y="28" width="56" height="56" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="386" y="62" class="t ac" text-anchor="middle">↑</text><text x="386" y="106" class="t sm" text-anchor="middle">2p</text>
+</svg>

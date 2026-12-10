@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -13.32 627.2 248.64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A chain of blocks. Block 2 stores the hash of Block 1, and Block 3 stores the hash of Block 2.">
+<title>A chain of blocks. Block 2 stores the hash of Block 1, and Block 3 stores the hash of Block 2.</title>
+<desc>Three blocks in a row; each block&#x27;s hash is linked by an arrow to the previous-hash field of the next block.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<g transform="translate(2,-18)"><defs><marker id="u5-bc-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="10" y="30" width="160" height="150" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="90" y="52" class="t" text-anchor="middle" font-weight="550">Block 1</text><text x="20" y="80" class="t sm">Data: votes 1 to 50</text><text x="20" y="104" class="t sm">Time stamp</text><rect x="18" y="116" width="144" height="24" rx="4" fill="none" stroke="currentColor" class="mu"/><text x="24" y="133" class="t sm">Prev hash: 0000</text><rect x="18" y="146" width="144" height="24" rx="4" fill="none" stroke="currentColor" class="mu"/><text x="24" y="163" class="t sm">Hash: 3A9F</text><path d="M162,158 C182,158 182,128 202,128" fill="none" stroke="currentColor" class="ac" stroke-width="1.5" marker-end="url(#u5-bc-arr)"/><rect x="196" y="30" width="160" height="150" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="276" y="52" class="t" text-anchor="middle" font-weight="550">Block 2</text><text x="206" y="80" class="t sm">Data: votes 51 to 90</text><text x="206" y="104" class="t sm">Time stamp</text><rect x="204" y="116" width="144" height="24" rx="4" fill="none" stroke="currentColor" class="mu"/><text x="210" y="133" class="t sm">Prev hash: 3A9F</text><rect x="204" y="146" width="144" height="24" rx="4" fill="none" stroke="currentColor" class="mu"/><text x="210" y="163" class="t sm">Hash: 7C21</text><path d="M348,158 C368,158 368,128 388,128" fill="none" stroke="currentColor" class="ac" stroke-width="1.5" marker-end="url(#u5-bc-arr)"/><rect x="382" y="30" width="160" height="150" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="462" y="52" class="t" text-anchor="middle" font-weight="550">Block 3</text><text x="392" y="80" class="t sm">Data: votes 91 to 140</text><text x="392" y="104" class="t sm">Time stamp</text><rect x="390" y="116" width="144" height="24" rx="4" fill="none" stroke="currentColor" class="mu"/><text x="396" y="133" class="t sm">Prev hash: 7C21</text><rect x="390" y="146" width="144" height="24" rx="4" fill="none" stroke="currentColor" class="mu"/><text x="396" y="163" class="t sm">Hash: E45B</text><text x="280" y="206" class="t sm mu" text-anchor="middle">changing Block 2 changes its hash, so Block 3 no longer matches</text><text x="280" y="228" class="t sm mu" text-anchor="middle">a copy of the whole chain (the ledger) is kept by every node</text></g>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -14.76 604.8 275.52" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A bird: head, long neck, trunk and short tail; the forelimb is modified as a wing; the hind limb ends in four toes armed with horny claws; a horny beak without teeth.">
+<title>A bird: head, long neck, trunk and short tail; the forelimb is modified as a wing; the hind limb ends in four toes armed with horny claws; a horny beak without teeth.</title>
+<desc>Side view of a bird showing a small head with a horny beak, a long neck, a boat-shaped trunk, a wing, a short tail and a leg with four toes and claws.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<ellipse cx="250" cy="120" rx="70" ry="40" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M300,104 Q322,70 330,50 L348,54 Q340,86 318,130 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="344" cy="44" rx="16" ry="12" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M358,42 L384,48 L358,52 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="346" cy="41" r="2" class="ink"/><path d="M190,112 L120,108 L100,134 L190,132 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M200,108 Q250,66 304,96 Q276,138 214,130 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="250" y1="158" x2="244" y2="196" stroke="currentColor" stroke-width="1.5"/><line x1="244" y1="196" x2="222" y2="208" stroke="currentColor" stroke-width="1.5"/><line x1="244" y1="196" x2="246" y2="214" stroke="currentColor" stroke-width="1.5"/><line x1="244" y1="196" x2="266" y2="208" stroke="currentColor" stroke-width="1.5"/><line x1="340" y1="36" x2="360" y2="14" class="mu" stroke-width="1"/><text x="364" y="12" class="t sm" text-anchor="start">Head</text><line x1="356" y1="44" x2="404" y2="40" class="mu" stroke-width="1"/><text x="410" y="44" class="t sm" text-anchor="start">Beak (no teeth)</text><line x1="322" y1="58" x2="380" y2="76" class="mu" stroke-width="1"/><text x="386" y="80" class="t sm" text-anchor="start">Long neck</text><line x1="250" y1="88" x2="250" y2="34" class="mu" stroke-width="1"/><text x="250" y="26" class="t sm" text-anchor="middle">Wing (modified forelimb)</text><line x1="210" y1="128" x2="150" y2="170" class="mu" stroke-width="1"/><text x="146" y="176" class="t sm" text-anchor="end">Trunk</text><line x1="110" y1="120" x2="70" y2="146" class="mu" stroke-width="1"/><text x="66" y="150" class="t sm" text-anchor="end">Short tail</text><line x1="245" y1="200" x2="300" y2="226" class="mu" stroke-width="1"/><text x="306" y="230" class="t sm" text-anchor="start">Four toes with horny claws</text>
+</svg>

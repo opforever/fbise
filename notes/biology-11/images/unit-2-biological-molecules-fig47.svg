@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -15.72 560 293.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Formation (arrow to the right, H₂O removed) and breakage (arrow to the left, H₂O added) of (a) sucrose, (b) maltose and (c) lactose.">
+<title>Formation (arrow to the right, H₂O removed) and breakage (arrow to the left, H₂O added) of (a) sucrose, (b) maltose and (c) lactose.</title>
+<desc>Three rows, each with two monosaccharides joined by a double-headed arrow to a disaccharide: sucrose from alpha-glucose and beta-fructose, maltose from two alpha-glucose units, lactose from beta-galactose and beta-glucose. The glycosidic bond type is written under each product.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u02-ex-short-q16-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="10" y="30" width="120" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="70" y="50" class="t" text-anchor="middle">α-glucose</text><text x="147" y="50" class="t" text-anchor="middle">+</text><rect x="160" y="30" width="120" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="220" y="50" class="t" text-anchor="middle">β-fructose</text><line x1="296" y1="45" x2="350" y2="45" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u02-ex-short-q16-arr)" marker-start="url(#b11u02-ex-short-q16-arr)"/><rect x="362" y="30" width="128" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="1.5" class="ac"/><text x="426" y="50" class="t ac" text-anchor="middle">Sucrose</text><text x="426" y="76" class="t sm mu" text-anchor="middle">α-1,2 glycosidic bond</text><rect x="10" y="100" width="120" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="70" y="120" class="t" text-anchor="middle">α-glucose</text><text x="147" y="120" class="t" text-anchor="middle">+</text><rect x="160" y="100" width="120" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="220" y="120" class="t" text-anchor="middle">α-glucose</text><line x1="296" y1="115" x2="350" y2="115" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u02-ex-short-q16-arr)" marker-start="url(#b11u02-ex-short-q16-arr)"/><rect x="362" y="100" width="128" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="1.5" class="ac"/><text x="426" y="120" class="t ac" text-anchor="middle">Maltose</text><text x="426" y="146" class="t sm mu" text-anchor="middle">α-1,4 glycosidic bond</text><rect x="10" y="170" width="120" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="70" y="190" class="t" text-anchor="middle">β-galactose</text><text x="147" y="190" class="t" text-anchor="middle">+</text><rect x="160" y="170" width="120" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="220" y="190" class="t" text-anchor="middle">β-glucose</text><line x1="296" y1="185" x2="350" y2="185" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u02-ex-short-q16-arr)" marker-start="url(#b11u02-ex-short-q16-arr)"/><rect x="362" y="170" width="128" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="1.5" class="ac"/><text x="426" y="190" class="t ac" text-anchor="middle">Lactose</text><text x="426" y="216" class="t sm mu" text-anchor="middle">β-1,4 glycosidic bond</text><text x="10" y="232" class="t sm">Condensation (arrow to the right) joins two monosaccharides and removes H₂O.</text><text x="10" y="248" class="t sm">Hydrolysis is the same arrow read to the left: H₂O is added and the bond breaks.</text>
+</svg>

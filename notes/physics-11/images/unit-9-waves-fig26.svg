@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -11.4 582.4 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Plane-polarised light passes through two polaroid filters. The axis of A is 30° from the vertical polarisation of the light and the axis of B is 30° beyond A. The intensity after each filter is shown above the beam.">
+<title>Plane-polarised light passes through two polaroid filters. The axis of A is 30° from the vertical polarisation of the light and the axis of B is 30° beyond A. The intensity after each filter is shown above the beam.</title>
+<desc>A horizontal beam enters filter A, whose axis is tilted 30 degrees from vertical, then filter B, whose axis is tilted 60 degrees from vertical; the beam intensities 80, 60.0 and 45.0 watts per square metre are written above the arrows</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u09-ml-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><line x1="20" y1="95" x2="134" y2="95" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u09-ml-k)"/><line x1="206" y1="95" x2="300" y2="95" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u09-ml-k)"/><line x1="376" y1="95" x2="500" y2="95" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u09-ml-k)"/><text x="77" y="84" class="t" text-anchor="middle">80 W m⁻²</text><text x="77" y="116" class="t sm mu" text-anchor="middle">polarised</text><text x="253" y="84" class="t" text-anchor="middle">60.0 W m⁻²</text><text x="438" y="84" class="t" text-anchor="middle">45.0 W m⁻²</text><circle cx="170" cy="95" r="34" stroke="currentColor" fill="none" stroke-width="1.5"/><line x1="170" y1="63" x2="170" y2="127" class="mu" stroke-width="1" stroke-dasharray="3 3"/><line x1="155.0" y1="121.0" x2="185.0" y2="69.0" class="ac" stroke-width="2.5"/><text x="170" y="152" class="t" text-anchor="middle">filter A, axis 30°</text><circle cx="340" cy="95" r="34" stroke="currentColor" fill="none" stroke-width="1.5"/><line x1="340" y1="63" x2="340" y2="127" class="mu" stroke-width="1" stroke-dasharray="3 3"/><line x1="314.0" y1="110.0" x2="366.0" y2="80.0" class="ac" stroke-width="2.5"/><text x="340" y="152" class="t" text-anchor="middle">filter B, axis 60°</text><text x="255" y="176" class="t sm mu" text-anchor="middle">dashed line: vertical, the polarisation of the incident light</text>
+</svg>

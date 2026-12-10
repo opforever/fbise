@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -19.2 582.4 358.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Temperature against altitude (a sketch, not to scale). The stratosphere (highlighted) gets warmer because the ozone layer absorbs UV radiation.">
+<title>Temperature against altitude (a sketch, not to scale). The stratosphere (highlighted) gets warmer because the ozone layer absorbs UV radiation.</title>
+<desc>Sketch of temperature against altitude: it falls through the troposphere, rises through the stratosphere, falls through the mesosphere and rises through the thermosphere.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u13-x2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<path d="M50,270 L50,28" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u13-x2)"/>
+<path d="M50,270 L370,270" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u13-x2)"/>
+<line x1="50" y1="205" x2="385" y2="205" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="50" y1="148" x2="385" y2="148" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="50" y1="88" x2="385" y2="88" class="mu" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M250,270 L190,205" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<path d="M190,205 L270,148" fill="none" class="ac" stroke-width="2.5"/>
+<path d="M270,148 L110,88" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<path d="M110,88 L330,28" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="396" y="241" class="t">Troposphere</text>
+<text x="396" y="180" class="t">Stratosphere</text>
+<text x="396" y="121" class="t">Mesosphere</text>
+<text x="396" y="62" class="t">Thermosphere</text>
+<text x="58" y="180" class="t sm">Ozone layer</text>
+<text x="50" y="14" class="t sm mu" text-anchor="middle">Altitude</text>
+<text x="210" y="300" class="t sm mu" text-anchor="middle">Temperature (not to scale)</text>
+
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -16.8 582.4 313.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A box with the points E and F on the top back edge and P the midpoint of the bottom front edge DC . The required angle x=\angle EPF .">
+<title>A box with the points E and F on the top back edge and P the midpoint of the bottom front edge DC . The required angle x=\angle EPF .</title>
+<desc>Box with A, B, C, D in front and E, F, G, H behind, P the midpoint of DC, with lines PE and PF and the angle x at P.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="90" y1="120" x2="220" y2="120" stroke="currentColor" stroke-width="1.5"/><line x1="220" y1="120" x2="220" y2="230" stroke="currentColor" stroke-width="1.5"/><line x1="220" y1="230" x2="90" y2="230" stroke="currentColor" stroke-width="1.5"/><line x1="90" y1="230" x2="90" y2="120" stroke="currentColor" stroke-width="1.5"/><line x1="90" y1="120" x2="170" y2="60" stroke="currentColor" stroke-width="1.5"/><line x1="220" y1="120" x2="300" y2="60" stroke="currentColor" stroke-width="1.5"/><line x1="170" y1="60" x2="300" y2="60" stroke="currentColor" stroke-width="1.5"/><line x1="300" y1="60" x2="300" y2="170" stroke="currentColor" stroke-width="1.5"/><line x1="220" y1="230" x2="300" y2="170" stroke="currentColor" stroke-width="1.5"/><line x1="90" y1="230" x2="170" y2="170" stroke="currentColor" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="170" y1="170" x2="300" y2="170" stroke="currentColor" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="170" y1="170" x2="170" y2="60" stroke="currentColor" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="90" y1="120" x2="300" y2="60" stroke="currentColor" stroke-width="1.5"/><line x1="155.0" y1="230" x2="170" y2="60" stroke="currentColor" class="ac" stroke-width="2.5"/><line x1="155.0" y1="230" x2="300" y2="60" stroke="currentColor" class="ac" stroke-width="2.5"/><text x="82" y="126" class="t" text-anchor="end">A</text><text x="224" y="136" class="t" text-anchor="start">B</text><text x="228" y="246" class="t" text-anchor="start">C</text><text x="82" y="246" class="t" text-anchor="end">D</text><text x="155.0" y="248" class="t" text-anchor="middle">P</text><text x="166" y="52" class="t" text-anchor="end">E</text><text x="306" y="52" class="t" text-anchor="start">F</text><text x="178" y="184" class="t" text-anchor="start">G</text><text x="308" y="174" class="t" text-anchor="start">H</text><path d="M122.7,110.7 A34,34 0 0 0 117.2,99.6" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="144" y="96" class="t sm" text-anchor="start">30°</text><text x="235" y="52" class="t" text-anchor="middle">a</text><text x="245" y="150" class="t" text-anchor="start">50 cm</text><text x="200" y="108" class="t" text-anchor="start">40 cm</text><path d="M171.9,210.2 A26,26 0 0 0 157.3,204.1" fill="none" stroke="currentColor" class="ac" stroke-width="1.5"/><text x="171.0" y="190" class="t ac" text-anchor="middle">x</text>
+</svg>

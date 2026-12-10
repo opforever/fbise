@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -18.84 604.8 351.68" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lamarck&#x27;s mechanism of evolution in order. The acquired character (in the accent) is the key step: Lamarck assumed it could be inherited.">
+<title>Lamarck&#x27;s mechanism of evolution in order. The acquired character (in the accent) is the key step: Lamarck assumed it could be inherited.</title>
+<desc>Five boxes joined by downward arrows: environment changes, organ used or disused, organ develops or degenerates during life (acquired character), character passed to offspring, accumulates over generations so evolution occurs.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u14-lamflow-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="70" y="14" width="400" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270" y="39" class="t" text-anchor="middle">Environment changes: an organ is needed more, or less</text><line x1="270" y1="54" x2="270" y2="76" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u14-lamflow-arr)"/><rect x="70" y="76" width="400" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270" y="101" class="t" text-anchor="middle">Organ is used or disused (use and disuse)</text><line x1="270" y1="116" x2="270" y2="138" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u14-lamflow-arr)"/><rect x="70" y="138" width="400" height="40" rx="8" fill="none" stroke-width="1.5" class="ac"/><text x="270" y="163" class="t" text-anchor="middle">Organ develops, or degenerates, during the lifetime</text><line x1="270" y1="178" x2="270" y2="200" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u14-lamflow-arr)"/><rect x="70" y="200" width="400" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270" y="225" class="t" text-anchor="middle">The acquired character is passed to the offspring</text><line x1="270" y1="240" x2="270" y2="262" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u14-lamflow-arr)"/><rect x="70" y="262" width="400" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270" y="287" class="t" text-anchor="middle">Accumulated over generations: evolution occurs</text>
+</svg>

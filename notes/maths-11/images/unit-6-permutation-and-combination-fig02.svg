@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -9.6 582.4 179.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fill the restricted place first. The hundreds digit must be 4 , 5 or 6 ; the other places then take whatever digits are left.">
+<title>Fill the restricted place first. The hundreds digit must be 4 , 5 or 6 ; the other places then take whatever digits are left.</title>
+<desc>Three boxes for hundreds, tens and units with 3, 5 and 4 choices, multiplied to give 60.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="30" y="40" width="130" height="44" rx="8" fill="none" stroke="" stroke-width="2.5" class="ac"/><rect x="195" y="40" width="130" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="360" y="40" width="130" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="95" y="28" class="t" text-anchor="middle">hundreds</text><text x="260" y="28" class="t" text-anchor="middle">tens</text><text x="425" y="28" class="t" text-anchor="middle">units</text><text x="95" y="67" class="t" text-anchor="middle">3 choices</text><text x="260" y="67" class="t" text-anchor="middle">5 choices</text><text x="425" y="67" class="t" text-anchor="middle">4 choices</text><text x="95" y="104" class="t sm mu" text-anchor="middle">digit 4, 5 or 6</text><text x="260" y="104" class="t sm mu" text-anchor="middle">any digit not yet used</text><text x="425" y="104" class="t sm mu" text-anchor="middle">any digit not yet used</text><text x="178" y="67" class="t" text-anchor="middle">×</text><text x="343" y="67" class="t" text-anchor="middle">×</text><text x="260" y="140" class="t" text-anchor="middle">3 × 5 × 4 = 60</text>
+</svg>

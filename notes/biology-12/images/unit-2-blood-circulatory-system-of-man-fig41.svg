@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -12 560 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 2.7 to 2.9: Layers of the walls of an artery, a vein and a capillary (not to scale)">
+<title>Figure 2.7 to 2.9: Layers of the walls of an artery, a vein and a capillary (not to scale)</title>
+<desc>Cross sections of an artery with three labelled layers, a vein with a thinner wall and a capillary with a single-layered wall.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path fill-rule="evenodd" class="soft" stroke="currentColor" stroke-width="1.5" d="M52,110 a58,58 0 1,0 116,0 a58,58 0 1,0 -116,0 Z M60,110 a50,50 0 1,0 100,0 a50,50 0 1,0 -100,0 Z"/><path fill-rule="evenodd" class="soft" stroke="currentColor" stroke-width="1.5" d="M60,110 a50,50 0 1,0 100,0 a50,50 0 1,0 -100,0 Z M74,110 a36,36 0 1,0 72,0 a36,36 0 1,0 -72,0 Z"/><path fill-rule="evenodd" class="soft" stroke="currentColor" stroke-width="1.5" d="M74,110 a36,36 0 1,0 72,0 a36,36 0 1,0 -72,0 Z M78,110 a32,32 0 1,0 64,0 a32,32 0 1,0 -64,0 Z"/><line x1="146" y1="70" x2="196" y2="70" class="mu" stroke="currentColor" stroke-width="1"/><text x="200" y="74" class="t sm">Tunica adventitia</text><line x1="151" y1="96" x2="196" y2="96" class="mu" stroke="currentColor" stroke-width="1"/><text x="200" y="100" class="t sm">Tunica media</text><line x1="142" y1="122" x2="196" y2="122" class="mu" stroke="currentColor" stroke-width="1"/><text x="200" y="126" class="t sm">Tunica intima</text><text x="110" y="186" class="t" text-anchor="middle">Artery</text><path fill-rule="evenodd" class="soft" stroke="currentColor" stroke-width="1.5" d="M288,110 a42,42 0 1,0 84,0 a42,42 0 1,0 -84,0 Z M296,110 a34,34 0 1,0 68,0 a34,34 0 1,0 -68,0 Z"/><text x="330" y="170" class="t" text-anchor="middle">Vein</text><path fill-rule="evenodd" class="soft" stroke="currentColor" stroke-width="1.5" d="M438,110 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 Z M442,110 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 Z"/><text x="450" y="142" class="t sm" text-anchor="middle">Capillary</text>
+</svg>

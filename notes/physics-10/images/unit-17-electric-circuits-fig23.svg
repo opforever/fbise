@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -10.2 537.6 190.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The 1.2 A current divides between the 6\,\Omega and 4\,\Omega resistors, which are in parallel.">
+<title>The 1.2 A current divides between the 6\,\Omega and 4\,\Omega resistors, which are in parallel.</title>
+<desc>A current of 1.2 A enters a junction that feeds a 6 ohm resistor and a 4 ohm resistor in parallel.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="30" y="76" class="t">I = 1.2 A</text><line x1="30" y1="85" x2="110" y2="85" stroke="currentColor" stroke-width="1.5"/><line x1="110" y1="45" x2="110" y2="125" stroke="currentColor" stroke-width="1.5"/><circle cx="110" cy="85" r="2.5" class="ink"/><line x1="110" y1="45" x2="150" y2="45" stroke="currentColor" stroke-width="1.5"/><polyline points="150.0,45.0 162.0,45.0 171.7,50.0 181.3,40.0 191.0,50.0 200.7,40.0 210.3,50.0 220.0,40.0 229.7,50.0 239.3,40.0 249.0,50.0 258.7,40.0 268.3,50.0 278.0,45.0 290.0,45.0" fill="none" stroke="currentColor" stroke-width="2.5" class="ac"/><line x1="290" y1="45" x2="370" y2="45" stroke="currentColor" stroke-width="1.5"/><line x1="110" y1="125" x2="150" y2="125" stroke="currentColor" stroke-width="1.5"/><polyline points="150.0,125.0 162.0,125.0 171.7,130.0 181.3,120.0 191.0,130.0 200.7,120.0 210.3,130.0 220.0,120.0 229.7,130.0 239.3,120.0 249.0,130.0 258.7,120.0 268.3,130.0 278.0,125.0 290.0,125.0" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="290" y1="125" x2="370" y2="125" stroke="currentColor" stroke-width="1.5"/><line x1="370" y1="45" x2="370" y2="125" stroke="currentColor" stroke-width="1.5"/><line x1="370" y1="85" x2="450" y2="85" stroke="currentColor" stroke-width="1.5"/><text x="210" y="30" class="t ac" text-anchor="middle">6 Ω</text><text x="210" y="148" class="t" text-anchor="middle">4 Ω</text>
+</svg>

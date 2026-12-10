@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12 582.4 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.2: the position vector O P of the point P. The tail is at the origin O and the head is at P.">
+<title>Figure 7.2: the position vector O P of the point P. The tail is at the origin O and the head is at P.</title>
+<desc>Axes with origin O; an arrow from O to the point P in the upper right.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="m10u07-pos-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="m10u07-pos-a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs>
+<line x1="70" y1="170" x2="70" y2="24" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u07-pos-a)"/><line x1="70" y1="170" x2="480" y2="170" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u07-pos-a)"/><text x="80" y="22" class="t" text-anchor="start">y-axis</text><text x="430" y="190" class="t" text-anchor="start">x-axis</text><line x1="70" y1="170" x2="330" y2="60" class="ac" stroke-width="2.5" marker-end="url(#m10u07-pos-a2)"/><circle cx="330" cy="60" r="3.5" class="acf"/><text x="342" y="58" class="t" text-anchor="start">P</text><text x="24" y="190" class="t" text-anchor="start">O(0, 0)</text><text x="185" y="100" class="t ac" text-anchor="start">OP</text>
+
+</svg>

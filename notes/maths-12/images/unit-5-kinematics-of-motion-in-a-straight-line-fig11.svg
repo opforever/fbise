@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Only the values of t shaded on all three lines belong to the domain.">
+<title>Only the values of t shaded on all three lines belong to the domain.</title>
+<desc>Four number lines. The first is shaded everywhere except an open circle at 1; the second is shaded everywhere; the third is shaded from a filled circle at 0 to the right; the last, the domain, is shaded from a filled circle at 0 to an open circle at 1 and again from 1 to the right.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="10" y="45" class="t">x(t) = ln|t − 1|</text><line x1="190" y1="40" x2="500" y2="40" class="mu" stroke-width="1"/><line x1="300" y1="36" x2="300" y2="44" class="mu" stroke-width="1"/><text x="296" y="60" class="t sm">0</text><line x1="360" y1="36" x2="360" y2="44" class="mu" stroke-width="1"/><text x="356" y="60" class="t sm">1</text><line x1="190" y1="40" x2="355" y2="40" stroke="currentColor" stroke-width="4"/><line x1="365" y1="40" x2="500" y2="40" stroke="currentColor" stroke-width="4"/><circle cx="360" cy="40" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="10" y="97" class="t">y(t) = e<tspan dy="-6" class="t sm">t</tspan></text><line x1="190" y1="92" x2="500" y2="92" class="mu" stroke-width="1"/><line x1="300" y1="88" x2="300" y2="96" class="mu" stroke-width="1"/><text x="296" y="112" class="t sm">0</text><line x1="360" y1="88" x2="360" y2="96" class="mu" stroke-width="1"/><text x="356" y="112" class="t sm">1</text><line x1="190" y1="92" x2="500" y2="92" stroke="currentColor" stroke-width="4"/><text x="10" y="149" class="t">z(t) = √t</text><line x1="190" y1="144" x2="500" y2="144" class="mu" stroke-width="1"/><line x1="300" y1="140" x2="300" y2="148" class="mu" stroke-width="1"/><text x="296" y="164" class="t sm">0</text><line x1="360" y1="140" x2="360" y2="148" class="mu" stroke-width="1"/><text x="356" y="164" class="t sm">1</text><line x1="300" y1="144" x2="500" y2="144" stroke="currentColor" stroke-width="4"/><circle cx="300" cy="144" r="5" class="ink"/><text x="10" y="201" class="t ac">domain of r(t)</text><line x1="190" y1="196" x2="500" y2="196" class="mu" stroke-width="1"/><line x1="300" y1="192" x2="300" y2="200" class="mu" stroke-width="1"/><text x="296" y="216" class="t sm">0</text><line x1="360" y1="192" x2="360" y2="200" class="mu" stroke-width="1"/><text x="356" y="216" class="t sm">1</text><line x1="300" y1="196" x2="355" y2="196" class="ac" stroke-width="4"/><circle cx="300" cy="196" r="5" class="acf"/><line x1="365" y1="196" x2="500" y2="196" class="ac" stroke-width="4"/><circle cx="360" cy="196" r="5" fill="none" class="ac" stroke-width="1.5"/><text x="190" y="242" class="t sm mu">open circle: value left out; filled circle: value included</text>
+</svg>

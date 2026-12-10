@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -15.3 604.8 285.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Components of the cryosphere: snow, ice cap, glacier, permafrost, sea ice, iceberg, ice shelf and ice sheet.">
+<title>Components of the cryosphere: snow, ice cap, glacier, permafrost, sea ice, iceberg, ice shelf and ice sheet.</title>
+<desc>A mountain with an ice cap and a glacier, frozen ground beneath the land surface, a sea with a thin layer of sea ice and a floating iceberg, and on the right an ice sheet on land with a floating ice shelf.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M0,255 L0,170 L40,170 L95,58 L150,170 L215,170 L215,255" stroke="currentColor" fill="none" stroke-width="1.5"/><polygon points="78,93 95,58 112,93 104,98 95,92 86,98" class="soft" stroke="currentColor" stroke-width="1"/><polygon points="101,96 110,96 143,164 131,168" class="soft" stroke="currentColor" stroke-width="1"/><line x1="118.0" y1="66.0" x2="102.0" y2="78.0" class="mu" stroke-width="1"/><text x="121.0" y="64.0" class="t sm">ice cap</text><line x1="160.0" y1="118.0" x2="128.0" y2="128.0" class="mu" stroke-width="1"/><text x="164.0" y="120.0" class="t sm">glacier</text><rect x="0.0" y="182.0" width="215.0" height="22.0" rx="0" class="soft"/><text x="8.0" y="197.0" class="t sm">permafrost (frozen ground)</text><circle cx="22.0" cy="30.0" r="3" class="muf"/><circle cx="38.0" cy="18.0" r="3" class="muf"/><circle cx="52.0" cy="36.0" r="3" class="muf"/><circle cx="66.0" cy="24.0" r="3" class="muf"/><circle cx="30.0" cy="46.0" r="3" class="muf"/><circle cx="74.0" cy="42.0" r="3" class="muf"/><text x="84.0" y="30.0" class="t sm">snow</text><rect x="215.0" y="175.0" width="185.0" height="80.0" rx="0" class="soft"/><line x1="215.0" y1="175.0" x2="215.0" y2="255.0" stroke="currentColor" stroke-width="1.5"/><line x1="215.0" y1="175.0" x2="400.0" y2="175.0" stroke="currentColor" stroke-width="1"/><rect x="224.0" y="170.0" width="42.0" height="7.0" rx="0" class="soft" stroke="currentColor" stroke-width="1"/><text x="222.0" y="162.0" class="t sm">sea ice</text><polygon points="290,175 297,158 310,161 315,175 319,200 301,222 283,205" class="soft" stroke="currentColor" stroke-width="1"/><text x="300.0" y="150.0" class="t sm" text-anchor="middle">iceberg</text><text x="250.0" y="240.0" class="t">sea</text><path d="M400,255 L400,175 L540,175" stroke="currentColor" fill="none" stroke-width="1.5"/><path d="M395,175 Q455,92 540,100 L540,175 Z" class="soft" stroke="currentColor" stroke-width="1"/><rect x="345.0" y="166.0" width="55.0" height="11.0" rx="0" class="soft" stroke="currentColor" stroke-width="1"/><line x1="360.0" y1="140.0" x2="370.0" y2="165.0" class="mu" stroke-width="1"/><text x="356.0" y="136.0" class="t sm" text-anchor="middle">ice shelf</text><text x="478.0" y="150.0" class="t" text-anchor="middle">ice sheet</text><text x="470.0" y="215.0" class="t sm mu" text-anchor="middle">land</text>
+</svg>

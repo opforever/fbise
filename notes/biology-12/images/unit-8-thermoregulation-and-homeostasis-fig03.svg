@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -19.8 604.8 369.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 8.1: Mechanisms of vasodilation">
+<title>Figure 8.1: Mechanisms of vasodilation</title>
+<desc>Cross-section of skin showing the epidermis, dermis, a dilated arteriole with the capillary network full of blood and heat lost by radiation, a shunt vessel carrying little blood, a venule, an artery and a vein.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u08-vd-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b12u08-vd-ara" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="150" y="74" width="270" height="20" rx="0" class="soft" stroke="none"/><rect x="150" y="94" width="270" height="130" rx="0" class="soft" stroke="none"/><line x1="150" y1="74" x2="420" y2="74" stroke="currentColor" stroke-width="1.5"/><line x1="150" y1="94" x2="420" y2="94" class="mu" stroke-width="1"/><line x1="150" y1="224" x2="420" y2="224" class="mu" stroke-width="1"/><path d="M185,128 q21,-34 42,0 t42,0 t42,0 t42,0 t42,0" fill="none" class="ac" stroke-width="2.5"/><path d="M185,128 q21,34 42,0 t42,0 t42,0 t42,0 t42,0" fill="none" class="ac" stroke-width="2.5"/><rect x="178.0" y="128" width="14" height="114" rx="0" fill="none" stroke="currentColor" stroke-width="1.5" class="soft"/><rect x="388" y="128" width="14" height="114" rx="0" fill="none" stroke="currentColor" stroke-width="1.5" class="soft"/><rect x="100" y="242" width="130" height="28" rx="0" fill="none" stroke="currentColor" stroke-width="1.5" class="soft"/><rect x="340" y="242" width="130" height="28" rx="0" fill="none" stroke="currentColor" stroke-width="1.5" class="soft"/><line x1="192.0" y1="206" x2="388" y2="206" stroke="currentColor" stroke-width="1.5"/><line x1="185" y1="200" x2="185" y2="170" class="ac" stroke-width="1.5" marker-end="url(#b12u08-vd-ara)"/><line x1="230" y1="128" x2="262" y2="128" class="ac" stroke-width="1.5" marker-end="url(#b12u08-vd-ara)"/><path d="M240,68 q6,-8 0,-16 t0,-16" fill="none" class="ac" stroke-width="1.5" marker-end="url(#b12u08-vd-ara)"/><path d="M300,68 q6,-8 0,-16 t0,-16" fill="none" class="ac" stroke-width="1.5" marker-end="url(#b12u08-vd-ara)"/><path d="M360,68 q6,-8 0,-16 t0,-16" fill="none" class="ac" stroke-width="1.5" marker-end="url(#b12u08-vd-ara)"/><text x="300" y="16" class="t" text-anchor="middle">Heat lost by radiation</text><text x="290" y="178" class="t sm" text-anchor="middle">Little blood passes</text><text x="290" y="192" class="t sm" text-anchor="middle">through shunt vessel</text><text x="270" y="314" class="t" text-anchor="middle">Muscles of the arteriole relaxed: more blood flows to the skin surface</text><text x="12" y="87" class="t" text-anchor="start">Epidermis</text><line x1="80" y1="83" x2="150" y2="83" class="mu" stroke-width="1"/><text x="12" y="163" class="t" text-anchor="start">Dermis</text><line x1="58" y1="159" x2="150" y2="159" class="mu" stroke-width="1"/><text x="12" y="234" class="t" text-anchor="start">Arteriole</text><line x1="74" y1="230" x2="178" y2="230" class="mu" stroke-width="1"/><text x="165" y="288" class="t" text-anchor="middle">Artery</text><text x="405" y="288" class="t" text-anchor="middle">Vein</text><text x="434" y="114" class="t" text-anchor="start">Capillary</text><line x1="430" y1="110" x2="355" y2="118" class="mu" stroke-width="1"/><text x="434" y="184" class="t" text-anchor="start">Venule</text><line x1="430" y1="180" x2="402" y2="180" class="mu" stroke-width="1"/>
+</svg>

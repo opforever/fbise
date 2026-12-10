@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="238.96 24 318.08 224" role="img" aria-label="Phagocytosis by a neutrophil: the cell attaches to a bacterium, engulfs it into a phagosome, a lysosome fuses with the phagosome and its enzymes digest the bacterium, and the debris is released. The frame shows a lysosome joining the phagosome.">
+<title>Phagocytosis by a neutrophil: the cell attaches to a bacterium, engulfs it into a phagosome, a lysosome fuses with the phagosome and its enzymes digest the bacterium, and the debris is released. The frame shows a lysosome joining the phagosome.</title>
+<desc>A neutrophil with a lobed nucleus contains a vesicle, the phagosome, with a rod-shaped bacterium inside. A lysosome is moving towards the phagosome to fuse with it.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u09-phago-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"></path></marker><marker id="b12u09-phago-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"></path></marker><marker id="b12u09-phago-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"></path></marker></defs><polygon class="soft" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" points="372,150 371.8,154 371.3,158 370.4,161.9 369.2,165.7 367.7,169.4 365.8,173 363.7,176.4 361.2,179.6 358.5,182.5 355.6,185.2 352.4,187.7 349,189.8 345.4,191.7 341.7,193.2 337.9,194.4 334,195.3 330,195.8 326,196 322,195.8 318,195.3 314.1,194.4 310.3,193.2 306.6,191.7 303,189.8 299.6,187.7 296.4,185.2 293.5,182.5 290.8,179.6 288.3,176.4 286.2,173 284.3,169.4 282.8,165.7 281.6,161.9 280.7,158 280.2,154 280,150 280.2,146 280.7,142 281.6,138.1 282.8,134.3 284.3,130.6 286.2,127 288.3,123.6 290.8,120.4 293.5,117.5 296.4,114.8 299.6,112.3 303,110.2 306.6,108.3 310.3,106.8 314.1,105.6 318,104.7 322,104.2 326,104 330,104.2 334,104.7 337.9,105.6 341.7,106.8 345.4,108.3 349,110.2 352.4,112.3 355.6,114.8 358.5,117.5 361.2,120.4 363.7,123.6 365.8,127 367.7,130.6 369.2,134.3 370.4,138.1 371.3,142 371.8,146"></polygon><circle r="9" class="soft mu" stroke-width="1.5" cx="304" cy="134"></circle><circle r="9" class="soft mu" stroke-width="1.5" cx="320" cy="124"></circle><circle r="9" class="soft mu" stroke-width="1.5" cx="300" cy="152"></circle><circle r="5" class="soft ac" stroke="currentColor" stroke-width="1.5" cx="306.8" cy="162"></circle><circle r="5" class="soft ac" stroke="currentColor" stroke-width="1.5" cx="314.4" cy="173.6"></circle><circle r="5" class="soft ac" stroke="currentColor" stroke-width="1.5" cx="340.1" cy="129"></circle><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" d="M356,154A24,24 0 0,1 308,154 M308,154A24,24 0 0,1 356,154 " class=""></path><g transform="translate(332,154) scale(1)"><rect x="-15" y="-9" width="30" height="18" rx="9" class="soft" stroke="currentColor" stroke-width="1.5"></rect></g><text x="326" y="90" class="t" text-anchor="middle">Neutrophil</text><text x="462" y="60" class="t sm" text-anchor="start">Lysosome</text><line x1="458" y1="56" x2="348.1" y2="134" class="mu" stroke-width="1"></line>
+</svg>

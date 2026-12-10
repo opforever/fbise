@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -19.2 560 358.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 9.14: Structure of an antibody">
+<title>Figure 9.14: Structure of an antibody</title>
+<desc>Y-shaped antibody with two heavy chains and two light chains; the variable segment at the tip of each arm forms an antigen-binding site, and the constant segment is in the stem.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M160 60 L240 170" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M320 60 L240 170" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M232 170 L232 300" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M248 170 L248 300" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M146 70 L212 158" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M334 70 L268 158" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M150 50 L170 70" fill="none" class="ac" stroke-width="2.5"/><path d="M330 50 L310 70" fill="none" class="ac" stroke-width="2.5"/><text x="14" y="54" class="t">Variable segment</text><path d="M124 50 L146 50" fill="none" class="mu" stroke-width="1"/><text x="14" y="114" class="t">Light chain</text><path d="M96 110 L166 110" fill="none" class="mu" stroke-width="1"/><text x="360" y="54" class="t">Antigen-binding site</text><path d="M356 50 L334 50" fill="none" class="mu" stroke-width="1"/><text x="330" y="204" class="t">Constant segment</text><path d="M326 200 L252 200" fill="none" class="mu" stroke-width="1"/><text x="250" y="312" class="t sm" text-anchor="middle">Two identical heavy chains and two identical light chains</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -15.9 560 296.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Steroid nucleus: rings A, B and C are six-membered and ring D is five-membered. Side chains attached to these rings distinguish one steroid from another.">
+<title>Steroid nucleus: rings A, B and C are six-membered and ring D is five-membered. Side chains attached to these rings distinguish one steroid from another.</title>
+<desc>Four fused rings drawn as hexagons A, B and C and a pentagon D on the right. A side chain leaves ring C at the top.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polygon points="144.6,180.0 110.0,160.0 75.4,180.0 75.4,220.0 110.0,240.0 144.6,220.0" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="110" y="205" class="t" text-anchor="middle">A</text><polygon points="213.9,180.0 179.3,160.0 144.6,180.0 144.6,220.0 179.3,240.0 213.9,220.0" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="179.28" y="205" class="t" text-anchor="middle">B</text><polygon points="248.6,120.0 213.9,100.0 179.3,120.0 179.3,160.0 213.9,180.0 248.6,160.0" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="213.92000000000002" y="145.0" class="t" text-anchor="middle">C</text><polygon points="248.6,120.0 248.6,160.0 286.6,172.3 310.1,140.0 286.6,107.7" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="276" y="145" class="t" text-anchor="middle">D</text><line x1="213.92000000000002" y1="100.0" x2="253.92000000000002" y2="58.0" stroke="currentColor" stroke-width="1.5" class="mu"/><text x="257.92" y="58.0" class="t sm mu">side chain</text><text x="40" y="250" class="t sm">Rings A, B and C have six carbon atoms; ring D has five. The nucleus has 17 carbons.</text>
+</svg>

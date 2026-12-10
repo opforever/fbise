@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -16.2 627.2 302.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Octahedral complexes. Wedges point towards the reader and dashed bonds point away. In \ce{[Ni(en)3]^2+} each curved line joins the two N atoms of one 1,2-diaminoethane ligand.">
+<title>Octahedral complexes. Wedges point towards the reader and dashed bonds point away. In \ce{[Ni(en)3]^2+} each curved line joins the two N atoms of one 1,2-diaminoethane ligand.</title>
+<desc>Two octahedral complexes of nickel: one with six water ligands and one with three bidentate en ligands drawn as curves joining pairs of N atoms.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="140.0" y1="111.0" x2="140.0" y2="70.4" stroke="currentColor" stroke-width="1.5"/><text x="140.0" y="54.8" class="t" text-anchor="middle">H₂O</text><line x1="140.0" y1="133.0" x2="140.0" y2="173.6" stroke="currentColor" stroke-width="1.5"/><text x="140.0" y="197.2" class="t" text-anchor="middle">H₂O</text><line x1="129.7" y1="118.1" x2="95.3" y2="104.8" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2.5 2.5"/><text x="71.4" y="99.6" class="t" text-anchor="middle">H₂O</text><line x1="150.3" y1="118.1" x2="184.7" y2="104.8" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2.5 2.5"/><text x="208.6" y="99.6" class="t" text-anchor="middle">H₂O</text><polygon points="130.0,126.6 93.6,139.0 97.0,146.3" class="ink"/><text x="71.4" y="157.7" class="t" text-anchor="middle">H₂O</text><polygon points="150.0,126.6 183.0,146.3 186.4,139.0" class="ink"/><text x="208.6" y="157.7" class="t" text-anchor="middle">H₂O</text><text x="140.0" y="127.0" class="t" text-anchor="middle" font-weight="550">Ni</text><path d="M48,26 L40,26 L40,218 L48,218" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M232,26 L240,26 L240,218 L232,218" stroke="currentColor" stroke-width="1.5" fill="none"/><text x="244.0" y="34.0" class="t">2+</text><line x1="420.0" y1="111.0" x2="420.0" y2="70.4" stroke="currentColor" stroke-width="1.5"/><text x="420.0" y="54.8" class="t" text-anchor="middle">N</text><line x1="420.0" y1="133.0" x2="420.0" y2="173.6" stroke="currentColor" stroke-width="1.5"/><text x="420.0" y="197.2" class="t" text-anchor="middle">N</text><line x1="409.7" y1="118.1" x2="375.3" y2="104.8" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2.5 2.5"/><text x="351.4" y="99.6" class="t" text-anchor="middle">N</text><line x1="430.3" y1="118.1" x2="464.7" y2="104.8" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2.5 2.5"/><text x="488.6" y="99.6" class="t" text-anchor="middle">N</text><polygon points="410.0,126.6 373.6,139.0 377.0,146.3" class="ink"/><text x="351.4" y="157.7" class="t" text-anchor="middle">N</text><polygon points="430.0,126.6 463.0,146.3 466.4,139.0" class="ink"/><text x="488.6" y="157.7" class="t" text-anchor="middle">N</text><text x="420.0" y="127.0" class="t" text-anchor="middle" font-weight="550">Ni</text><path d="M420.0,41.2 Q481.1,33.0 498.5,94.8" stroke="currentColor" stroke-width="1.5" fill="none" class="ac"/><path d="M341.5,94.8 Q315.6,125.4 341.5,152.5" stroke="currentColor" stroke-width="1.5" fill="none" class="ac"/><path d="M498.5,152.5 Q478.2,213.0 420.0,202.8" stroke="currentColor" stroke-width="1.5" fill="none" class="ac"/><path d="M328,26 L320,26 L320,218 L328,218" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M512,26 L520,26 L520,218 L512,218" stroke="currentColor" stroke-width="1.5" fill="none"/><text x="524.0" y="34.0" class="t">2+</text><text x="140.0" y="244.0" class="t" text-anchor="middle">hexaaquanickel(II), [Ni(H₂O)₆]²⁺</text><text x="420.0" y="244.0" class="t" text-anchor="middle">tris(1,2-diaminoethane)nickel(II)</text>
+</svg>

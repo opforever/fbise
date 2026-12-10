@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-24 -15.6 448 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The long plate of each cell is its positive terminal.">
+<title>The long plate of each cell is its positive terminal.</title>
+<desc>Circuit with a 6 V cell between A and E, a 9 V cell between B and C, resistors of 2, 3, 3 and 1 ohm, and the 1 ohm resistor between E and F.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="m11u11-num-q6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><line x1="60" y1="60" x2="122" y2="60" stroke-width="1.5" stroke="currentColor"/><line x1="122" y1="44" x2="122" y2="76" stroke-width="2.5" stroke="currentColor"/><line x1="134" y1="52" x2="134" y2="68" stroke-width="1.5" stroke="currentColor"/><line x1="134" y1="60" x2="200" y2="60" stroke-width="1.5" stroke="currentColor"/><text x="128" y="36" class="t" text-anchor="middle">6 V</text><rect x="248" y="52" width="44" height="16" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="200" y1="60" x2="248" y2="60" stroke-width="1.5" stroke="currentColor"/><line x1="292" y1="60" x2="340" y2="60" stroke-width="1.5" stroke="currentColor"/><text x="270" y="44" class="t" text-anchor="middle">2 Ω</text><line x1="340" y1="60" x2="340" y2="124" stroke-width="1.5" stroke="currentColor"/><line x1="326" y1="124" x2="354" y2="124" stroke-width="2.5" stroke="currentColor"/><line x1="332" y1="136" x2="348" y2="136" stroke-width="1.5" stroke="currentColor"/><line x1="340" y1="136" x2="340" y2="220" stroke-width="1.5" stroke="currentColor"/><text x="370" y="132" class="t" text-anchor="start">9 V</text><rect x="248" y="212" width="44" height="16" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="340" y1="220" x2="292" y2="220" stroke-width="1.5" stroke="currentColor"/><line x1="248" y1="220" x2="200" y2="220" stroke-width="1.5" stroke="currentColor"/><text x="270" y="246" class="t" text-anchor="middle">3 Ω</text><rect x="108" y="212" width="44" height="16" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="200" y1="220" x2="152" y2="220" stroke-width="1.5" stroke="currentColor"/><line x1="108" y1="220" x2="60" y2="220" stroke-width="1.5" stroke="currentColor"/><text x="130" y="246" class="t" text-anchor="middle">3 Ω</text><line x1="60" y1="220" x2="60" y2="60" stroke-width="1.5" stroke="currentColor"/><rect x="192" y="108" width="16" height="40" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="200" y1="60" x2="200" y2="108" stroke-width="1.5" stroke="currentColor"/><line x1="200" y1="148" x2="200" y2="220" stroke-width="1.5" stroke="currentColor"/><text x="216" y="132" class="t" text-anchor="start">1 Ω</text><circle cx="200" cy="60" r="3" class="ink"/><circle cx="200" cy="220" r="3" class="ink"/><text x="48" y="56" class="t" text-anchor="end">A</text><text x="208" y="52" class="t" text-anchor="start">E</text><text x="352" y="52" class="t" text-anchor="start">B</text><text x="352" y="224" class="t" text-anchor="start">C</text><text x="48" y="224" class="t" text-anchor="end">D</text><text x="208" y="240" class="t" text-anchor="start">F</text><line x1="60" y1="124" x2="60" y2="160" stroke-width="1.5" stroke="currentColor" marker-end="url(#m11u11-num-q6)"/><text x="48" y="148" class="t" text-anchor="end">I<tspan dy="3" font-size="11">1</tspan></text><line x1="340" y1="190" x2="340" y2="152" stroke-width="1.5" stroke="currentColor" marker-end="url(#m11u11-num-q6)"/><text x="352" y="180" class="t" text-anchor="start">I<tspan dy="3" font-size="11">2</tspan></text>
+</svg>

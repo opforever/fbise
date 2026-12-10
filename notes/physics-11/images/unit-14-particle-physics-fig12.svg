@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -18.6 537.6 347.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 14.10: Beta-positive decay. An up quark turns into a down quark (shown in accent) with the emission of a W^+ boson, which decays into e^+ and \nu_e .">
+<title>Figure 14.10: Beta-positive decay. An up quark turns into a down quark (shown in accent) with the emission of a W^+ boson, which decays into e^+ and \nu_e .</title>
+<desc>A Feynman diagram with time upward: a proton with quarks u d u enters at the bottom, one u quark changes into a d quark and emits a wavy W plus line that splits into a positron and a neutrino; a neutron with quarks u d d leaves at the top.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u14-bp-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u14-bp-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="40" y1="292" x2="40" y2="22" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u14-bp-k)"/><text x="40" y="14" class="t" text-anchor="middle">t</text><line x1="120" y1="262" x2="120" y2="56" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u14-bp-k)"/><line x1="150" y1="262" x2="150" y2="56" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u14-bp-k)"/><text x="112" y="160" class="t" text-anchor="end">u</text><text x="142" y="112" class="t" text-anchor="end">d</text><line x1="190" y1="262" x2="190" y2="176" class="ac" stroke-width="1.5" marker-end="url(#p11u14-bp-a)"/><line x1="190" y1="176" x2="190" y2="56" class="ac" stroke-width="1.5" marker-end="url(#p11u14-bp-a)"/><text x="198" y="230" class="t ac" text-anchor="start">u</text><text x="198" y="110" class="t ac" text-anchor="start">d</text><polyline points="190,176 192.1,175.7 194.3,175.4 195.4,173.2 195.9,169.7 197.4,168.3 201,170.8 204.7,173.6 206.3,172.3 206,167.2 205.9,162.7 208,162.4 212,165.6 215.6,168.2 217,166.6 216.6,161.4 216.7,157.1 219,157.1 223,160.5 226.4,162.8 227.7,160.8 227.3,155.6 227.5,151.5 229.9,151.8 233.9,155.3 237.3,157.4 238.4,155.1 237.9,149.8 238.3,145.9 240.9,146.5 244.9,150.1 248.1,152 249.1,149.3 248.6,143.9 249.1,140.4 251.8,141.3 255.9,144.9 259,146.5 259.8,143.6 259.3,138.1 259.9,134.8 262.8,136.1 266.9,139.6 269.8,141 270.4,137.8 270,132.3 270.7,129.3 273.7,130.8 277.8,134.4 280.6,135.5 281.1,132 280.6,126.6 281.5,123.8 284.7,125.6 288.8,129.2 291.4,129.9 291.7,125.9 291.8,121.7 293.5,120.5 296.2,121.4 298.5,121.4 300,120" class="ac" stroke-width="1.5" fill="none"/><text x="251" y="172" class="t ac" text-anchor="middle">W<tspan font-size="11" dy="-5">+</tspan></text><line x1="300" y1="120" x2="400" y2="48" stroke="currentColor" stroke-width="1.5" marker-start="url(#p11u14-bp-k)"/><text x="408" y="46" class="t" text-anchor="start">e<tspan font-size="11" dy="-5">+</tspan></text><line x1="300" y1="120" x2="330" y2="30" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u14-bp-k)"/><text x="330" y="22" class="t" text-anchor="middle">ν<tspan font-size="11" dy="4">e</tspan></text><text x="150" y="296" class="t" text-anchor="middle">p  (u d u)</text><text x="150" y="44" class="t" text-anchor="middle">n  (u d d)</text>
+</svg>

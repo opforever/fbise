@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -13.2 627.2 246.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="One neuron multiplies each input by its weight, adds the bias, then applies the activation function.">
+<title>One neuron multiplies each input by its weight, adds the bias, then applies the activation function.</title>
+<desc>Three inputs x1, x2, x3 with weights w1, w2, w3 enter a neuron with bias b; the neuron outputs y = f(z).</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u5-neu-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="150" y="60.7" class="t sm" text-anchor="end">x1</text><circle cx="170" cy="56.7" r="8" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="180" y1="56.66666666666667" x2="300" y2="96.66666666666667" stroke="currentColor" stroke-width="1.5" marker-end="url(#u5-neu-arr)"/><text x="234.0" y="69.7" class="t sm ac">w1</text><text x="150" y="114.0" class="t sm" text-anchor="end">x2</text><circle cx="170" cy="110.0" r="8" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="180" y1="110.0" x2="300" y2="110.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#u5-neu-arr)"/><text x="234.0" y="105.0" class="t sm ac">w2</text><text x="150" y="167.3" class="t sm" text-anchor="end">x3</text><circle cx="170" cy="163.3" r="8" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="180" y1="163.33333333333334" x2="300" y2="123.33333333333334" stroke="currentColor" stroke-width="1.5" marker-end="url(#u5-neu-arr)"/><text x="234.0" y="161" class="t sm ac">w3</text><circle cx="330" cy="110.0" r="28" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="330" y="115.0" class="t" text-anchor="middle">z, f</text><text x="330" y="66.0" class="t sm" text-anchor="middle">bias b</text><line x1="330" y1="70.0" x2="330" y2="80.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#u5-neu-arr)"/><line x1="360" y1="110.0" x2="400" y2="110.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#u5-neu-arr)"/><text x="406" y="115.0" class="t">y = f(z)</text><text x="280.0" y="214" class="t sm mu" text-anchor="middle">z = w1x1 + w2x2 + w3x3 + b, then activation f decides the output</text>
+</svg>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -13.92 627.2 259.84" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Accuracy and precision shown as shots at a target whose centre is the true value.">
+<title>Accuracy and precision shown as shots at a target whose centre is the true value.</title>
+<desc>Four targets: (a) dots clustered at the centre, (b) dots clustered away from the centre, (c) dots scattered around the centre, (d) dots scattered away from the centre.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<circle cx="70" cy="82" r="56" class="soft"/>
+<circle cx="70" cy="82" r="37" fill="none" class="mu" stroke-width="1"/>
+<circle cx="70" cy="82" r="18" fill="none" class="mu" stroke-width="1"/>
+<circle cx="70" cy="82" r="2" class="ink"/>
+<circle cx="70" cy="82" r="4" class="ink"/>
+<circle cx="74" cy="79" r="4" class="ink"/>
+<circle cx="66" cy="84" r="4" class="ink"/>
+<circle cx="72" cy="87" r="4" class="ink"/>
+<circle cx="67" cy="77" r="4" class="ink"/>
+<text x="70" y="160" class="t sm" text-anchor="middle">(a) accurate</text>
+<text x="70" y="175" class="t sm" text-anchor="middle">and precise</text>
+<text x="70" y="192" class="t sm mu" text-anchor="middle">small errors</text>
+<circle cx="210" cy="82" r="56" class="soft"/>
+<circle cx="210" cy="82" r="37" fill="none" class="mu" stroke-width="1"/>
+<circle cx="210" cy="82" r="18" fill="none" class="mu" stroke-width="1"/>
+<circle cx="210" cy="82" r="2" class="ink"/>
+<circle cx="234" cy="60" r="4" class="ink"/>
+<circle cx="238" cy="56" r="4" class="ink"/>
+<circle cx="230" cy="63" r="4" class="ink"/>
+<circle cx="237" cy="65" r="4" class="ink"/>
+<circle cx="229" cy="55" r="4" class="ink"/>
+<text x="210" y="160" class="t sm" text-anchor="middle">(b) precise,</text>
+<text x="210" y="175" class="t sm" text-anchor="middle">not accurate</text>
+<text x="210" y="192" class="t sm mu" text-anchor="middle">systematic error</text>
+<circle cx="350" cy="82" r="56" class="soft"/>
+<circle cx="350" cy="82" r="37" fill="none" class="mu" stroke-width="1"/>
+<circle cx="350" cy="82" r="18" fill="none" class="mu" stroke-width="1"/>
+<circle cx="350" cy="82" r="2" class="ink"/>
+<circle cx="320" cy="72" r="4" class="ink"/>
+<circle cx="378" cy="96" r="4" class="ink"/>
+<circle cx="356" cy="48" r="4" class="ink"/>
+<circle cx="338" cy="114" r="4" class="ink"/>
+<circle cx="364" cy="76" r="4" class="ink"/>
+<text x="350" y="160" class="t sm" text-anchor="middle">(c) accurate on</text>
+<text x="350" y="175" class="t sm" text-anchor="middle">average, not precise</text>
+<text x="350" y="192" class="t sm mu" text-anchor="middle">random error</text>
+<circle cx="490" cy="82" r="56" class="soft"/>
+<circle cx="490" cy="82" r="37" fill="none" class="mu" stroke-width="1"/>
+<circle cx="490" cy="82" r="18" fill="none" class="mu" stroke-width="1"/>
+<circle cx="490" cy="82" r="2" class="ink"/>
+<circle cx="512" cy="50" r="4" class="ink"/>
+<circle cx="532" cy="76" r="4" class="ink"/>
+<circle cx="486" cy="42" r="4" class="ink"/>
+<circle cx="524" cy="44" r="4" class="ink"/>
+<circle cx="500" cy="68" r="4" class="ink"/>
+<text x="490" y="160" class="t sm" text-anchor="middle">(d) neither accurate</text>
+<text x="490" y="175" class="t sm" text-anchor="middle">nor precise</text>
+<text x="490" y="192" class="t sm mu" text-anchor="middle">both errors</text>
+<text x="280" y="222" class="t sm mu" text-anchor="middle">centre of each target = true value; dots = repeated measurements</text>
+
+</svg>

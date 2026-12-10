@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -10.2 582.4 190.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A receptor cell converts the energy of a stimulus (light, heat, sound) into an electrical impulse in a sensory neuron.">
+<title>A receptor cell converts the energy of a stimulus (light, heat, sound) into an electrical impulse in a sensory neuron.</title>
+<desc>Three stimuli enter a receptor cell box which outputs an electrical impulse in a sensory neuron</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u05-s2-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b12u05-s2-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="b12u05-s2-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><rect x="14" y="36" width="70" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="49" y="54" class="t" text-anchor="middle">Light</text><line x1="86" y1="50" x2="176" y2="92" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u05-s2-a)"/><rect x="14" y="70" width="70" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="49" y="88" class="t" text-anchor="middle">Heat</text><line x1="86" y1="84" x2="176" y2="100" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u05-s2-a)"/><rect x="14" y="104" width="70" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="49" y="122" class="t" text-anchor="middle">Sound</text><line x1="86" y1="118" x2="176" y2="108" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u05-s2-a)"/><rect x="180" y="70" width="130" height="60" rx="8" class="ac" fill="none" stroke-width="1.5"/><text x="245" y="96" class="t" text-anchor="middle">Receptor cell</text><text x="245" y="114" class="t sm mu" text-anchor="middle">(transducer)</text><line x1="312" y1="100" x2="398" y2="100" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u05-s2-b)"/><rect x="400" y="70" width="106" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="453" y="94" class="t sm" text-anchor="middle">Electrical impulse</text><text x="453" y="110" class="t sm" text-anchor="middle">in a sensory</text><text x="453" y="123" class="t sm" text-anchor="middle">neuron</text><text x="260" y="156" class="t sm mu" text-anchor="middle">energy of the stimulus  becomes  electrochemical energy</text>
+</svg>

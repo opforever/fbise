@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.72 582.4 293.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3.5: A projectile launched from level ground with speed v_i at angle \theta . It rises to the maximum height H at half the time of flight and returns to the ground after travelling the range R .">
+<title>Figure 3.5: A projectile launched from level ground with speed v_i at angle \theta . It rises to the maximum height H at half the time of flight and returns to the ground after travelling the range R .</title>
+<desc>A parabolic path from the ground back to the ground. The launch velocity vi is drawn at angle theta, a dashed vertical line marks the maximum height H at the top, and a horizontal arrow below the path marks the range R.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="pp25u03-B-q3or-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="pp25u03-B-q3or-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><polyline points="40.0,200.0 50.0,187.6 60.0,175.7 70.0,164.4 80.0,153.7 90.0,143.6 100.0,134.0 110.0,125.1 120.0,116.7 130.0,108.9 140.0,101.7 150.0,95.0 160.0,88.9 170.0,83.4 180.0,78.5 190.0,74.2 200.0,70.4 210.0,67.2 220.0,64.6 230.0,62.6 240.0,61.2 250.0,60.3 260.0,60.0 270.0,60.3 280.0,61.2 290.0,62.6 300.0,64.6 310.0,67.2 320.0,70.4 330.0,74.2 340.0,78.5 350.0,83.4 360.0,88.9 370.0,95.0 380.0,101.7 390.0,108.9 400.0,116.7 410.0,125.1 420.0,134.0 430.0,143.6 440.0,153.7 450.0,164.4 460.0,175.7 470.0,187.6 480.0,200.0" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="20" y1="200" x2="500" y2="200" class="mu" stroke-width="1"/><line x1="260" y1="200" x2="260" y2="60" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="40" y1="200" x2="68.4" y2="163.8" class="ac" stroke-width="2.5" marker-end="url(#pp25u03-B-q3or-a)"/><path d="M70,200 A30,30 0 0 0 58.5,176.4" fill="none" stroke="currentColor" stroke-width="1"/><text x="76" y="192" class="t">θ</text><text x="14" y="154" class="t ac">vᵢ</text><line x1="262" y1="60" x2="306" y2="60" stroke="currentColor" stroke-width="1.5" marker-end="url(#pp25u03-B-q3or-k)"/><text x="312" y="64" class="t">vᵢ cosθ (top: vᵧ = 0)</text><text x="272" y="136" class="t">H</text><line x1="40" y1="226" x2="480" y2="226" stroke="currentColor" stroke-width="1.5" marker-end="url(#pp25u03-B-q3or-k)" marker-start="url(#pp25u03-B-q3or-k)"/><line x1="40" y1="204" x2="40" y2="232" class="mu" stroke-width="1"/><line x1="480" y1="204" x2="480" y2="232" class="mu" stroke-width="1"/><text x="260" y="248" class="t" text-anchor="middle">R (range) = vᵢ cosθ × T</text>
+</svg>

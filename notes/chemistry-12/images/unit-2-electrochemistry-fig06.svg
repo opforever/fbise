@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -17.28 604.8 322.56" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fig 2.4 Measuring the standard electrode potential of \ce{Cu^2+}/\ce{Cu} .">
+<title>Fig 2.4 Measuring the standard electrode potential of \ce{Cu^2+}/\ce{Cu} .</title>
+<desc>A copper rod in 1 M copper ions joined by a salt bridge and a voltmeter to a standard hydrogen electrode. The voltmeter reads 0.34 V and electrons flow from the hydrogen electrode to the copper.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="s-mcu-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="s-mcu-arri" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="42" y="170" width="156" height="108" class="soft"/><path d="M40,140 L40,280 L200,280 L200,140" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="342" y="170" width="156" height="108" class="soft"/><path d="M340,140 L340,280 L500,280 L500,140" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M140,240 L140,110 L380,110 L380,240 L362,240 L362,128 L158,128 L158,240 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="270" y="102" class="t mu" text-anchor="middle">salt bridge</text><rect x="100" y="90" width="18" height="160" class="muf"/><path d="M420,226 L420,70 L448,70 L448,226" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M448,86 L500,86 M448,96 L500,96" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="456" y="78" class="t">H₂ (1 atm)</text><line x1="434" y1="40" x2="434" y2="204" stroke="currentColor" stroke-width="1.5"/><rect x="425" y="204" width="18" height="20" class="ink"/><path d="M109,90 L109,40 L252,40 M288,40 L434,40" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="270" cy="40" r="18" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270" y="45" class="t" text-anchor="middle">V</text><text x="270" y="80" class="t ac" text-anchor="middle">reading 0.34 V</text><line x1="215" y1="28" x2="140" y2="28" stroke="currentColor" stroke-width="1.5" marker-end="url(#s-mcu-arri)"/><line x1="400" y1="28" x2="325" y2="28" stroke="currentColor" stroke-width="1.5" marker-end="url(#s-mcu-arri)"/><text x="178" y="20" class="t" text-anchor="middle">e⁻</text><text x="362" y="20" class="t" text-anchor="middle">e⁻</text><text x="117" y="62" class="t">Cu cathode (+)</text><text x="426" y="62" class="t" text-anchor="end">SHE anode (−)</text><text x="120" y="272" class="t mu" text-anchor="middle">1 M Cu²⁺(aq)</text><text x="420" y="272" class="t mu" text-anchor="middle">1 M H⁺(aq), 298 K</text>
+</svg>

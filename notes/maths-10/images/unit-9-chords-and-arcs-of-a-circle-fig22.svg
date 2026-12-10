@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 9.22: the arc of length l (accent) subtends the angle \theta at the centre O of a circle of radius r .">
+<title>Figure 9.22: the arc of length l (accent) subtends the angle \theta at the centre O of a circle of radius r .</title>
+<desc>A circle with centre O, two radii forming an angle theta, and the arc between them in accent colour labelled arc length l.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<circle cx="260" cy="125" r="95" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="260" y1="125" x2="349.3" y2="157.5" stroke="currentColor" stroke-width="1.5"/>
+<line x1="260" y1="125" x2="314.5" y2="47.2" stroke="currentColor" stroke-width="1.5"/>
+<path d="M349.3,157.5 A95,95 0 0 0 314.5,47.2" fill="none" class="ac" stroke-width="2.5"/>
+<path d="M282.6,133.2 A24,24 0 0 0 273.8,105.3" fill="none" stroke="currentColor" stroke-width="1"/>
+<text x="298.3" y="118.3" class="t" text-anchor="middle">θ</text>
+<circle cx="349.3" cy="157.5" r="3" class="ink"/>
+<circle cx="314.5" cy="47.2" r="3" class="ink"/>
+<circle cx="260" cy="125" r="3" class="ink"/>
+<text x="254" y="141" class="t" text-anchor="end">O</text>
+<text x="366.1" y="97.5" class="t ac" text-anchor="start">arc length l</text>
+<text x="304.6" y="158.2" class="t" text-anchor="middle">r</text>
+
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -34.65 582.4 646.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The distance from the hook to the top of the mirror (accent) is HK=OH-20 .">
+<title>The distance from the hook to the top of the mirror (accent) is HK=OH-20 .</title>
+<desc>A circular mirror with centre O and radius 20 cm, a hook H above it, and two wires of 15 cm from H touching the mirror at T and S.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="260" cy="317.5" r="230" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="260" y1="30" x2="122" y2="133.5" stroke="currentColor" stroke-width="1.5"/><line x1="260" y1="30" x2="398" y2="133.5" stroke="currentColor" stroke-width="1.5"/><line x1="260" y1="317.5" x2="122" y2="133.5" stroke="currentColor" stroke-width="1.5"/><line x1="260" y1="317.5" x2="398" y2="133.5" stroke="currentColor" stroke-width="1.5"/><line x1="260" y1="317.5" x2="260" y2="30" class="mu" stroke-width="1" stroke-dasharray="4 3"/><line x1="260" y1="87.5" x2="260" y2="30" class="ac" stroke-width="2.5"/><polyline points="126.2,139.1 131.8,134.9 127.6,129.3" fill="none" stroke="currentColor" stroke-width="1"/><polyline points="393.8,139.1 388.2,134.9 392.4,129.3" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="260" cy="317.5" r="3" class="ink"/><text x="260" y="334" class="t" text-anchor="middle">O</text><circle cx="260" cy="30" r="3" class="ink"/><text x="260" y="22.5" class="t" text-anchor="middle">H</text><circle cx="122" cy="133.5" r="3" class="ink"/><text x="112.5" y="132.5" class="t" text-anchor="end">T</text><circle cx="398" cy="133.5" r="3" class="ink"/><text x="407.5" y="132.5" class="t" text-anchor="start">S</text><circle cx="260" cy="87.5" r="3" class="ink"/><text x="260" y="104" class="t" text-anchor="middle">K</text><text x="270" y="106" class="t sm ac" text-anchor="start">HK = 5 cm</text><text x="345" y="76.2" class="t sm mu" text-anchor="start">15 cm</text><text x="175" y="76.2" class="t sm mu" text-anchor="end">15 cm</text><text x="185" y="238" class="t sm mu" text-anchor="end">20 cm</text><text x="335" y="238" class="t sm mu" text-anchor="start">20 cm</text>
+</svg>

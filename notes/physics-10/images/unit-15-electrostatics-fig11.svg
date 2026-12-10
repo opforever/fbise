@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -12 604.8 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 15.10: Surface charge induced by polarization. (a) The negative comb attracts the positive side of the neutral paper more strongly than it repels the negative side. (b) A charged balloon attracts a thin stream of water in the same way.">
+<title>Figure 15.10: Surface charge induced by polarization. (a) The negative comb attracts the positive side of the neutral paper more strongly than it repels the negative side. (b) A charged balloon attracts a thin stream of water in the same way.</title>
+<desc>Left: a negatively charged comb beside a small piece of paper with a plus sign on its near side and a minus sign on its far side, with an arrow of net attraction towards the comb. Right: a vertical water stream bending towards a negatively charged balloon.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u15-polp-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ac"/></marker></defs><rect x="20.0" y="60.0" width="110.0" height="16.0" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="38.0" y="72.0" class="t" text-anchor="middle">−</text><text x="64.0" y="72.0" class="t" text-anchor="middle">−</text><text x="90.0" y="72.0" class="t" text-anchor="middle">−</text><text x="116.0" y="72.0" class="t" text-anchor="middle">−</text><text x="75.0" y="100.0" class="t sm" text-anchor="middle">charged comb</text><rect x="166.0" y="56.0" width="34.0" height="24.0" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="174.0" y="72.0" class="t" text-anchor="middle">+</text><text x="192.0" y="72.0" class="t" text-anchor="middle">−</text><text x="183.0" y="100.0" class="t sm" text-anchor="middle">neutral</text><text x="183.0" y="114.0" class="t sm" text-anchor="middle">paper</text><line x1="160.0" y1="68.0" x2="134.0" y2="68.0" class="ac" stroke-width="1.5" marker-end="url(#p10u15-polp-a)"/><text x="75.0" y="40.0" class="t sm ac" text-anchor="middle">net attraction</text><text x="110.0" y="170.0" class="t" text-anchor="middle">(a) comb and paper</text><circle cx="450.0" cy="95.0" r="36" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="441.8" y="121.6" class="t" text-anchor="middle">−</text><text x="429.2" y="111.0" class="t" text-anchor="middle">−</text><text x="426.4" y="94.8" class="t" text-anchor="middle">−</text><text x="434.6" y="80.6" class="t" text-anchor="middle">−</text><text x="450.0" y="75.0" class="t" text-anchor="middle">−</text><line x1="340.0" y1="16.0" x2="340.0" y2="150.0" class="mu" stroke-width="1" stroke-dasharray="3 3"/><path d="M340,16 C340,60 352,100 380,150" stroke="currentColor" fill="none" stroke-width="1.5"/><text x="330.0" y="60.0" class="t sm" text-anchor="end">water stream</text><text x="450.0" y="150.0" class="t sm" text-anchor="middle">charged balloon</text><text x="400.0" y="170.0" class="t" text-anchor="middle">(b) balloon and water stream</text>
+</svg>

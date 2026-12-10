@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -19.8 627.2 369.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Control of gastric juice secretion by the nervous system and gastrin.">
+<title>Control of gastric juice secretion by the nervous system and gastrin.</title>
+<desc>Flow chart: taste, smell, thought and chewing stimulate the medulla, nerves release acetylcholine, endocrine cells release gastrin which reaches parietal cells and increases gastric juice</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u01-gf-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="10" y="10" width="150" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="85.0" y="34.5" class="t" text-anchor="middle">Taste, smell, thought,</text><text x="85.0" y="49.5" class="t" text-anchor="middle">chewing, swallowing</text><rect x="10" y="116" width="150" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="85.0" y="140.5" class="t" text-anchor="middle">Distension of stomach,</text><text x="85.0" y="155.5" class="t" text-anchor="middle">amino acids, peptides</text><rect x="210" y="10" width="120" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270.0" y="34.5" class="t" text-anchor="middle">Medulla centres</text><text x="270.0" y="49.5" class="t" text-anchor="middle">nerve to stomach</text><rect x="210" y="86" width="120" height="56" rx="8" class="ac" fill="none" stroke-width="1.5"/><text x="270.0" y="110.5" class="t" text-anchor="middle">Acetylcholine</text><text x="270.0" y="125.5" class="t" text-anchor="middle">released</text><rect x="210" y="176" width="120" height="56" rx="8" class="ac" fill="none" stroke-width="1.5"/><text x="270.0" y="200.5" class="t" text-anchor="middle">Endocrine cells</text><text x="270.0" y="215.5" class="t" text-anchor="middle">release gastrin</text><rect x="410" y="10" width="140" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="480.0" y="34.5" class="t" text-anchor="middle">Parietal and chief</text><text x="480.0" y="49.5" class="t" text-anchor="middle">cells secrete</text><rect x="410" y="176" width="140" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="480.0" y="200.5" class="t" text-anchor="middle">Gastrin in blood</text><text x="480.0" y="215.5" class="t" text-anchor="middle">reaches parietal cells</text><rect x="300" y="262" width="170" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="385.0" y="291.0" class="t" text-anchor="middle">More gastric juice</text><line x1="161" y1="38" x2="208" y2="38" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u01-gf-k)"/><line x1="270" y1="67" x2="270" y2="84" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u01-gf-k)"/><line x1="331" y1="114" x2="408" y2="50" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u01-gf-k)"/><line x1="270" y1="143" x2="270" y2="174" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u01-gf-k)"/><line x1="161" y1="144" x2="208" y2="204" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u01-gf-k)"/><line x1="331" y1="204" x2="408" y2="204" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u01-gf-k)"/><line x1="480" y1="233" x2="400" y2="262" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u01-gf-k)"/><line x1="331" y1="50" x2="408" y2="38" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u01-gf-k)"/>
+</svg>

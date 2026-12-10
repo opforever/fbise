@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -12.6 604.8 235.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3.9: Myoglobin. One polypeptide chain with one haem group (accent).">
+<title>Figure 3.9: Myoglobin. One polypeptide chain with one haem group (accent).</title>
+<desc>One large circle for a single polypeptide chain with one small coloured rectangle for the haem group.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="150" cy="110" r="64" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M104,90 C124,60 160,64 176,80 C196,100 170,128 148,126 C128,124 124,148 150,160" fill="none" class="mu" stroke-width="1"/><rect x="138" y="100" width="24" height="16" class="acf"/><circle cx="214" cy="90" r="2" class="ink"/><line x1="214" y1="90" x2="290" y2="60" class="mu" stroke-width="1"/><text x="296" y="64" class="t">Single polypeptide chain</text><circle cx="162" cy="108" r="2" class="ink"/><line x1="162" y1="108" x2="290" y2="120" class="mu" stroke-width="1"/><text x="296" y="124" class="t">Haem group (contains Fe²⁺)</text>
+</svg>

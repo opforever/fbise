@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -8.4 627.2 156.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The linear diamminesilver(I) ion.">
+<title>The linear diamminesilver(I) ion.</title>
+<desc>H3N-Ag-NH3 in a straight line with a 180 degree angle, inside square brackets with a plus charge.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="222.0" y1="70.0" x2="266.0" y2="70.0" stroke="currentColor" stroke-width="1.5"/><line x1="294.0" y1="70.0" x2="338.0" y2="70.0" stroke="currentColor" stroke-width="1.5"/><text x="280.0" y="75.0" class="t" text-anchor="middle" font-weight="550">Ag</text><text x="216.0" y="75.0" class="t" text-anchor="end">H₃N</text><text x="344.0" y="75.0" class="t" text-anchor="start">NH₃</text><path d="M240,70 A40,40 0 0 1 320,70" stroke="currentColor" stroke-width="1" fill="none" class="ac" stroke-dasharray="3 3"/><text x="280.0" y="24.0" class="t sm ac" text-anchor="middle">180°</text><path d="M180,36 L172,36 L172,100 L180,100" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M380,36 L388,36 L388,100 L380,100" stroke="currentColor" stroke-width="1.5" fill="none"/><text x="392.0" y="44.0" class="t">+</text><text x="280.0" y="126.0" class="t" text-anchor="middle">linear [Ag(NH₃)₂]⁺, diamminesilver(I) ion: coordination number 2</text>
+</svg>

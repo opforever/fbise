@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -17.4 582.4 324.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Both angles are measured from the horizontal line through the observer&#x27;s eye O, never from the vertical.">
+<title>Both angles are measured from the horizontal line through the observer&#x27;s eye O, never from the vertical.</title>
+<desc>Observer O with a horizontal dashed line, a line of sight up to point P forming the angle of elevation and a line of sight down to point Q forming the angle of depression</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<line x1="80" y1="150" x2="490" y2="150" stroke="currentColor" stroke-width="1" stroke-dasharray="6 4"/>
+<line x1="80" y1="150" x2="440" y2="40" stroke="currentColor" stroke-width="1.5"/>
+<line x1="80" y1="150" x2="440" y2="250" stroke="currentColor" stroke-width="1.5"/>
+<path d="M150,150 A70,70 0 0,0 146.9,129.5" fill="none" class="ac" stroke-width="1.5"/>
+<path d="M150,150 A70,70 0 0,1 147.4,168.7" fill="none" class="ac" stroke-width="1.5"/>
+<circle cx="80" cy="150" r="4.5" class="ink"/>
+<circle cx="440" cy="40" r="5" class="ink"/>
+<circle cx="440" cy="250" r="5" class="ink"/>
+<text x="58" y="146" class="t">O</text>
+<text x="30" y="176" class="t sm mu">observer</text>
+<text x="452" y="44" class="t">P</text>
+<text x="452" y="254" class="t">Q</text>
+<text x="160" y="143" class="t ac">angle of elevation</text>
+<text x="165" y="166" class="t ac">angle of depression</text>
+<text x="400" y="143" class="t mu">horizontal</text>
+<text x="232" y="95" class="t mu" transform="rotate(-17 232 95)">line of sight to P</text>
+<text x="250" y="214" class="t mu" transform="rotate(15.5 250 214)">line of sight to Q</text>
+
+</svg>

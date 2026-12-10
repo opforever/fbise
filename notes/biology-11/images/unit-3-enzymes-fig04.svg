@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -14.4 627.2 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3.2: Structure of an enzyme. Without the cofactor attached, the protein is not active. Cofactor binding activates the protein.">
+<title>Figure 3.2: Structure of an enzyme. Without the cofactor attached, the protein is not active. Cofactor binding activates the protein.</title>
+<desc>An apoenzyme with a wide, shallow notch and a separate cofactor are shown joining to make a holoenzyme with a V-shaped active site that can accept the substrate.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u03-as-m3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><g transform="translate(10,100)"><path d="M0,22 Q0,0 24,0 L34,0 Q60,22 86,0 L96,0 Q120,0 120,22 L120,68 Q120,90 96,90 L24,90 Q0,90 0,68 Z" class="soft" stroke="currentColor" stroke-width="1.5"/></g><text x="70" y="210" class="t" text-anchor="middle">Apoenzyme</text><text x="70" y="228" class="t sm" text-anchor="middle">(protein alone, inactive)</text><ellipse cx="190" cy="40" rx="28" ry="14" class="ac" fill="none" stroke-width="1.5"/><text x="228" y="44" class="t ac" text-anchor="start">Cofactor</text><path d="M172,56 L88,106" class="ac" fill="none" stroke-width="1.5" marker-end="url(#b11u03-as-m3)"/><path d="M215,150 L295,150" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u03-as-m3)"/><text x="255" y="138" class="t sm" text-anchor="middle">binds</text><g transform="translate(340,100)"><path d="M0,22 Q0,0 24,0 L40,0 L60,28 L80,0 L96,0 Q120,0 120,22 L120,68 Q120,90 96,90 L24,90 Q0,90 0,68 Z" class="soft" stroke="currentColor" stroke-width="1.5"/></g><ellipse cx="400" cy="116" rx="9" ry="7" class="ac" fill="none" stroke-width="1.5"/><g transform="translate(340,56)"><path d="M40,0 L60,28 L80,0 L80,-14 L40,-14 Z" class="mu" fill="none" stroke-width="1.5"/></g><text x="400" y="210" class="t" text-anchor="middle">Holoenzyme</text><text x="400" y="228" class="t sm" text-anchor="middle">(protein plus cofactor, active)</text><path d="M409,118 L480,150" class="mu" fill="none" stroke-width="1"/><text x="484" y="154" class="t sm ac" text-anchor="start">Cofactor</text>
+</svg>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -12.6 537.6 235.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Zwitterion of an amino acid. The \ce{-NH3+} group is the acidic site (proton donor); the \ce{-COO-} group is the basic site (proton acceptor).">
+<title>Zwitterion of an amino acid. The \ce{-NH3+} group is the acidic site (proton donor); the \ce{-COO-} group is the basic site (proton acceptor).</title>
+<desc>Condensed formula of an amino acid zwitterion, H3N+ and CH(R) and COO-, with the + on nitrogen labelled the acidic site and the - on oxygen labelled the basic site</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<text x="200" y="111" class="t" text-anchor="end">H₃N</text>
+<text x="202" y="100" class="t ac">+</text>
+<line x1="214" y1="106" x2="246" y2="106" stroke="currentColor" stroke-width="1.5"/>
+<text x="258" y="111" class="t" text-anchor="middle">C</text>
+<line x1="258" y1="94" x2="258" y2="70" stroke="currentColor" stroke-width="1.5"/>
+<text x="258" y="62" class="t" text-anchor="middle">R</text>
+<line x1="258" y1="116" x2="258" y2="140" stroke="currentColor" stroke-width="1.5"/>
+<text x="258" y="156" class="t" text-anchor="middle">H</text>
+<line x1="270" y1="106" x2="302" y2="106" stroke="currentColor" stroke-width="1.5"/>
+<text x="314" y="111" class="t" text-anchor="middle">C</text>
+<line x1="319" y1="96" x2="337" y2="72" stroke="currentColor" stroke-width="1.5"/>
+<line x1="325" y1="100" x2="343" y2="76" stroke="currentColor" stroke-width="1.5"/>
+<text x="346" y="68" class="t" text-anchor="middle">O</text>
+<line x1="321" y1="115" x2="340" y2="138" stroke="currentColor" stroke-width="1.5"/>
+<text x="346" y="154" class="t" text-anchor="middle">O</text>
+<text x="355" y="144" class="t ac">−</text>
+<line x1="188" y1="118" x2="188" y2="168" class="mu" stroke-width="1"/>
+<text x="188" y="184" class="t ac" text-anchor="middle">acidic site: –NH₃⁺</text>
+<text x="188" y="200" class="t sm mu" text-anchor="middle">can donate H⁺</text>
+<line x1="352" y1="160" x2="352" y2="168" class="mu" stroke-width="1"/>
+<text x="352" y="184" class="t ac" text-anchor="middle">basic site: –COO⁻</text>
+<text x="352" y="200" class="t sm mu" text-anchor="middle">can accept H⁺</text>
+
+</svg>

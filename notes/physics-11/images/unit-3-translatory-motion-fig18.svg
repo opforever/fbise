@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 3.5: Height H and range R of a projectile launched at angle \theta from level ground.">
+<title>Figure 3.5: Height H and range R of a projectile launched at angle \theta from level ground.</title>
+<desc>Parabolic path from left to right over level ground, with the launch velocity at angle theta, a dashed line to the top labelled H and a horizontal arrow labelled R</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u03-l5-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="p11u03-l5-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><line x1="30" y1="200" x2="490" y2="200" stroke="currentColor" stroke-width="1"/><path d="M60 200 Q260 -120 460 200" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="60" y1="200" x2="92" y2="149" class="ac" stroke-width="1.5" marker-end="url(#p11u03-l5-a)"/><line x1="260" y1="40" x2="260" y2="200" class="mu" stroke-width="1" stroke-dasharray="3 3"/><line x1="260" y1="46" x2="260" y2="196" stroke="currentColor" stroke-width="1" marker-start="url(#p11u03-l5-b)" marker-end="url(#p11u03-l5-b)"/><line x1="60" y1="200" x2="60" y2="222" class="mu" stroke-width="1" stroke-dasharray="3 3"/><line x1="460" y1="200" x2="460" y2="222" class="mu" stroke-width="1" stroke-dasharray="3 3"/><line x1="62" y1="222" x2="458" y2="222" stroke="currentColor" stroke-width="1" marker-start="url(#p11u03-l5-b)" marker-end="url(#p11u03-l5-b)"/><circle cx="260" cy="40" r="3" class="ink"/><text x="56" y="146" class="t ac" font-style="italic">v<tspan dy="3" font-size="11">i</tspan></text><text x="92" y="190" class="t" font-style="italic">θ</text><text x="268" y="124" class="t" font-style="italic">H</text><text x="250" y="240" class="t" font-style="italic">R</text>
+</svg>

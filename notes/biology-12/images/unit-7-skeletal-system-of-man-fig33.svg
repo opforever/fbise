@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -16.56 627.2 309.12" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.3: Structure of cartilage">
+<title>Figure 7.3: Structure of cartilage</title>
+<desc>Cartilage drawn with perichondrium at the top and bottom, a matrix with elastic fibres, and chondrocytes in lacunae.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="150" y="94" width="260" height="150" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="150" y="84" width="260" height="10" class="muf" stroke="currentColor" stroke-width="1"/><rect x="150" y="244" width="260" height="10" class="muf" stroke="currentColor" stroke-width="1"/><ellipse cx="190" cy="124" rx="12" ry="9" fill="none" class="mu" stroke-width="1"/><circle cx="190" cy="124" r="4" class="ink"/><ellipse cx="240" cy="124" rx="12" ry="9" fill="none" class="mu" stroke-width="1"/><circle cx="240" cy="124" r="4" class="ink"/><ellipse cx="290" cy="124" rx="12" ry="9" fill="none" class="mu" stroke-width="1"/><circle cx="290" cy="124" r="4" class="ink"/><ellipse cx="340" cy="124" rx="12" ry="9" fill="none" class="mu" stroke-width="1"/><circle cx="340" cy="124" r="4" class="ink"/><ellipse cx="215" cy="168" rx="12" ry="9" fill="none" class="mu" stroke-width="1"/><circle cx="215" cy="168" r="4" class="ink"/><ellipse cx="265" cy="168" rx="12" ry="9" fill="none" class="mu" stroke-width="1"/><circle cx="265" cy="168" r="4" class="ink"/><ellipse cx="315" cy="168" rx="12" ry="9" fill="none" class="mu" stroke-width="1"/><circle cx="315" cy="168" r="4" class="ink"/><ellipse cx="365" cy="168" rx="12" ry="9" fill="none" class="mu" stroke-width="1"/><circle cx="365" cy="168" r="4" class="ink"/><ellipse cx="190" cy="212" rx="12" ry="9" fill="none" class="mu" stroke-width="1"/><circle cx="190" cy="212" r="4" class="ink"/><ellipse cx="240" cy="212" rx="12" ry="9" fill="none" class="mu" stroke-width="1"/><circle cx="240" cy="212" r="4" class="ink"/><ellipse cx="290" cy="212" rx="12" ry="9" fill="none" class="mu" stroke-width="1"/><circle cx="290" cy="212" r="4" class="ink"/><ellipse cx="340" cy="212" rx="12" ry="9" fill="none" class="mu" stroke-width="1"/><circle cx="340" cy="212" r="4" class="ink"/><path d="M158 216 L210 216 L218 210 L226 222 L234 216 L262 216 L270 210 L278 222 L286 216 L402 216" fill="none" class="mu" stroke-width="1"/><path d="M158 150 Q175 146 186 154 M300 190 Q320 184 332 194" fill="none" class="mu" stroke-width="1"/><line x1="122" y1="89" x2="162" y2="89" class="mu" stroke-width="1"/><text x="20" y="93" class="t" text-anchor="start">Perichondrium</text><line x1="122" y1="162" x2="170" y2="162" class="mu" stroke-width="1"/><text x="20" y="166" class="t" text-anchor="start">Matrix</text><line x1="122" y1="216" x2="206" y2="216" class="mu" stroke-width="1"/><text x="20" y="220" class="t" text-anchor="start">Elastic fibres</text><line x1="384" y1="168" x2="378" y2="168" class="mu" stroke-width="1"/><text x="420" y="172" class="t" text-anchor="start">Chondrocyte in lacuna</text>
+</svg>

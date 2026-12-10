@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -13.8 627.2 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The electromagnetic spectrum (after Fig 18.1). NMR uses radio waves, IR spectroscopy uses infrared, and UV-visible spectroscopy uses ultraviolet and visible light.">
+<title>The electromagnetic spectrum (after Fig 18.1). NMR uses radio waves, IR spectroscopy uses infrared, and UV-visible spectroscopy uses ultraviolet and visible light.</title>
+<desc>The electromagnetic spectrum from radio waves to gamma rays, with the regions used by NMR, IR and UV-visible spectroscopy marked</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u18-em-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="30" y="62" width="90" height="36" fill="none" stroke="currentColor" stroke-width="1"/><text x="75" y="84" class="t sm" text-anchor="middle">radio</text><text x="75" y="116" class="t sm" text-anchor="middle">10<tspan baseline-shift="super" font-size="11">3</tspan> m</text><rect x="120" y="62" width="80" height="36" fill="none" stroke="currentColor" stroke-width="1"/><text x="160" y="84" class="t sm" text-anchor="middle">microwave</text><text x="160" y="116" class="t sm" text-anchor="middle">10<tspan baseline-shift="super" font-size="11">−2</tspan> m</text><rect x="200" y="62" width="80" height="36" fill="none" stroke="currentColor" stroke-width="1"/><text x="240" y="84" class="t sm" text-anchor="middle">infrared</text><text x="240" y="116" class="t sm" text-anchor="middle">10<tspan baseline-shift="super" font-size="11">−5</tspan> m</text><rect x="280" y="62" width="40" height="36" fill="none" stroke="currentColor" stroke-width="1"/><text x="300" y="84" class="t sm" text-anchor="middle">visible</text><text x="300" y="134" class="t sm" text-anchor="middle">5×10<tspan baseline-shift="super" font-size="11">−7</tspan> m</text><rect x="320" y="62" width="70" height="36" fill="none" stroke="currentColor" stroke-width="1"/><text x="355" y="84" class="t sm" text-anchor="middle">ultraviolet</text><text x="355" y="116" class="t sm" text-anchor="middle">10<tspan baseline-shift="super" font-size="11">−8</tspan> m</text><rect x="390" y="62" width="70" height="36" fill="none" stroke="currentColor" stroke-width="1"/><text x="425" y="84" class="t sm" text-anchor="middle">X-rays</text><text x="425" y="116" class="t sm" text-anchor="middle">10<tspan baseline-shift="super" font-size="11">−10</tspan> m</text><rect x="460" y="62" width="70" height="36" fill="none" stroke="currentColor" stroke-width="1"/><text x="495" y="84" class="t sm" text-anchor="middle">γ rays</text><text x="495" y="116" class="t sm" text-anchor="middle">10<tspan baseline-shift="super" font-size="11">−12</tspan> m</text><path d="M34,56 L34,48 L116,48 L116,56" fill="none" class="ac" stroke-width="1.5"/><text x="75" y="22" class="t ac" text-anchor="middle">NMR</text><text x="75" y="38" class="t sm mu" text-anchor="middle">nuclear spin flips</text><path d="M204,56 L204,48 L276,48 L276,56" fill="none" class="ac" stroke-width="1.5"/><text x="240" y="22" class="t ac" text-anchor="middle">IR</text><text x="240" y="38" class="t sm mu" text-anchor="middle">bonds vibrate</text><path d="M284,56 L284,48 L386,48 L386,56" fill="none" class="ac" stroke-width="1.5"/><text x="335" y="22" class="t ac" text-anchor="middle">UV-visible</text><text x="335" y="38" class="t sm mu" text-anchor="middle">electrons jump</text><line x1="520" y1="152" x2="40" y2="152" stroke="currentColor" stroke-width="1" marker-end="url(#u18-em-arr)"/><text x="280" y="168" class="t sm" text-anchor="middle">wavelength increases</text><line x1="40" y1="188" x2="520" y2="188" stroke="currentColor" stroke-width="1" marker-end="url(#u18-em-arr)"/><text x="280" y="205" class="t sm" text-anchor="middle">frequency and energy of the photons increase</text><text x="30" y="222" class="t sm mu">typical wavelength shown under each region (Fig 18.1)</text>
+</svg>

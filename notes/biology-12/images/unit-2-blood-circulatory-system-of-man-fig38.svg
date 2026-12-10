@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12 582.4 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 2.4: Cardiac cycle">
+<title>Figure 2.4: Cardiac cycle</title>
+<desc>Timeline of one cardiac cycle of 0.8 seconds, showing atrial systole 0.1 s, ventricular systole 0.3 s and the diastole that makes up the remainder.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="110" y="54" width="45.0" height="26" class="acf" stroke="currentColor" stroke-width="1.5"/><rect x="155.0" y="54" width="315.0" height="26" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="110" y="114" width="45.0" height="26" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="155.0" y="114" width="135.0" height="26" class="acf" stroke="currentColor" stroke-width="1.5"/><rect x="290.0" y="114" width="180.0" height="26" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="312" y="71" class="t" text-anchor="middle">diastole</text><text x="132" y="46" class="t sm" text-anchor="middle">systole 0.1 s</text><text x="222" y="132" class="t" text-anchor="middle">systole 0.3 s</text><text x="380" y="132" class="t" text-anchor="middle">diastole 0.4 s</text><text x="98" y="71" class="t" text-anchor="end">Atria</text><text x="98" y="131" class="t" text-anchor="end">Ventricles</text><line x1="110" y1="168" x2="470.0" y2="168" class="mu" stroke="currentColor" stroke-width="1"/><line x1="110" y1="164" x2="110" y2="172" class="mu" stroke="currentColor" stroke-width="1"/><text x="110" y="188" class="t sm" text-anchor="middle">0 s</text><line x1="155.0" y1="164" x2="155.0" y2="172" class="mu" stroke="currentColor" stroke-width="1"/><text x="155.0" y="188" class="t sm" text-anchor="middle">0.1 s</text><line x1="290.0" y1="164" x2="290.0" y2="172" class="mu" stroke="currentColor" stroke-width="1"/><text x="290.0" y="188" class="t sm" text-anchor="middle">0.4 s</text><line x1="470.0" y1="164" x2="470.0" y2="172" class="mu" stroke="currentColor" stroke-width="1"/><text x="470.0" y="188" class="t sm" text-anchor="middle">0.8 s</text>
+</svg>

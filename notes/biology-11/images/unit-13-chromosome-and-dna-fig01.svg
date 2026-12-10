@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -14.88 582.4 277.76" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Structure of a typical chromosome. The centromere (accent) joins the two chromatids and divides each into a short arm and a long arm.">
+<title>Structure of a typical chromosome. The centromere (accent) joins the two chromatids and divides each into a short arm and a long arm.</title>
+<desc>A chromosome of two chromatids joined at a centromere (primary constriction). The short arm is above and the long arm below. The long arm shows a secondary constriction (nucleolar organizer) ending in a satellite. Telomeres cap the ends of the arms.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="220" y="34" width="28" height="78" rx="12" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="220" y="118" width="28" height="64" rx="12" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="229" y="181" width="10" height="10" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="223" y="190" width="22" height="28" rx="10" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="229" y="111" width="10" height="8" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="252" y="34" width="28" height="78" rx="12" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="252" y="118" width="28" height="64" rx="12" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="261" y="181" width="10" height="10" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="255" y="190" width="22" height="28" rx="10" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="261" y="111" width="10" height="8" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="250" cy="115" rx="29" ry="7" class="acf"/><line x1="192" y1="40" x2="226" y2="36" class="mu" stroke-width="1"/><text x="186" y="44" class="t" text-anchor="end">telomere</text><line x1="192" y1="72" x2="220" y2="76" class="mu" stroke-width="1"/><text x="186" y="76" class="t" text-anchor="end">short arm</text><line x1="192" y1="114" x2="226" y2="115" class="mu" stroke-width="1"/><text x="186" y="118" class="t" text-anchor="end">centromere</text><line x1="192" y1="150" x2="220" y2="154" class="mu" stroke-width="1"/><text x="186" y="154" class="t" text-anchor="end">long arm</text><line x1="310" y1="70" x2="280" y2="74" class="mu" stroke-width="1"/><text x="316" y="74" class="t">chromatid</text><line x1="310" y1="114" x2="280" y2="115" class="mu" stroke-width="1"/><text x="316" y="118" class="t">primary constriction</text><line x1="310" y1="160" x2="272" y2="186" class="mu" stroke-width="1"/><text x="316" y="164" class="t">secondary constriction</text><text x="316" y="180" class="t">(nucleolar organizer)</text><line x1="310" y1="208" x2="276" y2="204" class="mu" stroke-width="1"/><text x="316" y="212" class="t">satellite</text><line x1="192" y1="226" x2="232" y2="218" class="mu" stroke-width="1"/><text x="186" y="230" class="t" text-anchor="end">telomere</text>
+</svg>

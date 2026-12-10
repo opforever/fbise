@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -14.16 627.2 264.32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The fate of the blastopore. Protostomes: the blastopore (accent) becomes the mouth. Deuterostomes: the blastopore becomes the anus and the mouth forms later.">
+<title>The fate of the blastopore. Protostomes: the blastopore (accent) becomes the mouth. Deuterostomes: the blastopore becomes the anus and the mouth forms later.</title>
+<desc>A blastula, a gastrula with an opening called the blastopore, then two branches. In protostomes the blastopore becomes the mouth and the anus forms later. In deuterostomes the blastopore becomes the anus and the mouth forms later.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u10-pd-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><path d="M26,120 a30,30 0 1,0 60,0 a30,30 0 1,0 -60,0 M36,120 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0 Z" fill-rule="evenodd" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="56" y="124" class="t sm" text-anchor="middle"></text><text x="56" y="172" class="t sm" text-anchor="middle">Blastula</text><text x="56" y="185" class="t sm mu" text-anchor="middle">(ball of cells)</text><path d="M92,120 L122,120" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u10-pd-a)"/><path d="M140,138 A30,30 0 1 1 188,138 L176,138 A16,18 0 1 0 152,138 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="164" y1="138" x2="164" y2="160" class="mu" stroke-width="1"/><text x="164" y="172" class="t sm ac" text-anchor="middle">Blastopore</text><text x="164" y="208" class="t sm" text-anchor="middle">Gastrula</text><text x="164" y="221" class="t sm mu" text-anchor="middle">(cells move inward)</text><path d="M208,114 L268,58" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u10-pd-a)"/><path d="M208,126 L268,182" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u10-pd-a)"/><rect x="330" y="40" width="180" height="36" rx="18" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="420" y="62" class="t sm mu" text-anchor="middle">gut</text><text x="324" y="62" class="t sm ac" text-anchor="end">Mouth</text><text x="516" y="62" class="t sm" text-anchor="start">Anus</text><text x="420" y="30" class="t" text-anchor="middle">Protostomes</text><text x="420" y="96" class="t sm mu" text-anchor="middle">blastopore becomes the mouth; anus forms later</text><rect x="330" y="164" width="180" height="36" rx="18" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="420" y="186" class="t sm mu" text-anchor="middle">gut</text><text x="324" y="186" class="t sm ac" text-anchor="end">Anus</text><text x="516" y="186" class="t sm" text-anchor="start">Mouth</text><text x="420" y="154" class="t" text-anchor="middle">Deuterostomes</text><text x="420" y="220" class="t sm mu" text-anchor="middle">blastopore becomes the anus; mouth forms later</text>
+</svg>

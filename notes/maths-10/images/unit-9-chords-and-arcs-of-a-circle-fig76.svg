@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -17.1 537.6 319.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The building is a ring. The outer diameter is the height 138 m and the empty core has diameter 59 m. The arc (accent) touching the ground makes 54^\circ at the centre.">
+<title>The building is a ring. The outer diameter is the height 138 m and the empty core has diameter 59 m. The arc (accent) touching the ground makes 54^\circ at the centre.</title>
+<desc>Ring-shaped building seen from the front: outer circle of diameter 138 metres, inner empty circle of diameter 59 metres, and an arc of 54 degrees at the bottom.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M130,148 A110,110 0 1 0 350,148 A110,110 0 1 0 130,148 Z M193,148 A47,47 0 1 0 287,148 A47,47 0 1 0 193,148 Z" class="soft" fill-rule="evenodd"/><circle cx="240" cy="148" r="110" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="240" cy="148" r="47" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="240" cy="148" r="3" class="ink"/><path d="M240,258 A110,110 0 0 0 329,212.7" fill="none" class="ac" stroke-width="2.5"/><line x1="240" y1="148" x2="240" y2="258" stroke="currentColor" stroke-width="1.5"/><line x1="240" y1="148" x2="329" y2="212.7" stroke="currentColor" stroke-width="1.5"/><path d="M240,174 A26,26 0 0 0 261,163.3" fill="none" class="mu" stroke-width="1"/><text x="262" y="224" class="t sm" text-anchor="start">54°</text><line x1="193" y1="148" x2="287" y2="148" class="mu" stroke-width="1"/><text x="283" y="142" class="t sm mu" text-anchor="end">59 m</text><text x="240" y="30" class="t sm mu" text-anchor="middle">138 m</text>
+</svg>

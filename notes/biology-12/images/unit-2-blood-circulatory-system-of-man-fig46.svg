@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -11.1 582.4 207.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 2.18: Angioplasty of a coronary artery">
+<title>Figure 2.18: Angioplasty of a coronary artery</title>
+<desc>Three stages of angioplasty: a catheter reaches the plaque, a balloon is inflated to widen the artery, and a stent keeps the artery open.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="40" y="76" class="t">1</text><rect x="40" y="84" width="120" height="36" rx="10" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="100" cy="102" rx="24" ry="14" class="muf" stroke="currentColor" stroke-width="1"/><line x1="16" y1="102" x2="74" y2="102" class="ink" stroke="currentColor" stroke-width="1.5"/><rect x="74" y="97" width="10" height="10" class="soft" stroke="currentColor" stroke-width="1"/><text x="100" y="150" class="t sm" text-anchor="middle">Catheter reaches</text><text x="100" y="166" class="t sm" text-anchor="middle">the plaque</text><text x="200" y="76" class="t">2</text><rect x="200" y="84" width="120" height="36" rx="10" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="260" cy="102" rx="24" ry="14" class="muf" stroke="currentColor" stroke-width="1"/><ellipse cx="260" cy="102" rx="26" ry="19" class="acf" stroke="currentColor" stroke-width="1.5"/><line x1="176" y1="102" x2="234" y2="102" class="ink" stroke="currentColor" stroke-width="1.5"/><text x="260" y="150" class="t sm" text-anchor="middle">Balloon widens</text><text x="260" y="166" class="t sm" text-anchor="middle">the artery</text><text x="360" y="76" class="t">3</text><rect x="360" y="84" width="120" height="36" rx="10" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="380" y="90" width="80" height="24" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="394" y1="90" x2="394" y2="114" class="mu" stroke="currentColor" stroke-width="1"/><line x1="412" y1="90" x2="412" y2="114" class="mu" stroke="currentColor" stroke-width="1"/><line x1="430" y1="90" x2="430" y2="114" class="mu" stroke="currentColor" stroke-width="1"/><line x1="448" y1="90" x2="448" y2="114" class="mu" stroke="currentColor" stroke-width="1"/><text x="420" y="150" class="t sm" text-anchor="middle">Stent keeps</text><text x="420" y="166" class="t sm" text-anchor="middle">the artery open</text>
+</svg>

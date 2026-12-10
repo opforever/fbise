@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -24.84 604.8 463.68" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ocean acidification, from dissolved carbon dioxide to weaker shells and skeletons.">
+<title>Ocean acidification, from dissolved carbon dioxide to weaker shells and skeletons.</title>
+<desc>Six boxes in a vertical chain: CO2 dissolves, forms carbonic acid, splits into ions, pH falls, carbonate ions decrease, and shells form poorly.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u13-long-q2-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs><rect x="110" y="20" width="320" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270.0" y="46.5" text-anchor="middle" class="t">CO₂ from the atmosphere dissolves in seawater</text><line x1="270.0" y1="64" x2="270.0" y2="86" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u13-long-q2-arr)"/><rect x="110" y="86" width="320" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270.0" y="112.5" text-anchor="middle" class="t">CO₂ + H₂O → H₂CO₃ (carbonic acid)</text><line x1="270.0" y1="130" x2="270.0" y2="152" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u13-long-q2-arr)"/><rect x="110" y="152" width="320" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270.0" y="178.5" text-anchor="middle" class="t">H₂CO₃ breaks down to HCO₃⁻ and H⁺</text><line x1="270.0" y1="196" x2="270.0" y2="218" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u13-long-q2-arr)"/><rect x="110" y="218" width="320" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="2.5" class="ac"/><text x="270.0" y="244.5" text-anchor="middle" class="t">More H⁺ ions: pH falls (more acidic)</text><line x1="270.0" y1="262" x2="270.0" y2="284" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u13-long-q2-arr)"/><rect x="110" y="284" width="320" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270.0" y="310.5" text-anchor="middle" class="t">Fewer CO₃²⁻ ions are available</text><line x1="270.0" y1="328" x2="270.0" y2="350" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u13-long-q2-arr)"/><rect x="110" y="350" width="320" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="270.0" y="376.5" text-anchor="middle" class="t">Calcifying organisms build weaker shells</text>
+</svg>

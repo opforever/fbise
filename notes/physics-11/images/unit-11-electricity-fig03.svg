@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -13.8 604.8 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.2 (a): A charge q experiences a force in an electric field. Field lines run from the positive plate to the negative plate.">
+<title>Figure 11.2 (a): A charge q experiences a force in an electric field. Field lines run from the positive plate to the negative plate.</title>
+<desc>Two parallel vertical plates, positive on the left and negative on the right, joined by horizontal field lines pointing right. A positive charge q at point A carries a force arrow F pointing right. Point B is marked on the right plate.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u11-f112a-mu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker><marker id="p11u11-f112a-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="70" y1="30" x2="70" y2="190" stroke="currentColor" stroke-width="2.5"/><line x1="470" y1="30" x2="470" y2="190" stroke="currentColor" stroke-width="2.5"/><text x="56" y="54" class="t sm" text-anchor="middle">+</text><text x="486" y="54" class="t sm" text-anchor="middle">−</text><line x1="78" y1="50" x2="462" y2="50" class="mu" stroke-width="1" marker-end="url(#p11u11-f112a-mu)"/><text x="56" y="84" class="t sm" text-anchor="middle">+</text><text x="486" y="84" class="t sm" text-anchor="middle">−</text><line x1="78" y1="80" x2="462" y2="80" class="mu" stroke-width="1" marker-end="url(#p11u11-f112a-mu)"/><text x="56" y="114" class="t sm" text-anchor="middle">+</text><text x="486" y="114" class="t sm" text-anchor="middle">−</text><text x="56" y="144" class="t sm" text-anchor="middle">+</text><text x="486" y="144" class="t sm" text-anchor="middle">−</text><line x1="78" y1="140" x2="462" y2="140" class="mu" stroke-width="1" marker-end="url(#p11u11-f112a-mu)"/><text x="56" y="174" class="t sm" text-anchor="middle">+</text><text x="486" y="174" class="t sm" text-anchor="middle">−</text><line x1="78" y1="170" x2="462" y2="170" class="mu" stroke-width="1" marker-end="url(#p11u11-f112a-mu)"/><line x1="78" y1="110" x2="128" y2="110" class="mu" stroke-width="1" marker-end="url(#p11u11-f112a-mu)"/><circle cx="150" cy="110" r="9" class="acf"/><line x1="163" y1="110" x2="225" y2="110" class="ac" stroke-width="1.5" marker-end="url(#p11u11-f112a-ac)"/><text x="194" y="100" class="t ac" text-anchor="middle">F</text><line x1="240" y1="110" x2="462" y2="110" class="mu" stroke-width="1" marker-end="url(#p11u11-f112a-mu)"/><text x="150" y="92" class="t" text-anchor="middle">+q</text><text x="150" y="134" class="t" text-anchor="middle">A</text><circle cx="470" cy="110" r="3.5" class="ink"/><text x="452" y="100" class="t" text-anchor="middle">B</text><text x="270" y="40" class="t mu" text-anchor="middle">E</text><text x="270" y="214" class="t mu" text-anchor="middle">field lines run from the + plate to the − plate</text>
+</svg>

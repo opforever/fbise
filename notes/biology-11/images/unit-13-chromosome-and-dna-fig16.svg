@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -11.04 604.8 206.08" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 13.13: Structure of the eukaryotic promoter region with the GC-rich box (−90), the CAAT box (−80) and the TATA box (−25), counted back from the start point +1.">
+<title>Figure 13.13: Structure of the eukaryotic promoter region with the GC-rich box (−90), the CAAT box (−80) and the TATA box (−25), counted back from the start point +1.</title>
+<desc>Two DNA strands drawn as bars with three labelled boxes: the GC-rich box GGGCGG at minus 90, the CAAT box CAAT at minus 80 and the TATA box TATAAA at minus 25, then the start point at plus 1.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u13-pe" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="60" y="66" width="440" height="22" class="soft"/><rect x="60" y="92" width="440" height="22" class="soft"/><text x="52" y="82" class="t sm" text-anchor="end">5′</text><text x="52" y="108" class="t sm" text-anchor="end">3′</text><text x="508" y="82" class="t sm">3′</text><text x="508" y="108" class="t sm">5′</text><rect x="76" y="66" width="70" height="22" fill="none" class="ac" stroke-width="1.5"/><rect x="76" y="92" width="70" height="22" fill="none" class="ac" stroke-width="1.5"/><text x="111" y="82" class="t" text-anchor="middle">GGGCGG</text><text x="111" y="108" class="t" text-anchor="middle">CCCGCC</text><text x="111" y="56" class="t" text-anchor="middle">GC-rich box</text><text x="111" y="134" class="t" text-anchor="middle">−90</text><rect x="190" y="66" width="48" height="22" fill="none" class="ac" stroke-width="1.5"/><rect x="190" y="92" width="48" height="22" fill="none" class="ac" stroke-width="1.5"/><text x="214" y="82" class="t" text-anchor="middle">CAAT</text><text x="214" y="108" class="t" text-anchor="middle">GTTA</text><text x="214" y="56" class="t" text-anchor="middle">CAAT box</text><text x="214" y="134" class="t" text-anchor="middle">−80</text><rect x="320" y="66" width="70" height="22" fill="none" class="ac" stroke-width="1.5"/><rect x="320" y="92" width="70" height="22" fill="none" class="ac" stroke-width="1.5"/><text x="355" y="82" class="t" text-anchor="middle">TATAAA</text><text x="355" y="108" class="t" text-anchor="middle">ATATTT</text><text x="355" y="56" class="t" text-anchor="middle">TATA box</text><text x="355" y="134" class="t" text-anchor="middle">−25</text><rect x="420" y="66" width="22" height="22" fill="none" class="ac" stroke-width="1.5"/><rect x="420" y="92" width="22" height="22" fill="none" class="ac" stroke-width="1.5"/><text x="431" y="82" class="t" text-anchor="middle">A</text><text x="431" y="108" class="t" text-anchor="middle">T</text><text x="431" y="56" class="t" text-anchor="middle">start point</text><text x="431" y="134" class="t" text-anchor="middle">+1</text><line x1="425" y1="158" x2="500" y2="158" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u13-pe)"/><text x="462" y="174" class="t sm" text-anchor="middle">RNA</text>
+</svg>

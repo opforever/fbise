@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.2 582.4 246.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.1(a): Amoeba proteus . The pseudopodium is used for movement and feeding; the contractile vacuole removes excess water.">
+<title>Figure 7.1(a): Amoeba proteus . The pseudopodium is used for movement and feeding; the contractile vacuole removes excess water.</title>
+<desc>Labelled drawing of Amoeba proteus with an irregular outline: pseudopodium, two food vacuoles, nucleus and contractile vacuole.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u07-amoeba-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><g transform="translate(120,0)"><path d="M70,130 C60,100 85,80 110,85 C120,60 150,55 165,70 C180,45 215,25 245,40 C262,50 255,70 238,75 C225,85 215,95 225,105 C245,115 260,130 245,150 C230,175 190,185 160,180 C130,195 90,190 80,165 C70,155 68,142 70,130 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="125" cy="125" rx="15" ry="11" class="ink"/><circle cx="165" cy="95" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="165" cy="95" r="3" class="muf"/><circle cx="200" cy="150" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="200" cy="150" r="3" class="muf"/><circle cx="105" cy="160" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/></g><text x="170" y="129" class="t" text-anchor="end">Nucleus</text><line x1="174" y1="125" x2="236" y2="125" class="mu" stroke-width="1"/><text x="170" y="165" class="t" text-anchor="end">Contractile vacuole</text><line x1="174" y1="160" x2="213" y2="160" class="mu" stroke-width="1"/><text x="410" y="45" class="t ac" text-anchor="start">Pseudopodium</text><line x1="406" y1="42" x2="372" y2="42" class="ac" stroke-width="1"/><text x="410" y="100" class="t" text-anchor="start">Food vacuole</text><line x1="406" y1="97" x2="296" y2="95" class="mu" stroke-width="1"/><text x="410" y="157" class="t" text-anchor="start">Food vacuole</text><line x1="406" y1="154" x2="330" y2="150" class="mu" stroke-width="1"/>
+</svg>

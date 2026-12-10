@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -17.4 604.8 324.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The role of monocytes in the third line of defence: the chain monocyte, macrophage, interleukin-1, T cell, interleukin-2, B cell.">
+<title>The role of monocytes in the third line of defence: the chain monocyte, macrophage, interleukin-1, T cell, interleukin-2, B cell.</title>
+<desc>Flow chart in two rows: monocyte becomes macrophage or dendritic cell, phagocytoses and displays antigens, macrophage secretes interleukin-1, T cells secrete interleukin-2, B cells are activated, with a side branch from interleukin-1 to fever</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u09-mono-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="15" y="14" width="150" height="62" rx="8" fill="none" class="" stroke="currentColor" stroke-width="1.5"/><text x="90.0" y="41.5" class="t" text-anchor="middle">Monocyte in the blood</text><text x="90.0" y="57.5" class="t sm mu" text-anchor="middle">1 to 3 days</text><rect x="195" y="14" width="150" height="62" rx="8" fill="none" class="" stroke="currentColor" stroke-width="1.5"/><text x="270.0" y="33.5" class="t" text-anchor="middle">Tissue macrophage or</text><text x="270.0" y="49.5" class="t" text-anchor="middle">dendritic cell</text><text x="270.0" y="65.5" class="t sm mu" text-anchor="middle">swells in the tissue</text><rect x="375" y="14" width="150" height="62" rx="8" fill="none" class="" stroke="currentColor" stroke-width="1.5"/><text x="450.0" y="33.5" class="t" text-anchor="middle">Phagocytosis: digests</text><text x="450.0" y="49.5" class="t" text-anchor="middle">the microbe and</text><text x="450.0" y="65.5" class="t" text-anchor="middle">displays its antigens</text><line x1="165" y1="45" x2="193" y2="45" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-mono-k)"/><line x1="345" y1="45" x2="373" y2="45" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-mono-k)"/><line x1="450" y1="76" x2="450" y2="124" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-mono-k)"/><rect x="375" y="124" width="150" height="62" rx="8" fill="none" class="" stroke="currentColor" stroke-width="1.5"/><text x="450.0" y="151.5" class="t" text-anchor="middle">Macrophage secretes</text><text x="450.0" y="167.5" class="t" text-anchor="middle">interleukin-1</text><rect x="195" y="124" width="150" height="62" rx="8" fill="none" class="" stroke="currentColor" stroke-width="1.5"/><text x="270.0" y="143.5" class="t" text-anchor="middle">T cells activated;</text><text x="270.0" y="159.5" class="t" text-anchor="middle">they secrete</text><text x="270.0" y="175.5" class="t" text-anchor="middle">interleukin-2</text><rect x="15" y="124" width="150" height="62" rx="8" fill="none" class="ac" stroke="currentColor" stroke-width="1.5"/><text x="90.0" y="151.5" class="t" text-anchor="middle">B cells activated</text><text x="90.0" y="167.5" class="t sm mu" text-anchor="middle">antibody response</text><line x1="375" y1="155" x2="347" y2="155" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-mono-k)"/><line x1="195" y1="155" x2="167" y2="155" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-mono-k)"/><line x1="450" y1="186" x2="450" y2="224" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u09-mono-k)"/><rect x="375" y="224" width="150" height="50" rx="8" fill="none" class="" stroke="currentColor" stroke-width="1.5"/><text x="450.0" y="245.5" class="t" text-anchor="middle">Interleukin-1 also</text><text x="450.0" y="261.5" class="t" text-anchor="middle">causes fever</text>
+</svg>

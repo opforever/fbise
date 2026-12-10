@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -11.4 604.8 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 12.7 (part 1): Inheritance of human skin colour, P and F _1 generations.">
+<title>Figure 12.7 (part 1): Inheritance of human skin colour, P and F _1 generations.</title>
+<desc>P generation aabbcc very light crossed with AABBCC very dark gives F1 AaBbCc, a mulatto of intermediate skin colour; the F1 individuals produce an F2 with seven shades.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u12-skin-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="12" y="24" class="t">P generation</text><text x="200" y="24" class="t" text-anchor="middle">aabbcc</text><text x="200" y="42" class="t sm" text-anchor="middle">very light</text><text x="300" y="28" class="t" text-anchor="middle">×</text><text x="400" y="24" class="t" text-anchor="middle">AABBCC</text><text x="400" y="42" class="t sm" text-anchor="middle">very dark</text><line x1="300" y1="54" x2="300" y2="84" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u12-skin-ink)"/><text x="12" y="108" class="t">F₁ generation</text><text x="300" y="108" class="t" text-anchor="middle">AaBbCc  ×  AaBbCc</text><text x="300" y="126" class="t sm" text-anchor="middle">mulatto: intermediate skin colour</text><line x1="300" y1="134" x2="300" y2="160" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u12-skin-ink)"/><text x="12" y="176" class="t">F₂ generation</text><text x="300" y="176" class="t" text-anchor="middle">seven shades of skin colour (graph below)</text>
+</svg>

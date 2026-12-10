@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -18 582.4 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.7: Energy profile with and without a catalyst. The catalysed curve (accent) has a lower peak, so its E_a is smaller. The reactants and products are at the same energy in both curves.">
+<title>Figure 7.7: Energy profile with and without a catalyst. The catalysed curve (accent) has a lower peak, so its E_a is smaller. The reactants and products are at the same energy in both curves.</title>
+<desc>Energy against reaction progress for a reaction with and without a catalyst. The catalysed curve peaks lower, so its activation energy is smaller. Reactant and product levels are the same in both.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<line x1="60" y1="24" x2="60" y2="262" stroke="currentColor" stroke-width="1.5"/><line x1="60" y1="262" x2="500" y2="262" stroke="currentColor" stroke-width="1.5"/><text x="20" y="20" class="t">Energy</text><text x="500" y="284" class="t sm" text-anchor="end">Reaction progress</text><line x1="70" y1="190" x2="150" y2="190" stroke="currentColor" stroke-width="1"/><line x1="400" y1="222" x2="480" y2="222" stroke="currentColor" stroke-width="1"/><text x="70" y="208" class="t sm">Reactants</text><text x="400" y="242" class="t sm">Products</text><path d="M70,190 C150,190 190,60 270,60 C350,60 390,222 470,222" fill="none" class="mu" stroke-width="1.5"/><path d="M70,190 C150,190 190,128 270,128 C350,128 390,222 470,222" fill="none" class="ac" stroke-width="2.5"/><line x1="300" y1="190" x2="300" y2="62" class="mu" stroke-width="1"/><text x="306" y="168" class="t">Ea</text><text x="276" y="44" class="t mu">without catalyst</text><text x="290" y="118" class="t ac">with catalyst</text>
+</svg>

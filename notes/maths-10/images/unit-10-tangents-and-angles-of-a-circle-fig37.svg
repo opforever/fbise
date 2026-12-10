@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15 537.6 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Circle with centre P, tangents AB at B and AC at C, angle BPC equal to 120 degrees, diameter BD, a equal to angle A and b equal to angle PDC.">
+<title>Circle with centre P, tangents AB at B and AC at C, angle BPC equal to 120 degrees, diameter BD, a equal to angle A and b equal to angle PDC.</title>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="246.3" cy="125" r="95" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="246.3" y1="125" x2="164" y2="77.5" stroke="currentColor" stroke-width="1.5"/><line x1="246.3" y1="125" x2="246.3" y2="220" stroke="currentColor" stroke-width="1.5"/><line x1="164" y1="77.5" x2="328.5" y2="172.5" stroke="currentColor" stroke-width="1.5"/><line x1="246.3" y1="220" x2="328.5" y2="172.5" stroke="currentColor" stroke-width="1.5"/><line x1="81.7" y1="220" x2="164" y2="77.5" stroke="currentColor" stroke-width="1.5"/><line x1="81.7" y1="220" x2="398.3" y2="220" stroke="currentColor" stroke-width="1.5"/><polyline points="246.3,211 237.3,211 237.3,220" fill="none" stroke="currentColor" stroke-width="1"/><polyline points="171.8,82 167.3,89.8 159.5,85.3" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="246.3" cy="125" r="3" class="ink"/><text x="246.3" y="118.5" class="t" text-anchor="middle">P</text><text x="72.3" y="227.9" class="t" text-anchor="end">A</text><text x="157.6" y="74.3" class="t" text-anchor="end">B</text><text x="246.3" y="236.5" class="t" text-anchor="middle">C</text><text x="337.9" y="180.4" class="t" text-anchor="start">D</text><path d="M229 115 A20 20 0 0 0 246.3 145" fill="none" stroke="currentColor" stroke-width="1"/><text x="208.2" y="151.5" class="t" text-anchor="middle">120°</text><path d="M98.7 190.6 A34 34 0 0 1 115.7 220" fill="none" stroke="currentColor" stroke-width="1.5" class="t ac"/><text x="121.6" y="201.5" class="t ac" text-anchor="middle">a</text><path d="M309.5 161.5 A22 22 0 0 0 309.5 183.5" fill="none" stroke="currentColor" stroke-width="1.5" class="t ac"/><text x="293.5" y="177" class="t ac" text-anchor="middle">b</text>
+</svg>

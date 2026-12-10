@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15.6 537.6 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 4.18(c): in a gyroscope the angular momentum \vec L turns while its size stays the same. The change \Delta\vec L=\vec\tau\Delta t is in the direction of the torque (horizontal), so the axis moves round the vertical, which is precession.">
+<title>Figure 4.18(c): in a gyroscope the angular momentum \vec L turns while its size stays the same. The change \Delta\vec L=\vec\tau\Delta t is in the direction of the torque (horizontal), so the axis moves round the vertical, which is precession.</title>
+<desc>Angular momentum vector L tilted about a vertical axis with a small horizontal change in angular momentum shown, and the dashed circle traced by its tip</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u04-pp-25-D-q2-iv-gyr-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u04-pp-25-D-q2-iv-gyr-c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="190" y1="200" x2="190" y2="30" class="mu" stroke-width="1" stroke-dasharray="5 4"/><text x="196" y="24" class="t mu" font-style="italic">z</text><line x1="190" y1="200" x2="233.3" y2="66.9" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u04-pp-25-D-q2-iv-gyr-a)"/><line x1="190" y1="200" x2="146.7" y2="66.9" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u04-pp-25-D-q2-iv-gyr-a)"/><text x="239.3" y="70.9" class="t" font-style="italic">L<tspan dy="3" font-size="11">1</tspan></text><text x="122.69999999999999" y="70.9" class="t" font-style="italic">L<tspan dy="3" font-size="11">2</tspan></text><line x1="150.7" y1="60.900000000000006" x2="229.3" y2="60.900000000000006" class="ac" stroke-width="1.5" marker-end="url(#p11u04-pp-25-D-q2-iv-gyr-c)"/><text x="182" y="42.9" class="t ac" font-style="italic">ΔL</text><ellipse cx="190" cy="60.900000000000006" rx="43.3" ry="12" fill="none" class="mu" stroke-width="1" stroke-dasharray="4 3"/><circle cx="190" cy="200" r="3" class="ink"/><line x1="190" y1="200" x2="190" y2="200" stroke="currentColor" stroke-width="1"/><text x="270" y="150" class="t ac">ΔL = τ × Δt</text><text x="270" y="168" class="t mu">(same direction as the torque τ)</text>
+</svg>

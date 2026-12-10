@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -10.5 582.4 196" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 13.3 (b): a person on the train looks into the mirror placed in front. Light must travel from the person to the mirror and back to the eyes.">
+<title>Figure 13.3 (b): a person on the train looks into the mirror placed in front. Light must travel from the person to the mirror and back to the eyes.</title>
+<desc>A train compartment moving at speed c with a person at the left and a mirror at the right, and a light ray going from the person to the mirror</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u13-mirror-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u13-mirror-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="20" y="30" width="480" height="100" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="70" cy="90" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="70" y1="96" x2="70" y2="116" stroke="currentColor" stroke-width="1.5"/><line x1="62" y1="104" x2="78" y2="104" stroke="currentColor" stroke-width="1.5"/><line x1="70" y1="116" x2="64" y2="130" stroke="currentColor" stroke-width="1.5"/><line x1="70" y1="116" x2="76" y2="130" stroke="currentColor" stroke-width="1.5"/><line x1="470" y1="52" x2="470" y2="130" stroke="currentColor" stroke-width="2.5"/><text x="462" y="48" class="t" text-anchor="end">mirror</text><line x1="86" y1="92" x2="462" y2="92" class="ac" stroke-width="1.5" marker-end="url(#p11u13-mirror-b)"/><text x="274" y="84" class="t ac" text-anchor="middle">light, speed <tspan font-style="italic">c</tspan> in the train</text><line x1="190" y1="160" x2="330" y2="160" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u13-mirror-a)"/><text x="260" y="152" class="t" text-anchor="middle">train moving at speed <tspan font-style="italic">c</tspan></text>
+</svg>

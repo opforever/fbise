@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -13.44 604.8 250.88" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 14.4: Webbed foot of an aquatic bird. Lamarck explained the web as the result of the toes and the skin between them being spread again and again during swimming.">
+<title>Figure 14.4: Webbed foot of an aquatic bird. Lamarck explained the web as the result of the toes and the skin between them being spread again and again during swimming.</title>
+<desc>Foot of an aquatic bird with three spread toes joined by a web of skin, labelled web of skin between the toes, toe bones and leg.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M150,60 L60,190 Q105,170 150,205 Q195,170 240,190 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="150" y1="60" x2="60" y2="190" stroke="currentColor" stroke-width="2.5"/><line x1="150" y1="60" x2="150" y2="205" stroke="currentColor" stroke-width="2.5"/><line x1="150" y1="60" x2="240" y2="190" stroke="currentColor" stroke-width="2.5"/><line x1="150" y1="22" x2="150" y2="60" stroke="currentColor" stroke-width="2.5"/><line x1="210" y1="150" x2="300" y2="120" class="mu" stroke-width="1"/><text x="306" y="124" class="t">web of skin between the toes</text><line x1="242" y1="192" x2="300" y2="196" class="mu" stroke-width="1"/><text x="306" y="200" class="t">toe bones, spread out</text><line x1="154" y1="40" x2="300" y2="50" class="mu" stroke-width="1"/><text x="306" y="54" class="t">leg of the aquatic bird</text>
+</svg>

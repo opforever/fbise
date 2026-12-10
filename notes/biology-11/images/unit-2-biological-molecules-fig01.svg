@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -17.76 582.4 331.52" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 2.1: Different types of bonds and interactions found in a protein molecule. A folded polypeptide is held by hydrogen bonds, ionic bonds, disulphide bridges and hydrophobic interactions (all coloured) between side chains and backbone groups.">
+<title>Figure 2.1: Different types of bonds and interactions found in a protein molecule. A folded polypeptide is held by hydrogen bonds, ionic bonds, disulphide bridges and hydrophobic interactions (all coloured) between side chains and backbone groups.</title>
+<desc>A hairpin-shaped polypeptide chain with four labelled contacts between its two strands: a hydrogen bond between C=O and N-H, an ionic bond between NH3+ and COO-, a disulphide bridge between two sulphur atoms, and a hydrophobic cluster of two R groups.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u02-f21-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b11u02-f21-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><polyline points="22.5,58 70,74 117.5,58 165,74 212.5,58 260,74 307.5,58 355,74 402.5,58" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><polyline points="22.5,244 70,228 117.5,244 165,228 212.5,244 260,228 307.5,244 355,228 402.5,244" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M402.5,58 A89,89 0 0 1 402.5,244" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="70" y="18" class="t" text-anchor="middle">Hydrogen</text><text x="70" y="33" class="t" text-anchor="middle">bond</text><line x1="70" y1="74" x2="70" y2="112" stroke="currentColor" stroke-width="1"/><line x1="70" y1="228" x2="70" y2="196" stroke="currentColor" stroke-width="1"/><text x="165" y="18" class="t" text-anchor="middle">Ionic</text><text x="165" y="33" class="t" text-anchor="middle">bond</text><line x1="165" y1="74" x2="165" y2="112" stroke="currentColor" stroke-width="1"/><line x1="165" y1="228" x2="165" y2="196" stroke="currentColor" stroke-width="1"/><text x="260" y="18" class="t" text-anchor="middle">Disulfide</text><text x="260" y="33" class="t" text-anchor="middle">bridge</text><line x1="260" y1="74" x2="260" y2="112" stroke="currentColor" stroke-width="1"/><line x1="260" y1="228" x2="260" y2="196" stroke="currentColor" stroke-width="1"/><text x="355" y="18" class="t" text-anchor="middle">Hydrophobic</text><text x="355" y="33" class="t" text-anchor="middle">interactions</text><line x1="355" y1="74" x2="355" y2="112" stroke="currentColor" stroke-width="1"/><line x1="355" y1="228" x2="355" y2="196" stroke="currentColor" stroke-width="1"/><text x="70" y="128" class="t" text-anchor="middle">C=O</text><text x="70" y="191" class="t" text-anchor="middle">H–N</text><text x="165" y="128" class="t" text-anchor="middle">NH₃⁺</text><text x="165" y="191" class="t" text-anchor="middle">COO⁻</text><text x="260" y="128" class="t" text-anchor="middle">S</text><text x="260" y="191" class="t" text-anchor="middle">S</text><text x="355" y="128" class="t" text-anchor="middle">R</text><text x="355" y="191" class="t" text-anchor="middle">R</text><line x1="70" y1="138" x2="70" y2="170" class="ac" stroke-width="1.5" stroke-dasharray="3 3"/><line x1="165" y1="138" x2="165" y2="170" class="ac" stroke-width="1.5" stroke-dasharray="3 3"/><line x1="260" y1="138" x2="260" y2="170" class="ac" stroke-width="2.5"/><rect x="327" y="106" width="56" height="102" rx="8" class="ac" fill="none" stroke-width="1.5"/><text x="34" y="274" class="t">Polypeptide backbone</text><line x1="48" y1="246" x2="48" y2="258" class="mu" stroke-width="1"/>
+</svg>

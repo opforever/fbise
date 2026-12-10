@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -16.32 582.4 304.64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 15.6: different orbits for artificial satellites. 1: in the plane of the equator; 2: inclined orbit; 3: polar orbit; 4: geostationary orbit.">
+<title>Figure 15.6: different orbits for artificial satellites. 1: in the plane of the equator; 2: inclined orbit; 3: polar orbit; 4: geostationary orbit.</title>
+<desc>The Earth with four orbits: a small equatorial ellipse, an inclined ellipse, a vertical polar ellipse and a large dashed equatorial ellipse</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u15-orb-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="u15-orb-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><circle cx="260.0" cy="150.0" r="52.0" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="260" cy="150" rx="235" ry="45" fill="none" class="mu" stroke-width="1.5" stroke-dasharray="6 4"/><ellipse cx="260" cy="150" rx="110" ry="22" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="260" cy="150" rx="110" ry="22" fill="none" stroke="currentColor" stroke-width="1.5" transform="rotate(-35 260 150)"/><ellipse cx="260" cy="150" rx="22" ry="108" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 3"/><text x="376.0" y="158.0" class="t">1</text><text x="356.1" y="84.9" class="t">2</text><text x="270.0" y="38.0" class="t">3</text><text x="470.0" y="124.0" class="t mu">4</text><line x1="296" y1="188" x2="318" y2="222" class="mu" stroke-width="1"/><text x="324" y="226" class="t sm mu">Earth</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -30.918 582.4 577.136" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The circle of radius 7 in has circumference 44 in, which is 22 arcs of 2 in. One tile is highlighted.">
+<title>The circle of radius 7 in has circumference 44 in, which is 22 arcs of 2 in. One tile is highlighted.</title>
+<desc>A circle of radius 7 inches divided into 22 equal arcs of 2 inches each, one arc highlighted.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="260" cy="257.7" r="214.7" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="459.3" y1="257.7" x2="490" y2="257.7" stroke="currentColor" stroke-width="1"/><line x1="451.3" y1="201.5" x2="480.7" y2="192.9" stroke="currentColor" stroke-width="1"/><line x1="427.7" y1="149.9" x2="453.5" y2="133.3" stroke="currentColor" stroke-width="1"/><line x1="390.5" y1="107" x2="410.6" y2="83.8" stroke="currentColor" stroke-width="1"/><line x1="342.8" y1="76.3" x2="355.5" y2="48.4" stroke="currentColor" stroke-width="1"/><line x1="288.4" y1="60.4" x2="292.7" y2="30" stroke="currentColor" stroke-width="1"/><line x1="231.6" y1="60.4" x2="227.3" y2="30" stroke="currentColor" stroke-width="1"/><line x1="177.2" y1="76.3" x2="164.5" y2="48.4" stroke="currentColor" stroke-width="1"/><line x1="129.5" y1="107" x2="109.4" y2="83.8" stroke="currentColor" stroke-width="1"/><line x1="92.3" y1="149.9" x2="66.5" y2="133.3" stroke="currentColor" stroke-width="1"/><line x1="68.7" y1="201.5" x2="39.3" y2="192.9" stroke="currentColor" stroke-width="1"/><line x1="60.7" y1="257.7" x2="30" y2="257.7" stroke="currentColor" stroke-width="1"/><line x1="68.7" y1="313.8" x2="39.3" y2="322.5" stroke="currentColor" stroke-width="1"/><line x1="92.3" y1="365.4" x2="66.5" y2="382" stroke="currentColor" stroke-width="1"/><line x1="129.5" y1="408.3" x2="109.4" y2="431.5" stroke="currentColor" stroke-width="1"/><line x1="177.2" y1="439" x2="164.5" y2="466.9" stroke="currentColor" stroke-width="1"/><line x1="231.6" y1="455" x2="227.3" y2="485.3" stroke="currentColor" stroke-width="1"/><line x1="288.4" y1="455" x2="292.7" y2="485.3" stroke="currentColor" stroke-width="1"/><line x1="342.8" y1="439" x2="355.5" y2="466.9" stroke="currentColor" stroke-width="1"/><line x1="390.5" y1="408.3" x2="410.6" y2="431.5" stroke="currentColor" stroke-width="1"/><line x1="427.7" y1="365.4" x2="453.5" y2="382" stroke="currentColor" stroke-width="1"/><line x1="451.3" y1="313.8" x2="480.7" y2="322.5" stroke="currentColor" stroke-width="1"/><path d="M260,43 A214.7,214.7 0 0 0 199.5,51.7" fill="none" class="ac" stroke-width="2.5"/><line x1="260" y1="257.7" x2="260" y2="43" class="mu" stroke-width="1"/><text x="260" y="274.2" class="t" text-anchor="middle">O</text><circle cx="260" cy="257.7" r="3" class="ink"/><text x="223.4" y="25.7" class="t sm ac" text-anchor="middle">2 in</text><text x="268" y="154.8" class="t sm mu" text-anchor="start">7 in</text>
+</svg>

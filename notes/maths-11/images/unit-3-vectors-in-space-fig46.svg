@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -12 537.6 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AB is a diameter with centre O , and P is any point on the semicircle. The angle APB (heavy lines) is shown to be a right angle.">
+<title>AB is a diameter with centre O , and P is any point on the semicircle. The angle APB (heavy lines) is shown to be a right angle.</title>
+<desc>Semicircle on diameter AB with centre O and a point P on the arc joined to A and B, with a right angle mark at P.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="m11u03-e32q10" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<path d="M140,150 A100,100 0 0 1 340,150" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="140.0" y1="150.0" x2="340.0" y2="150.0" stroke="currentColor" stroke-width="1.5"/>
+<line x1="140.0" y1="150.0" x2="282.3" y2="59.4" class="ac" stroke-width="2.5"/>
+<line x1="340.0" y1="150.0" x2="282.3" y2="59.4" class="ac" stroke-width="2.5"/>
+<circle cx="240.0" cy="150.0" r="3" class="ink"/>
+<polyline points="273.8,64.7 279.2,73.2 287.6,67.8" fill="none" stroke="currentColor" stroke-width="1"/>
+<text x="130.0" y="168.0" class="t" text-anchor="end">A</text>
+<text x="350.0" y="168.0" class="t" text-anchor="start">B</text>
+<text x="290.3" y="53.4" class="t" text-anchor="start">P</text>
+<text x="240.0" y="170.0" class="t" text-anchor="middle">O</text>
+
+</svg>

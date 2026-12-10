@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.8 582.4 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A saturated solution of \ce{CaF2} : the solid and its ions are in dynamic equilibrium, so the rate of dissolving equals the rate of precipitation.">
+<title>A saturated solution of \ce{CaF2} : the solid and its ions are in dynamic equilibrium, so the rate of dissolving equals the rate of precipitation.</title>
+<desc>A beaker containing a saturated solution with solid calcium fluoride at the bottom and calcium and fluoride ions in the solution. Arrows between the solid and the ions show dissolving and precipitating at equal rates. The equilibrium equation and the Ksp expression are written beside the beaker.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u09-ksp-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><path d="M40,24 L40,200 L220,200 L220,24" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="41" y="64" width="178" height="135" class="soft"/><rect x="80" y="178" width="100" height="21" class="muf"/><text x="130" y="193" class="t sm" text-anchor="middle">CaF₂(s)</text><text x="62" y="96" class="t sm">Ca²⁺</text><text x="148" y="90" class="t sm">F⁻</text><text x="104" y="124" class="t sm">F⁻</text><text x="170" y="136" class="t sm">Ca²⁺</text><text x="60" y="154" class="t sm">F⁻</text><text x="188" y="168" class="t sm">F⁻</text><path d="M110,172 L90,152" fill="none" class="ac" stroke-width="1.5" marker-end="url(#c11u09-ksp-arr)"/><path d="M150,152 L170,172" fill="none" class="ac" stroke-width="1.5" marker-end="url(#c11u09-ksp-arr)"/><text x="130" y="52" class="t" text-anchor="middle">saturated solution</text><text x="282" y="106" class="t ac">CaF₂(s) ⇌ Ca²⁺(aq) + 2F⁻(aq)</text><text x="282" y="134" class="t">rate of dissolving</text><text x="282" y="152" class="t">= rate of precipitation</text><text x="282" y="184" class="t sm mu">Ksp = [Ca²⁺][F⁻]²</text>
+</svg>

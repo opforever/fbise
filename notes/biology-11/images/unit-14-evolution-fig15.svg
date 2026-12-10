@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -16.08 604.8 300.16" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The three stages of the worked example: before the flood, after the flood and the next generation. The numbers are invented to show the pattern.">
+<title>The three stages of the worked example: before the flood, after the flood and the next generation. The numbers are invented to show the pattern.</title>
+<desc>Three rows of ten circles. Generation 1 has three filled circles (swimmers) and seven open ones. After the flood only the three swimmers remain, the others are shown as dashed rings. Generation 2 has nine filled circles and one open.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u14-flood-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><circle cx="30" cy="30" r="9" class="acf"/><circle cx="58" cy="30" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="86" cy="30" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="114" cy="30" r="9" class="acf"/><circle cx="142" cy="30" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="170" cy="30" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="198" cy="30" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="226" cy="30" r="9" class="acf"/><circle cx="254" cy="30" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="282" cy="30" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="330" y="28" class="t">Generation 1</text><text x="330" y="44" class="t sm mu">3 of 10 can swim</text><circle cx="30" cy="120" r="9" class="acf"/><circle cx="58" cy="120" r="9" fill="none" class="mu" stroke-width="1" stroke-dasharray="3 3"/><circle cx="86" cy="120" r="9" fill="none" class="mu" stroke-width="1" stroke-dasharray="3 3"/><circle cx="114" cy="120" r="9" class="acf"/><circle cx="142" cy="120" r="9" fill="none" class="mu" stroke-width="1" stroke-dasharray="3 3"/><circle cx="170" cy="120" r="9" fill="none" class="mu" stroke-width="1" stroke-dasharray="3 3"/><circle cx="198" cy="120" r="9" fill="none" class="mu" stroke-width="1" stroke-dasharray="3 3"/><circle cx="226" cy="120" r="9" class="acf"/><circle cx="254" cy="120" r="9" fill="none" class="mu" stroke-width="1" stroke-dasharray="3 3"/><circle cx="282" cy="120" r="9" fill="none" class="mu" stroke-width="1" stroke-dasharray="3 3"/><text x="330" y="118" class="t">After the flood</text><text x="330" y="134" class="t sm mu">only swimmers survive</text><circle cx="30" cy="210" r="9" class="acf"/><circle cx="58" cy="210" r="9" class="acf"/><circle cx="86" cy="210" r="9" class="acf"/><circle cx="114" cy="210" r="9" class="acf"/><circle cx="142" cy="210" r="9" class="acf"/><circle cx="170" cy="210" r="9" class="acf"/><circle cx="198" cy="210" r="9" class="acf"/><circle cx="226" cy="210" r="9" class="acf"/><circle cx="254" cy="210" r="9" class="acf"/><circle cx="282" cy="210" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="330" y="208" class="t">Generation 2</text><text x="330" y="224" class="t sm mu">9 of 10 can swim</text><line x1="160" y1="50" x2="160" y2="98" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u14-flood-arr)"/><text x="172" y="78" class="t sm mu">flood</text><line x1="160" y1="140" x2="160" y2="188" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u14-flood-arr)"/><text x="172" y="168" class="t sm mu">survivors reproduce</text><circle cx="30" cy="246" r="9" class="acf"/><text x="46" y="250" class="t sm">can swim (heritable)</text><circle cx="220" cy="246" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="236" y="250" class="t sm">cannot swim</text><circle cx="350" cy="246" r="9" fill="none" class="mu" stroke-width="1" stroke-dasharray="3 3"/><text x="366" y="250" class="t sm">died</text>
+</svg>

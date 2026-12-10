@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -16.2 604.8 302.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 6.5: The adrenal gland in section. The cortex surrounds the medulla, which secretes adrenaline and noradrenaline.">
+<title>Figure 6.5: The adrenal gland in section. The cortex surrounds the medulla, which secretes adrenaline and noradrenaline.</title>
+<desc>Cross-section of an adrenal gland: an outer cortex with its capsule, and a smaller inner medulla outlined in accent, with leader labels for the capsule, the cortex and the medulla.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u06-long-q10-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="ink" stroke="none"/></marker></defs><ellipse cx="190" cy="135" rx="150" ry="105" stroke="none" stroke-width="1.5" class="soft muf"/><ellipse cx="190" cy="135" rx="150" ry="105" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="190" cy="150" rx="78" ry="58" stroke="none" stroke-width="2.5" class="soft ac"/><line x1="295" y1="60" x2="356" y2="60" stroke="currentColor" stroke-width="1" class="mu"/><text x="360" y="64" class="t" text-anchor="start">Capsule</text><line x1="320" y1="120" x2="356" y2="120" stroke="currentColor" stroke-width="1" class="mu"/><text x="360" y="124" class="t" text-anchor="start">Cortex</text><text x="360" y="141" class="t sm" text-anchor="start">cortisone, aldosterone</text><line x1="246" y1="190" x2="356" y2="190" stroke="currentColor" stroke-width="1" class="mu"/><text x="360" y="194" class="t" text-anchor="start">Medulla</text><text x="360" y="211" class="t sm" text-anchor="start">adrenaline, noradrenaline</text>
+</svg>

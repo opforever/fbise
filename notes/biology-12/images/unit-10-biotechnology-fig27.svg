@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -28.2 582.4 526.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Production of human insulin in bacteria; the last step (accent border) gives the finished product.">
+<title>Production of human insulin in bacteria; the last step (accent border) gives the finished product.</title>
+<desc>Flow chart of the production of human insulin in bacteria in seven steps: isolate the insulin gene, make recombinant pBR322 plasmids, transform E. coli, grow in fermentation tanks, harvest and cut with cyanogen bromide, join chains A and B in vitro, then purify, test and package.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u10-ppD-q4-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="30" y="8" width="460" height="46" rx="8" fill="none" stroke-width="1.5" stroke="currentColor"/><text x="260.0" y="28.0" class="t" text-anchor="middle">1 Isolate the insulin gene</text><text x="260.0" y="45.0" class="t sm" text-anchor="middle">human gene INS, or two synthetic genes for chains A and B</text><line x1="260" y1="54" x2="260" y2="74" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u10-ppD-q4-arr)"/><rect x="30" y="74" width="460" height="46" rx="8" fill="none" stroke-width="1.5" stroke="currentColor"/><text x="260.0" y="94.0" class="t" text-anchor="middle">2 Make the recombinant plasmids</text><text x="260.0" y="111.0" class="t sm" text-anchor="middle">each gene next to the β-galactosidase gene in a pBR322 plasmid</text><line x1="260" y1="120" x2="260" y2="140" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u10-ppD-q4-arr)"/><rect x="30" y="140" width="460" height="46" rx="8" fill="none" stroke-width="1.5" stroke="currentColor"/><text x="260.0" y="160.0" class="t" text-anchor="middle">3 Transform E. coli</text><text x="260.0" y="177.0" class="t sm" text-anchor="middle">plasmids taken up by the bacteria; antibiotic selects the transformed cells</text><line x1="260" y1="186" x2="260" y2="206" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u10-ppD-q4-arr)"/><rect x="30" y="206" width="460" height="46" rx="8" fill="none" stroke-width="1.5" stroke="currentColor"/><text x="260.0" y="226.0" class="t" text-anchor="middle">4 Grow in fermentation tanks</text><text x="260.0" y="243.0" class="t sm" text-anchor="middle">bacteria make fusion proteins: β-galactosidase + chain A, β-galactosidase + chain B</text><line x1="260" y1="252" x2="260" y2="272" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u10-ppD-q4-arr)"/><rect x="30" y="272" width="460" height="46" rx="8" fill="none" stroke-width="1.5" stroke="currentColor"/><text x="260.0" y="292.0" class="t" text-anchor="middle">5 Harvest and cut with cyanogen bromide</text><text x="260.0" y="309.0" class="t sm" text-anchor="middle">chains A and B are freed from the fusion protein</text><line x1="260" y1="318" x2="260" y2="338" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u10-ppD-q4-arr)"/><rect x="30" y="338" width="460" height="46" rx="8" fill="none" stroke-width="1.5" stroke="currentColor"/><text x="260.0" y="358.0" class="t" text-anchor="middle">6 Join the chains in vitro</text><text x="260.0" y="375.0" class="t sm" text-anchor="middle">disulfide bridges form between chain A and chain B</text><line x1="260" y1="384" x2="260" y2="404" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u10-ppD-q4-arr)"/><rect x="30" y="404" width="460" height="46" rx="8" fill="none" stroke-width="2.5" class="ac"/><text x="260.0" y="424.0" class="t" text-anchor="middle">7 Purify, test and package</text><text x="260.0" y="441.0" class="t sm" text-anchor="middle">pure human insulin in vials or pens</text>
+</svg>

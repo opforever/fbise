@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -13.8 627.2 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Arterioles regulate blood flow. Left: smooth muscle contracts, the lumen narrows and less blood flows (vasoconstriction). Right: smooth muscle relaxes, the lumen widens and more blood flows (vasodilation).">
+<title>Arterioles regulate blood flow. Left: smooth muscle contracts, the lumen narrows and less blood flows (vasoconstriction). Right: smooth muscle relaxes, the lumen widens and more blood flows (vasodilation).</title>
+<desc>Two longitudinal views of an arteriole, narrow lumen with a thin arrow for vasoconstriction and wide lumen with thick arrows for vasodilation</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u02-f28b-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b12u02-f28b-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><g transform="translate(10,0)"><rect x="20" y="46" width="220" height="24" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="20" y="120" width="220" height="24" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="30" y1="95" x2="200" y2="95" class="ac" stroke-width="1.5" marker-end="url(#b12u02-f28b-b)"/><text x="130" y="62.0" class="t sm" text-anchor="middle">smooth muscle</text><text x="130" y="136.0" class="t sm" text-anchor="middle">smooth muscle</text></g><g transform="translate(290,0)"><rect x="20" y="30" width="220" height="18" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="20" y="142" width="220" height="18" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="30" y1="81" x2="200" y2="81" class="ac" stroke-width="2.5" marker-end="url(#b12u02-f28b-b)"/><line x1="30" y1="109" x2="200" y2="109" class="ac" stroke-width="2.5" marker-end="url(#b12u02-f28b-b)"/><text x="130" y="43.0" class="t sm" text-anchor="middle">smooth muscle</text><text x="130" y="155.0" class="t sm" text-anchor="middle">smooth muscle</text></g><text x="130" y="24" class="t" text-anchor="middle">Vasoconstriction</text><text x="410" y="24" class="t" text-anchor="middle">Vasodilation</text><text x="130" y="184" class="t sm" text-anchor="middle">Smooth muscle contracts</text><text x="130" y="198" class="t sm" text-anchor="middle">diameter decreases</text><text x="130" y="212" class="t sm" text-anchor="middle">blood flow decreases</text><text x="410" y="184" class="t sm" text-anchor="middle">Smooth muscle relaxes</text><text x="410" y="198" class="t sm" text-anchor="middle">diameter increases</text><text x="410" y="212" class="t sm" text-anchor="middle">blood flow increases</text>
+</svg>

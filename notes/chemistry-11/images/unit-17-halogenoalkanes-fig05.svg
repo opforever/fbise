@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -9 627.2 168" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 17.4: Elimination from bromoethane by a base. The base takes the \beta -hydrogen, the electrons of the \ce{C-H} bond form the new carbon-carbon bond, and \ce{Br^-} leaves with the \ce{C-Br} bond pair.">
+<title>Figure 17.4: Elimination from bromoethane by a base. The base takes the \beta -hydrogen, the electrons of the \ce{C-H} bond form the new carbon-carbon bond, and \ce{Br^-} leaves with the \ce{C-Br} bond pair.</title>
+<desc>Hydroxide ion removes a hydrogen from the beta carbon of bromoethane; curved arrows show electrons moving to form ethene, water and bromide ion.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="c11u17-el-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="c11u17-el-arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<text x="34" y="94" class="t" text-anchor="middle">:OH⁻</text>
+<text x="74" y="94" class="t" text-anchor="middle">+</text>
+<text x="100" y="94" class="t" text-anchor="middle">H</text>
+<line x1="108" y1="90" x2="128" y2="90" stroke="currentColor" stroke-width="1.5"/>
+<text x="147" y="94" class="t" text-anchor="middle">CH₂</text>
+<line x1="165" y1="90" x2="185" y2="90" stroke="currentColor" stroke-width="1.5"/>
+<text x="204" y="94" class="t" text-anchor="middle">CH₂</text>
+<line x1="222" y1="90" x2="242" y2="90" stroke="currentColor" stroke-width="1.5"/>
+<text x="256" y="94" class="t" text-anchor="middle">Br</text>
+<path d="M42,78 Q68,42 96,76" fill="none" class="ac" stroke-width="1.5" marker-end="url(#c11u17-el-arr)"/>
+<path d="M116,78 Q142,52 175,78" fill="none" class="ac" stroke-width="1.5" marker-end="url(#c11u17-el-arr)"/>
+<path d="M232,78 Q246,56 256,76" fill="none" class="ac" stroke-width="1.5" marker-end="url(#c11u17-el-arr)"/>
+<text x="147" y="126" class="t sm" text-anchor="middle">β carbon</text>
+<text x="204" y="140" class="t sm" text-anchor="middle">α carbon</text>
+<text x="34" y="126" class="t sm" text-anchor="middle">base</text>
+<line x1="290" y1="90" x2="330" y2="90" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u17-el-arr2)"/>
+<text x="310" y="78" class="t sm" text-anchor="middle">heat</text>
+<text x="440" y="94" class="t" text-anchor="middle">CH₂=CH₂ + H₂O + Br⁻</text>
+<text x="400" y="126" class="t sm" text-anchor="middle">ethene</text>
+
+</svg>

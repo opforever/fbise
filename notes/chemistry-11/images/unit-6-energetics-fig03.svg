@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -18.6 627.2 347.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Energy path of the reaction: 2253 kJ is taken in to break bonds and 2346 kJ is given out when bonds form, so the net change is a release of 93 kJ (drawn to scale: 1 px = 10 kJ).">
+<title>Energy path of the reaction: 2253 kJ is taken in to break bonds and 2346 kJ is given out when bonds form, so the net change is a release of 93 kJ (drawn to scale: 1 px = 10 kJ).</title>
+<desc>An energy level diagram. The reactants N2 plus 3H2 sit at the bottom left. An arrow rises 2253 kJ to the separated atoms 2N plus 6H. An arrow then falls 2346 kJ to 2NH3, which sits 93 kJ below the reactants. An accent bar marks delta H equal to minus 93 kJ.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<marker id="c11u06-nh3-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><line x1="30" y1="270" x2="150" y2="270" stroke="currentColor" stroke-width="2.5"/><line x1="150" y1="44.7" x2="290" y2="44.7" stroke="currentColor" stroke-width="2.5"/><line x1="290" y1="279.3" x2="430" y2="279.3" stroke="currentColor" stroke-width="2.5"/><line x1="150" y1="270" x2="150" y2="47.7" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u06-nh3-a)"/><line x1="290" y1="44.7" x2="290" y2="276.3" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u06-nh3-a)"/><line x1="150" y1="270" x2="440" y2="270" class="mu" stroke-width="1" stroke-dasharray="3 3"/><line x1="440" y1="270" x2="440" y2="279.3" class="ac" stroke-width="2.5"/><text x="158" y="150" class="t sm">+2253 kJ</text><text x="158" y="164" class="t sm">bonds broken</text><text x="298" y="150" class="t sm">−2346 kJ</text><text x="298" y="164" class="t sm">bonds formed</text><text x="220" y="34.7" class="t" text-anchor="middle">2N + 6H</text><text x="90" y="292" class="t" text-anchor="middle">N₂ + 3H₂</text><text x="360" y="301.3" class="t" text-anchor="middle">2NH₃</text><text x="448" y="267.3" class="t ac">ΔH = −93 kJ</text>
+</svg>

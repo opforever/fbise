@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-26.4 -16.2 492.8 302.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 5.8: input and output of a pulley. The effort P moves through d (input =P\times d ); the load W rises through D (output =W\times D ).">
+<title>Figure 5.8: input and output of a pulley. The effort P moves through d (input =P\times d ); the load W rises through D (output =W\times D ).</title>
+<desc>A single pulley with a bucket of weight W on one side of the rope and a hand pulling the other side with effort P, with the distances D and d marked</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u05-eff-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u05-eff-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="224.0" y1="40.0" x2="262.0" y2="24.0" class="mu" stroke-width="1"/><text x="268.0" y="28.0" class="t">pulley</text><circle cx="200" cy="60" r="30" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="200" cy="60" r="3" class="ink"/><line x1="170.0" y1="60.0" x2="170.0" y2="190.0" stroke="currentColor" stroke-width="1.5"/><line x1="230.0" y1="60.0" x2="230.0" y2="190.0" stroke="currentColor" stroke-width="1.5"/><rect x="148" y="190" width="44" height="34" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="100.0" y="244.0" class="t" text-anchor="middle">bucket</text><line x1="120.0" y1="236.0" x2="148.0" y2="222.0" class="mu" stroke-width="1"/><line x1="170.0" y1="226.0" x2="170.0" y2="262.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u05-eff-a)"/><text x="180.0" y="258.0" class="t" font-style="italic">W</text><circle cx="230" cy="196" r="6" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="240.0" y="214.0" class="t">hand</text><line x1="262.0" y1="100.0" x2="262.0" y2="170.0" class="ac" stroke-width="1.5" marker-end="url(#p11u05-eff-b)"/><text x="272.0" y="140.0" class="t ac" font-style="italic">P</text><line x1="310.0" y1="100.0" x2="310.0" y2="190.0" class="ac" stroke-width="1.5" marker-end="url(#p11u05-eff-b)" marker-start="url(#p11u05-eff-b)"/><text x="320.0" y="150.0" class="t ac" font-style="italic">d</text><line x1="100.0" y1="110.0" x2="100.0" y2="190.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u05-eff-a)" marker-start="url(#p11u05-eff-a)"/><text x="70.0" y="154.0" class="t" font-style="italic">D</text><text x="300.0" y="86.0" class="t ac">input = P × d</text><text x="14.0" y="76.0" class="t">output = W × D</text>
+</svg>

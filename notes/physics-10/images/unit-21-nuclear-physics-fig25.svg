@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -13.8 560 257.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 21.6: Rutherford&#x27;s scattering experiment. Most alpha particles pass straight through; a very few rebound, so the positive charge must be concentrated in a small nucleus.">
+<title>Figure 21.6: Rutherford&#x27;s scattering experiment. Most alpha particles pass straight through; a very few rebound, so the positive charge must be concentrated in a small nucleus.</title>
+<desc>Alpha particles from a source pass through a gold foil. Most go straight, some are deflected slightly and a few bounce back.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u21-lq1-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p10u21-lq1-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="20" y="96" width="52" height="40" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="46" y="160" class="t sm" text-anchor="middle">alpha source</text><line x1="260" y1="40" x2="260" y2="200" stroke="currentColor" stroke-width="2.5"/><text x="260" y="30" class="t sm" text-anchor="middle">gold foil</text><line x1="76" y1="116" x2="236" y2="116" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u21-lq1-ink)"/><line x1="284" y1="116" x2="440" y2="116" stroke="currentColor" stroke-width="1.5" marker-end="url(#p10u21-lq1-ink)"/><text x="362" y="136" class="t sm" text-anchor="middle">most pass straight through</text><line x1="284" y1="116" x2="410" y2="62" class="mu" stroke-width="1.5"/><text x="356" y="58" class="t sm mu" text-anchor="start">some deflected</text><line x1="252" y1="124" x2="110" y2="180" class="ac" stroke-width="2.5" marker-end="url(#p10u21-lq1-ac)"/><text x="96" y="206" class="t ac" text-anchor="start">a few bounce back</text>
+</svg>

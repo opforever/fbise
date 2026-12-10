@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -11.4 604.8 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Distance-to-spot ratio 12:1 (not to scale). At 12 units from the surface the thermometer measures the temperature of a circle of 1 unit in diameter.">
+<title>Distance-to-spot ratio 12:1 (not to scale). At 12 units from the surface the thermometer measures the temperature of a circle of 1 unit in diameter.</title>
+<desc>An infrared sensor on the left looks at a surface on the right. Two lines spread slightly from the sensor to a spot on the surface. A double arrow below shows the distance of 12 units and a double arrow beside the surface shows the spot of 1 unit.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u10-ir-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker><marker id="p10u10-ir-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="14" y="68" width="66" height="40" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="47" y="86" class="t sm" text-anchor="middle">infrared</text><text x="47" y="100" class="t sm" text-anchor="middle">sensor</text><line x1="80" y1="88" x2="440" y2="73" class="mu" stroke-width="1.5"/><line x1="80" y1="88" x2="440" y2="103" class="mu" stroke-width="1.5"/><rect x="436" y="50" width="8" height="76" fill="none" stroke="currentColor" stroke-width="2.5"/><text x="440" y="44" class="t sm" text-anchor="middle">surface</text><line x1="80" y1="150" x2="440" y2="150" class="mu" stroke-width="1" marker-end="url(#p10u10-ir-m)" marker-start="url(#p10u10-ir-m)"/><text x="260" y="170" class="t" text-anchor="middle">distance: 12 units</text><line x1="466" y1="73" x2="466" y2="103" class="ac" stroke-width="1.5" marker-end="url(#p10u10-ir-a)" marker-start="url(#p10u10-ir-a)"/><text x="476" y="84" class="t sm">spot:</text><text x="476" y="98" class="t sm">1 unit</text>
+</svg>

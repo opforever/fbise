@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -8.4 604.8 156.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 17.1: Mono, di and tri haloalkanes. X is a halogen atom, shown in the accent colour; the remaining bonds of the central carbon go to hydrogen.">
+<title>Figure 17.1: Mono, di and tri haloalkanes. X is a halogen atom, shown in the accent colour; the remaining bonds of the central carbon go to hydrogen.</title>
+<desc>Three drawings of a carbon atom with four bonds: one halogen X and three H for a monohaloalkane, two X and two H for a dihaloalkane, three X and one H for a trihaloalkane.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="90" y="65" class="t" text-anchor="middle">C</text><line x1="64" y1="60" x2="78" y2="60" stroke="currentColor" stroke-width="1.5"/><text x="56" y="65" class="t" text-anchor="middle">H</text><line x1="102" y1="60" x2="116" y2="60" stroke="currentColor" stroke-width="1.5"/><text x="124" y="65" class="t ac" text-anchor="middle">X</text><line x1="90" y1="36" x2="90" y2="50" stroke="currentColor" stroke-width="1.5"/><text x="90" y="31" class="t" text-anchor="middle">H</text><line x1="90" y1="70" x2="90" y2="84" stroke="currentColor" stroke-width="1.5"/><text x="90" y="99" class="t" text-anchor="middle">H</text><text x="270" y="65" class="t" text-anchor="middle">C</text><line x1="244" y1="60" x2="258" y2="60" stroke="currentColor" stroke-width="1.5"/><text x="236" y="65" class="t" text-anchor="middle">H</text><line x1="282" y1="60" x2="296" y2="60" stroke="currentColor" stroke-width="1.5"/><text x="304" y="65" class="t ac" text-anchor="middle">X</text><line x1="270" y1="36" x2="270" y2="50" stroke="currentColor" stroke-width="1.5"/><text x="270" y="31" class="t ac" text-anchor="middle">X</text><line x1="270" y1="70" x2="270" y2="84" stroke="currentColor" stroke-width="1.5"/><text x="270" y="99" class="t" text-anchor="middle">H</text><text x="450" y="65" class="t" text-anchor="middle">C</text><line x1="424" y1="60" x2="438" y2="60" stroke="currentColor" stroke-width="1.5"/><text x="416" y="65" class="t" text-anchor="middle">H</text><line x1="462" y1="60" x2="476" y2="60" stroke="currentColor" stroke-width="1.5"/><text x="484" y="65" class="t ac" text-anchor="middle">X</text><line x1="450" y1="36" x2="450" y2="50" stroke="currentColor" stroke-width="1.5"/><text x="450" y="31" class="t ac" text-anchor="middle">X</text><line x1="450" y1="70" x2="450" y2="84" stroke="currentColor" stroke-width="1.5"/><text x="450" y="99" class="t ac" text-anchor="middle">X</text><text x="90" y="128" class="t sm" text-anchor="middle">Monohaloalkane</text><text x="270" y="128" class="t sm" text-anchor="middle">Dihaloalkane</text><text x="450" y="128" class="t sm" text-anchor="middle">Trihaloalkane</text>
+</svg>

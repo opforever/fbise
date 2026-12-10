@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -19.8 582.4 369.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 11.5: equal chords A B = B C = C D = … are stepped round the circle; the solid arc is the given part and the dashed arc (accent) is the completed circle.">
+<title>Figure 11.5: equal chords A B = B C = C D = … are stepped round the circle; the solid arc is the given part and the dashed arc (accent) is the completed circle.</title>
+<desc>Eight points A to H on a circle, joined in order and also joined skipping one point, forming two overlapping squares. The arc from A through B to C is solid and the remaining arc is dashed in the accent colour.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<path d="M344.2 80.8 A119.1 119.1 0 0 0 175.8 80.8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<path d="M175.8 80.8 A119.1 119.1 0 1 0 344.2 80.8" fill="none" class="ac" stroke-width="2.5" stroke-dasharray="6 4"/>
+<line x1="175.8" y1="80.8" x2="344.2" y2="80.8" class="mu" stroke-width="1"/>
+<line x1="260" y1="45.9" x2="379.1" y2="165" class="mu" stroke-width="1"/>
+<line x1="344.2" y1="80.8" x2="344.2" y2="249.2" class="mu" stroke-width="1"/>
+<line x1="379.1" y1="165" x2="260" y2="284.1" class="mu" stroke-width="1"/>
+<line x1="344.2" y1="249.2" x2="175.8" y2="249.2" class="mu" stroke-width="1"/>
+<line x1="260" y1="284.1" x2="140.9" y2="165" class="mu" stroke-width="1"/>
+<line x1="175.8" y1="249.2" x2="175.8" y2="80.8" class="mu" stroke-width="1"/>
+<line x1="140.9" y1="165" x2="260" y2="45.9" class="mu" stroke-width="1"/>
+<line x1="175.8" y1="80.8" x2="260" y2="45.9" class="mu" stroke-width="1"/>
+<line x1="260" y1="45.9" x2="344.2" y2="80.8" class="mu" stroke-width="1"/>
+<line x1="344.2" y1="80.8" x2="379.1" y2="165" class="mu" stroke-width="1"/>
+<line x1="379.1" y1="165" x2="344.2" y2="249.2" class="mu" stroke-width="1"/>
+<line x1="344.2" y1="249.2" x2="260" y2="284.1" class="mu" stroke-width="1"/>
+<line x1="260" y1="284.1" x2="175.8" y2="249.2" class="mu" stroke-width="1"/>
+<line x1="175.8" y1="249.2" x2="140.9" y2="165" class="mu" stroke-width="1"/>
+<line x1="140.9" y1="165" x2="175.8" y2="80.8" class="mu" stroke-width="1"/>
+<circle cx="175.8" cy="80.8" r="3" class="ink"/>
+<text x="168.8" y="73.8" class="t" text-anchor="end">A</text>
+<circle cx="260" cy="45.9" r="3" class="ink"/>
+<text x="260" y="36.9" class="t" text-anchor="middle">B</text>
+<circle cx="344.2" cy="80.8" r="3" class="ink"/>
+<text x="351.2" y="73.8" class="t" text-anchor="start">C</text>
+<circle cx="379.1" cy="165" r="3" class="ink"/>
+<text x="388.1" y="169" class="t" text-anchor="start">D</text>
+<circle cx="344.2" cy="249.2" r="3" class="ink"/>
+<text x="351.2" y="264.2" class="t" text-anchor="start">E</text>
+<circle cx="260" cy="284.1" r="3" class="ink"/>
+<text x="260" y="301.1" class="t" text-anchor="middle">F</text>
+<circle cx="175.8" cy="249.2" r="3" class="ink"/>
+<text x="168.8" y="264.2" class="t" text-anchor="end">G</text>
+<circle cx="140.9" cy="165" r="3" class="ink"/>
+<text x="131.9" y="169" class="t" text-anchor="end">H</text>
+
+</svg>

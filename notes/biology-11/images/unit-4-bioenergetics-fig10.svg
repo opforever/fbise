@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -21.6 604.8 403.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 4.8: Non-cyclic photophosphorylation (Z-scheme). Each photosystem raises the electrons to a higher energy level; they lose energy on the way down, which is used to make ATP.">
+<title>Figure 4.8: Non-cyclic photophosphorylation (Z-scheme). Each photosystem raises the electrons to a higher energy level; they lose energy on the way down, which is used to make ATP.</title>
+<desc>Z-scheme graph with energy of electrons on the vertical axis. Two photons lift electrons from P680 of PS II up to a primary electron acceptor. The electrons fall through PQ, cytochrome b6f, where a proton gradient makes ATP, and PC to P700 of PS I. Two more photons lift them again to a primary acceptor, then ferredoxin and NADP reductase, ending as NADPH. Water supplies electrons to P680 and gives H+ and oxygen.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u04e-ar-771a5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b11u04e-ac-771a5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="b11u04e-mu-771a5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><line x1="26" y1="334" x2="26" y2="30" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04e-ar-771a5)"/><text transform="rotate(-90 12 190)" x="12" y="190" class="t" text-anchor="middle">energy of electrons</text><path d="M110,296 L110,100" fill="none" class="ac" stroke-width="2.5" marker-end="url(#b11u04e-ac-771a5)"/><path d="M110,100 L165,134 L235,180 L300,248" fill="none" class="ac" stroke-width="2.5" marker-end="url(#b11u04e-ac-771a5)"/><path d="M300,248 L300,64" fill="none" class="ac" stroke-width="2.5" marker-end="url(#b11u04e-ac-771a5)"/><path d="M300,64 L380,92 L440,116" fill="none" class="ac" stroke-width="2.5" marker-end="url(#b11u04e-ac-771a5)"/><circle cx="165" cy="134" r="4" class="ink"/><circle cx="235" cy="180" r="4" class="ink"/><circle cx="270" cy="213" r="4" class="ink"/><text x="118" y="86" class="t sm" text-anchor="start">primary electron acceptor</text><text x="308" y="52" class="t sm" text-anchor="start">primary electron acceptor</text><text x="174" y="126" class="t sm" text-anchor="start">PQ</text><text x="242" y="172" class="t sm" text-anchor="start">cyt b₆f</text><text x="262" y="234" class="t sm" text-anchor="end">PC</text><text x="124" y="160" class="t sm" text-anchor="start">2 e⁻</text><text x="312" y="160" class="t sm" text-anchor="start">2 e⁻</text><path d="M40.0,334.0 L54.0,332.0 L60.8,316.8 L77.2,319.2 L84.0,304.0 L98.0,302.0" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04e-ar-771a5)"/><text x="30" y="352" class="t sm" text-anchor="start">2 photons</text><path d="M352.0,304.0 L346.8,291.3 L330.8,289.1 L329.2,272.9 L313.2,270.7 L308.0,258.0" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u04e-ar-771a5)"/><text x="318" y="326" class="t sm" text-anchor="start">2 photons</text><text x="120" y="320" class="t" text-anchor="start">P680</text><text x="268" y="266" class="t" text-anchor="end">P700</text><text x="124" y="284" class="t sm" text-anchor="start">H₂O supplies 2 e⁻</text><text x="124" y="300" class="t sm" text-anchor="start">2H⁺ + ½O₂ released</text><text x="150" y="246" class="t sm" text-anchor="start">H⁺ pumped in,</text><text x="150" y="260" class="t sm" text-anchor="start">ATP made</text><text x="384" y="82" class="t sm" text-anchor="start">Fd</text><text x="392" y="138" class="t sm" text-anchor="start">NADP reductase</text><text x="444" y="108" class="t ac" text-anchor="start">NADPH</text><text x="316" y="190" class="t sm" text-anchor="start">NADP⁺ + 2e⁻ + H⁺ → NADPH</text>
+</svg>

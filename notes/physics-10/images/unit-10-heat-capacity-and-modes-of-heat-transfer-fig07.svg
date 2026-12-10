@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -6.72 604.8 125.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.6: Thermal conductors. Materials are placed from better conductors (left) to better insulators (right).">
+<title>Figure 10.6: Thermal conductors. Materials are placed from better conductors (left) to better insulators (right).</title>
+<desc>A row of seven materials, copper, iron, carbon, water, air, glass and rubber, placed on a double-headed arrow that runs from better conductors on the left to better insulators on the right.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u10-scale-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="14" y="12" width="66" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="47" y="31" class="t" text-anchor="middle">Copper</text><line x1="47" y1="40" x2="47" y2="66" class="mu" stroke-width="1"/><rect x="88" y="12" width="66" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="121" y="31" class="t" text-anchor="middle">Iron</text><line x1="121" y1="40" x2="121" y2="66" class="mu" stroke-width="1"/><rect x="162" y="12" width="66" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="195" y="31" class="t" text-anchor="middle">Carbon</text><line x1="195" y1="40" x2="195" y2="66" class="mu" stroke-width="1"/><rect x="236" y="12" width="66" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="269" y="31" class="t" text-anchor="middle">Water</text><line x1="269" y1="40" x2="269" y2="66" class="mu" stroke-width="1"/><rect x="310" y="12" width="66" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="343" y="31" class="t" text-anchor="middle">Air</text><line x1="343" y1="40" x2="343" y2="66" class="mu" stroke-width="1"/><rect x="384" y="12" width="66" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="417" y="31" class="t" text-anchor="middle">Glass</text><line x1="417" y1="40" x2="417" y2="66" class="mu" stroke-width="1"/><rect x="458" y="12" width="66" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="491" y="31" class="t" text-anchor="middle">Rubber</text><line x1="491" y1="40" x2="491" y2="66" class="mu" stroke-width="1"/><line x1="24" y1="76" x2="516" y2="76" class="ac" stroke-width="1.5" marker-end="url(#p10u10-scale-ac)" marker-start="url(#p10u10-scale-ac)"/><text x="24" y="102" class="t ac">Better conductors</text><text x="516" y="102" class="t ac" text-anchor="end">Better insulators</text>
+</svg>

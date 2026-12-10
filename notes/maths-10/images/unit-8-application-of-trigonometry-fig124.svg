@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -11.4 537.6 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Triangle ABC with the included angle B (accent) unknown. Figures are sketches and not drawn to scale.">
+<title>Triangle ABC with the included angle B (accent) unknown. Figures are sketches and not drawn to scale.</title>
+<desc>Triangle ABC with AB 15 cm, BC 8 cm and angle B unknown</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polygon points="306.0,36.0 174.0,154.0 268.4,154.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><text class="t" x="306.0" y="28.0" text-anchor="middle">A</text><text class="t" x="166.0" y="170.0" text-anchor="end">B</text><text class="t" x="276.4" y="170.0" text-anchor="start">C</text><text class="t" x="232.0" y="99.0" text-anchor="end">15 cm</text><text class="t" x="221.2" y="172.0" text-anchor="middle">8 cm</text><path d="M200.0,154.0 A26,26 0 0 0 193.4,136.7" fill="none" stroke="currentColor" stroke-width="1" class="ac"/><text class="t sm ac" x="215.1" y="142.3" text-anchor="middle">B</text>
+</svg>

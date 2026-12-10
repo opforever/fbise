@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -9 627.2 168" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The ion product Q&#x27; of each mixture on a log scale. Case (a) lies to the right of K_{sp} (accent), so \ce{AgCl} precipitates. Case (b) lies to the left, so the solution stays clear.">
+<title>The ion product Q&#x27; of each mixture on a log scale. Case (a) lies to the right of K_{sp} (accent), so \ce{AgCl} precipitates. Case (b) lies to the left, so the solution stays clear.</title>
+<desc>A horizontal logarithmic axis from 10 to the minus 13 to 10 to the minus 7. A vertical line at the solubility product 1.8 times 10 to the minus 10 divides no precipitate on the left from precipitate forms on the right. Point b at 10 to the minus 12 is on the left and point a at 10 to the minus 8 is on the right.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u09-xq-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><path d="M30,92 L548,92" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u09-xq-a)"/><path d="M50,88 L50,96" fill="none" stroke="currentColor" stroke-width="1"/><text x="50" y="114" class="t sm mu" text-anchor="middle">10⁻¹³</text><path d="M125,88 L125,96" fill="none" stroke="currentColor" stroke-width="1"/><text x="125" y="114" class="t sm mu" text-anchor="middle">10⁻¹²</text><path d="M200,88 L200,96" fill="none" stroke="currentColor" stroke-width="1"/><text x="200" y="114" class="t sm mu" text-anchor="middle">10⁻¹¹</text><path d="M275,88 L275,96" fill="none" stroke="currentColor" stroke-width="1"/><text x="275" y="114" class="t sm mu" text-anchor="middle">10⁻¹⁰</text><path d="M350,88 L350,96" fill="none" stroke="currentColor" stroke-width="1"/><text x="350" y="114" class="t sm mu" text-anchor="middle">10⁻⁹</text><path d="M425,88 L425,96" fill="none" stroke="currentColor" stroke-width="1"/><text x="425" y="114" class="t sm mu" text-anchor="middle">10⁻⁸</text><path d="M500,88 L500,96" fill="none" stroke="currentColor" stroke-width="1"/><text x="500" y="114" class="t sm mu" text-anchor="middle">10⁻⁷</text><path class="ac" d="M294,44 L294,92" fill="none" stroke="currentColor" stroke-width="2.5"/><text x="302.12500000000006" y="40" class="t ac" text-anchor="start">Ksp = 1.8 × 10⁻¹⁰</text><text x="150" y="20" class="t" text-anchor="middle">no precipitate</text><text x="450" y="20" class="t" text-anchor="middle">precipitate forms</text><circle cx="125" cy="92" r="4" class="ink"/><text x="125" y="74" class="t" text-anchor="middle">(b) Q′ = 1.0 × 10⁻¹²</text><circle cx="425" cy="92" r="4" class="ink"/><text x="425" y="74" class="t" text-anchor="middle">(a) Q′ = 1.0 × 10⁻⁸</text><text x="540" y="140" class="t sm mu" text-anchor="end">log scale of Q′</text>
+</svg>

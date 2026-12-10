@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -13.68 582.4 255.36" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The path of sunlight through the atmosphere (a) at noon and (b) at sunset. The part of the ray inside the atmosphere (coloured) is much longer at sunset.">
+<title>The path of sunlight through the atmosphere (a) at noon and (b) at sunset. The part of the ray inside the atmosphere (coloured) is much longer at sunset.</title>
+<desc>Two panels: at noon a vertical ray crosses the atmosphere layer by a short path to the observer; at sunset a slanting ray crosses the layer by a much longer path</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p10u20-pc-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="20" y="140" width="220" height="50" class="soft" stroke-width="0"/><line x1="20" y1="190" x2="240" y2="190" stroke="currentColor" stroke-width="2.5"/><rect x="270" y="140" width="220" height="50" class="soft" stroke-width="0"/><line x1="270" y1="190" x2="490" y2="190" stroke="currentColor" stroke-width="2.5"/><circle cx="135" cy="26" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="153" y="31" class="t" text-anchor="start">Sun</text><line x1="135" y1="40" x2="135" y2="140" stroke="currentColor" stroke-width="1.5"/><line x1="135" y1="140" x2="135" y2="186" class="ac" stroke-width="2.5" marker-end="url(#p10u20-pc-a)"/><circle cx="135" cy="190" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="146" y="168" class="t ac" text-anchor="start">short path</text><text x="130" y="216" class="t" text-anchor="middle">(a) noon</text><circle cx="284" cy="112" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="300" y="107" class="t" text-anchor="start">Sun</text><line x1="294" y1="114" x2="327" y2="140" stroke="currentColor" stroke-width="1.5"/><line x1="327" y1="140" x2="436" y2="186" class="ac" stroke-width="2.5" marker-end="url(#p10u20-pc-a)"/><circle cx="440" cy="190" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="300" y="182" class="t ac" text-anchor="start">long path</text><text x="380" y="216" class="t" text-anchor="middle">(b) sunset</text>
+</svg>

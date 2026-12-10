@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -18 537.6 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Loading to P beyond the elastic limit, then unloading. The unloading line is parallel to OA, and OR is the permanent strain.">
+<title>Loading to P beyond the elastic limit, then unloading. The unloading line is parallel to OA, and OR is the permanent strain.</title>
+<desc>Stress-strain curve: a loading curve from O through A and B to point P beyond the elastic limit, then a straight unloading line from P, parallel to OA, to the strain axis at R. The distance OR is the permanent strain.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u07-long-q5-ax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u07-long-q5-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><line x1="60" y1="260" x2="446" y2="260" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u07-long-q5-ax)"/><line x1="60" y1="260" x2="60" y2="24" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u07-long-q5-ax)"/><text class="t" x="438" y="284" text-anchor="middle">Strain</text><text class="t" x="66" y="30" text-anchor="start">Stress</text><path d="M60,260 L150,205 Q178,186 195,175 Q240,160 300,128" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="300.0" y1="128" x2="84.0" y2="260" class="ac" stroke-width="2.5" marker-end="url(#p11u07-long-q5-arr)"/><circle cx="300" cy="128" r="3.5" class="ink"/><text class="t" x="307" y="122" text-anchor="start">P</text><line x1="84.0" y1="262" x2="84.0" y2="278" class="mu" stroke-width="1"/><text class="t sm" x="84.0" y="290" text-anchor="middle">Permanent strain</text><text class="t sm" x="172" y="150" text-anchor="start">Loading</text><text class="t sm" x="202" y="220" text-anchor="start">Unloading</text>
+</svg>

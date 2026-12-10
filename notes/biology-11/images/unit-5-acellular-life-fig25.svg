@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -19.8 582.4 369.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 5.1: Structure of bacteriophage. Only three of the six tail fibres are drawn.">
+<title>Figure 5.1: Structure of bacteriophage. Only three of the six tail fibres are drawn.</title>
+<desc>A tadpole-shaped phage with a hexagonal head containing DNA, a neck, a tail sheath with a hollow core tube, a base plate with tail pins and tail fibres, and lysozyme at the base of the core tube.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polygon points="200,10 243,35 243,85 200,110 157,85 157,35" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M 170 50 q 7 -10 14 0 t 14 0 t 14 0 t 14 0" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M 170 70 q 7 -10 14 0 t 14 0 t 14 0 t 14 0" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="190" y="110" width="20" height="14" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="184" y="124" width="32" height="120" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="195" y="124" width="10" height="120" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="200" cy="236" r="4" class="ink"/><rect x="166" y="244" width="68" height="10" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="178" y1="254" x2="178" y2="266" stroke="currentColor" stroke-width="1.5"/><line x1="200" y1="254" x2="200" y2="266" stroke="currentColor" stroke-width="1.5"/><line x1="222" y1="254" x2="222" y2="266" stroke="currentColor" stroke-width="1.5"/><line x1="166" y1="246" x2="104" y2="236" stroke="currentColor" stroke-width="1.5"/><circle cx="104" cy="236" r="3" class="ink"/><line x1="166" y1="252" x2="108" y2="274" stroke="currentColor" stroke-width="1.5"/><circle cx="108" cy="274" r="3" class="ink"/><line x1="168" y1="256" x2="134" y2="312" stroke="currentColor" stroke-width="1.5"/><circle cx="134" cy="312" r="3" class="ink"/><line x1="246" y1="40" x2="318" y2="40" class="mu" stroke-width="1"/><text x="322" y="44" class="t" text-anchor="start">Head (icosahedral capsid)</text><line x1="230" y1="70" x2="318" y2="70" class="mu" stroke-width="1"/><text x="322" y="74" class="t" text-anchor="start">DNA genome</text><line x1="213" y1="117" x2="318" y2="117" class="mu" stroke-width="1"/><text x="322" y="121" class="t" text-anchor="start">Neck (collar)</text><line x1="219" y1="170" x2="318" y2="170" class="mu" stroke-width="1"/><text x="322" y="174" class="t" text-anchor="start">Tail sheath (contracts)</text><line x1="209" y1="200" x2="318" y2="200" class="mu" stroke-width="1"/><text x="322" y="204" class="t" text-anchor="start">Core tube (hollow)</text><line x1="205" y1="236" x2="318" y2="236" class="mu" stroke-width="1"/><text x="322" y="240" class="t" text-anchor="start">Lysozyme (enzyme)</text><line x1="236" y1="249" x2="318" y2="249" class="mu" stroke-width="1"/><text x="322" y="253" class="t" text-anchor="start">Base plate</text><line x1="222" y1="266" x2="318" y2="266" class="mu" stroke-width="1"/><text x="322" y="270" class="t" text-anchor="start">Tail pins</text><line x1="92" y1="312" x2="130" y2="312" class="mu" stroke-width="1"/><text x="18" y="316" class="t">Tail fibres</text>
+</svg>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -12 627.2 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Main parts of a spectrophotometer (redrawn from the book&#x27;s Fig 16.3).">
+<title>Main parts of a spectrophotometer (redrawn from the book&#x27;s Fig 16.3).</title>
+<desc>Light source, entrance slit, prism, exit slit, sample cuvette and detector in a line; a bracket marks the monochromator.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="u16-spec-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="u16-spec-arra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs>
+<circle cx="34" cy="100" r="13" class="soft" stroke="currentColor" stroke-width="1.5"/>
+<path d="M34,80 L34,74 M34,120 L34,126 M14,100 L8,100 M20,86 L16,82 M20,114 L16,118" stroke="currentColor" stroke-width="1"/>
+<text x="34" y="146" class="t sm" text-anchor="middle">Light</text>
+<text x="34" y="160" class="t sm" text-anchor="middle">source</text>
+<line x1="47" y1="100" x2="188" y2="100" stroke="currentColor" stroke-width="1.5"/>
+<rect x="97" y="62" width="6" height="32" class="ink"/>
+<rect x="97" y="106" width="6" height="32" class="ink"/>
+<text x="100" y="160" class="t sm" text-anchor="middle">Entrance slit</text>
+<polygon points="170,132 230,132 200,78" class="soft" stroke="currentColor" stroke-width="1.5"/>
+<line x1="212" y1="103" x2="307" y2="82" class="mu" stroke-width="1.5"/>
+<line x1="212" y1="106" x2="307" y2="100" class="ac" stroke-width="2.5"/>
+<line x1="212" y1="109" x2="307" y2="118" class="mu" stroke-width="1.5"/>
+<text x="200" y="152" class="t sm" text-anchor="middle">Dispersive element</text>
+<text x="200" y="166" class="t sm" text-anchor="middle">(prism or grating)</text>
+<rect x="307" y="62" width="6" height="32" class="ink"/>
+<rect x="307" y="106" width="6" height="32" class="ink"/>
+<text x="310" y="160" class="t sm" text-anchor="middle">Exit slit</text>
+<path d="M96,52 L96,40 L314,40 L314,52 M205,40 L205,32" fill="none" stroke="currentColor" stroke-width="1"/>
+<text x="205" y="24" class="t" text-anchor="middle">Monochromator</text>
+<rect x="366" y="66" width="30" height="68" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="367" y="80" width="28" height="53" class="soft"/>
+<line x1="313" y1="100" x2="468" y2="100" class="ac" stroke-width="2.5" marker-end="url(#u16-spec-arra)"/>
+<text x="381" y="152" class="t sm" text-anchor="middle">Sample in</text>
+<text x="381" y="166" class="t sm" text-anchor="middle">cuvette</text>
+<rect x="470" y="76" width="70" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="505" y="104" class="t sm" text-anchor="middle">Detector</text>
+<text x="505" y="146" class="t sm mu" text-anchor="middle">measures</text>
+<text x="505" y="160" class="t sm mu" text-anchor="middle">absorbance</text>
+<text x="340" y="190" class="t sm mu" text-anchor="middle">one wavelength passes the exit slit and then the sample</text>
+
+</svg>

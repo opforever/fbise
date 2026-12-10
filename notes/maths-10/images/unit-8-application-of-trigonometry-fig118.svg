@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -11.4 537.6 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Parallelogram with sides 2 and 3 and the shorter diagonal BD=3 opposite the acute angle \theta . Figures are sketches and not drawn to scale.">
+<title>Parallelogram with sides 2 and 3 and the shorter diagonal BD=3 opposite the acute angle \theta . Figures are sketches and not drawn to scale.</title>
+<desc>Parallelogram with sides 2 km and 3 km and shorter diagonal 3 km</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polygon points="125.3,154.0 313.0,154.0 354.7,36.0 167.0,36.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><text class="t" x="117.3" y="170.0" text-anchor="end">A</text><text class="t" x="321.0" y="170.0" text-anchor="start">B</text><text class="t" x="362.7" y="32.0" text-anchor="start">C</text><text class="t" x="159.0" y="32.0" text-anchor="end">D</text><line x1="313.0" y1="154.0" x2="167.0" y2="36.0" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/><text class="t" x="219.1" y="172.0" text-anchor="middle">3 km</text><text class="t" x="138.1" y="99.0" text-anchor="end">2 km</text><text class="t" x="244.0" y="87.0" text-anchor="start">3 km</text><path d="M149.3,154.0 A24,24 0 0 0 133.3,131.4" fill="none" stroke="currentColor" stroke-width="1" class="ac"/><text class="t sm ac" x="157.9" y="134.9" text-anchor="middle">θ</text>
+</svg>

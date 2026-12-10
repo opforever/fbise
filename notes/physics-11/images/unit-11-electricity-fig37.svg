@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.6 582.4 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The circuit of the question with the currents chosen for the working. The long plate of each cell is its positive terminal, so both cells have their positive terminal at the top.">
+<title>The circuit of the question with the currents chosen for the working. The long plate of each cell is its positive terminal, so both cells have their positive terminal at the top.</title>
+<desc>A circuit with three branches between a top wire and a bottom wire. The left branch has a 10 volt cell, the middle branch a 2 ohm resistor, and the right branch a 6 volt cell. A 1 ohm resistor lies in the bottom wire between the middle branch and the right branch. Arrows mark I1 upward in the left branch, I2 downward in the middle branch and I3 downward in the right branch.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u11-pp25B-q6-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><polyline points="100,40 420,40" stroke="currentColor" stroke-width="1.5" fill="none"/><polyline points="100,40 100,110" stroke="currentColor" stroke-width="1.5" fill="none"/><polyline points="100,122 100,210 260,210" stroke="currentColor" stroke-width="1.5" fill="none"/><line x1="84" y1="110" x2="116" y2="110" stroke="currentColor" stroke-width="2.5"/><line x1="91" y1="122" x2="109" y2="122" stroke="currentColor" stroke-width="2.5"/><polyline points="260,40 260,90 268,97 252,109 268,121 252,133 268,145 260,152 260,160 260,210 310,210 316,200 328,220 340,200 352,220 364,200 370,210 420,210 420,122" stroke="currentColor" stroke-width="1.5" fill="none"/><polyline points="420,40 420,110" stroke="currentColor" stroke-width="1.5" fill="none"/><line x1="404" y1="110" x2="436" y2="110" stroke="currentColor" stroke-width="2.5"/><line x1="411" y1="122" x2="429" y2="122" stroke="currentColor" stroke-width="2.5"/><circle cx="260" cy="40" r="3" class="ink"/><circle cx="260" cy="210" r="3" class="ink"/><text x="40" y="120" class="t">10 V</text><text x="444" y="120" class="t">6 V</text><text x="214" y="130" class="t">2 Ω</text><text x="324" y="242" class="t">1 Ω</text><line x1="100" y1="190" x2="100" y2="150" class="ac" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u11-pp25B-q6-a)"/><text x="108" y="174" class="t">I<tspan dy="3" font-size="11">1</tspan></text><line x1="288" y1="96" x2="288" y2="146" class="ac" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u11-pp25B-q6-a)"/><text x="296" y="126" class="t">I<tspan dy="3" font-size="11">2</tspan></text><line x1="396" y1="62" x2="396" y2="100" class="ac" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u11-pp25B-q6-a)"/><text x="372" y="86" class="t">I<tspan dy="3" font-size="11">3</tspan></text>
+</svg>

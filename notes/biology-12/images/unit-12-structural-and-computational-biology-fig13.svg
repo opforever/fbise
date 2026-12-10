@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -16.68 582.4 311.36" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sequence homology compares residues position by position. Structural homology compares the 3D fold, which can stay the same when the sequences differ. The drawing is schematic.">
+<title>Sequence homology compares residues position by position. Structural homology compares the 3D fold, which can stay the same when the sequences differ. The drawing is schematic.</title>
+<desc>Two panels. In panel a, two amino acid sequences are written one above the other with identical positions joined by vertical lines. In panel b, two different letter sequences sit above two drawings of the same overall fold.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="20" y="30" class="t">(a) Sequence homology</text><text x="20" y="66" class="t sm">Sequence 1</text><text x="20" y="96" class="t sm">Sequence 2</text><text x="130" y="66" class="t" text-anchor="middle">M</text><text x="172" y="66" class="t" text-anchor="middle">V</text><text x="214" y="66" class="t" text-anchor="middle">L</text><text x="256" y="66" class="t" text-anchor="middle">S</text><text x="298" y="66" class="t" text-anchor="middle">T</text><text x="340" y="66" class="t" text-anchor="middle">G</text><text x="130" y="96" class="t" text-anchor="middle">M</text><text x="172" y="96" class="t" text-anchor="middle">V</text><text x="214" y="96" class="t" text-anchor="middle">I</text><text x="256" y="96" class="t" text-anchor="middle">S</text><text x="298" y="96" class="t" text-anchor="middle">T</text><text x="340" y="96" class="t" text-anchor="middle">A</text><line x1="130" y1="72" x2="130" y2="88" class="mu" stroke-width="1"/><line x1="172" y1="72" x2="172" y2="88" class="mu" stroke-width="1"/><line x1="256" y1="72" x2="256" y2="88" class="mu" stroke-width="1"/><line x1="298" y1="72" x2="298" y2="88" class="mu" stroke-width="1"/><text x="392" y="82" class="t sm">| identical</text><text x="20" y="150" class="t">(b) Structural homology</text><text x="95" y="186" class="t" text-anchor="middle">K</text><text x="109" y="186" class="t" text-anchor="middle">E</text><text x="123" y="186" class="t" text-anchor="middle">T</text><text x="137" y="186" class="t" text-anchor="middle">A</text><text x="151" y="186" class="t" text-anchor="middle">W</text><text x="165" y="186" class="t" text-anchor="middle">N</text><text x="335" y="186" class="t" text-anchor="middle">R</text><text x="349" y="186" class="t" text-anchor="middle">Q</text><text x="363" y="186" class="t" text-anchor="middle">S</text><text x="377" y="186" class="t" text-anchor="middle">D</text><text x="391" y="186" class="t" text-anchor="middle">H</text><text x="405" y="186" class="t" text-anchor="middle">Y</text><text x="250" y="186" class="t sm" text-anchor="middle">different sequences</text><path d="M90,224 C90,196 122,196 130,216 C138,196 170,196 170,224 C170,250 138,250 130,234 C122,250 90,250 90,224 Z" fill="none" class="ac" stroke-width="2.5"/><path d="M330,224 C330,196 362,196 370,216 C378,196 410,196 410,224 C410,250 378,250 370,234 C362,250 330,250 330,224 Z" fill="none" class="ac" stroke-width="2.5"/><text x="250" y="224" class="t" text-anchor="middle">same fold</text><text x="130" y="270" class="t sm" text-anchor="middle">Protein A</text><text x="370" y="270" class="t sm" text-anchor="middle">Protein B</text>
+</svg>

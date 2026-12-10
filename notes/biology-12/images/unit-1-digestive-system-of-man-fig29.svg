@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -19.8 537.6 369.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 1.8: Divisions of the stomach">
+<title>Figure 1.8: Divisions of the stomach</title>
+<desc>Outline of the stomach joined to the esophagus at the top and the duodenum at the bottom. Labelled parts: esophagus, cardia, fundus, body, lesser and greater curvatures, pyloric antrum, pylorus and duodenum.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u01-long-q2-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="150" y="0" width="26" height="60" rx="4" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M170,62 C165,30 200,8 240,10 C290,12 320,50 330,110 C340,180 335,240 300,275 C285,290 265,298 240,298 L205,298 C190,298 185,285 185,275 C175,240 165,200 155,160 C148,128 150,100 160,85 C165,76 170,70 170,62 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="105" y="296" width="95" height="22" rx="10" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="92" y="28" class="t" text-anchor="end">Esophagus</text><line x1="96" y1="24" x2="150" y2="24" class="mu" stroke="currentColor" stroke-width="1"/><text x="92" y="74" class="t" text-anchor="end">Cardia</text><line x1="96" y1="70" x2="162" y2="70" class="mu" stroke="currentColor" stroke-width="1"/><text x="92" y="188" class="t" text-anchor="end">Lesser</text><text x="92" y="204" class="t" text-anchor="end">curvature</text><line x1="96" y1="198" x2="160" y2="198" class="mu" stroke="currentColor" stroke-width="1"/><text x="92" y="288" class="t" text-anchor="end">Pylorus</text><line x1="96" y1="284" x2="186" y2="284" class="mu" stroke="currentColor" stroke-width="1"/><text x="92" y="313" class="t" text-anchor="end">Duodenum</text><line x1="96" y1="309" x2="105" y2="309" class="mu" stroke="currentColor" stroke-width="1"/><text x="362" y="34" class="t">Fundus</text><line x1="286" y1="30" x2="358" y2="30" class="mu" stroke="currentColor" stroke-width="1"/><text x="362" y="114" class="t">Body</text><line x1="330" y1="110" x2="358" y2="110" class="mu" stroke="currentColor" stroke-width="1"/><text x="362" y="224" class="t">Greater curvature</text><line x1="338" y1="220" x2="358" y2="220" class="mu" stroke="currentColor" stroke-width="1"/><text x="362" y="266" class="t">Pyloric antrum</text><line x1="318" y1="262" x2="358" y2="262" class="mu" stroke="currentColor" stroke-width="1"/>
+</svg>

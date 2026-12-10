@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -13.2 537.6 246.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pair production near a lead nucleus: the photon (along x ) creates e^+ and e^- that move along +y and -y .">
+<title>Pair production near a lead nucleus: the photon (along x ) creates e^+ and e^- that move along +y and -y .</title>
+<desc>A gamma-ray photon arrives from the left at a lead nucleus; a positron leaves upward and an electron downward, perpendicular to the photon direction, and the nucleus recoils along the photon direction.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u14-pair-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u14-pair-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><polyline points="20,110 22,110.7 24,111.4 26,110 28,107.1 30,106.4 32,110 34,114.3 36,114.3 38,110 40,105.7 42,105.7 44,110 46,114.3 48,114.3 50,110 52,105.7 54,105.7 56,110 58,114.3 60,114.3 62,110 64,105.7 66,105.7 68,110 70,114.3 72,114.3 74,110 76,105.7 78,105.7 80,110 82,114.3 84,114.3 86,110 88,105.7 90,105.7 92,110 94,114.3 96,114.3 98,110 100,105.7 102,105.7 104,110 106,114.3 108,114.3 110,110 112,105.7 114,105.7 116,110 118,114.3 120,114.3 122,110 124,105.7 126,106.4 128,110 130,112.2 132,111.4 134,110 136,110" class="ac" stroke-width="1.5" fill="none"/><text x="78" y="92" class="t ac" text-anchor="middle">γ</text><circle cx="150" cy="110" r="14" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="150" y="84" class="t sm" text-anchor="middle">lead nucleus</text><path d="M162,104 Q250,96 330,28" stroke="currentColor" stroke-width="1.5" fill="none" marker-end="url(#p11u14-pair-k)"/><text x="340" y="30" class="t" text-anchor="start">e<tspan font-size="11" dy="-5">+</tspan></text><path d="M162,116 Q250,124 330,192" stroke="currentColor" stroke-width="1.5" fill="none" marker-end="url(#p11u14-pair-k)"/><text x="340" y="200" class="t" text-anchor="start">e<tspan font-size="11" dy="-5">−</tspan></text><line x1="150" y1="134" x2="200" y2="134" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u14-pair-k)"/><text x="150" y="158" class="t sm" text-anchor="start">recoil of nucleus</text><text x="78" y="134" class="t sm" text-anchor="middle">photon</text>
+</svg>

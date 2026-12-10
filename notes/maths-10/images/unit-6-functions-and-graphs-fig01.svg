@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -7.2 582.4 134.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A machine takes an input, applies a process (the rule) and gives an output. The input is the independent quantity and the output is the dependent quantity.">
+<title>A machine takes an input, applies a process (the rule) and gives an output. The input is the independent quantity and the output is the dependent quantity.</title>
+<desc>Block diagram: input (independent quantity) goes into a process box and the output (dependent quantity) comes out.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="m10u06-machine-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="150" y="30" width="220" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="59" class="t" text-anchor="middle">Process (the rule)</text><line x1="40" y1="54" x2="146" y2="54" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u06-machine-a)"/><line x1="374" y1="54" x2="480" y2="54" stroke="currentColor" stroke-width="1.5" marker-end="url(#m10u06-machine-a)"/><text x="40" y="24" class="t">Input</text><text x="40" y="98" class="t sm mu">independent quantity</text><text x="480" y="24" class="t" text-anchor="end">Output</text><text x="480" y="98" class="t sm mu" text-anchor="end">dependent quantity</text>
+</svg>

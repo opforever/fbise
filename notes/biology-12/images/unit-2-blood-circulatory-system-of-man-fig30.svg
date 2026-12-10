@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -15 627.2 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Angioplasty and stenting: a balloon on a catheter is inflated at the plaque and a stent is left to keep the artery open.">
+<title>Angioplasty and stenting: a balloon on a catheter is inflated at the plaque and a stent is left to keep the artery open.</title>
+<desc>Three views of a narrowed artery: catheter with deflated balloon at the plaque, inflated balloon, and a stent holding the artery open</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u02-f218-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b12u02-f218-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><g transform="translate(10,0)"><rect x="6" y="40" width="160" height="10" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="6" y="110" width="160" height="10" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M50,110 Q86,76 122,110 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M50,50 Q86,84 122,50 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="6" y1="80" x2="70" y2="80" stroke="currentColor" stroke-width="1.5"/><ellipse cx="86" cy="80" rx="22" ry="5" class="soft" stroke="currentColor" stroke-width="1.5"/></g><g transform="translate(190,0)"><rect x="6" y="40" width="160" height="10" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="6" y="110" width="160" height="10" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="86" cy="80" rx="34" ry="30" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M44,112 Q86,104 128,112 M44,48 Q86,56 128,48" fill="none" stroke="currentColor" stroke-width="2.5"/><line x1="6" y1="80" x2="52" y2="80" stroke="currentColor" stroke-width="1.5"/></g><g transform="translate(370,0)"><rect x="6" y="40" width="160" height="10" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="6" y="110" width="160" height="10" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M44,52 L58,108 M58,52 L44,108" fill="none" stroke="currentColor" stroke-width="1" class="mu"/><path d="M58,52 L72,108 M72,52 L58,108" fill="none" stroke="currentColor" stroke-width="1" class="mu"/><path d="M72,52 L86,108 M86,52 L72,108" fill="none" stroke="currentColor" stroke-width="1" class="mu"/><path d="M86,52 L100,108 M100,52 L86,108" fill="none" stroke="currentColor" stroke-width="1" class="mu"/><path d="M100,52 L114,108 M114,52 L100,108" fill="none" stroke="currentColor" stroke-width="1" class="mu"/><path d="M114,52 L128,108 M128,52 L114,108" fill="none" stroke="currentColor" stroke-width="1" class="mu"/><rect x="44" y="52" width="84" height="56" rx="0" fill="none" stroke="currentColor" stroke-width="1.5"/></g><text x="95" y="160" class="t" text-anchor="middle">1 Catheter reaches the plaque</text><text x="95" y="176" class="t sm" text-anchor="middle">balloon not yet inflated</text><text x="275" y="160" class="t" text-anchor="middle">2 Balloon inflated</text><text x="275" y="176" class="t sm" text-anchor="middle">plaque pushed against the wall</text><text x="455" y="160" class="t" text-anchor="middle">3 Stent left in place</text><text x="455" y="176" class="t sm" text-anchor="middle">keeps the artery open</text>
+</svg>

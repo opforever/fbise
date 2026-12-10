@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -16.8 560 313.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 6.9: Fluid flowing through a tube of varying cross-sectional area, from height h_1 to height h_2 .">
+<title>Figure 6.9: Fluid flowing through a tube of varying cross-sectional area, from height h_1 to height h_2 .</title>
+<desc>A tube that rises from a lower section with area A1 and speed v1 to a higher section with area A2 and speed v2, with the heights h1 and h2 marked above the ground</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u06-long-q8-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><line x1="20" y1="236" x2="480" y2="236" class="mu" stroke-width="1"/><path d="M60,150 L180,150 C240,150 250,60 320,60 L430,60 L430,100 L320,100 C250,100 240,180 180,180 L60,180 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="34" y1="236" x2="34" y2="165" stroke="currentColor" stroke-width="1" marker-start="url(#p11u06-long-q8-k)" marker-end="url(#p11u06-long-q8-k)"/><text x="26" y="206" class="t" text-anchor="end" font-style="italic">h<tspan dy="3" font-size="11">1</tspan></text><line x1="452" y1="236" x2="452" y2="80" stroke="currentColor" stroke-width="1" marker-start="url(#p11u06-long-q8-k)" marker-end="url(#p11u06-long-q8-k)"/><text x="462" y="164" class="t" font-style="italic">h<tspan dy="3" font-size="11">2</tspan></text><line x1="90" y1="165" x2="150" y2="165" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u06-long-q8-k)"/><text x="100" y="142" class="t" font-style="italic">v<tspan dy="3" font-size="11">1</tspan></text><line x1="345" y1="80" x2="415" y2="80" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u06-long-q8-k)"/><text x="350" y="48" class="t" font-style="italic">v<tspan dy="3" font-size="11">2</tspan></text><text x="100" y="212" class="t" font-style="italic">A<tspan dy="3" font-size="11">1</tspan></text><text x="362" y="130" class="t" font-style="italic">A<tspan dy="3" font-size="11">2</tspan></text>
+</svg>

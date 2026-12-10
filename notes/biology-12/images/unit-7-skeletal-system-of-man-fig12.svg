@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -21 604.8 392" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.10: Synovial joint. The bone ends are capped with articular cartilage and separated by the synovial cavity inside the joint capsule; ligaments hold the bones together and a tendon joins muscle to bone.">
+<title>Figure 7.10: Synovial joint. The bone ends are capped with articular cartilage and separated by the synovial cavity inside the joint capsule; ligaments hold the bones together and a tendon joins muscle to bone.</title>
+<desc>Section through a synovial joint with two bones, articular cartilage, synovial cavity, joint capsule with synovial lining, ligament, tendon and muscle labelled</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<path d="M205,10 H295 V98 Q295,126 250,130 Q205,126 205,98 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M205,330 H295 V170 Q250,188 205,170 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M205,100 Q208,126 250,130 Q292,126 295,100 Q290,118 250,121 Q210,118 205,100 Z" class="muf" stroke="currentColor" stroke-width="1"/><path d="M205,170 Q250,188 295,170 L295,162 Q250,182 205,162 Z" class="muf" stroke="currentColor" stroke-width="1"/><path d="M205,74 Q168,76 168,150 Q168,224 205,236" stroke="currentColor" stroke-width="2.5" fill="none"/><path d="M295,74 Q332,76 332,150 Q332,224 295,236" stroke="currentColor" stroke-width="2.5" fill="none"/><path d="M205,84 Q178,88 178,150 Q178,216 205,226" class="mu" stroke-width="1" fill="none"/><path d="M295,84 Q322,88 322,150 Q322,216 295,226" class="mu" stroke-width="1" fill="none"/><path d="M350,60 Q356,150 350,240" stroke="currentColor" stroke-width="2.5" fill="none"/><path d="M355,96 Q420,70 470,90 Q430,120 355,112 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M355,102 Q330,150 300,232" stroke="currentColor" stroke-width="1.5" fill="none"/><line x1="205" y1="36" x2="150" y2="36" class="mu" stroke-width="1"/><text x="144" y="40" class="t" text-anchor="end">Bone</text><line x1="215" y1="118" x2="150" y2="102" class="mu" stroke-width="1"/><text x="144" y="106" class="t" text-anchor="end">Articular cartilage</text><line x1="230" y1="146" x2="150" y2="150" class="mu" stroke-width="1"/><text x="144" y="154" class="t" text-anchor="end">Synovial cavity</text><text x="144" y="192" class="t" text-anchor="end">Joint capsule and</text><text x="144" y="208" class="t" text-anchor="end">synovial lining</text><line x1="168" y1="200" x2="150" y2="200" class="mu" stroke-width="1"/><line x1="205" y1="290" x2="150" y2="290" class="mu" stroke-width="1"/><text x="144" y="294" class="t" text-anchor="end">Bone</text><line x1="450" y1="82" x2="452" y2="58" class="mu" stroke-width="1"/><text x="458" y="62" class="t">Muscle</text><line x1="350" y1="200" x2="372" y2="226" class="mu" stroke-width="1"/><text x="378" y="230" class="t">Ligament</text><line x1="329" y1="158" x2="372" y2="160" class="mu" stroke-width="1"/><text x="378" y="164" class="t">Tendon</text>
+</svg>

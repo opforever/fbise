@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-30 -12.6 560 235.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two adjacent cells: water moves from cell B (higher water potential) to cell A (lower water potential).">
+<title>Two adjacent cells: water moves from cell B (higher water potential) to cell A (lower water potential).</title>
+<desc>Two rounded cells labelled A and B with their water potential, pressure potential and solute potential. An accent arrow runs from cell B to cell A, labelled water moves from B to A.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u09-l5-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="50" y="50" width="160" height="130" rx="30" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="130" y="40" class="t" text-anchor="middle">Cell A</text><text x="130" y="82" class="t" text-anchor="middle">Ψw = −1400 kPa</text><text x="130" y="108" class="t" text-anchor="middle">Ψp = 600 kPa</text><text x="130" y="134" class="t" text-anchor="middle">Ψs = −2000 kPa</text><rect x="290" y="50" width="160" height="130" rx="30" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="370" y="40" class="t" text-anchor="middle">Cell B</text><text x="370" y="82" class="t" text-anchor="middle">Ψw = −600 kPa</text><text x="370" y="108" class="t" text-anchor="middle">Ψp = 800 kPa</text><text x="370" y="134" class="t" text-anchor="middle">Ψs = −1400 kPa</text><line x1="292" y1="115" x2="212" y2="115" class="ac" stroke-width="2.5" marker-end="url(#b11u09-l5-arr)"/><text x="252" y="104" class="t sm" text-anchor="middle">water</text><text x="252" y="136" class="t sm" text-anchor="middle">moves</text><text x="252" y="150" class="t sm" text-anchor="middle">B to A</text>
+</svg>

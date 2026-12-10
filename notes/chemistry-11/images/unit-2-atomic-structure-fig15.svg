@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15 582.4 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Band structure of a semiconductor: the band gap is small, so an electron promoted from the valence band to the conduction band leaves a hole behind (an electron-hole pair).">
+<title>Band structure of a semiconductor: the band gap is small, so an electron promoted from the valence band to the conduction band leaves a hole behind (an electron-hole pair).</title>
+<desc>Two shaded blocks, the conduction band above and the valence band below, separated by a gap. An arrow rises from a hollow circle (a hole) in the valence band to a filled circle (an electron) in the conduction band, labelled excitation.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="bd11u02-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="bd11u02-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muf"/></marker></defs><rect x="60" y="30" width="260" height="56" class="soft"/><rect x="60" y="170" width="260" height="56" class="soft"/><text x="330" y="62" class="t">conduction band</text><text x="330" y="202" class="t">valence band</text><line x1="100" y1="88" x2="100" y2="168" class="mu" stroke-width="1.5" marker-end="url(#bd11u02-m)"/><line x1="100" y1="168" x2="100" y2="88" class="mu" stroke-width="1.5" marker-end="url(#bd11u02-m)"/><text x="112" y="126" class="t sm mu">band gap</text><text x="112" y="140" class="t sm mu">(small)</text><circle cx="230" cy="58" r="6" class="acf"/><circle cx="230" cy="198" r="6" class="ac" fill="none" stroke-width="1.5"/><line x1="230" y1="190" x2="230" y2="70" class="ac" stroke-width="1.5" marker-end="url(#bd11u02-a)"/><text x="242" y="122" class="t sm ac">excitation</text><text x="242" y="62" class="t sm ac">e⁻</text><text x="240" y="214" class="t sm ac">hole (h⁺)</text>
+</svg>

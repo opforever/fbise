@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -11.4 582.4 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ethanol with concentrated \ce{H2SO4} : the temperature decides the product, an alkene at 180\,^\circ\mathrm{C} and an ether at 140\,^\circ\mathrm{C} .">
+<title>Ethanol with concentrated \ce{H2SO4} : the temperature decides the product, an alkene at 180\,^\circ\mathrm{C} and an ether at 140\,^\circ\mathrm{C} .</title>
+<desc>Ethanol with an arrow up to ethene and water at 180 degrees Celsius and an arrow down to diethyl ether and water at 140 degrees Celsius, both with concentrated sulphuric acid.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u18-dehyd-a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="currentColor"/></marker></defs>
+<rect x="12" y="79" width="92" height="32" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text class="t" x="58" y="99" text-anchor="middle">ethanol</text>
+<path d="M104 95 L130 95 L130 52 L300 52" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u18-dehyd-a)"/>
+<path d="M104 95 L130 95 L130 142 L300 142" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u18-dehyd-a)"/>
+<text class="t ac" x="140" y="42">conc. H₂SO₄, 180 °C</text>
+<text class="t ac" x="140" y="132">conc. H₂SO₄, 140 °C</text>
+<text class="t" x="312" y="50">ethene + water</text>
+<text class="t sm mu" x="312" y="68">CH₂=CH₂ + H₂O</text>
+<text class="t" x="312" y="140">diethyl ether + water</text>
+<text class="t sm mu" x="312" y="158">CH₃CH₂OCH₂CH₃ + H₂O</text>
+
+</svg>

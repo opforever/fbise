@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15 537.6 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Molecules at the surface of a liquid feel an unbalanced inward pull.">
+<title>Molecules at the surface of a liquid feel an unbalanced inward pull.</title>
+<desc>A liquid with a row of molecules on its surface. The accented arrow shows the net inward pull on one surface molecule. The text inside the liquid states that a molecule inside the liquid has balanced forces.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u05-ex8a-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="60" y="120" width="360" height="110" class="soft"/><line x1="60" y1="120" x2="420" y2="120" stroke="currentColor" stroke-width="1.5"/><circle cx="150" cy="120" r="7" fill="currentColor"/><circle cx="230" cy="120" r="7" fill="currentColor"/><circle cx="300" cy="120" r="7" fill="currentColor"/><circle cx="380" cy="120" r="7" fill="currentColor"/><circle cx="110" cy="168" r="7" fill="currentColor"/><circle cx="195" cy="170" r="7" fill="currentColor"/><circle cx="262" cy="172" r="7" fill="currentColor"/><circle cx="350" cy="168" r="7" fill="currentColor"/><circle cx="160" cy="216" r="7" fill="currentColor"/><circle cx="300" cy="212" r="7" fill="currentColor"/><line x1="300" y1="132" x2="300" y2="152" class="ac" stroke-width="1.5" marker-end="url(#c11u05-ex8a-ac)"/><text x="312" y="150" class="t ac">Net inward pull</text><text x="150" y="98" class="t" text-anchor="middle">Surface molecule</text><text x="240" y="60" class="t mu" text-anchor="middle">Air above the surface</text><text x="240" y="242" class="t" text-anchor="middle">Molecule inside the liquid: forces balanced</text>
+</svg>

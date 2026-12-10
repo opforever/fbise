@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -14.4 627.2 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Activation of the protein-digesting enzymes in the duodenum. Enterokinase from the intestinal glands starts the chain; trypsin (accent) keeps it going.">
+<title>Activation of the protein-digesting enzymes in the duodenum. Enterokinase from the intestinal glands starts the chain; trypsin (accent) keeps it going.</title>
+<desc>Flow chart: enterokinase converts inactive trypsinogen into active trypsin. Trypsin acts on proteins to give polypeptides, converts more trypsinogen to trypsin, and converts chymotrypsinogen into active chymotrypsin.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u01-fn-trypsin-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b12u01-fn-trypsin-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><rect x="10" y="24" width="130" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="75.0" y="46.5" class="t" text-anchor="middle">Trypsinogen</text><text x="75.0" y="62.5" class="t" text-anchor="middle">inactive</text><rect x="230" y="24" width="120" height="52" rx="8" fill="none" class="ac" stroke-width="1.5"/><text x="290.0" y="46.5" class="t" text-anchor="middle">Trypsin</text><text x="290.0" y="62.5" class="t" text-anchor="middle">active</text><rect x="420" y="24" width="130" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="485.0" y="46.5" class="t" text-anchor="middle">Proteins to</text><text x="485.0" y="62.5" class="t" text-anchor="middle">polypeptides</text><line x1="140" y1="50" x2="228" y2="50" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u01-fn-trypsin-a)"/><text x="184" y="42.0" class="t sm mu" text-anchor="middle">enterokinase</text><line x1="350" y1="50" x2="418" y2="50" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u01-fn-trypsin-a)"/><path d="M290,76 L290,112 L75,112 L75,78" fill="none" class="ac" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#b12u01-fn-trypsin-b)"/><text x="182" y="136.0" class="t sm mu" text-anchor="middle">trypsin also activates more trypsinogen</text><rect x="10" y="160" width="130" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="75.0" y="182.5" class="t" text-anchor="middle">Chymotrypsinogen</text><text x="75.0" y="198.5" class="t" text-anchor="middle">inactive</text><rect x="230" y="160" width="120" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="290.0" y="182.5" class="t" text-anchor="middle">Chymotrypsin</text><text x="290.0" y="198.5" class="t" text-anchor="middle">active</text><line x1="140" y1="186" x2="228" y2="186" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u01-fn-trypsin-a)"/><text x="184" y="178.0" class="t sm mu" text-anchor="middle">trypsin</text>
+</svg>

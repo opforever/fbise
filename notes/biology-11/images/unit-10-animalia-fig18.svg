@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -12.24 604.8 228.48" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 10.17: the acorn worm ( Balanoglossus and Saccoglossus ). The body has a proboscis, a collar and a long trunk with gill pores; the mouth lies under the collar at the base of the proboscis.">
+<title>Figure 10.17: the acorn worm ( Balanoglossus and Saccoglossus ). The body has a proboscis, a collar and a long trunk with gill pores; the mouth lies under the collar at the base of the proboscis.</title>
+<desc>Side view of an acorn worm: a rounded proboscis at the front, a short collar, and a long trunk with a row of gill pores near the front. The mouth is below the collar.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<ellipse cx="70" cy="120" rx="34" ry="26" class="soft" stroke="currentColor" stroke-width="1.5"/><rect x="104" y="106" width="30" height="28" rx="6" class="soft" stroke="currentColor" stroke-width="1.5"/><path d="M134,108 L470,100 Q500,100 500,120 Q500,140 470,140 L134,132 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="180" cy="108" rx="2" ry="3" fill="none" stroke="currentColor" stroke-width="1"/><ellipse cx="192" cy="108" rx="2" ry="3" fill="none" stroke="currentColor" stroke-width="1"/><ellipse cx="204" cy="108" rx="2" ry="3" fill="none" stroke="currentColor" stroke-width="1"/><ellipse cx="216" cy="108" rx="2" ry="3" fill="none" stroke="currentColor" stroke-width="1"/><line x1="60" y1="95" x2="50" y2="56" class="mu" stroke-width="1"/><text x="50" y="48" class="t sm" text-anchor="middle">Proboscis</text><line x1="112" y1="106" x2="128" y2="56" class="mu" stroke-width="1"/><text x="128" y="48" class="t sm" text-anchor="middle">Collar</text><line x1="198" y1="104" x2="222" y2="70" class="mu" stroke-width="1"/><text x="222" y="62" class="t sm" text-anchor="middle">Gill pores</text><line x1="330" y1="102" x2="330" y2="70" class="mu" stroke-width="1"/><text x="330" y="62" class="t sm" text-anchor="middle">Trunk</text><line x1="104" y1="134" x2="84" y2="176" class="mu" stroke-width="1"/><text x="84" y="188" class="t sm" text-anchor="start">Mouth (under the collar)</text>
+</svg>

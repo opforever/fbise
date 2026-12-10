@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -15.72 627.2 293.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The four jobs of the kidneys named in this section: excretion, osmoregulation, control of red blood cell formation by EPO and control of blood pressure by renin.">
+<title>The four jobs of the kidneys named in this section: excretion, osmoregulation, control of red blood cell formation by EPO and control of blood pressure by renin.</title>
+<desc>The kidneys at the left with four arrows to boxes: excretion of nitrogenous wastes in urine, osmoregulation with dilute urine in flooding and concentrated urine in dehydration, erythropoietin for red blood cell formation, and renin for blood pressure.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b12u04-functions-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="12" y="92" width="110" height="56" rx="8" fill="none" class="ac" stroke-width="1.5"/><text x="67" y="124" class="t" text-anchor="middle">Kidneys</text><rect x="190" y="14" width="360" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="202" y="34.5" class="t">Excretion</text><text x="202" y="49.5" class="t sm">filters nitrogenous wastes from the blood into urine</text><line x1="124" y1="120" x2="188" y2="38" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u04-functions-arr)"/><rect x="190" y="76" width="360" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="202" y="96.5" class="t">Osmoregulation</text><text x="202" y="111.5" class="t sm">dilute urine in flooding, concentrated urine in dehydration</text><line x1="124" y1="120" x2="188" y2="100" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u04-functions-arr)"/><rect x="190" y="138" width="360" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="202" y="158.5" class="t">Erythropoietin (EPO), a hormone</text><text x="202" y="173.5" class="t sm">controls red blood cell formation</text><line x1="124" y1="120" x2="188" y2="162" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u04-functions-arr)"/><rect x="190" y="200" width="360" height="48" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="202" y="220.5" class="t">Renin, an enzyme</text><text x="202" y="235.5" class="t sm">helps to regulate blood pressure</text><line x1="124" y1="120" x2="188" y2="224" stroke="currentColor" stroke-width="1.5" marker-end="url(#b12u04-functions-arr)"/>
+</svg>

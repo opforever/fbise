@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -15.6 582.4 291.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 17.19(b): A circuit breaker with a bimetallic strip, in two states. Left: normal current, the strip is straight and the contact is closed. Right: an overload heats the strip, it bends and the contact is broken. Figure 17.19(a) of the book is a photograph of a bank of household breakers.">
+<title>Figure 17.19(b): A circuit breaker with a bimetallic strip, in two states. Left: normal current, the strip is straight and the contact is closed. Right: an overload heats the strip, it bends and the contact is broken. Figure 17.19(a) of the book is a photograph of a bank of household breakers.</title>
+<desc>Two panels: a straight bimetallic strip holding a contact closed, and a bent bimetallic strip after overload with the contact open.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="20" y="24" class="t">normal current</text><text x="280" y="24" class="t">overload</text><line x1="20" y1="190" x2="55" y2="190" stroke="currentColor" stroke-width="1.5"/><rect x="55" y="186" width="22" height="14" class="ink"/><line x1="65" y1="186" x2="65" y2="94" stroke="currentColor" stroke-width="4"/><line x1="72" y1="90" x2="210" y2="90" stroke="currentColor" stroke-width="1.5"/><circle cx="72" cy="90" r="3" class="ink"/><circle cx="210" cy="90" r="3.5" class="ink"/><line x1="210" y1="90" x2="210" y2="190" stroke="currentColor" stroke-width="1.5"/><line x1="210" y1="190" x2="255" y2="190" stroke="currentColor" stroke-width="1.5"/><text x="20" y="212" class="t sm">current in</text><text x="255" y="212" class="t sm" text-anchor="end">current out</text><text x="90" y="160" class="t sm">bimetallic</text><text x="90" y="173" class="t sm">strip</text><line x1="86" y1="152" x2="71" y2="152" class="mu" stroke-width="1"/><line x1="280" y1="190" x2="315" y2="190" stroke="currentColor" stroke-width="1.5"/><rect x="315" y="186" width="22" height="14" class="ink"/><path d="M 325 186 Q 325 140 303 96" fill="none" stroke="currentColor" stroke-width="4"/><line x1="470" y1="90" x2="335" y2="52" stroke="currentColor" stroke-width="1.5"/><circle cx="470" cy="90" r="3.5" class="ink"/><line x1="470" y1="90" x2="470" y2="190" stroke="currentColor" stroke-width="1.5"/><line x1="470" y1="190" x2="515" y2="190" stroke="currentColor" stroke-width="1.5"/><text x="280" y="212" class="t sm">current in</text><text x="515" y="212" class="t sm" text-anchor="end">current out</text><text x="350" y="160" class="t sm">bimetallic</text><text x="350" y="173" class="t sm">strip</text><line x1="346" y1="152" x2="319" y2="152" class="mu" stroke-width="1"/><text x="135" y="74" class="t sm" text-anchor="middle">contact closed</text><text x="395" y="124" class="t sm" text-anchor="middle">contact open</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -19.8 582.4 369.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 15.10: Greenhouse gases trapping heat radiation. Some heat leaves the Earth for space; some is trapped by the gases and warms the surface.">
+<title>Figure 15.10: Greenhouse gases trapping heat radiation. Some heat leaves the Earth for space; some is trapped by the gases and warms the surface.</title>
+<desc>Sunlight from the Sun passes through the atmosphere to the Earth surface. Heat radiated by the Earth rises; some escapes to space and some is trapped by greenhouse gases in the atmosphere and sent back to the surface.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u15-ghe-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b11u15-ghe-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><text x="10" y="16" class="t sm mu" text-anchor="start">Space</text><line x1="10" y1="24" x2="510" y2="24" class="mu" stroke-width="1" stroke-dasharray="4 4"/><ellipse cx="60" cy="56" rx="14" ry="14" class="" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="60.0" y1="39.5" x2="60.0" y2="30.700000000000003" class="mu" stroke-width="1"/><line x1="60.0" y1="72.5" x2="60.0" y2="81.3" class="mu" stroke-width="1"/><line x1="43.5" y1="56.0" x2="34.7" y2="56.0" class="mu" stroke-width="1"/><line x1="76.5" y1="56.0" x2="85.3" y2="56.0" class="mu" stroke-width="1"/><line x1="72.0" y1="68.0" x2="78.4" y2="74.4" class="mu" stroke-width="1"/><line x1="48.0" y1="68.0" x2="41.6" y2="74.4" class="mu" stroke-width="1"/><line x1="72.0" y1="44.0" x2="78.4" y2="37.6" class="mu" stroke-width="1"/><line x1="48.0" y1="44.0" x2="41.6" y2="37.6" class="mu" stroke-width="1"/><text x="60" y="92" class="t sm" text-anchor="middle">Sun</text><rect x="10" y="122" width="500" height="64" rx="0" class="soft"/><text x="502" y="140" class="t sm mu" text-anchor="end">atmosphere</text><ellipse cx="160" cy="152" rx="5" ry="5" class="ac" fill="none" stroke-width="1.5"/><ellipse cx="232" cy="168" rx="5" ry="5" class="ac" fill="none" stroke-width="1.5"/><ellipse cx="262" cy="150" rx="5" ry="5" class="ac" fill="none" stroke-width="1.5"/><ellipse cx="330" cy="168" rx="5" ry="5" class="ac" fill="none" stroke-width="1.5"/><ellipse cx="390" cy="150" rx="5" ry="5" class="ac" fill="none" stroke-width="1.5"/><ellipse cx="445" cy="168" rx="5" ry="5" class="ac" fill="none" stroke-width="1.5"/><ellipse cx="110" cy="170" rx="5" ry="5" class="ac" fill="none" stroke-width="1.5"/><text x="500" y="112" class="t sm ac" text-anchor="end">greenhouse gases (circles)</text><rect x="10" y="270" width="500" height="40" rx="0" class="soft"/><text x="260" y="296" class="t" text-anchor="middle">Earth surface</text><line x1="100" y1="66" x2="190" y2="266" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u15-ghe-a)"/><line x1="130" y1="60" x2="260" y2="266" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u15-ghe-a)"/><text x="200" y="96" class="t sm" text-anchor="start">sunlight</text><line x1="300" y1="266" x2="300" y2="34" class="mu" stroke-width="1.5" marker-end="url(#b11u15-ghe-a)"/><text x="308" y="76" class="t sm mu" text-anchor="start">heat escapes</text><text x="308" y="90" class="t sm mu" text-anchor="start">to space</text><line x1="370" y1="266" x2="370" y2="196" class="ac" stroke-width="1.5" marker-end="url(#b11u15-ghe-ac)"/><line x1="410" y1="192" x2="410" y2="266" class="ac" stroke-width="1.5" marker-end="url(#b11u15-ghe-ac)"/><text x="424" y="222" class="t sm ac" text-anchor="start">heat trapped,</text><text x="424" y="236" class="t sm ac" text-anchor="start">returned to</text><text x="424" y="250" class="t sm ac" text-anchor="start">the surface</text>
+</svg>

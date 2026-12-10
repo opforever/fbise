@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -9 582.4 168" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 17.3: General nucleophilic substitution. The lone pair of the attacking nucleophile forms a new bond to carbon, and at the same time the \ce{C-X} bond pair goes to \ce{X} , which leaves as \ce{X^-} . The curved arrows (accent) show the movement of the electron pairs.">
+<title>Figure 17.3: General nucleophilic substitution. The lone pair of the attacking nucleophile forms a new bond to carbon, and at the same time the \ce{C-X} bond pair goes to \ce{X} , which leaves as \ce{X^-} . The curved arrows (accent) show the movement of the electron pairs.</title>
+<desc>General SN reaction: a nucleophile Nu minus with a curved arrow to the carbon of R-X and a second curved arrow from the C-X bond to X, giving R-Nu and X minus.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="c11u17-sn-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker><marker id="c11u17-sn-arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<text x="38" y="94" class="t" text-anchor="middle">:Nu⁻</text>
+<text x="92" y="94" class="t" text-anchor="middle">+</text>
+<text x="122" y="94" class="t" text-anchor="middle">R</text>
+<line x1="132" y1="90" x2="168" y2="90" stroke="currentColor" stroke-width="1.5"/>
+<text x="178" y="94" class="t" text-anchor="middle">X</text>
+<path d="M44,78 Q84,36 120,78" fill="none" class="ac" stroke-width="1.5" marker-end="url(#c11u17-sn-arr)"/>
+<path d="M150,80 Q170,48 180,76" fill="none" class="ac" stroke-width="1.5" marker-end="url(#c11u17-sn-arr)"/>
+<line x1="214" y1="90" x2="268" y2="90" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u17-sn-arr2)"/>
+<text x="304" y="94" class="t" text-anchor="middle">R</text>
+<line x1="314" y1="90" x2="346" y2="90" stroke="currentColor" stroke-width="1.5"/>
+<text x="360" y="94" class="t" text-anchor="middle">Nu</text>
+<text x="400" y="94" class="t" text-anchor="middle">+</text>
+<text x="440" y="94" class="t" text-anchor="middle">:X⁻</text>
+<text x="38" y="124" class="t sm" text-anchor="middle">attacking</text><text x="38" y="138" class="t sm" text-anchor="middle">nucleophile</text>
+<text x="150" y="124" class="t sm" text-anchor="middle">substrate</text>
+<text x="330" y="124" class="t sm" text-anchor="middle">product</text>
+<text x="440" y="124" class="t sm" text-anchor="middle">leaving</text><text x="440" y="138" class="t sm" text-anchor="middle">nucleophile</text>
+
+</svg>

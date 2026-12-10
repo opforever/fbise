@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.88 -9.6 613.76 179.2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure: the NO X 2 cycle in photochemical smog. (1) Sunlight splits NO X 2 , (2) the oxygen atom joins O X 2 to form ozone (highlighted), (3) NO reacts with O X 3 and gives NO X 2 back.">
+<title>Figure: the NO X 2 cycle in photochemical smog. (1) Sunlight splits NO X 2 , (2) the oxygen atom joins O X 2 to form ozone (highlighted), (3) NO reacts with O X 3 and gives NO X 2 back.</title>
+<desc>Four boxes in a row, NO2, NO plus O, NO plus O3, NO2 plus O2, joined by arrows numbered 1 to 3, with a return arrow from the last box to the first.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="c11u13-x1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<rect x="12" y="40" width="104" height="44" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="152" y="40" width="104" height="44" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="292" y="40" width="104" height="44" fill="none" class="ac" stroke-width="2.5"/>
+<rect x="432" y="40" width="104" height="44" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="64" y="67" class="t" text-anchor="middle">NO₂</text>
+<text x="204" y="67" class="t" text-anchor="middle">NO + O</text>
+<text x="344" y="67" class="t" text-anchor="middle">NO + O₃</text>
+<text x="484" y="67" class="t" text-anchor="middle">NO₂ + O₂</text>
+<path d="M120,62 L148,62" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u13-x1)"/>
+<path d="M260,62 L288,62" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u13-x1)"/>
+<path d="M400,62 L428,62" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#c11u13-x1)"/>
+<text x="134" y="52" class="t sm" text-anchor="middle">1</text>
+<text x="274" y="52" class="t sm" text-anchor="middle">2</text>
+<text x="414" y="52" class="t sm" text-anchor="middle">3</text>
+<path d="M484,88 L484,120 L64,120 L64,92" fill="none" class="mu" stroke-width="1.5" marker-end="url(#c11u13-x1)"/>
+<text x="274" y="140" class="t sm mu" text-anchor="middle">NO₂ is regenerated, so the cycle can repeat</text>
+
+</svg>

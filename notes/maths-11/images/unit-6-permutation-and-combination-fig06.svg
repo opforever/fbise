@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -11.4 582.4 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Flipping a circular arrangement over reverses the direction round the circle: the order 1,2,3,4 that went anticlockwise now goes clockwise. If flipping is allowed, the two are counted as the same arrangement.">
+<title>Flipping a circular arrangement over reverses the direction round the circle: the order 1,2,3,4 that went anticlockwise now goes clockwise. If flipping is allowed, the two are counted as the same arrangement.</title>
+<desc>Two circles with four points. Left circle: 4 top left, 3 top right, 1 bottom left, 2 bottom right. An arrow labelled flip points to the right circle: 3 top left, 4 top right, 2 bottom left, 1 bottom right.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="m11u06-flip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><circle cx="120" cy="95" r="55" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="81" cy="56" r="4" class="ink"/><text x="72" y="50" class="t" text-anchor="end">4</text><circle cx="159" cy="56" r="4" class="ink"/><text x="168" y="50" class="t" text-anchor="start">3</text><circle cx="81" cy="134" r="4" class="ink"/><text x="72" y="148" class="t" text-anchor="end">1</text><circle cx="159" cy="134" r="4" class="ink"/><text x="168" y="148" class="t" text-anchor="start">2</text><circle cx="400" cy="95" r="55" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="361" cy="56" r="4" class="ink"/><text x="352" y="50" class="t" text-anchor="end">3</text><circle cx="439" cy="56" r="4" class="ink"/><text x="448" y="50" class="t" text-anchor="start">4</text><circle cx="361" cy="134" r="4" class="ink"/><text x="352" y="148" class="t" text-anchor="end">2</text><circle cx="439" cy="134" r="4" class="ink"/><text x="448" y="148" class="t" text-anchor="start">1</text><line x1="205" y1="95" x2="315" y2="95" stroke="currentColor" stroke-width="1.5" marker-end="url(#m11u06-flip)"/><text x="260" y="82" class="t" text-anchor="middle">flip</text>
+</svg>

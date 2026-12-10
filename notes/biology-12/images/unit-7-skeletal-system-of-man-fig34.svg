@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -23.76 582.4 443.52" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.4: Divisions of the human skeleton">
+<title>Figure 7.4: Divisions of the human skeleton</title>
+<desc>Diagram of the human skeleton split into axial parts (skull, vertebral column, thorax) and appendicular parts (pectoral girdle, upper limb, pelvic girdle, lower limb).</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="150" y="14" width="220" height="40" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="260" y="39" class="t" text-anchor="middle">Human skeleton</text><path d="M260 54 V68 H134 V84 M260 68 H386 V84" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="14" y="84" width="240" height="36" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="134" y="107" class="t" text-anchor="middle">Axial skeleton</text><rect x="266" y="84" width="240" height="36" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="386" y="107" class="t" text-anchor="middle">Appendicular skeleton</text><line x1="24" y1="120" x2="24" y2="281" stroke="currentColor" stroke-width="1.5"/><line x1="24" y1="161" x2="36" y2="161" stroke="currentColor" stroke-width="1.5"/><rect x="36" y="136" width="218" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="48" y="157" class="t" text-anchor="start">Skull</text><text x="48" y="175" class="t sm" text-anchor="start">cranium, face, ear ossicles, hyoid</text><line x1="24" y1="221" x2="36" y2="221" stroke="currentColor" stroke-width="1.5"/><rect x="36" y="196" width="218" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="48" y="217" class="t" text-anchor="start">Vertebral column</text><text x="48" y="235" class="t sm" text-anchor="start">33 vertebrae in five groups</text><line x1="24" y1="281" x2="36" y2="281" stroke="currentColor" stroke-width="1.5"/><rect x="36" y="256" width="218" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="48" y="277" class="t" text-anchor="start">Thorax</text><text x="48" y="295" class="t sm" text-anchor="start">sternum and 12 pairs of ribs</text><line x1="278" y1="120" x2="278" y2="341" stroke="currentColor" stroke-width="1.5"/><line x1="278" y1="161" x2="290" y2="161" stroke="currentColor" stroke-width="1.5"/><rect x="290" y="136" width="218" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="302" y="157" class="t" text-anchor="start">Pectoral girdle</text><text x="302" y="175" class="t sm" text-anchor="start">clavicles and scapulae</text><line x1="278" y1="221" x2="290" y2="221" stroke="currentColor" stroke-width="1.5"/><rect x="290" y="196" width="218" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="302" y="217" class="t" text-anchor="start">Upper limb</text><text x="302" y="235" class="t sm" text-anchor="start">humerus, radius, ulna and hand bones</text><line x1="278" y1="281" x2="290" y2="281" stroke="currentColor" stroke-width="1.5"/><rect x="290" y="256" width="218" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="302" y="277" class="t" text-anchor="start">Pelvic girdle</text><text x="302" y="295" class="t sm" text-anchor="start">ilium, ischium and pubis (coxa)</text><line x1="278" y1="341" x2="290" y2="341" stroke="currentColor" stroke-width="1.5"/><rect x="290" y="316" width="218" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="302" y="337" class="t" text-anchor="start">Lower limb</text><text x="302" y="355" class="t sm" text-anchor="start">femur, tibia, fibula and foot bones</text>
+</svg>

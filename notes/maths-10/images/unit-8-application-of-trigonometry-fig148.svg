@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -11.4 537.6 212.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Home A , the turning point B and the road back b (accent). The path turns through 100^\circ , so the angle inside the triangle at B is 80^\circ . Figures are sketches and not drawn to scale.">
+<title>Home A , the turning point B and the road back b (accent). The path turns through 100^\circ , so the angle inside the triangle at B is 80^\circ . Figures are sketches and not drawn to scale.</title>
+<desc>Triangle ABC with sides 1.5 km and 0.95 km enclosing 80 degrees</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<polygon points="344.2,150.0 187.2,40.0 135.8,150.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><text class="t" x="359.5" y="158.6" text-anchor="middle">A</text><text class="t" x="180.3" y="29.6" text-anchor="middle">B</text><text class="t" x="121.1" y="160.2" text-anchor="middle">C</text><text class="t" x="153.4" y="95.2" text-anchor="end">0.95 km</text><text class="t ac" x="240.0" y="169.0" text-anchor="middle">b</text><text class="t" x="270.8" y="86.6" text-anchor="start">1.5 km</text><path d="M326.1,137.4 A22,22 0 0 0 322.2,150.0" fill="none" stroke="currentColor" stroke-width="1" class="ac"/><text class="t sm ac" x="309.8" y="143.2" text-anchor="middle">α</text><path d="M177.9,59.9 A22,22 0 0 0 205.2,52.6" fill="none" stroke="currentColor" stroke-width="1"/><text class="t sm" x="196.5" y="78.8" text-anchor="middle">80°</text><path d="M157.8,150.0 A22,22 0 0 0 145.1,130.1" fill="none" stroke="currentColor" stroke-width="1" class="ac"/><text class="t sm ac" x="166.2" y="134.7" text-anchor="middle">γ</text>
+</svg>

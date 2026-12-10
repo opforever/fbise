@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -14.4 627.2 268.8" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Simple neural network to predict the price of a house (book Fig. 5.30).">
+<title>Simple neural network to predict the price of a house (book Fig. 5.30).</title>
+<desc>Four inputs, area, bedrooms, distance and age, each with a weight w1 to w4, point to one output neuron that gives the price.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="u5-house-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><text x="150" y="56.5" class="t sm" text-anchor="end">Area x1</text><circle cx="170" cy="52.5" r="8" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="180" y1="52.5" x2="300" y2="103.125" stroke="currentColor" stroke-width="1.5" marker-end="url(#u5-house-arr)"/><text x="234.0" y="70.3" class="t sm ac">w1</text><text x="150" y="101.5" class="t sm" text-anchor="end">Bedrooms x2</text><circle cx="170" cy="97.5" r="8" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="180" y1="97.5" x2="300" y2="114.375" stroke="currentColor" stroke-width="1.5" marker-end="url(#u5-house-arr)"/><text x="234.0" y="100.1" class="t sm ac">w2</text><text x="150" y="146.5" class="t sm" text-anchor="end">Distance x3</text><circle cx="170" cy="142.5" r="8" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="180" y1="142.5" x2="300" y2="125.625" stroke="currentColor" stroke-width="1.5" marker-end="url(#u5-house-arr)"/><text x="234.0" y="147" class="t sm ac">w3</text><text x="150" y="191.5" class="t sm" text-anchor="end">Age x4</text><circle cx="170" cy="187.5" r="8" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="180" y1="187.5" x2="300" y2="136.875" stroke="currentColor" stroke-width="1.5" marker-end="url(#u5-house-arr)"/><text x="234.0" y="179" class="t sm ac">w4</text><circle cx="330" cy="120.0" r="28" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="330" y="125.0" class="t" text-anchor="middle">y</text><line x1="360" y1="120.0" x2="400" y2="120.0" stroke="currentColor" stroke-width="1.5" marker-end="url(#u5-house-arr)"/><text x="406" y="125.0" class="t">Price y</text><text x="280.0" y="234" class="t sm mu" text-anchor="middle">y = w1x1 + w2x2 + w3x3 + w4x4 (weighted sum)</text>
+</svg>

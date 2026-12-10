@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -10.8 604.8 201.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lewis structure and shape of BCl₃: three bonding pairs, no lone pair, trigonal planar with 120° angles.">
+<title>Lewis structure and shape of BCl₃: three bonding pairs, no lone pair, trigonal planar with 120° angles.</title>
+<desc>Left: Lewis structure of BCl3 with boron bonded to three chlorine atoms, each with three lone pairs. Right: ball model of a flat triangle of three chlorine atoms around boron, angle 120 degrees.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="135" y="18" class="t mu" text-anchor="middle">Lewis structure</text><text x="400" y="18" class="t mu" text-anchor="middle">Shape</text><text x="135" y="102.5" class="t" text-anchor="middle">B</text><text x="135" y="52.5" class="t" text-anchor="middle">Cl</text><text x="91" y="130.5" class="t" text-anchor="middle">Cl</text><text x="179" y="130.5" class="t" text-anchor="middle">Cl</text><line x1="135" y1="88" x2="135" y2="58" stroke="currentColor" stroke-width="1.5"/><line x1="126.563" y1="103.369" x2="99.4366" y2="120.631" stroke="currentColor" stroke-width="1.5"/><line x1="143.437" y1="103.369" x2="170.563" y2="120.631" stroke="currentColor" stroke-width="1.5"/><circle cx="144.658" cy="38.7287" r="1.7" class="ink"/><circle cx="147.858" cy="44.2713" r="1.7" class="ink"/><circle cx="131.8" cy="35" r="1.7" class="ink"/><circle cx="138.2" cy="35" r="1.7" class="ink"/><circle cx="122.142" cy="44.2713" r="1.7" class="ink"/><circle cx="125.342" cy="38.7287" r="1.7" class="ink"/><circle cx="77.9929" cy="122.829" r="1.7" class="ink"/><circle cx="80.9509" cy="117.154" r="1.7" class="ink"/><circle cx="81.7504" cy="135.679" r="1.7" class="ink"/><circle cx="78.3144" cy="130.28" r="1.7" class="ink"/><circle cx="94.7575" cy="138.85" r="1.7" class="ink"/><circle cx="88.3635" cy="139.126" r="1.7" class="ink"/><circle cx="181.637" cy="139.126" r="1.7" class="ink"/><circle cx="175.242" cy="138.85" r="1.7" class="ink"/><circle cx="191.686" cy="130.28" r="1.7" class="ink"/><circle cx="188.25" cy="135.679" r="1.7" class="ink"/><circle cx="189.049" cy="117.154" r="1.7" class="ink"/><circle cx="192.007" cy="122.829" r="1.7" class="ink"/><line x1="400" y1="86" x2="400" y2="57" stroke="currentColor" stroke-width="1.5"/><line x1="389.75" y1="104.239" x2="363.396" y2="120.281" stroke="currentColor" stroke-width="1.5"/><line x1="410.25" y1="104.239" x2="436.604" y2="120.281" stroke="currentColor" stroke-width="1.5"/><circle cx="400" cy="98" r="12" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="400" y="102.5" class="t" text-anchor="middle">B</text><circle cx="400" cy="46" r="11" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="400" y="50.5" class="t" text-anchor="middle">Cl</text><circle cx="354" cy="126" r="11" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="354" y="130.5" class="t" text-anchor="middle">Cl</text><circle cx="446" cy="126" r="11" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="446" y="130.5" class="t" text-anchor="middle">Cl</text><text x="400" y="138" class="t sm" text-anchor="middle">120°</text>
+</svg>

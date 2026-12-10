@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -18 627.2 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 1.31: Stem cells, the body&#x27;s master cells.">
+<title>Figure 1.31: Stem cells, the body&#x27;s master cells.</title>
+<desc>A central stem cell with arrows to a nerve cell, a liver cell, a heart muscle cell and blood cells.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u01-stem-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><circle cx="280" cy="150" r="34" class="soft ac" stroke-width="2.5"/><circle cx="280" cy="150" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="280" y="206" class="t" text-anchor="middle" font-weight="550">Stem cell</text><line x1="250" y1="126" x2="160" y2="74" class="ac" stroke-width="1.5" marker-end="url(#b11u01-stem-arr)"/><line x1="310" y1="126" x2="400" y2="74" class="ac" stroke-width="1.5" marker-end="url(#b11u01-stem-arr)"/><line x1="250" y1="174" x2="160" y2="226" class="ac" stroke-width="1.5" marker-end="url(#b11u01-stem-arr)"/><line x1="310" y1="174" x2="400" y2="226" class="ac" stroke-width="1.5" marker-end="url(#b11u01-stem-arr)"/><circle cx="110" cy="64" r="8" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="103.1" y1="60" x2="89.2" y2="52" stroke="currentColor" stroke-width="1.5"/><line x1="108.6" y1="56.1" x2="105.8" y2="40.4" stroke="currentColor" stroke-width="1.5"/><line x1="116.1" y1="58.9" x2="128.4" y2="48.6" stroke="currentColor" stroke-width="1.5"/><line x1="117.5" y1="66.7" x2="132.6" y2="72.2" stroke="currentColor" stroke-width="1.5"/><path d="M118,70 C134,86 140,74 154,86" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="110" y="112" class="t" text-anchor="middle">Nerve cell</text><path d="M449.1,75 L430,86 L410.9,75 L410.9,53 L430,42 L449.1,53 Z" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="430" cy="64" r="6" fill="none" stroke="currentColor" stroke-width="1"/><text x="430" y="112" class="t" text-anchor="middle">Liver cell</text><rect x="70" y="232" width="90" height="26" rx="5" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="88" y1="232" x2="88" y2="258" class="mu" stroke-width="1"/><line x1="106" y1="232" x2="106" y2="258" class="mu" stroke-width="1"/><line x1="124" y1="232" x2="124" y2="258" class="mu" stroke-width="1"/><line x1="142" y1="232" x2="142" y2="258" class="mu" stroke-width="1"/><text x="115" y="280" class="t" text-anchor="middle">Heart (cardiac) muscle cell</text><circle cx="395" cy="244" r="11" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="395" cy="244" r="4" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="425" cy="238" r="11" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="425" cy="238" r="4" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="450" cy="250" r="11" class="soft" stroke="currentColor" stroke-width="1.5"/><circle cx="450" cy="250" r="4" fill="none" stroke="currentColor" stroke-width="1"/><text x="425" y="280" class="t" text-anchor="middle">Blood cells</text>
+</svg>

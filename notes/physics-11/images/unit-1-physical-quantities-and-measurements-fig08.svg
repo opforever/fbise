@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -9.12 582.4 170.24" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 1.1: Several independent shots at a bullseye target show the difference between accurate and precise. (a) tight group at the centre; (b) tight group away from the centre; (c) scattered shots around the centre; (d) scattered shots away from the centre.">
+<title>Figure 1.1: Several independent shots at a bullseye target show the difference between accurate and precise. (a) tight group at the centre; (b) tight group away from the centre; (c) scattered shots around the centre; (d) scattered shots away from the centre.</title>
+<desc>Four targets: tightly grouped hits at the centre, tightly grouped hits away from the centre, scattered hits around the centre, and scattered hits away from the centre.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="70" cy="62" r="44" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="70" cy="62" r="26" fill="none" class="mu" stroke-width="1"/><circle cx="70" cy="62" r="8" class="muf"/><circle cx="63" cy="58" r="3" class="acf"/><circle cx="75" cy="55" r="3" class="acf"/><circle cx="77" cy="67" r="3" class="acf"/><circle cx="64" cy="69" r="3" class="acf"/><circle cx="70" cy="62" r="3" class="acf"/><circle cx="195" cy="62" r="44" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="195" cy="62" r="26" fill="none" class="mu" stroke-width="1"/><circle cx="195" cy="62" r="8" class="muf"/><circle cx="215" cy="36" r="3" class="acf"/><circle cx="223" cy="42" r="3" class="acf"/><circle cx="220" cy="48" r="3" class="acf"/><circle cx="212" cy="44" r="3" class="acf"/><circle cx="225" cy="35" r="3" class="acf"/><circle cx="320" cy="62" r="44" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="320" cy="62" r="26" fill="none" class="mu" stroke-width="1"/><circle cx="320" cy="62" r="8" class="muf"/><circle cx="304" cy="54" r="3" class="acf"/><circle cx="334" cy="48" r="3" class="acf"/><circle cx="316" cy="79" r="3" class="acf"/><circle cx="328" cy="66" r="3" class="acf"/><circle cx="310" cy="74" r="3" class="acf"/><circle cx="445" cy="62" r="44" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="445" cy="62" r="26" fill="none" class="mu" stroke-width="1"/><circle cx="445" cy="62" r="8" class="muf"/><circle cx="469" cy="42" r="3" class="acf"/><circle cx="477" cy="68" r="3" class="acf"/><circle cx="459" cy="88" r="3" class="acf"/><circle cx="427" cy="76" r="3" class="acf"/><circle cx="475" cy="86" r="3" class="acf"/><text x="70" y="124" class="t sm" text-anchor="middle">(a) precise</text><text x="70" y="140" class="t sm" text-anchor="middle">and accurate</text><text x="195" y="124" class="t sm" text-anchor="middle">(b) precise</text><text x="195" y="140" class="t sm" text-anchor="middle">not accurate</text><text x="320" y="124" class="t sm" text-anchor="middle">(c) not precise</text><text x="320" y="140" class="t sm" text-anchor="middle">but accurate</text><text x="445" y="124" class="t sm" text-anchor="middle">(d) neither precise</text><text x="445" y="140" class="t sm" text-anchor="middle">nor accurate</text>
+</svg>

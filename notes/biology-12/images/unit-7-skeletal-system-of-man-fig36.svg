@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -15.72 627.2 293.44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 7.11: Intervertebral disc (a) normal and (b) slipped (herniated)">
+<title>Figure 7.11: Intervertebral disc (a) normal and (b) slipped (herniated)</title>
+<desc>Two cross sections of a vertebral disc. In (a) the nucleus pulposus is inside the annulus fibrosus. In (b) the nucleus pushes out through the annulus towards the spinal cord.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<text x="140" y="22" class="t" text-anchor="middle">(a) Normal disc</text><text x="400" y="22" class="t" text-anchor="middle">(b) Slipped disc</text><ellipse cx="140" cy="150" rx="100" ry="66" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="140" cy="150" rx="52" ry="34" class="muf" stroke="currentColor" stroke-width="1"/><rect x="122" y="232" width="36" height="20" rx="6" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="140" y1="54" x2="140" y2="84" class="mu" stroke-width="1"/><text x="140" y="48" class="t" text-anchor="middle">Annulus fibrosus</text><line x1="104" y1="68" x2="112" y2="118" class="mu" stroke-width="1"/><text x="6" y="64" class="t" text-anchor="start">Nucleus pulposus</text><line x1="92" y1="242" x2="122" y2="242" class="mu" stroke-width="1"/><text x="6" y="246" class="t" text-anchor="start">Spinal cord</text><ellipse cx="400" cy="150" rx="100" ry="66" class="soft" stroke="currentColor" stroke-width="1.5"/><ellipse cx="400" cy="150" rx="52" ry="34" class="muf" stroke="currentColor" stroke-width="1"/><ellipse cx="400" cy="212" rx="26" ry="14" class="muf" stroke="currentColor" stroke-width="1.5"/><rect x="382" y="232" width="36" height="20" rx="6" class="soft" stroke="currentColor" stroke-width="1.5"/><line x1="400" y1="54" x2="400" y2="84" class="mu" stroke-width="1"/><text x="400" y="48" class="t" text-anchor="middle">Annulus torn</text><line x1="428" y1="212" x2="446" y2="212" class="mu" stroke-width="1"/><text x="450" y="216" class="t" text-anchor="start">Nucleus pushed out</text><line x1="418" y1="242" x2="446" y2="242" class="mu" stroke-width="1"/><text x="450" y="246" class="t" text-anchor="start">Spinal cord</text>
+</svg>

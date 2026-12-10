@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -20.64 582.4 385.28" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 8.1: Life cycle of plants showing heteromorphic alternation of generations. The diploid sporophyte makes haploid spores by meiosis; the haploid gametophyte makes gametes by mitosis.">
+<title>Figure 8.1: Life cycle of plants showing heteromorphic alternation of generations. The diploid sporophyte makes haploid spores by meiosis; the haploid gametophyte makes gametes by mitosis.</title>
+<desc>Cycle of five boxes: gametophyte (n) makes gametes (n) by mitosis, two gametes unite at fertilization to form a zygote (2n), the zygote grows by mitosis into the sporophyte (2n), the sporophyte makes spores (n) by meiosis, and each spore grows by mitosis into a gametophyte.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u08-diag-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs><rect x="196" y="25" width="128" height="34" rx="8" class="ac" fill="none" stroke-width="1.5"/><text x="260" y="46.5" class="t" text-anchor="middle">Gametophyte (n)</text><rect x="376" y="101" width="128" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="440" y="122.5" class="t" text-anchor="middle">Gametes (n)</text><rect x="346" y="215" width="128" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="410" y="236.5" class="t" text-anchor="middle">Zygote (2n)</text><rect x="196" y="283" width="128" height="34" rx="8" class="ac" fill="none" stroke-width="1.5"/><text x="260" y="304.5" class="t" text-anchor="middle">Sporophyte (2n)</text><rect x="16" y="193" width="128" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="80" y="214.5" class="t" text-anchor="middle">Spores (n)</text><line x1="324" y1="48" x2="428" y2="100" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u08-diag-a)"/><text x="396" y="66" class="t" text-anchor="start">mitosis</text><line x1="438" y1="136" x2="424" y2="214" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u08-diag-a)"/><text x="406" y="170" class="t" text-anchor="end">fertilization</text><text x="406" y="185" class="t sm mu" text-anchor="end">two gametes unite</text><line x1="378" y1="246" x2="324" y2="284" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u08-diag-a)"/><text x="384" y="282" class="t" text-anchor="start">mitosis</text><line x1="196" y1="298" x2="106" y2="228" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u08-diag-a)"/><text x="112" y="290" class="t" text-anchor="start">meiosis</text><line x1="100" y1="192" x2="200" y2="54" stroke="currentColor" stroke-width="1.5" marker-end="url(#b11u08-diag-a)"/><text x="130" y="112" class="t" text-anchor="end">mitosis</text><text x="16" y="334" class="t sm mu" text-anchor="start">n = haploid, 2n = diploid</text>
+</svg>

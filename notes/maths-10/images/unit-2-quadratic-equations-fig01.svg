@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -19.2 537.6 358.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 2.1: a pool inside a sidewalk of uniform width x . The accent rectangle is the pool.">
+<title>Figure 2.1: a pool inside a sidewalk of uniform width x . The accent rectangle is the pool.</title>
+<desc>A rectangle 20 m by 16 m. Inside it a smaller rectangle, the pool, is drawn with an accent outline. Each of the four strips between the two rectangles is labelled x.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<line x1="90" y1="40" x2="390" y2="40" stroke="currentColor" stroke-width="1"/>
+<line x1="90" y1="35" x2="90" y2="45" stroke="currentColor" stroke-width="1"/>
+<line x1="390" y1="35" x2="390" y2="45" stroke="currentColor" stroke-width="1"/>
+<text x="240" y="28" text-anchor="middle" class="t">20 m</text>
+<line x1="76" y1="50" x2="76" y2="290" stroke="currentColor" stroke-width="1"/>
+<line x1="71" y1="50" x2="81" y2="50" stroke="currentColor" stroke-width="1"/>
+<line x1="71" y1="290" x2="81" y2="290" stroke="currentColor" stroke-width="1"/>
+<text x="64" y="175" text-anchor="end" class="t">16 m</text>
+<rect x="90" y="50" width="300" height="240" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="120" y="80" width="240" height="180" fill="none" class="ac" stroke-width="2.5"/>
+<text x="240" y="70" text-anchor="middle" class="t">x</text>
+<text x="240" y="280" text-anchor="middle" class="t">x</text>
+<text x="105" y="175" text-anchor="middle" class="t">x</text>
+<text x="375" y="175" text-anchor="middle" class="t">x</text>
+<text x="240" y="165" text-anchor="middle" class="t ac">pool</text>
+<text x="240" y="185" text-anchor="middle" class="t sm ac">(20 − 2x) m by (16 − 2x) m</text>
+
+</svg>

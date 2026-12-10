@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-28.8 -15 537.6 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The diagonals (accent) AD and BC of the cyclic quadrilateral ABDC . The ticks show AB=CD .">
+<title>The diagonals (accent) AD and BC of the cyclic quadrilateral ABDC . The ticks show AB=CD .</title>
+<desc>Cyclic quadrilateral ABDC with equal sides AB and CD and the diagonals AD and BC drawn.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<circle cx="240" cy="125" r="100" fill="none" stroke="currentColor" stroke-width="1.5"/><polygon points="153.4,75 326.6,75 326.6,175 153.4,175" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="153.4" y1="75" x2="326.6" y2="175" class="ac" stroke-width="2.5"/><line x1="326.6" y1="75" x2="153.4" y2="175" class="ac" stroke-width="2.5"/><line x1="240" y1="71" x2="240" y2="79" stroke="currentColor" stroke-width="1"/><line x1="240" y1="171" x2="240" y2="179" stroke="currentColor" stroke-width="1"/><text x="144.7" y="70.5" class="t" text-anchor="end">A</text><text x="335.3" y="70.5" class="t" text-anchor="start">B</text><text x="144.7" y="187.5" class="t" text-anchor="end">C</text><text x="335.3" y="187.5" class="t" text-anchor="start">D</text>
+</svg>

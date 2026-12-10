@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-33.6 -17.52 627.2 327.04" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 6.9: Fluid flowing through a tube of varying cross-sectional area. The fluid is pushed in at the lower end by the force F_1 and resisted at the upper end by F_2 ; h_1 and h_2 are the heights of the two ends.">
+<title>Figure 6.9: Fluid flowing through a tube of varying cross-sectional area. The fluid is pushed in at the lower end by the force F_1 and resisted at the upper end by F_2 ; h_1 and h_2 are the heights of the two ends.</title>
+<desc>A tube narrow at a lower level on the left with area A1, and wider at a higher level on the right with area A2. A fluid slab of length delta x1 at height h1 is pushed in by force F1 with speed v1. A slab of length delta x2 at height h2 moves with speed v2 against force F2.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="p11u06-bern-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="p11u06-bern-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><g transform="translate(24,0)"><rect x="60" y="170" width="70" height="40" class="soft"/><rect x="390" y="50" width="60" height="70" class="soft"/><path d="M40,170 L170,170 C230,170 230,50 290,50 L470,50" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M40,210 L170,210 C230,210 230,120 290,120 L470,120" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="40" y1="170" x2="40" y2="210" stroke="currentColor" stroke-width="1.5"/><line x1="470" y1="50" x2="470" y2="120" stroke="currentColor" stroke-width="1.5"/><line x1="-8" y1="190" x2="36" y2="190" class="ac" stroke-width="1.5" marker-end="url(#p11u06-bern-a)"/><text x="14" y="180" class="t ac" text-anchor="middle">F<tspan class="t sm" dy="4">1</tspan></text><line x1="516" y1="85" x2="474" y2="85" class="ac" stroke-width="1.5" marker-end="url(#p11u06-bern-a)"/><text x="495" y="75" class="t ac" text-anchor="middle">F<tspan class="t sm" dy="4">2</tspan></text><line x1="80" y1="130" x2="140" y2="130" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u06-bern-k)"/><text x="110" y="122" class="t" text-anchor="middle">v<tspan class="t sm" dy="4">1</tspan></text><line x1="300" y1="89" x2="380" y2="89" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u06-bern-k)"/><text x="340" y="79" class="t" text-anchor="middle">v<tspan class="t sm" dy="4">2</tspan></text><line x1="60" y1="158" x2="130" y2="158" stroke="currentColor" stroke-width="1.5" marker-start="url(#p11u06-bern-k)" marker-end="url(#p11u06-bern-k)"/><text x="95" y="150" class="t" text-anchor="middle">Δx<tspan class="t sm" dy="4">1</tspan></text><line x1="390" y1="38" x2="450" y2="38" stroke="currentColor" stroke-width="1.5" marker-start="url(#p11u06-bern-k)" marker-end="url(#p11u06-bern-k)"/><text x="420" y="30" class="t" text-anchor="middle">Δx<tspan class="t sm" dy="4">2</tspan></text><line x1="20" y1="262" x2="500" y2="262" class="mu" stroke-width="1"/><text x="500" y="282" class="t sm mu" text-anchor="end">Reference level</text><line x1="95" y1="262" x2="95" y2="190" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u06-bern-k)"/><text x="105" y="246" class="t">h<tspan class="t sm" dy="4">1</tspan></text><line x1="420" y1="262" x2="420" y2="85" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u06-bern-k)"/><text x="430" y="200" class="t">h<tspan class="t sm" dy="4">2</tspan></text><text x="36" y="226" class="t" text-anchor="middle">A<tspan class="t sm" dy="4">1</tspan></text><text x="500" y="136" class="t" text-anchor="middle">A<tspan class="t sm" dy="4">2</tspan></text></g>
+</svg>

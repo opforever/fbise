@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-31.2 -12.24 582.4 228.48" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 2.25: General structure of an amino acid. Every amino acid has the same amino group, carboxyl group, hydrogen and α carbon; only the R group (coloured) differs.">
+<title>Figure 2.25: General structure of an amino acid. Every amino acid has the same amino group, carboxyl group, hydrogen and α carbon; only the R group (coloured) differs.</title>
+<desc>An alpha carbon in the middle with an amino group on the left, a carboxyl group on the right, an R group above and a hydrogen atom below.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<defs><marker id="b11u02-f225-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker><marker id="b11u02-f225-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="acf"/></marker></defs><text x="170" y="129" class="t" text-anchor="middle">H₂N</text><line x1="188" y1="125" x2="228" y2="125" stroke="currentColor" stroke-width="1.5"/><text x="240" y="130" class="t" text-anchor="middle">C</text><line x1="252" y1="125" x2="300" y2="125" stroke="currentColor" stroke-width="1.5"/><text x="310" y="130" class="t" text-anchor="middle">C</text><line x1="240" y1="115" x2="240" y2="80" stroke="currentColor" stroke-width="1.5"/><text x="240" y="70" class="t ac" text-anchor="middle">R</text><line x1="240" y1="135" x2="240" y2="166" stroke="currentColor" stroke-width="1.5"/><text x="240" y="180" class="t" text-anchor="middle">H</text><line x1="308" y1="115" x2="308" y2="90" stroke="currentColor" stroke-width="1.5"/><line x1="312" y1="115" x2="312" y2="90" stroke="currentColor" stroke-width="1.5"/><text x="310" y="82" class="t" text-anchor="middle">O</text><line x1="322" y1="125" x2="346" y2="125" stroke="currentColor" stroke-width="1.5"/><text x="362" y="130" class="t" text-anchor="middle">OH</text><line x1="160" y1="136" x2="128" y2="170" class="mu" stroke-width="1"/><text x="122" y="174" class="t" text-anchor="end">Amino group</text><line x1="380" y1="125" x2="402" y2="125" class="mu" stroke-width="1"/><text x="408" y="129" class="t">Carboxyl group</text><line x1="252" y1="66" x2="296" y2="48" class="mu" stroke-width="1"/><text x="302" y="52" class="t">Variable R group</text><line x1="252" y1="178" x2="296" y2="178" class="mu" stroke-width="1"/><text x="302" y="182" class="t">Hydrogen atom</text><line x1="231" y1="117" x2="206" y2="92" class="mu" stroke-width="1"/><text x="200" y="96" class="t" text-anchor="end">α carbon</text>
+</svg>

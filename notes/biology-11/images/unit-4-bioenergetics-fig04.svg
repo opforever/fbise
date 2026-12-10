@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -23.52 604.8 439.04" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 4.3: Structure of chlorophyll. The group on the second ring (accent) is the only difference between chlorophyll a and b.">
+<title>Figure 4.3: Structure of chlorophyll. The group on the second ring (accent) is the only difference between chlorophyll a and b.</title>
+<desc>Chlorophyll molecule: a head made of four pyrrole rings arranged around a central magnesium atom, with side groups CH2=CH, CH3 or CHO on the second ring, and CH2CH3. A methyl ester group COOCH3 and a long zigzag phytol chain hang from the lower rings as the tails.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+<rect x="70" y="40" width="56" height="56" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><rect x="142" y="40" width="56" height="56" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><rect x="142" y="112" width="56" height="56" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><rect x="70" y="112" width="56" height="56" fill="none" stroke="currentColor" stroke-width="1.5" rx="8"/><text x="112" y="86" class="t sm" text-anchor="end">N</text><text x="144" y="86" class="t sm" text-anchor="start">N</text><text x="144" y="122" class="t sm" text-anchor="start">N</text><text x="112" y="122" class="t sm" text-anchor="end">N</text><circle cx="134" cy="104" r="13" class="soft" stroke="currentColor" stroke-width="1.5"/><text x="134" y="108" class="t sm" text-anchor="middle">Mg</text><line x1="126" y1="68" x2="142" y2="68" class="mu" stroke-width="1"/><line x1="170" y1="96" x2="170" y2="112" class="mu" stroke-width="1"/><line x1="142" y1="140" x2="126" y2="140" class="mu" stroke-width="1"/><line x1="98" y1="112" x2="98" y2="96" class="mu" stroke-width="1"/><text x="64" y="60" class="t sm" text-anchor="end">H₂C=CH</text><line x1="66" y1="56" x2="70" y2="56" class="mu" stroke-width="1"/><line x1="198" y1="56" x2="300" y2="56" class="ac" stroke-width="1"/><text x="306" y="52" class="t ac" text-anchor="start">CH₃ in chlorophyll a</text><text x="306" y="68" class="t ac" text-anchor="start">CHO in chlorophyll b</text><text x="204" y="132" class="t sm" text-anchor="start">CH₂CH₃</text><line x1="146" y1="104" x2="300" y2="104" class="mu" stroke-width="1"/><text x="306" y="100" class="t" text-anchor="start">Mg at the centre</text><line x1="198" y1="152" x2="300" y2="152" class="mu" stroke-width="1"/><text x="306" y="148" class="t" text-anchor="start">porphyrin ring (head):</text><text x="306" y="164" class="t" text-anchor="start">hydrophilic, absorbs light</text><line x1="170" y1="168" x2="170" y2="188" stroke="currentColor" stroke-width="1.5"/><text x="176" y="203" class="t sm" text-anchor="start">COOCH₃</text><line x1="232" y1="198" x2="300" y2="198" class="mu" stroke-width="1"/><text x="306" y="194" class="t" text-anchor="start">methyl ester tail</text><line x1="98" y1="168" x2="98" y2="222" stroke="currentColor" stroke-width="1.5"/><text x="106" y="196" class="t sm" text-anchor="start">CH₂CH₂</text><text x="106" y="212" class="t sm" text-anchor="start">C(=O)O</text><path d="M98,222 L114,236 L98,250 L114,264 L98,278 L114,292 L98,306 L114,320 L98,334 L114,348 L98,362 L114,376" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="116" y1="330" x2="300" y2="330" class="mu" stroke-width="1"/><text x="306" y="322" class="t" text-anchor="start">phytol chain (tail):</text><text x="306" y="338" class="t" text-anchor="start">hydrophobic, anchors the</text><text x="306" y="354" class="t" text-anchor="start">molecule in the membrane</text>
+</svg>

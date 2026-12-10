@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-32.4 -7.8 604.8 145.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Each alkylation step turns the product of the previous step into the next amine; the last step gives the quaternary ammonium salt (accent).">
+<title>Each alkylation step turns the product of the previous step into the next amine; the last step gives the quaternary ammonium salt (accent).</title>
+<desc>Flow from NH3 to RNH2 to R2NH to R3N to R4N+ I-, each arrow labelled plus RI.</desc>
+<style>
+rect,circle,ellipse,polygon,polyline,path,line{fill:none;stroke:#333}
+.soft{fill:#e9e9ee;stroke:#b9b9c4}
+.ink{fill:#22222a;stroke:#22222a}
+.mu{stroke:#8d8d99}
+.muf{fill:#8d8d99}
+.ac{stroke:#2f6fdb}
+.acf{fill:#2f6fdb}
+.c1{stroke:#2f6fdb}
+.c3{stroke:#2f6fdb}
+.c4{stroke:#149e5a}
+text,.t{fill:#16161a;stroke:none;font-family:'DejaVu Sans',Arial,Helvetica,sans-serif;font-size:13px}
+.t.sm,text.sm{font-size:11px}
+.t.mu,text.mu{fill:#6a6a75;stroke:none}
+.t.ac,text.ac{fill:#2f6fdb;stroke:none}
+</style>
+
+<defs><marker id="p11u20-prep-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker></defs>
+<rect x="12" y="40" width="72" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="48" y="62" class="t" text-anchor="middle">NH₃</text>
+<rect x="124" y="40" width="72" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="160" y="62" class="t" text-anchor="middle">RNH₂</text>
+<rect x="236" y="40" width="72" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="272" y="62" class="t" text-anchor="middle">R₂NH</text>
+<rect x="348" y="40" width="72" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="384" y="62" class="t" text-anchor="middle">R₃N</text>
+<rect x="452" y="40" width="76" height="34" rx="8" fill="none" class="ac" stroke-width="2.5"/>
+<text x="490" y="62" class="t ac" text-anchor="middle">R₄N⁺ I⁻</text>
+<line x1="84" y1="57" x2="122" y2="57" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u20-prep-arr)"/>
+<line x1="196" y1="57" x2="234" y2="57" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u20-prep-arr)"/>
+<line x1="308" y1="57" x2="346" y2="57" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u20-prep-arr)"/>
+<line x1="420" y1="57" x2="450" y2="57" stroke="currentColor" stroke-width="1.5" marker-end="url(#p11u20-prep-arr)"/>
+<text x="103" y="32" class="t sm mu" text-anchor="middle">+ RI</text>
+<text x="215" y="32" class="t sm mu" text-anchor="middle">+ RI</text>
+<text x="327" y="32" class="t sm mu" text-anchor="middle">+ RI</text>
+<text x="48" y="96" class="t sm mu" text-anchor="middle">ammonia</text>
+<text x="160" y="96" class="t sm mu" text-anchor="middle">primary</text>
+<text x="272" y="96" class="t sm mu" text-anchor="middle">secondary</text>
+<text x="384" y="96" class="t sm mu" text-anchor="middle">tertiary</text>
+<text x="490" y="96" class="t sm mu" text-anchor="middle">quaternary salt</text>
+<text x="270" y="122" class="t sm mu" text-anchor="middle">each step also releases HI</text>
+
+</svg>
