@@ -7,6 +7,7 @@
     "dev": "tsx server.ts",
     "start": "node server.ts",
     "build": "tsc --noEmit && vite build",
+    "build:vercel": "tsx server.ts --export-static",
     "preview": "node server.ts",
     "lint": "tsc --noEmit",
     "sync": "tsx server.ts --sync-only"
@@ -29,3 +30,4 @@
     "vite": "^5.3.4"
   }
 }
+

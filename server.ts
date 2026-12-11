@@ -23,47 +23,47 @@ const SYNC_GAP_MS = 120;
 
 const GOOGLE_FONT_SHEETS: Record<string, string> = {
   '/_fonts/google-sans-flex.css':
-    'https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,slnt,wght@6..144,-10..0,400..600&display=swap',
+  'https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,slnt,wght@6..144,-10..0,400..600&display=swap',
   '/_fonts/amiri-quran.css':
-    'https://fonts.googleapis.com/css2?family=Amiri+Quran&display=swap',
+  'https://fonts.googleapis.com/css2?family=Amiri+Quran&display=swap',
 };
 
 const SUBJECT_MCQ_FILES = [
   'biology-11',
-  'biology-12',
-  'chemistry-11',
-  'chemistry-12',
-  'physics-11',
-  'maths-11',
-  'english-12',
-  'tarjuma-11',
-  'urdu-10',
-  'urdu-11',
-  'urdu-12',
+'biology-12',
+'chemistry-11',
+'chemistry-12',
+'physics-11',
+'maths-11',
+'english-12',
+'tarjuma-11',
+'urdu-10',
+'urdu-11',
+'urdu-12',
 ];
 
 const SUBJECT_SLUGS = [
   'physics-10',
-  'maths-10',
-  'tarjuma-10',
-  'english-10',
-  'urdu-10',
-  'physics-11',
-  'chemistry-11',
-  'maths-11',
-  'biology-11',
-  'tarjuma-11',
-  'urdu-11',
-  'english-11',
-  'physics-12',
-  'chemistry-12',
-  'maths-12',
-  'biology-12',
-  'cs-12',
-  'pakstudies-12',
-  'english-12',
-  'urdu-12',
-  'tarjuma-12',
+'maths-10',
+'tarjuma-10',
+'english-10',
+'urdu-10',
+'physics-11',
+'chemistry-11',
+'maths-11',
+'biology-11',
+'tarjuma-11',
+'urdu-11',
+'english-11',
+'physics-12',
+'chemistry-12',
+'maths-12',
+'biology-12',
+'cs-12',
+'pakstudies-12',
+'english-12',
+'urdu-12',
+'tarjuma-12',
 ];
 
 interface CachedAsset {
@@ -178,14 +178,14 @@ function drainQueue(): void {
   lastDispatchTime = Date.now();
 
   task
-    .fn()
-    .then(task.resolve, task.reject)
-    .finally(() => {
-      activeUpstream--;
-      if (queue.length > 0) {
-        setTimeout(drainQueue, UPSTREAM_DISPATCH_GAP_MS);
-      }
-    });
+  .fn()
+  .then(task.resolve, task.reject)
+  .finally(() => {
+    activeUpstream--;
+    if (queue.length > 0) {
+      setTimeout(drainQueue, UPSTREAM_DISPATCH_GAP_MS);
+    }
+  });
 }
 
 function setMemoryCache(key: string, asset: CachedAsset): void {
@@ -223,7 +223,7 @@ async function readDiskCache(key: string): Promise<CachedAsset | null> {
     const { metaPath, bodyPath } = getCacheFilePaths(key);
     const [metaRaw, body] = await Promise.all([
       fs.readFile(metaPath, 'utf-8'),
-      fs.readFile(bodyPath),
+                                              fs.readFile(bodyPath),
     ]);
     const meta = JSON.parse(metaRaw) as {
       status: number;
@@ -253,7 +253,7 @@ async function writeDiskCache(key: string, asset: CachedAsset): Promise<void> {
     });
     await Promise.all([
       fs.writeFile(metaPath, meta, 'utf-8'),
-      fs.writeFile(bodyPath, asset.body),
+                      fs.writeFile(bodyPath, asset.body),
     ]);
   } catch {
     // Non-fatal if cache write fails
@@ -291,19 +291,19 @@ async function readLocalExportFallback(upstreamPath: string): Promise<CachedAsse
           const body = await fs.readFile(candidate);
           const ext = path.extname(candidate).toLowerCase();
           const contentType =
-            ext === '.html'
-              ? 'text/html; charset=utf-8'
-              : ext === '.js'
-                ? 'application/javascript; charset=utf-8'
-                : ext === '.css'
-                  ? 'text/css; charset=utf-8'
-                  : ext === '.json'
-                    ? 'application/json; charset=utf-8'
-                    : ext === '.svg'
-                      ? 'image/svg+xml'
-                      : ext === '.png'
-                        ? 'image/png'
-                        : 'application/octet-stream';
+          ext === '.html'
+          ? 'text/html; charset=utf-8'
+          : ext === '.js'
+          ? 'application/javascript; charset=utf-8'
+          : ext === '.css'
+          ? 'text/css; charset=utf-8'
+          : ext === '.json'
+          ? 'application/json; charset=utf-8'
+          : ext === '.svg'
+          ? 'image/svg+xml'
+          : ext === '.png'
+          ? 'image/png'
+          : 'application/octet-stream';
           return { status: 200, contentType, body, cachedAt: Date.now() };
         }
       } catch {
@@ -330,10 +330,10 @@ function buildUpstreamPath(req: Request): string {
 async function fetchFromUpstreamWithRetry(upstreamPath: string): Promise<CachedAsset> {
   const isGoogleFontCss = Object.prototype.hasOwnProperty.call(GOOGLE_FONT_SHEETS, upstreamPath);
   const url = isGoogleFontCss
-    ? GOOGLE_FONT_SHEETS[upstreamPath]
-    : upstreamPath.startsWith('/_fonts/gstatic/')
-      ? `https://fonts.gstatic.com/${upstreamPath.slice('/_fonts/gstatic/'.length)}`
-      : `${UPSTREAM_ORIGIN}${upstreamPath}`;
+  ? GOOGLE_FONT_SHEETS[upstreamPath]
+  : upstreamPath.startsWith('/_fonts/gstatic/')
+  ? `https://fonts.gstatic.com/${upstreamPath.slice('/_fonts/gstatic/'.length)}`
+  : `${UPSTREAM_ORIGIN}${upstreamPath}`;
   const delays = [0, 600];
 
   for (let i = 0; i < delays.length; i++) {
@@ -346,9 +346,9 @@ async function fetchFromUpstreamWithRetry(upstreamPath: string): Promise<CachedA
         method: 'GET',
         headers: {
           'User-Agent':
-            'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
-          Accept: '*/*',
-          'Accept-Language': 'en-US,en;q=0.9',
+          'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
+                              Accept: '*/*',
+                              'Accept-Language': 'en-US,en;q=0.9',
         },
         redirect: 'follow',
         signal: AbortSignal.timeout(UPSTREAM_TIMEOUT_MS),
@@ -372,8 +372,8 @@ async function fetchFromUpstreamWithRetry(upstreamPath: string): Promise<CachedA
       const contentType = res.headers.get('content-type') || 'application/octet-stream';
       if (isGoogleFontCss && res.status === 200) {
         const rewrittenCss = body
-          .toString('utf-8')
-          .replace(/https:\/\/fonts\.gstatic\.com\//g, '/_fonts/gstatic/');
+        .toString('utf-8')
+        .replace(/https:\/\/fonts\.gstatic\.com\//g, '/_fonts/gstatic/');
         body = Buffer.from(rewrittenCss, 'utf-8');
       }
       return {
@@ -446,20 +446,20 @@ async function resolveAsset(
 
   const priority = options?.priority ?? getPathPriority(upstreamPath);
   const promise = enqueueUpstream(priority, () => fetchFromUpstreamWithRetry(upstreamPath))
-    .then(async (asset) => {
-      if (asset.status === 200) {
-        if (!options?.skipMemory) {
-          setMemoryCache(upstreamPath, asset);
-        }
-        await writeDiskCache(upstreamPath, asset);
-      } else if (asset.status === 404) {
-        notFoundCache.set(upstreamPath, Date.now());
+  .then(async (asset) => {
+    if (asset.status === 200) {
+      if (!options?.skipMemory) {
+        setMemoryCache(upstreamPath, asset);
       }
-      return asset;
-    })
-    .finally(() => {
-      inFlight.delete(upstreamPath);
-    });
+      await writeDiskCache(upstreamPath, asset);
+    } else if (asset.status === 404) {
+      notFoundCache.set(upstreamPath, Date.now());
+    }
+    return asset;
+  })
+  .finally(() => {
+    inFlight.delete(upstreamPath);
+  });
 
   inFlight.set(upstreamPath, promise);
   return promise;
@@ -586,8 +586,8 @@ async function syncOne(
 ): Promise<SyncItemResult> {
   if (!forceNetwork && (await hasDiskCache(urlPath))) {
     const shouldScan =
-      !urlPath.endsWith('.txt') &&
-      !/\.(?:json|png|jpe?g|ico|svg|woff2?|ttf|webmanifest|xml)$/i.test(urlPath);
+    !urlPath.endsWith('.txt') &&
+    !/\.(?:json|png|jpe?g|ico|svg|woff2?|ttf|webmanifest|xml)$/i.test(urlPath);
     if (shouldScan) {
       const disk = await readDiskCache(urlPath);
       if (disk) {
@@ -704,7 +704,7 @@ async function runOfflineSync(syncAllArchive: boolean): Promise<SyncSummary> {
   async function runBatch(
     list: string[],
     onStep: () => void,
-    options?: { allowOfflineAbort?: boolean }
+                          options?: { allowOfflineAbort?: boolean }
   ): Promise<{ abortedOffline: boolean }> {
     let cursor = 0;
     let offlineHits = 0;
@@ -782,7 +782,7 @@ async function runOfflineSync(syncAllArchive: boolean): Promise<SyncSummary> {
         else if (phase === 'archive') syncStatus.archiveDone++;
         else syncStatus.verifyDone++;
       });
-      aborted = res.abortedOffline;
+        aborted = res.abortedOffline;
     }
     return !aborted;
   }
@@ -1043,29 +1043,29 @@ function truncatePath(p: string, maxLen: number): string {
 
 function buildProgressLine(startedAt: number, isTty: boolean): string {
   const phaseLabel =
-    syncStatus.phase === 'core'
-      ? 'Phase 1/3 Core'
-      : syncStatus.phase === 'archive'
-        ? 'Phase 2/3 Archive'
-        : syncStatus.phase === 'verify'
-          ? 'Phase 3/3 Verify'
-          : syncStatus.phase === 'complete'
-            ? 'Complete'
-            : syncStatus.phase;
+  syncStatus.phase === 'core'
+  ? 'Phase 1/3 Core'
+  : syncStatus.phase === 'archive'
+  ? 'Phase 2/3 Archive'
+  : syncStatus.phase === 'verify'
+  ? 'Phase 3/3 Verify'
+  : syncStatus.phase === 'complete'
+  ? 'Complete'
+  : syncStatus.phase;
 
   const done =
-    syncStatus.phase === 'core'
-      ? syncStatus.coreDone
-      : syncStatus.phase === 'archive'
-        ? syncStatus.archiveDone
-        : syncStatus.verifyDone;
+  syncStatus.phase === 'core'
+  ? syncStatus.coreDone
+  : syncStatus.phase === 'archive'
+  ? syncStatus.archiveDone
+  : syncStatus.verifyDone;
   const total = Math.max(
     1,
     syncStatus.phase === 'core'
-      ? syncStatus.coreTotal
-      : syncStatus.phase === 'archive'
-        ? syncStatus.archiveTotal
-        : syncStatus.verifyTotal
+  ? syncStatus.coreTotal
+  : syncStatus.phase === 'archive'
+  ? syncStatus.archiveTotal
+  : syncStatus.verifyTotal
   );
 
   const pct = Math.min(100, (done / total) * 100);
@@ -1084,7 +1084,7 @@ function buildProgressLine(startedAt: number, isTty: boolean): string {
   return `${prefix}${tail}`;
 }
 
-async function runCliSync(): Promise<void> {
+async function runCliSync(shouldExit = true): Promise<void> {
   const startedAt = Date.now();
   const isTty = Boolean(process.stdout.isTTY);
 
@@ -1150,14 +1150,15 @@ async function runCliSync(): Promise<void> {
       console.log(`  ...and ${summary.missingUrls.length - 25} more.`);
     }
     console.log('==================================================================');
-    process.exit(1);
+    if (shouldExit) process.exit(1);
+    return;
   }
 
   console.log('');
   console.log('VERIFIED: 0 items left behind. Everything is cached for 100% offline use.');
   console.log('Start the offline portal anytime with: npm run dev (or npm start)');
   console.log('==================================================================');
-  process.exit(0);
+  if (shouldExit) process.exit(0);
 }
 
 async function readFeedbackList(): Promise<FeedbackEntry[]> {
@@ -1195,14 +1196,14 @@ function rewriteFontUrlsForOffline(body: Buffer, contentType: string): Buffer {
     return body;
   }
   text = text
-    .replace(
-      /https:\/\/fonts\.googleapis\.com\/css2\?family=Google\+Sans\+Flex:opsz,slnt,wght@6\.\.144,-10\.\.0,400\.\.600(?:&amp;|\\+u0026|&)display=swap/g,
-      '/_fonts/google-sans-flex.css'
-    )
-    .replace(
-      /https:\/\/fonts\.googleapis\.com\/css2\?family=Amiri\+Quran(?:&amp;|\\+u0026|&)display=swap/g,
-      '/_fonts/amiri-quran.css'
-    );
+  .replace(
+    /https:\/\/fonts\.googleapis\.com\/css2\?family=Google\+Sans\+Flex:opsz,slnt,wght@6\.\.144,-10\.\.0,400\.\.600(?:&amp;|\\+u0026|&)display=swap/g,
+           '/_fonts/google-sans-flex.css'
+  )
+  .replace(
+    /https:\/\/fonts\.googleapis\.com\/css2\?family=Amiri\+Quran(?:&amp;|\\+u0026|&)display=swap/g,
+           '/_fonts/amiri-quran.css'
+  );
   if (contentType.includes('text/html')) {
     text = text.replace(
       /<link rel="preconnect" href="https:\/\/fonts\.googleapis\.com"\/><link rel="preconnect" href="https:\/\/fonts\.gstatic\.com" crossOrigin=""\/>|<link rel="preconnect" href="https:\/\/fonts\.googleapis\.com"\/><link rel="preconnect" href="https:\/\/fonts\.gstatic\.com" crossorigin=""\/>/g,
@@ -1212,46 +1213,147 @@ function rewriteFontUrlsForOffline(body: Buffer, contentType: string): Buffer {
   return Buffer.from(text, 'utf-8');
 }
 
+const SERVICE_WORKER_JS = `/* Offline cache for FBISE Fold */
+var VERSION = 'fold-next-2';
+self.addEventListener('install', function () { self.skipWaiting(); });
+self.addEventListener('activate', function (e) {
+  e.waitUntil(caches.keys().then(function (keys) {
+    return Promise.all(keys.filter(function (k) { return k !== VERSION; }).map(function (k) { return caches.delete(k); }));
+  }).then(function () { return self.clients.claim(); }));
+});
+function put(req, res) {
+  if (res && (res.ok || res.type === 'opaque')) {
+    var copy = res.clone();
+    caches.open(VERSION).then(function (c) { c.put(req, copy); });
+  }
+  return res;
+}
+self.addEventListener('fetch', function (e) {
+  var req = e.request;
+  if (req.method !== 'GET') return;
+  var url = new URL(req.url);
+  var fonts = /fonts\\.(googleapis|gstatic)\\.com$/.test(url.hostname);
+  if (url.origin !== location.origin && !fonts) return;
+  if (url.pathname.indexOf('/_vercel/') === 0 || url.pathname.indexOf('/api/') === 0) return;
+  if (fonts || url.pathname.indexOf('/_next/static/') === 0 || url.pathname.indexOf('/_fonts/') === 0 || url.pathname.indexOf('/vendor/') === 0 || url.pathname.indexOf('/fonts/') === 0) {
+    e.respondWith(caches.match(req).then(function (hit) { return hit || fetch(req).then(function (res) { return put(req, res); }); }));
+    return;
+  }
+  e.respondWith(fetch(req).then(function (res) { return put(req, res); }).catch(function () {
+    return caches.match(req).then(function (hit) { return hit || caches.match('/'); });
+  }));
+});`;
+
+async function exportStaticDist(outDir = path.resolve('dist')): Promise<void> {
+  const existingCount = await countDiskCacheFiles();
+  if (existingCount < 3500) {
+    console.log(
+      `[FBISE Fold] Local cache has ${existingCount} files; syncing full offline archive before exporting static build...`
+    );
+    await runCliSync(false);
+  }
+
+  console.log(`[FBISE Fold] Exporting cached archive from ${CACHE_DIR} -> ${outDir} ...`);
+  await fs.rm(outDir, { recursive: true, force: true });
+  await fs.mkdir(outDir, { recursive: true });
+
+  const entries = await fs.readdir(CACHE_DIR, { withFileTypes: true });
+  const metaFiles = entries.filter((e) => e.isFile() && e.name.endsWith('.meta.json')).map((e) => e.name);
+
+  let exported = 0;
+  let totalBytes = 0;
+
+  for (const mf of metaFiles) {
+    const metaRaw = await fs.readFile(path.join(CACHE_DIR, mf), 'utf-8');
+    const meta = JSON.parse(metaRaw) as { key: string; status: number; contentType: string };
+    if (meta.status !== 200 || !meta.key) continue;
+
+    const cleanKey = meta.key.split('?')[0];
+    if (!cleanKey.startsWith('/')) continue;
+
+    let relOut: string;
+    if (cleanKey === '/') {
+      relOut = 'index.html';
+    } else if (meta.contentType.includes('text/html') && !cleanKey.endsWith('.html')) {
+      relOut = `${cleanKey.slice(1)}.html`;
+    } else {
+      relOut = cleanKey.slice(1);
+    }
+
+    const bodyPath = path.join(CACHE_DIR, mf.replace('.meta.json', '.body'));
+    const rawBody = await fs.readFile(bodyPath);
+    const finalBody = rewriteFontUrlsForOffline(rawBody, meta.contentType);
+
+    const destPath = path.join(outDir, relOut);
+    await fs.mkdir(path.dirname(destPath), { recursive: true });
+    await fs.writeFile(destPath, finalBody);
+    exported++;
+    totalBytes += finalBody.length;
+  }
+
+  await fs.writeFile(path.join(outDir, 'sw.js'), SERVICE_WORKER_JS, 'utf-8');
+  await fs.mkdir(path.join(outDir, '_vercel/insights'), { recursive: true });
+  await fs.writeFile(
+    path.join(outDir, '_vercel/insights/script.js'),
+                     '/* analytics disabled locally */',
+                     'utf-8'
+  );
+  await fs.writeFile(path.join(outDir, '404.html'), renderOfflinePage('/404'), 'utf-8');
+
+  console.log(
+    `[FBISE Fold] Static export ready: ${exported + 3} files (${formatMb(totalBytes)}) written to ${outDir}`
+  );
+  process.exit(0);
+}
+
 function renderOfflinePage(requestedPath: string): string {
   const safePath = requestedPath.replace(/[<>&"']/g, '');
   return `<!DOCTYPE html>
-<html lang="en">
-<head>
+  <html lang="en">
+  <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Offline — Page Not Cached Yet | FBISE Fold</title>
   <style>
-    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #111113; color: #ececef; display: flex; align-items: center; justify-content: center; min-height: 100vh; padding: 24px; }
-    .card { max-width: 480px; background: #19191d; border: 1px solid #2b2b32; border-radius: 14px; padding: 28px; }
-    h1 { font-size: 20px; margin: 0 0 10px; }
-    p { font-size: 14px; line-height: 1.6; color: #a8a8b3; margin: 0 0 18px; }
-    code { background: #232329; padding: 2px 6px; border-radius: 5px; color: #e2e2ea; }
-    .actions { display: flex; flex-wrap: wrap; gap: 10px; }
-    a, button { font-size: 14px; font-weight: 500; padding: 9px 14px; border-radius: 9px; text-decoration: none; border: 1px solid #32323b; background: #232329; color: #ececef; cursor: pointer; }
-    a.primary { background: #ececef; color: #111113; border-color: #ececef; }
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #111113; color: #ececef; display: flex; align-items: center; justify-content: center; min-height: 100vh; padding: 24px; }
+  .card { max-width: 480px; background: #19191d; border: 1px solid #2b2b32; border-radius: 14px; padding: 28px; }
+  h1 { font-size: 20px; margin: 0 0 10px; }
+  p { font-size: 14px; line-height: 1.6; color: #a8a8b3; margin: 0 0 18px; }
+  code { background: #232329; padding: 2px 6px; border-radius: 5px; color: #e2e2ea; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  a, button { font-size: 14px; font-weight: 500; padding: 9px 14px; border-radius: 9px; text-decoration: none; border: 1px solid #32323b; background: #232329; color: #ececef; cursor: pointer; }
+  a.primary { background: #ececef; color: #111113; border-color: #ececef; }
   </style>
-</head>
-<body>
+  </head>
+  <body>
   <div class="card">
-    <h1>You are offline</h1>
-    <p><code>${safePath}</code> has not been saved to your local offline cache yet. Connect briefly to sync the full archive (<code>npm run sync</code>), or continue using any cached pages.</p>
-    <div class="actions">
-      <a class="primary" href="/">Home</a>
-      <a href="/search">Search</a>
-      <a href="/practice">Practice</a>
-      <a href="/saved">Saved</a>
-      <button type="button" onclick="location.reload()">Retry</button>
-    </div>
+  <h1>You are offline</h1>
+  <p><code>${safePath}</code> has not been saved to your local offline cache yet. Connect briefly to sync the full archive (<code>npm run sync</code>), or continue using any cached pages.</p>
+  <div class="actions">
+  <a class="primary" href="/">Home</a>
+  <a href="/search">Search</a>
+  <a href="/practice">Practice</a>
+  <a href="/saved">Saved</a>
+  <button type="button" onclick="location.reload()">Retry</button>
   </div>
-</body>
-</html>`;
+  </div>
+  </body>
+  </html>`;
 }
 
 async function startServer(): Promise<void> {
   fsSync.mkdirSync(CACHE_DIR, { recursive: true });
 
+  if (process.argv.includes('--export-static')) {
+    const outIdx = process.argv.indexOf('--out-dir');
+    const customOut =
+    outIdx !== -1 && process.argv[outIdx + 1] ? path.resolve(process.argv[outIdx + 1]) : undefined;
+    await exportStaticDist(customOut);
+    return;
+  }
+
   if (process.argv.includes('--sync-only')) {
-    await runCliSync();
+    await runCliSync(true);
     return;
   }
 
@@ -1303,10 +1405,10 @@ async function startServer(): Promise<void> {
 
     const entry: FeedbackEntry = {
       id: crypto.randomUUID(),
-      name: String(body.name || '').trim().slice(0, 80),
-      message,
-      page: String(body.page || '').trim().slice(0, 300),
-      createdAt: new Date().toISOString(),
+           name: String(body.name || '').trim().slice(0, 80),
+           message,
+           page: String(body.page || '').trim().slice(0, 300),
+           createdAt: new Date().toISOString(),
     };
 
     try {
@@ -1333,36 +1435,7 @@ async function startServer(): Promise<void> {
   app.get('/sw.js', (_req: Request, res: Response) => {
     res.setHeader('Content-Type', 'application/javascript; charset=utf-8');
     res.setHeader('Cache-Control', 'public, max-age=0, must-revalidate');
-    res.send(`/* Offline cache for FBISE Fold */
-var VERSION = 'fold-next-2';
-self.addEventListener('install', function () { self.skipWaiting(); });
-self.addEventListener('activate', function (e) {
-  e.waitUntil(caches.keys().then(function (keys) {
-    return Promise.all(keys.filter(function (k) { return k !== VERSION; }).map(function (k) { return caches.delete(k); }));
-  }).then(function () { return self.clients.claim(); }));
-});
-function put(req, res) {
-  if (res && (res.ok || res.type === 'opaque')) {
-    var copy = res.clone();
-    caches.open(VERSION).then(function (c) { c.put(req, copy); });
-  }
-  return res;
-}
-self.addEventListener('fetch', function (e) {
-  var req = e.request;
-  if (req.method !== 'GET') return;
-  var url = new URL(req.url);
-  var fonts = /fonts\\.(googleapis|gstatic)\\.com$/.test(url.hostname);
-  if (url.origin !== location.origin && !fonts) return;
-  if (url.pathname.indexOf('/_vercel/') === 0 || url.pathname.indexOf('/api/') === 0) return;
-  if (fonts || url.pathname.indexOf('/_next/static/') === 0 || url.pathname.indexOf('/vendor/') === 0 || url.pathname.indexOf('/fonts/') === 0) {
-    e.respondWith(caches.match(req).then(function (hit) { return hit || fetch(req).then(function (res) { return put(req, res); }); }));
-    return;
-  }
-  e.respondWith(fetch(req).then(function (res) { return put(req, res); }).catch(function () {
-    return caches.match(req).then(function (hit) { return hit || caches.match('/'); });
-  }));
-});`);
+    res.send(SERVICE_WORKER_JS);
   });
 
   // Serve from local disk cache / local export / upstream with offline HTML fallback
@@ -1404,9 +1477,9 @@ self.addEventListener('fetch', function (e) {
         return;
       }
       const responseBody =
-        asset.status === 200
-          ? rewriteFontUrlsForOffline(asset.body, asset.contentType)
-          : asset.body;
+      asset.status === 200
+      ? rewriteFontUrlsForOffline(asset.body, asset.contentType)
+      : asset.body;
       res.send(responseBody);
     } catch {
       res.status(502).type('text/plain').send('Failed to load resource.');
