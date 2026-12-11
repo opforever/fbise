@@ -13,10 +13,51 @@ const UPSTREAM_ORIGIN = 'https://fbisefold.vercel.app';
 const PORT = Number(process.env.PORT) || 3000;
 const CACHE_DIR = path.resolve('.cache/fbise');
 const FEEDBACK_FILE = path.resolve('.cache/feedback.json');
+const SITE_URLS_FILE = path.resolve('EVIDENCE/site-urls.txt');
 const MAX_CONCURRENT_UPSTREAM = 5;
 const UPSTREAM_DISPATCH_GAP_MS = 30;
-const UPSTREAM_TIMEOUT_MS = 8000;
-const MEMORY_CACHE_LIMIT = 250;
+const UPSTREAM_TIMEOUT_MS = 10000;
+const MEMORY_CACHE_LIMIT = 150;
+const SYNC_CONCURRENCY = 3;
+const SYNC_GAP_MS = 120;
+
+const SUBJECT_MCQ_FILES = [
+  'biology-11',
+  'biology-12',
+  'chemistry-11',
+  'chemistry-12',
+  'physics-11',
+  'maths-11',
+  'english-12',
+  'tarjuma-11',
+  'urdu-10',
+  'urdu-11',
+  'urdu-12',
+];
+
+const SUBJECT_SLUGS = [
+  'physics-10',
+  'maths-10',
+  'tarjuma-10',
+  'english-10',
+  'urdu-10',
+  'physics-11',
+  'chemistry-11',
+  'maths-11',
+  'biology-11',
+  'tarjuma-11',
+  'urdu-11',
+  'english-11',
+  'physics-12',
+  'chemistry-12',
+  'maths-12',
+  'biology-12',
+  'cs-12',
+  'pakstudies-12',
+  'english-12',
+  'urdu-12',
+  'tarjuma-12',
+];
 
 interface CachedAsset {
   status: number;
@@ -33,12 +74,50 @@ interface FeedbackEntry {
   createdAt: string;
 }
 
+interface OfflineSyncStatus {
+  syncing: boolean;
+  phase: 'idle' | 'core' | 'archive' | 'verify' | 'complete' | 'partial' | 'offline';
+  coreDone: number;
+  coreTotal: number;
+  archiveDone: number;
+  archiveTotal: number;
+  verifyDone: number;
+  verifyTotal: number;
+  alreadyCached: number;
+  downloaded: number;
+  failedCount: number;
+  downloadedBytes: number;
+  totalCacheBytes: number;
+  cachedFiles: number;
+  currentPath: string;
+  lastError: string | null;
+}
+
+const syncStatus: OfflineSyncStatus = {
+  syncing: false,
+  phase: 'idle',
+  coreDone: 0,
+  coreTotal: 0,
+  archiveDone: 0,
+  archiveTotal: 0,
+  verifyDone: 0,
+  verifyTotal: 0,
+  alreadyCached: 0,
+  downloaded: 0,
+  failedCount: 0,
+  downloadedBytes: 0,
+  totalCacheBytes: 0,
+  cachedFiles: 0,
+  currentPath: '',
+  lastError: null,
+};
+
 const memoryCache = new Map<string, CachedAsset>();
 const notFoundCache = new Map<string, number>();
 const inFlight = new Map<string, Promise<CachedAsset>>();
 
 interface QueueTask {
-  priority: number; // 0 = high (JS/CSS/HTML/icons), 1 = low (prefetch .txt / big JSON)
+  priority: number; // 0 = high (user JS/CSS/HTML), 1 = normal (user prefetch), 2 = background offline sync
   fn: () => Promise<CachedAsset>;
   resolve: (value: CachedAsset) => void;
   reject: (err: unknown) => void;
@@ -65,15 +144,11 @@ function enqueueUpstream(
 ): Promise<CachedAsset> {
   return new Promise((resolve, reject) => {
     const task: QueueTask = { priority, fn, resolve, reject };
-    if (priority === 0) {
-      const firstLowIdx = queue.findIndex((t) => t.priority > 0);
-      if (firstLowIdx === -1) {
-        queue.push(task);
-      } else {
-        queue.splice(firstLowIdx, 0, task);
-      }
-    } else {
+    const insertIdx = queue.findIndex((t) => t.priority > priority);
+    if (insertIdx === -1) {
       queue.push(task);
+    } else {
+      queue.splice(insertIdx, 0, task);
     }
     drainQueue();
   });
@@ -126,6 +201,16 @@ function getCacheFilePaths(key: string): { metaPath: string; bodyPath: string } 
   };
 }
 
+async function hasDiskCache(key: string): Promise<boolean> {
+  try {
+    const { metaPath, bodyPath } = getCacheFilePaths(key);
+    await Promise.all([fs.access(metaPath), fs.access(bodyPath)]);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
 async function readDiskCache(key: string): Promise<CachedAsset | null> {
   try {
     const { metaPath, bodyPath } = getCacheFilePaths(key);
@@ -168,6 +253,62 @@ async function writeDiskCache(key: string, asset: CachedAsset): Promise<void> {
   }
 }
 
+// Check local exported files in repo (search/, mcqs/, site-mirror/) for zero-network offline serving
+async function readLocalExportFallback(upstreamPath: string): Promise<CachedAsset | null> {
+  try {
+    if (upstreamPath === '/search-index.json') {
+      const p = path.resolve('search/search-index.json');
+      const body = await fs.readFile(p);
+      return { status: 200, contentType: 'application/json; charset=utf-8', body, cachedAt: Date.now() };
+    }
+
+    if (upstreamPath.startsWith('/mcq/') && upstreamPath.endsWith('.json')) {
+      const file = path.basename(upstreamPath);
+      const p = path.resolve('mcqs', file);
+      const body = await fs.readFile(p);
+      return { status: 200, contentType: 'application/json; charset=utf-8', body, cachedAt: Date.now() };
+    }
+
+    // Optional local site-mirror fallback if user keeps site-mirror/ in workspace
+    const rel = upstreamPath === '/' ? 'index.html' : upstreamPath.replace(/^\/+/, '');
+    const candidates = [
+      path.resolve('site-mirror', rel),
+      path.resolve('site-mirror', `${rel}.html`),
+      path.resolve('site-mirror', rel, 'index.html'),
+    ];
+    for (const candidate of candidates) {
+      if (!candidate.startsWith(path.resolve('site-mirror'))) continue;
+      try {
+        const stat = await fs.stat(candidate);
+        if (stat.isFile()) {
+          const body = await fs.readFile(candidate);
+          const ext = path.extname(candidate).toLowerCase();
+          const contentType =
+            ext === '.html'
+              ? 'text/html; charset=utf-8'
+              : ext === '.js'
+                ? 'application/javascript; charset=utf-8'
+                : ext === '.css'
+                  ? 'text/css; charset=utf-8'
+                  : ext === '.json'
+                    ? 'application/json; charset=utf-8'
+                    : ext === '.svg'
+                      ? 'image/svg+xml'
+                      : ext === '.png'
+                        ? 'image/png'
+                        : 'application/octet-stream';
+          return { status: 200, contentType, body, cachedAt: Date.now() };
+        }
+      } catch {
+        // try next
+      }
+    }
+  } catch {
+    // fallback absent
+  }
+  return null;
+}
+
 function buildUpstreamPath(req: Request): string {
   let pathname = req.path || '/';
   if (pathname.length > 1 && pathname.endsWith('/')) {
@@ -206,9 +347,6 @@ async function fetchFromUpstreamWithRetry(upstreamPath: string): Promise<CachedA
         if (i < delays.length - 1) {
           continue;
         }
-        console.warn(
-          `[FBISE Fold] Upstream ${res.status}${mitigated ? ' (' + mitigated + ')' : ''} for ${upstreamPath}`
-        );
         const fallbackBuf = Buffer.from(await res.arrayBuffer());
         return {
           status: mitigated ? 503 : res.status,
@@ -231,11 +369,10 @@ async function fetchFromUpstreamWithRetry(upstreamPath: string): Promise<CachedA
         continue;
       }
       const msg = err instanceof Error ? err.message : String(err);
-      console.warn(`[FBISE Fold] Upstream fetch failed for ${upstreamPath}: ${msg}`);
       return {
         status: 504,
         contentType: 'text/plain; charset=utf-8',
-        body: Buffer.from(`Upstream timeout or network error for ${upstreamPath}`),
+        body: Buffer.from(`Offline or upstream unreachable (${msg})`),
         cachedAt: Date.now(),
       };
     }
@@ -249,7 +386,10 @@ async function fetchFromUpstreamWithRetry(upstreamPath: string): Promise<CachedA
   };
 }
 
-async function resolveAsset(upstreamPath: string): Promise<CachedAsset> {
+async function resolveAsset(
+  upstreamPath: string,
+  options?: { priority?: number; skipMemory?: boolean }
+): Promise<CachedAsset> {
   const memHit = memoryCache.get(upstreamPath);
   if (memHit) {
     return memHit;
@@ -267,8 +407,18 @@ async function resolveAsset(upstreamPath: string): Promise<CachedAsset> {
 
   const diskHit = await readDiskCache(upstreamPath);
   if (diskHit) {
-    setMemoryCache(upstreamPath, diskHit);
+    if (!options?.skipMemory) {
+      setMemoryCache(upstreamPath, diskHit);
+    }
     return diskHit;
+  }
+
+  const localHit = await readLocalExportFallback(upstreamPath);
+  if (localHit) {
+    if (!options?.skipMemory) {
+      setMemoryCache(upstreamPath, localHit);
+    }
+    return localHit;
   }
 
   const existingFlight = inFlight.get(upstreamPath);
@@ -276,11 +426,13 @@ async function resolveAsset(upstreamPath: string): Promise<CachedAsset> {
     return existingFlight;
   }
 
-  const priority = getPathPriority(upstreamPath);
+  const priority = options?.priority ?? getPathPriority(upstreamPath);
   const promise = enqueueUpstream(priority, () => fetchFromUpstreamWithRetry(upstreamPath))
     .then(async (asset) => {
       if (asset.status === 200) {
-        setMemoryCache(upstreamPath, asset);
+        if (!options?.skipMemory) {
+          setMemoryCache(upstreamPath, asset);
+        }
         await writeDiskCache(upstreamPath, asset);
       } else if (asset.status === 404) {
         notFoundCache.set(upstreamPath, Date.now());
@@ -293,6 +445,695 @@ async function resolveAsset(upstreamPath: string): Promise<CachedAsset> {
 
   inFlight.set(upstreamPath, promise);
   return promise;
+}
+
+function extractResourcesFromHtml(html: string): string[] {
+  const urls = new Set<string>();
+  for (const m of html.matchAll(/(?:src|href)="(\/(?:_next\/static|vendor|brand)\/[^"?]+)"/g)) {
+    urls.add(m[1]);
+  }
+  return [...urls];
+}
+
+function extractResourcesFromJs(js: string): string[] {
+  const urls = new Set<string>();
+  for (const m of js.matchAll(/["'`](\/_next\/static\/[^"'`\s\\]+)["'`]/g)) {
+    urls.add(m[1]);
+  }
+  for (const m of js.matchAll(/static\/chunks\/[a-zA-Z0-9_.-]+\.(?:js|css)/g)) {
+    urls.add(`/_next/${m[0]}`);
+  }
+  return [...urls];
+}
+
+function extractFontsFromCss(css: string): string[] {
+  const urls = new Set<string>();
+  for (const m of css.matchAll(/url\(\.\.\/media\/([^)]+)\)/g)) {
+    const clean = m[1].replace(/['"]/g, '').trim();
+    if (clean) {
+      urls.add(`/_next/static/media/${clean}`);
+    }
+  }
+  return [...urls];
+}
+
+function collectResourcesFromAsset(
+  urlPath: string,
+  contentType: string,
+  body: Buffer,
+  discoveredAssets: Set<string>
+): void {
+  if (contentType.includes('text/html') || (!urlPath.includes('.') && !urlPath.endsWith('.txt'))) {
+    const text = body.toString('utf-8');
+    if (text.includes('/_next/static/') || text.includes('/vendor/') || text.includes('/brand/')) {
+      for (const u of extractResourcesFromHtml(text)) {
+        discoveredAssets.add(u);
+      }
+    }
+    return;
+  }
+  if (contentType.includes('text/css') || urlPath.endsWith('.css')) {
+    for (const u of extractFontsFromCss(body.toString('utf-8'))) {
+      discoveredAssets.add(u);
+    }
+    return;
+  }
+  if (contentType.includes('javascript') || urlPath.endsWith('.js')) {
+    for (const u of extractResourcesFromJs(body.toString('utf-8'))) {
+      discoveredAssets.add(u);
+    }
+  }
+}
+
+async function getDiskCacheStats(): Promise<{ files: number; totalBytes: number }> {
+  try {
+    const entries = await fs.readdir(CACHE_DIR, { withFileTypes: true });
+    let files = 0;
+    let totalBytes = 0;
+    const bodyNames = entries.filter((e) => e.isFile() && e.name.endsWith('.body')).map((e) => e.name);
+    files = bodyNames.length;
+    const chunkSize = 100;
+    for (let i = 0; i < bodyNames.length; i += chunkSize) {
+      const stats = await Promise.all(
+        bodyNames.slice(i, i + chunkSize).map((name) => fs.stat(path.join(CACHE_DIR, name)).catch(() => null))
+      );
+      for (const st of stats) {
+        if (st) totalBytes += st.size;
+      }
+    }
+    return { files, totalBytes };
+  } catch {
+    return { files: 0, totalBytes: 0 };
+  }
+}
+
+async function countDiskCacheFiles(): Promise<number> {
+  const { files } = await getDiskCacheStats();
+  return files;
+}
+
+interface SyncItemResult {
+  outcome: 'cached' | 'fetched' | 'ratelimited' | 'offline' | 'notfound' | 'error';
+  bytes: number;
+  status: number;
+}
+
+interface SyncSummary {
+  phase: OfflineSyncStatus['phase'];
+  totalExpected: number;
+  verifiedCount: number;
+  alreadyCached: number;
+  newlyDownloaded: number;
+  downloadedBytes: number;
+  totalCacheFiles: number;
+  totalCacheBytes: number;
+  elapsedMs: number;
+  categories: {
+    pages: number;
+    rscPayloads: number;
+    dataBanks: number;
+    assetsAndFonts: number;
+  };
+  missingUrls: string[];
+  notFoundUrls: string[];
+}
+
+async function syncOne(
+  urlPath: string,
+  discoveredAssets: Set<string>,
+  forceNetwork = false
+): Promise<SyncItemResult> {
+  if (!forceNetwork && (await hasDiskCache(urlPath))) {
+    const shouldScan =
+      !urlPath.endsWith('.txt') &&
+      !/\.(?:json|png|jpe?g|ico|svg|woff2?|ttf|webmanifest|xml)$/i.test(urlPath);
+    if (shouldScan) {
+      const disk = await readDiskCache(urlPath);
+      if (disk) {
+        collectResourcesFromAsset(urlPath, disk.contentType, disk.body, discoveredAssets);
+        return { outcome: 'cached', bytes: disk.body.length, status: 200 };
+      }
+    }
+    const { bodyPath } = getCacheFilePaths(urlPath);
+    const st = await fs.stat(bodyPath).catch(() => null);
+    return { outcome: 'cached', bytes: st ? st.size : 0, status: 200 };
+  }
+
+  // Promote local repo exports (search/, mcqs/, site-mirror/) into .cache/fbise if present
+  if (!forceNetwork) {
+    const localHit = await readLocalExportFallback(urlPath);
+    if (localHit && localHit.status === 200) {
+      await writeDiskCache(urlPath, localHit);
+      collectResourcesFromAsset(urlPath, localHit.contentType, localHit.body, discoveredAssets);
+      return { outcome: 'cached', bytes: localHit.body.length, status: 200 };
+    }
+  }
+
+  const asset = await resolveAsset(urlPath, { priority: 2, skipMemory: true });
+  if (asset.status === 200) {
+    collectResourcesFromAsset(urlPath, asset.contentType, asset.body, discoveredAssets);
+    return { outcome: 'fetched', bytes: asset.body.length, status: 200 };
+  }
+  if (asset.status === 503 || asset.status === 429 || asset.status === 403) {
+    return { outcome: 'ratelimited', bytes: 0, status: asset.status };
+  }
+  if (asset.status === 504) {
+    return { outcome: 'offline', bytes: 0, status: 504 };
+  }
+  if (asset.status === 404) {
+    return { outcome: 'notfound', bytes: 0, status: 404 };
+  }
+  return { outcome: 'error', bytes: 0, status: asset.status };
+}
+
+function parseSitemapPaths(xml: string): string[] {
+  const routes: string[] = [];
+  for (const m of xml.matchAll(/<loc>https:\/\/fbisefold\.vercel\.app([^<]*)<\/loc>/g)) {
+    routes.push(m[1] || '/');
+  }
+  return routes;
+}
+
+function classifySyncedUrl(urlPath: string): 'pages' | 'rscPayloads' | 'dataBanks' | 'assetsAndFonts' {
+  if (urlPath.endsWith('.txt')) return 'rscPayloads';
+  if (urlPath === '/search-index.json' || (urlPath.startsWith('/mcq/') && urlPath.endsWith('.json'))) {
+    return 'dataBanks';
+  }
+  if (
+    urlPath.startsWith('/_next/') ||
+    urlPath.startsWith('/vendor/') ||
+    urlPath.startsWith('/brand/') ||
+    /\.(?:js|css|woff2?|ttf|svg|png|ico|webmanifest|xml|txt)$/.test(urlPath)
+  ) {
+    return 'assetsAndFonts';
+  }
+  return 'pages';
+}
+
+async function runOfflineSync(syncAllArchive: boolean): Promise<SyncSummary> {
+  const startedAt = Date.now();
+  const emptySummary: SyncSummary = {
+    phase: syncStatus.phase,
+    totalExpected: 0,
+    verifiedCount: 0,
+    alreadyCached: 0,
+    newlyDownloaded: 0,
+    downloadedBytes: 0,
+    totalCacheFiles: 0,
+    totalCacheBytes: 0,
+    elapsedMs: 0,
+    categories: { pages: 0, rscPayloads: 0, dataBanks: 0, assetsAndFonts: 0 },
+    missingUrls: [],
+    notFoundUrls: [],
+  };
+  if (syncStatus.syncing) return emptySummary;
+
+  syncStatus.syncing = true;
+  syncStatus.phase = 'core';
+  syncStatus.coreDone = 0;
+  syncStatus.coreTotal = 0;
+  syncStatus.archiveDone = 0;
+  syncStatus.archiveTotal = 0;
+  syncStatus.verifyDone = 0;
+  syncStatus.verifyTotal = 0;
+  syncStatus.alreadyCached = 0;
+  syncStatus.downloaded = 0;
+  syncStatus.failedCount = 0;
+  syncStatus.downloadedBytes = 0;
+  syncStatus.currentPath = '';
+  syncStatus.lastError = null;
+
+  const discoveredAssets = new Set<string>();
+  const syncedAssets = new Set<string>();
+  const expectedUrls = new Set<string>();
+  const retryQueue = new Set<string>();
+  const notFoundSet = new Set<string>();
+
+  let cooldownUntil = 0;
+  let rateLimitStreak = 0;
+
+  async function waitCooldownIfNeeded(): Promise<void> {
+    const remaining = cooldownUntil - Date.now();
+    if (remaining > 0) {
+      await new Promise((r) => setTimeout(r, remaining));
+    }
+  }
+
+  async function runBatch(
+    list: string[],
+    onStep: () => void,
+    options?: { allowOfflineAbort?: boolean }
+  ): Promise<{ abortedOffline: boolean }> {
+    let cursor = 0;
+    let offlineHits = 0;
+    let abortedOffline = false;
+    const allowOfflineAbort = options?.allowOfflineAbort ?? true;
+
+    const workers = Array.from({ length: SYNC_CONCURRENCY }, async () => {
+      while (cursor < list.length && !abortedOffline) {
+        await waitCooldownIfNeeded();
+        if (cursor >= list.length || abortedOffline) break;
+
+        const idx = cursor++;
+        const target = list[idx];
+        syncStatus.currentPath = target;
+
+        const res = await syncOne(target, discoveredAssets);
+        onStep();
+
+        if (res.outcome === 'cached') {
+          syncStatus.alreadyCached++;
+          offlineHits = 0;
+          rateLimitStreak = 0;
+          retryQueue.delete(target);
+        } else if (res.outcome === 'fetched') {
+          syncStatus.downloaded++;
+          syncStatus.downloadedBytes += res.bytes;
+          offlineHits = 0;
+          rateLimitStreak = 0;
+          retryQueue.delete(target);
+          await new Promise((r) => setTimeout(r, SYNC_GAP_MS));
+        } else if (res.outcome === 'notfound') {
+          notFoundSet.add(target);
+          offlineHits = 0;
+        } else if (res.outcome === 'ratelimited') {
+          retryQueue.add(target);
+          rateLimitStreak++;
+          const backoffMs = Math.min(45000, 10000 * Math.pow(1.5, Math.min(rateLimitStreak - 1, 3)));
+          cooldownUntil = Math.max(cooldownUntil, Date.now() + backoffMs);
+          syncStatus.lastError = `Upstream rate-limited (${res.status}); pausing ${Math.round(backoffMs / 1000)}s and retrying...`;
+        } else if (res.outcome === 'offline') {
+          retryQueue.add(target);
+          offlineHits++;
+          if (allowOfflineAbort && offlineHits >= 8) {
+            abortedOffline = true;
+            break;
+          }
+        } else {
+          retryQueue.add(target);
+          offlineHits = 0;
+        }
+      }
+    });
+
+    await Promise.all(workers);
+    return { abortedOffline };
+  }
+
+  async function syncAssetFrontier(phase: 'core' | 'archive' | 'verify'): Promise<boolean> {
+    let aborted = false;
+    while (!aborted) {
+      const pending = [...discoveredAssets].filter((u) => !syncedAssets.has(u));
+      if (pending.length === 0) break;
+
+      for (const u of pending) {
+        syncedAssets.add(u);
+        expectedUrls.add(u);
+      }
+
+      if (phase === 'core') syncStatus.coreTotal += pending.length;
+      else if (phase === 'archive') syncStatus.archiveTotal += pending.length;
+      else syncStatus.verifyTotal += pending.length;
+
+      const res = await runBatch(pending, () => {
+        if (phase === 'core') syncStatus.coreDone++;
+        else if (phase === 'archive') syncStatus.archiveDone++;
+        else syncStatus.verifyDone++;
+      });
+      aborted = res.abortedOffline;
+    }
+    return !aborted;
+  }
+
+  try {
+    // Phase 1: Core app shell, Next.js RSC payloads (.txt & __next._full.txt), search index, all 11 MCQ banks, all 21 subjects
+    const coreUrls: string[] = [
+      '/',
+      '/index.txt',
+      '/__next._full.txt',
+      '/__next.__PAGE__.txt',
+      '/manifest.webmanifest',
+      '/icon.svg',
+      '/favicon.ico',
+      '/apple-icon.png',
+      '/brand/og.png',
+      '/robots.txt',
+      '/sitemap.xml',
+      '/vendor/smiles-drawer.min.js',
+      '/search-index.json',
+      '/practice',
+      '/practice.txt',
+      '/practice/__next._full.txt',
+      '/search',
+      '/search.txt',
+      '/search/__next._full.txt',
+      '/saved',
+      '/saved.txt',
+      '/saved/__next._full.txt',
+      '/settings',
+      '/settings.txt',
+      '/settings/__next._full.txt',
+      '/feedback',
+      '/feedback.txt',
+      '/feedback/__next._full.txt',
+    ];
+
+    for (const sub of SUBJECT_MCQ_FILES) {
+      coreUrls.push(`/mcq/${sub}.json`);
+      coreUrls.push(`/${sub}/mcqs`);
+      coreUrls.push(`/${sub}/mcqs.txt`);
+      coreUrls.push(`/${sub}/mcqs/__next._full.txt`);
+      coreUrls.push(`/${sub}/mcqs/test`);
+      coreUrls.push(`/${sub}/mcqs/test.txt`);
+      coreUrls.push(`/${sub}/mcqs/test/__next._full.txt`);
+    }
+
+    for (const sub of SUBJECT_SLUGS) {
+      coreUrls.push(`/${sub}`);
+      coreUrls.push(`/${sub}.txt`);
+      coreUrls.push(`/${sub}/__next._full.txt`);
+    }
+
+    const uniqueCore = [...new Set(coreUrls)];
+    for (const u of uniqueCore) expectedUrls.add(u);
+
+    syncStatus.coreTotal = uniqueCore.length;
+    const coreBatch = await runBatch(uniqueCore, () => {
+      syncStatus.coreDone++;
+    });
+
+    if (coreBatch.abortedOffline) {
+      const stats = await getDiskCacheStats();
+      syncStatus.cachedFiles = stats.files;
+      syncStatus.totalCacheBytes = stats.totalBytes;
+      syncStatus.phase = 'offline';
+      syncStatus.lastError = 'Network offline or upstream unreachable; using local cache.';
+      return {
+        ...emptySummary,
+        phase: 'offline',
+        alreadyCached: syncStatus.alreadyCached,
+        newlyDownloaded: syncStatus.downloaded,
+        downloadedBytes: syncStatus.downloadedBytes,
+        totalCacheFiles: stats.files,
+        totalCacheBytes: stats.totalBytes,
+        elapsedMs: Date.now() - startedAt,
+      };
+    }
+
+    await syncAssetFrontier('core');
+
+    const midStats = await getDiskCacheStats();
+    syncStatus.cachedFiles = midStats.files;
+    syncStatus.totalCacheBytes = midStats.totalBytes;
+
+    if (!syncAllArchive) {
+      syncStatus.phase = 'complete';
+      return {
+        ...emptySummary,
+        phase: 'complete',
+        totalExpected: expectedUrls.size,
+        verifiedCount: expectedUrls.size - retryQueue.size,
+        alreadyCached: syncStatus.alreadyCached,
+        newlyDownloaded: syncStatus.downloaded,
+        downloadedBytes: syncStatus.downloadedBytes,
+        totalCacheFiles: midStats.files,
+        totalCacheBytes: midStats.totalBytes,
+        elapsedMs: Date.now() - startedAt,
+      };
+    }
+
+    // Phase 2: All unit notes, solved papers, flashcards, and unit quizzes (from EVIDENCE/site-urls.txt + live sitemap.xml)
+    syncStatus.phase = 'archive';
+    const routeSet = new Set<string>();
+    try {
+      const rawUrls = await fs.readFile(SITE_URLS_FILE, 'utf-8');
+      for (const line of rawUrls.split(/\r?\n/)) {
+        const u = line.trim();
+        if (u) routeSet.add(u);
+      }
+    } catch {
+      // Fallback to sitemap.xml if EVIDENCE/site-urls.txt is absent
+    }
+
+    const sitemapDisk = await readDiskCache('/sitemap.xml');
+    if (sitemapDisk) {
+      for (const u of parseSitemapPaths(sitemapDisk.body.toString('utf-8'))) {
+        routeSet.add(u);
+      }
+    }
+
+    const archiveUrls: string[] = [];
+    for (const u of routeSet) {
+      if (!u || u === '/') continue;
+      archiveUrls.push(u);
+      archiveUrls.push(`${u}.txt`);
+      archiveUrls.push(`${u}/__next._full.txt`);
+      if (u.includes('/unit-')) {
+        archiveUrls.push(`${u}/cards`);
+        archiveUrls.push(`${u}/cards.txt`);
+        archiveUrls.push(`${u}/cards/__next._full.txt`);
+        archiveUrls.push(`${u}/practice`);
+        archiveUrls.push(`${u}/practice.txt`);
+        archiveUrls.push(`${u}/practice/__next._full.txt`);
+      }
+    }
+
+    const uniqueArchive = [...new Set(archiveUrls)].filter((u) => !expectedUrls.has(u));
+    for (const u of uniqueArchive) expectedUrls.add(u);
+
+    syncStatus.archiveTotal = uniqueArchive.length;
+    syncStatus.archiveDone = 0;
+
+    const archiveBatch = await runBatch(uniqueArchive, () => {
+      syncStatus.archiveDone++;
+    });
+
+    if (!archiveBatch.abortedOffline) {
+      await syncAssetFrontier('archive');
+    }
+
+    // Phase 3: Retry & Completeness Verification Pass
+    syncStatus.phase = 'verify';
+
+    for (let pass = 1; pass <= 2 && retryQueue.size > 0; pass++) {
+      const toRetry = [...retryQueue];
+      syncStatus.verifyTotal += toRetry.length;
+      if (pass > 1) {
+        await new Promise((r) => setTimeout(r, 4000));
+      }
+      const retryRes = await runBatch(
+        toRetry,
+        () => {
+          syncStatus.verifyDone++;
+        },
+        { allowOfflineAbort: false }
+      );
+      if (retryRes.abortedOffline) break;
+      await syncAssetFrontier('verify');
+    }
+
+    // Audit EVERY expected URL on disk so nothing gets silently left behind
+    const auditList = [...expectedUrls].filter((u) => !notFoundSet.has(u));
+    syncStatus.verifyTotal += auditList.length;
+
+    const missingUrls: string[] = [];
+    const categories = { pages: 0, rscPayloads: 0, dataBanks: 0, assetsAndFonts: 0 };
+
+    for (const u of auditList) {
+      syncStatus.currentPath = u;
+      const ok = await hasDiskCache(u);
+      if (ok) {
+        categories[classifySyncedUrl(u)]++;
+      } else {
+        missingUrls.push(u);
+      }
+      syncStatus.verifyDone++;
+    }
+
+    const finalStats = await getDiskCacheStats();
+    syncStatus.cachedFiles = finalStats.files;
+    syncStatus.totalCacheBytes = finalStats.totalBytes;
+    syncStatus.failedCount = missingUrls.length;
+    syncStatus.currentPath = '';
+
+    if (missingUrls.length === 0) {
+      syncStatus.phase = 'complete';
+      syncStatus.lastError = null;
+      console.log(
+        `[FBISE Fold] Verified 100% offline archive ready (${finalStats.files} cached files, ${(finalStats.totalBytes / (1024 * 1024)).toFixed(1)} MB in .cache/fbise)`
+      );
+    } else {
+      syncStatus.phase = archiveBatch.abortedOffline ? 'offline' : 'partial';
+      syncStatus.lastError = `${missingUrls.length} item(s) could not be synced yet; re-run npm run sync to complete.`;
+    }
+
+    return {
+      phase: syncStatus.phase,
+      totalExpected: auditList.length,
+      verifiedCount: auditList.length - missingUrls.length,
+      alreadyCached: syncStatus.alreadyCached,
+      newlyDownloaded: syncStatus.downloaded,
+      downloadedBytes: syncStatus.downloadedBytes,
+      totalCacheFiles: finalStats.files,
+      totalCacheBytes: finalStats.totalBytes,
+      elapsedMs: Date.now() - startedAt,
+      categories,
+      missingUrls,
+      notFoundUrls: [...notFoundSet],
+    };
+  } catch (err) {
+    syncStatus.lastError = err instanceof Error ? err.message : String(err);
+    const stats = await getDiskCacheStats();
+    syncStatus.cachedFiles = stats.files;
+    syncStatus.totalCacheBytes = stats.totalBytes;
+    return {
+      ...emptySummary,
+      phase: 'partial',
+      alreadyCached: syncStatus.alreadyCached,
+      newlyDownloaded: syncStatus.downloaded,
+      downloadedBytes: syncStatus.downloadedBytes,
+      totalCacheFiles: stats.files,
+      totalCacheBytes: stats.totalBytes,
+      elapsedMs: Date.now() - startedAt,
+    };
+  } finally {
+    syncStatus.syncing = false;
+  }
+}
+
+function formatDuration(ms: number): string {
+  const secs = Math.max(0, Math.round(ms / 1000));
+  const mins = Math.floor(secs / 60);
+  const rem = secs % 60;
+  return mins > 0 ? `${mins}m ${String(rem).padStart(2, '0')}s` : `${rem}s`;
+}
+
+function formatMb(bytes: number): string {
+  return `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
+}
+
+function truncatePath(p: string, maxLen: number): string {
+  if (maxLen <= 4 || p.length <= maxLen) return p;
+  return `...${p.slice(-(maxLen - 3))}`;
+}
+
+function buildProgressLine(startedAt: number, isTty: boolean): string {
+  const phaseLabel =
+    syncStatus.phase === 'core'
+      ? 'Phase 1/3 Core'
+      : syncStatus.phase === 'archive'
+        ? 'Phase 2/3 Archive'
+        : syncStatus.phase === 'verify'
+          ? 'Phase 3/3 Verify'
+          : syncStatus.phase === 'complete'
+            ? 'Complete'
+            : syncStatus.phase;
+
+  const done =
+    syncStatus.phase === 'core'
+      ? syncStatus.coreDone
+      : syncStatus.phase === 'archive'
+        ? syncStatus.archiveDone
+        : syncStatus.verifyDone;
+  const total = Math.max(
+    1,
+    syncStatus.phase === 'core'
+      ? syncStatus.coreTotal
+      : syncStatus.phase === 'archive'
+        ? syncStatus.archiveTotal
+        : syncStatus.verifyTotal
+  );
+
+  const pct = Math.min(100, (done / total) * 100);
+  const barWidth = isTty ? 24 : 20;
+  const filled = Math.round((pct / 100) * barWidth);
+  const bar = `${'█'.repeat(filled)}${'░'.repeat(Math.max(0, barWidth - filled))}`;
+
+  const elapsed = Date.now() - startedAt;
+  const rate = done > 0 && elapsed > 300 ? done / (elapsed / 1000) : 0;
+  const etaStr = rate > 0 && done < total ? formatDuration(((total - done) / rate) * 1000) : '0s';
+
+  const prefix = `[${phaseLabel}] [${bar}] ${pct.toFixed(1).padStart(5)}% (${done}/${total}) | cached:${syncStatus.alreadyCached} new:${syncStatus.downloaded} dl:${formatMb(syncStatus.downloadedBytes)} | ETA ${etaStr}`;
+  const cols = process.stdout.columns || 110;
+  const spaceLeft = Math.max(12, cols - prefix.length - 4);
+  const tail = syncStatus.currentPath ? ` | ${truncatePath(syncStatus.currentPath, spaceLeft)}` : '';
+  return `${prefix}${tail}`;
+}
+
+async function runCliSync(): Promise<void> {
+  const startedAt = Date.now();
+  const isTty = Boolean(process.stdout.isTTY);
+
+  console.log('');
+  console.log('FBISE Fold — Full Offline Mirror & Verification');
+  console.log(`Source: ${UPSTREAM_ORIGIN}`);
+  console.log(`Target: ${CACHE_DIR}`);
+  console.log('');
+
+  let lastPrintedLine = '';
+  let lastNonTtyAt = 0;
+
+  const renderProgress = (force = false): void => {
+    const line = buildProgressLine(startedAt, isTty);
+    if (isTty) {
+      const cols = process.stdout.columns || 110;
+      process.stdout.write(`\r\x1b[2K${line.slice(0, Math.max(40, cols - 1))}`);
+    } else {
+      const now = Date.now();
+      if (force || (line !== lastPrintedLine && now - lastNonTtyAt >= 1500)) {
+        console.log(line);
+        lastPrintedLine = line;
+        lastNonTtyAt = now;
+      }
+    }
+  };
+
+  const timer = setInterval(() => renderProgress(false), 120);
+  const summary = await runOfflineSync(true);
+  clearInterval(timer);
+
+  if (isTty) {
+    process.stdout.write('\r\x1b[2K');
+  } else {
+    renderProgress(true);
+  }
+
+  console.log('');
+  console.log('================ Offline Sync Verification Report ================');
+  console.log(`Status            : ${summary.phase.toUpperCase()}`);
+  console.log(`Verified Items    : ${summary.verifiedCount} / ${summary.totalExpected}`);
+  console.log(`  - HTML Pages    : ${summary.categories.pages}`);
+  console.log(`  - RSC Payloads  : ${summary.categories.rscPayloads} (.txt & __next._full.txt)`);
+  console.log(`  - Data & MCQs   : ${summary.categories.dataBanks} (search-index + 11 MCQ JSONs)`);
+  console.log(`  - Assets/Fonts  : ${summary.categories.assetsAndFonts} (JS, CSS, KaTeX fonts, icons)`);
+  console.log(`Already Cached    : ${summary.alreadyCached}`);
+  console.log(`Newly Downloaded  : ${summary.newlyDownloaded} (${formatMb(summary.downloadedBytes)})`);
+  console.log(`Disk Cache Total  : ${summary.totalCacheFiles} files (${formatMb(summary.totalCacheBytes)})`);
+  console.log(`Elapsed Time      : ${formatDuration(summary.elapsedMs)}`);
+  console.log(`Missing / Failed  : ${summary.missingUrls.length}`);
+
+  if (summary.notFoundUrls.length > 0) {
+    console.log(`Skipped 404       : ${summary.notFoundUrls.length}`);
+  }
+
+  if (summary.missingUrls.length > 0) {
+    console.log('');
+    console.log('Missing items (re-run `npm run sync` when online to fetch remaining files):');
+    for (const u of summary.missingUrls.slice(0, 25)) {
+      console.log(`  - ${u}`);
+    }
+    if (summary.missingUrls.length > 25) {
+      console.log(`  ...and ${summary.missingUrls.length - 25} more.`);
+    }
+    console.log('==================================================================');
+    process.exit(1);
+  }
+
+  console.log('');
+  console.log('VERIFIED: 0 items left behind. Everything is cached for 100% offline use.');
+  console.log('Start the offline portal anytime with: npm run dev (or npm start)');
+  console.log('==================================================================');
+  process.exit(0);
 }
 
 async function readFeedbackList(): Promise<FeedbackEntry[]> {
@@ -320,15 +1161,69 @@ function isImmutableAsset(pathname: string): boolean {
   );
 }
 
+function renderOfflinePage(requestedPath: string): string {
+  const safePath = requestedPath.replace(/[<>&"']/g, '');
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Offline — Page Not Cached Yet | FBISE Fold</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #111113; color: #ececef; display: flex; align-items: center; justify-content: center; min-height: 100vh; padding: 24px; }
+    .card { max-width: 480px; background: #19191d; border: 1px solid #2b2b32; border-radius: 14px; padding: 28px; }
+    h1 { font-size: 20px; margin: 0 0 10px; }
+    p { font-size: 14px; line-height: 1.6; color: #a8a8b3; margin: 0 0 18px; }
+    code { background: #232329; padding: 2px 6px; border-radius: 5px; color: #e2e2ea; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    a, button { font-size: 14px; font-weight: 500; padding: 9px 14px; border-radius: 9px; text-decoration: none; border: 1px solid #32323b; background: #232329; color: #ececef; cursor: pointer; }
+    a.primary { background: #ececef; color: #111113; border-color: #ececef; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>You are offline</h1>
+    <p><code>${safePath}</code> has not been saved to your local offline cache yet. Connect briefly to sync the full archive (<code>npm run sync</code>), or continue using any cached pages.</p>
+    <div class="actions">
+      <a class="primary" href="/">Home</a>
+      <a href="/search">Search</a>
+      <a href="/practice">Practice</a>
+      <a href="/saved">Saved</a>
+      <button type="button" onclick="location.reload()">Retry</button>
+    </div>
+  </div>
+</body>
+</html>`;
+}
+
 async function startServer(): Promise<void> {
   fsSync.mkdirSync(CACHE_DIR, { recursive: true });
+
+  if (process.argv.includes('--sync-only')) {
+    await runCliSync();
+    return;
+  }
 
   const app = express();
   app.disable('x-powered-by');
   app.use(express.json({ limit: '64kb' }));
 
   app.get('/api/health', (_req: Request, res: Response) => {
-    res.json({ ok: true, upstream: UPSTREAM_ORIGIN });
+    res.json({ ok: true, upstream: UPSTREAM_ORIGIN, offlineSync: syncStatus });
+  });
+
+  app.get('/api/offline/status', async (_req: Request, res: Response) => {
+    const stats = await getDiskCacheStats();
+    syncStatus.cachedFiles = stats.files;
+    syncStatus.totalCacheBytes = stats.totalBytes;
+    res.json(syncStatus);
+  });
+
+  app.post('/api/offline/sync', (_req: Request, res: Response) => {
+    if (!syncStatus.syncing) {
+      runOfflineSync(true).catch(() => {});
+    }
+    res.json({ started: true, status: syncStatus });
   });
 
   app.post('/api/feedback', async (req: Request, res: Response) => {
@@ -376,32 +1271,50 @@ async function startServer(): Promise<void> {
     res.json({ items });
   });
 
-  // Short-circuit Vercel analytics locally so browser doesn't stall or error
+  // Short-circuit Vercel analytics locally so browser doesn't stall or error offline
   app.use('/_vercel', (_req: Request, res: Response) => {
     res.setHeader('Content-Type', 'application/javascript; charset=utf-8');
     res.setHeader('Cache-Control', 'public, max-age=86400');
     res.send('/* analytics disabled locally */');
   });
 
-  // Clean Service Worker that clears any stale caches in preview/local browser
+  // Serve real offline Service Worker (from EVIDENCE/sw.js) with /api/ excluded
   app.get('/sw.js', (_req: Request, res: Response) => {
     res.setHeader('Content-Type', 'application/javascript; charset=utf-8');
-    res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
-    res.send(`
-self.addEventListener('install', function () {
-  self.skipWaiting();
-});
+    res.setHeader('Cache-Control', 'public, max-age=0, must-revalidate');
+    res.send(`/* Offline cache for FBISE Fold */
+var VERSION = 'fold-next-2';
+self.addEventListener('install', function () { self.skipWaiting(); });
 self.addEventListener('activate', function (e) {
-  e.waitUntil(
-    caches.keys().then(function (keys) {
-      return Promise.all(keys.map(function (k) { return caches.delete(k); }));
-    }).then(function () { return self.clients.claim(); })
-  );
+  e.waitUntil(caches.keys().then(function (keys) {
+    return Promise.all(keys.filter(function (k) { return k !== VERSION; }).map(function (k) { return caches.delete(k); }));
+  }).then(function () { return self.clients.claim(); }));
 });
-`.trim());
+function put(req, res) {
+  if (res && (res.ok || res.type === 'opaque')) {
+    var copy = res.clone();
+    caches.open(VERSION).then(function (c) { c.put(req, copy); });
+  }
+  return res;
+}
+self.addEventListener('fetch', function (e) {
+  var req = e.request;
+  if (req.method !== 'GET') return;
+  var url = new URL(req.url);
+  var fonts = /fonts\\.(googleapis|gstatic)\\.com$/.test(url.hostname);
+  if (url.origin !== location.origin && !fonts) return;
+  if (url.pathname.indexOf('/_vercel/') === 0 || url.pathname.indexOf('/api/') === 0) return;
+  if (fonts || url.pathname.indexOf('/_next/static/') === 0 || url.pathname.indexOf('/vendor/') === 0 || url.pathname.indexOf('/fonts/') === 0) {
+    e.respondWith(caches.match(req).then(function (hit) { return hit || fetch(req).then(function (res) { return put(req, res); }); }));
+    return;
+  }
+  e.respondWith(fetch(req).then(function (res) { return put(req, res); }).catch(function () {
+    return caches.match(req).then(function (hit) { return hit || caches.match('/'); });
+  }));
+});`);
   });
 
-  // Mirror/cache all GET and HEAD requests to fbisefold.vercel.app
+  // Serve from local disk cache / local export / upstream with offline HTML fallback
   app.use(async (req: Request, res: Response, next: NextFunction) => {
     if (req.method !== 'GET' && req.method !== 'HEAD') {
       next();
@@ -411,6 +1324,18 @@ self.addEventListener('activate', function (e) {
     const upstreamPath = buildUpstreamPath(req);
     try {
       const asset = await resolveAsset(upstreamPath);
+
+      if ((asset.status === 503 || asset.status === 504) && (req.headers.accept || '').includes('text/html')) {
+        res.status(503).setHeader('Content-Type', 'text/html; charset=utf-8');
+        res.setHeader('Cache-Control', 'no-store');
+        if (req.method === 'HEAD') {
+          res.end();
+          return;
+        }
+        res.send(renderOfflinePage(upstreamPath));
+        return;
+      }
+
       res.status(asset.status);
       res.setHeader('Content-Type', asset.contentType);
       res.setHeader('Access-Control-Allow-Origin', '*');
@@ -429,7 +1354,7 @@ self.addEventListener('activate', function (e) {
       }
       res.send(asset.body);
     } catch {
-      res.status(502).type('text/plain').send('Failed to load upstream resource.');
+      res.status(502).type('text/plain').send('Failed to load resource.');
     }
   });
 
@@ -438,9 +1363,11 @@ self.addEventListener('activate', function (e) {
   });
 
   app.listen(PORT, '0.0.0.0', () => {
-    console.log(`FBISE Fold server running on http://localhost:${PORT} (network: http://0.0.0.0:${PORT})`);
-    // Warm home page in background so initial visit is instant
-    resolveAsset('/').catch(() => {});
+    console.log(
+      `FBISE Fold server running on http://localhost:${PORT} (network: http://0.0.0.0:${PORT})`
+    );
+    // Automatically sync core + full offline archive politely in the background
+    runOfflineSync(true).catch(() => {});
   });
 }
 
