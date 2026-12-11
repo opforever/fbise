@@ -218,6 +218,20 @@ async function hasDiskCache(key: string): Promise<boolean> {
   }
 }
 
+function isPoisonedSiteMirrorHtml(contentType: string, body: Buffer): boolean {
+  if (!contentType.includes('text/html')) return false;
+  const head = body.subarray(0, Math.min(body.length, 4096)).toString('utf-8');
+  return head.includes('href="../') || head.includes('src="../') || !head.includes('/_next/static/chunks/');
+}
+
+async function deleteDiskCache(key: string): Promise<void> {
+  const { metaPath, bodyPath } = getCacheFilePaths(key);
+  await Promise.all([
+    fs.unlink(metaPath).catch(() => {}),
+                    fs.unlink(bodyPath).catch(() => {}),
+  ]);
+}
+
 async function readDiskCache(key: string): Promise<CachedAsset | null> {
   try {
     const { metaPath, bodyPath } = getCacheFilePaths(key);
@@ -230,6 +244,10 @@ async function readDiskCache(key: string): Promise<CachedAsset | null> {
       contentType: string;
       cachedAt: number;
     };
+    if (isPoisonedSiteMirrorHtml(meta.contentType, body)) {
+      await deleteDiskCache(key);
+      return null;
+    }
     return {
       status: meta.status,
       contentType: meta.contentType,
@@ -260,7 +278,8 @@ async function writeDiskCache(key: string, asset: CachedAsset): Promise<void> {
   }
 }
 
-// Check local exported files in repo (search/, mcqs/, site-mirror/) for zero-network offline serving
+// Check raw JSON exports in repo (search/, mcqs/) for zero-network offline serving.
+// Never load site-mirror/ HTML because mirror.py stripped Next.js scripts and broke client routing.
 async function readLocalExportFallback(upstreamPath: string): Promise<CachedAsset | null> {
   try {
     if (upstreamPath === '/search-index.json') {
@@ -274,41 +293,6 @@ async function readLocalExportFallback(upstreamPath: string): Promise<CachedAsse
       const p = path.resolve('mcqs', file);
       const body = await fs.readFile(p);
       return { status: 200, contentType: 'application/json; charset=utf-8', body, cachedAt: Date.now() };
-    }
-
-    // Optional local site-mirror fallback if user keeps site-mirror/ in workspace
-    const rel = upstreamPath === '/' ? 'index.html' : upstreamPath.replace(/^\/+/, '');
-    const candidates = [
-      path.resolve('site-mirror', rel),
-      path.resolve('site-mirror', `${rel}.html`),
-      path.resolve('site-mirror', rel, 'index.html'),
-    ];
-    for (const candidate of candidates) {
-      if (!candidate.startsWith(path.resolve('site-mirror'))) continue;
-      try {
-        const stat = await fs.stat(candidate);
-        if (stat.isFile()) {
-          const body = await fs.readFile(candidate);
-          const ext = path.extname(candidate).toLowerCase();
-          const contentType =
-          ext === '.html'
-          ? 'text/html; charset=utf-8'
-          : ext === '.js'
-          ? 'application/javascript; charset=utf-8'
-          : ext === '.css'
-          ? 'text/css; charset=utf-8'
-          : ext === '.json'
-          ? 'application/json; charset=utf-8'
-          : ext === '.svg'
-          ? 'image/svg+xml'
-          : ext === '.png'
-          ? 'image/png'
-          : 'application/octet-stream';
-          return { status: 200, contentType, body, cachedAt: Date.now() };
-        }
-      } catch {
-        // try next
-      }
     }
   } catch {
     // fallback absent
@@ -594,10 +578,14 @@ async function syncOne(
         collectResourcesFromAsset(urlPath, disk.contentType, disk.body, discoveredAssets);
         return { outcome: 'cached', bytes: disk.body.length, status: 200 };
       }
+      // If readDiskCache purged a poisoned site-mirror HTML entry, fall through to re-fetch from upstream
+    } else {
+      const { bodyPath } = getCacheFilePaths(urlPath);
+      const st = await fs.stat(bodyPath).catch(() => null);
+      if (st) {
+        return { outcome: 'cached', bytes: st.size, status: 200 };
+      }
     }
-    const { bodyPath } = getCacheFilePaths(urlPath);
-    const st = await fs.stat(bodyPath).catch(() => null);
-    return { outcome: 'cached', bytes: st ? st.size : 0, status: 200 };
   }
 
   // Promote local repo exports (search/, mcqs/, site-mirror/) into .cache/fbise if present
@@ -788,11 +776,12 @@ async function runOfflineSync(syncAllArchive: boolean): Promise<SyncSummary> {
   }
 
   try {
-    // Phase 1: Core app shell, Next.js RSC payloads (.txt & __next._full.txt), search index, all 11 MCQ banks, all 21 subjects
+    // Phase 1: Core app shell, Next.js RSC payloads (.txt, __next._full.txt & __next._tree.txt), search index, all 11 MCQ banks, all 21 subjects
     const coreUrls: string[] = [
       '/',
       '/index.txt',
       '/__next._full.txt',
+      '/__next._tree.txt',
       '/__next.__PAGE__.txt',
       '/manifest.webmanifest',
       '/icon.svg',
@@ -808,18 +797,23 @@ async function runOfflineSync(syncAllArchive: boolean): Promise<SyncSummary> {
       '/practice',
       '/practice.txt',
       '/practice/__next._full.txt',
+      '/practice/__next._tree.txt',
       '/search',
       '/search.txt',
       '/search/__next._full.txt',
+      '/search/__next._tree.txt',
       '/saved',
       '/saved.txt',
       '/saved/__next._full.txt',
+      '/saved/__next._tree.txt',
       '/settings',
       '/settings.txt',
       '/settings/__next._full.txt',
+      '/settings/__next._tree.txt',
       '/feedback',
       '/feedback.txt',
       '/feedback/__next._full.txt',
+      '/feedback/__next._tree.txt',
     ];
 
     for (const sub of SUBJECT_MCQ_FILES) {
@@ -827,15 +821,18 @@ async function runOfflineSync(syncAllArchive: boolean): Promise<SyncSummary> {
       coreUrls.push(`/${sub}/mcqs`);
       coreUrls.push(`/${sub}/mcqs.txt`);
       coreUrls.push(`/${sub}/mcqs/__next._full.txt`);
+      coreUrls.push(`/${sub}/mcqs/__next._tree.txt`);
       coreUrls.push(`/${sub}/mcqs/test`);
       coreUrls.push(`/${sub}/mcqs/test.txt`);
       coreUrls.push(`/${sub}/mcqs/test/__next._full.txt`);
+      coreUrls.push(`/${sub}/mcqs/test/__next._tree.txt`);
     }
 
     for (const sub of SUBJECT_SLUGS) {
       coreUrls.push(`/${sub}`);
       coreUrls.push(`/${sub}.txt`);
       coreUrls.push(`/${sub}/__next._full.txt`);
+      coreUrls.push(`/${sub}/__next._tree.txt`);
     }
 
     const uniqueCore = [...new Set(coreUrls)];
@@ -912,13 +909,16 @@ async function runOfflineSync(syncAllArchive: boolean): Promise<SyncSummary> {
       archiveUrls.push(u);
       archiveUrls.push(`${u}.txt`);
       archiveUrls.push(`${u}/__next._full.txt`);
+      archiveUrls.push(`${u}/__next._tree.txt`);
       if (u.includes('/unit-')) {
         archiveUrls.push(`${u}/cards`);
         archiveUrls.push(`${u}/cards.txt`);
         archiveUrls.push(`${u}/cards/__next._full.txt`);
+        archiveUrls.push(`${u}/cards/__next._tree.txt`);
         archiveUrls.push(`${u}/practice`);
         archiveUrls.push(`${u}/practice.txt`);
         archiveUrls.push(`${u}/practice/__next._full.txt`);
+        archiveUrls.push(`${u}/practice/__next._tree.txt`);
       }
     }
 
@@ -1245,13 +1245,8 @@ self.addEventListener('fetch', function (e) {
 });`;
 
 async function exportStaticDist(outDir = path.resolve('dist')): Promise<void> {
-  const existingCount = await countDiskCacheFiles();
-  if (existingCount < 3500) {
-    console.log(
-      `[FBISE Fold] Local cache has ${existingCount} files; syncing full offline archive before exporting static build...`
-    );
-    await runCliSync(false);
-  }
+  // Always run sync verification before exporting so missing __next._tree.txt, chunks, or stale HTML are healed automatically
+  await runCliSync(false);
 
   console.log(`[FBISE Fold] Exporting cached archive from ${CACHE_DIR} -> ${outDir} ...`);
   await fs.rm(outDir, { recursive: true, force: true });
@@ -1270,6 +1265,17 @@ async function exportStaticDist(outDir = path.resolve('dist')): Promise<void> {
 
     const cleanKey = meta.key.split('?')[0];
     if (!cleanKey.startsWith('/')) continue;
+    if (
+      cleanKey.startsWith('/_vercel/') ||
+      cleanKey.startsWith('/6acb791c0b57d95b') ||
+      cleanKey.startsWith('/86b5977aab9ce032')
+    ) {
+      continue;
+    }
+
+    const bodyPath = path.join(CACHE_DIR, mf.replace('.meta.json', '.body'));
+    const rawBody = await fs.readFile(bodyPath);
+    if (isPoisonedSiteMirrorHtml(meta.contentType, rawBody)) continue;
 
     let relOut: string;
     if (cleanKey === '/') {
@@ -1280,8 +1286,6 @@ async function exportStaticDist(outDir = path.resolve('dist')): Promise<void> {
       relOut = cleanKey.slice(1);
     }
 
-    const bodyPath = path.join(CACHE_DIR, mf.replace('.meta.json', '.body'));
-    const rawBody = await fs.readFile(bodyPath);
     const finalBody = rewriteFontUrlsForOffline(rawBody, meta.contentType);
 
     const destPath = path.join(outDir, relOut);
@@ -1298,10 +1302,16 @@ async function exportStaticDist(outDir = path.resolve('dist')): Promise<void> {
                      '/* analytics disabled locally */',
                      'utf-8'
   );
+  await fs.mkdir(path.join(outDir, '_vercel/speed-insights'), { recursive: true });
+  await fs.writeFile(
+    path.join(outDir, '_vercel/speed-insights/script.js'),
+                     '/* speed insights disabled locally */',
+                     'utf-8'
+  );
   await fs.writeFile(path.join(outDir, '404.html'), renderOfflinePage('/404'), 'utf-8');
 
   console.log(
-    `[FBISE Fold] Static export ready: ${exported + 3} files (${formatMb(totalBytes)}) written to ${outDir}`
+    `[FBISE Fold] Static export ready: ${exported + 4} files (${formatMb(totalBytes)}) written to ${outDir}`
   );
   process.exit(0);
 }
@@ -1500,3 +1510,4 @@ async function startServer(): Promise<void> {
 }
 
 startServer();
+
