@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Offline mirror cache (rebuilt locally via `npm run sync`)
+.cache/
+
+# Build output
+dist/
+
+# Environment & logs
+.env
+.env.local
+*.log
+.DS_Store

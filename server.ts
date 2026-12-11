@@ -21,6 +21,13 @@ const MEMORY_CACHE_LIMIT = 150;
 const SYNC_CONCURRENCY = 3;
 const SYNC_GAP_MS = 120;
 
+const GOOGLE_FONT_SHEETS: Record<string, string> = {
+  '/_fonts/google-sans-flex.css':
+    'https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,slnt,wght@6..144,-10..0,400..600&display=swap',
+  '/_fonts/amiri-quran.css':
+    'https://fonts.googleapis.com/css2?family=Amiri+Quran&display=swap',
+};
+
 const SUBJECT_MCQ_FILES = [
   'biology-11',
   'biology-12',
@@ -321,7 +328,12 @@ function buildUpstreamPath(req: Request): string {
 }
 
 async function fetchFromUpstreamWithRetry(upstreamPath: string): Promise<CachedAsset> {
-  const url = `${UPSTREAM_ORIGIN}${upstreamPath}`;
+  const isGoogleFontCss = Object.prototype.hasOwnProperty.call(GOOGLE_FONT_SHEETS, upstreamPath);
+  const url = isGoogleFontCss
+    ? GOOGLE_FONT_SHEETS[upstreamPath]
+    : upstreamPath.startsWith('/_fonts/gstatic/')
+      ? `https://fonts.gstatic.com/${upstreamPath.slice('/_fonts/gstatic/'.length)}`
+      : `${UPSTREAM_ORIGIN}${upstreamPath}`;
   const delays = [0, 600];
 
   for (let i = 0; i < delays.length; i++) {
@@ -356,8 +368,14 @@ async function fetchFromUpstreamWithRetry(upstreamPath: string): Promise<CachedA
         };
       }
 
-      const body = Buffer.from(await res.arrayBuffer());
+      let body: Buffer = Buffer.from(await res.arrayBuffer());
       const contentType = res.headers.get('content-type') || 'application/octet-stream';
+      if (isGoogleFontCss && res.status === 200) {
+        const rewrittenCss = body
+          .toString('utf-8')
+          .replace(/https:\/\/fonts\.gstatic\.com\//g, '/_fonts/gstatic/');
+        body = Buffer.from(rewrittenCss, 'utf-8');
+      }
       return {
         status: res.status,
         contentType,
@@ -473,6 +491,9 @@ function extractFontsFromCss(css: string): string[] {
     if (clean) {
       urls.add(`/_next/static/media/${clean}`);
     }
+  }
+  for (const m of css.matchAll(/(\/_fonts\/gstatic\/[^)'"\s]+)/g)) {
+    urls.add(m[1]);
   }
   return [...urls];
 }
@@ -621,6 +642,7 @@ function classifySyncedUrl(urlPath: string): 'pages' | 'rscPayloads' | 'dataBank
   }
   if (
     urlPath.startsWith('/_next/') ||
+    urlPath.startsWith('/_fonts/') ||
     urlPath.startsWith('/vendor/') ||
     urlPath.startsWith('/brand/') ||
     /\.(?:js|css|woff2?|ttf|svg|png|ico|webmanifest|xml|txt)$/.test(urlPath)
@@ -779,6 +801,8 @@ async function runOfflineSync(syncAllArchive: boolean): Promise<SyncSummary> {
       '/brand/og.png',
       '/robots.txt',
       '/sitemap.xml',
+      '/_fonts/google-sans-flex.css',
+      '/_fonts/amiri-quran.css',
       '/vendor/smiles-drawer.min.js',
       '/search-index.json',
       '/practice',
@@ -1156,9 +1180,36 @@ async function saveFeedbackEntry(entry: FeedbackEntry): Promise<void> {
 function isImmutableAsset(pathname: string): boolean {
   return (
     pathname.startsWith('/_next/static/') ||
+    pathname.startsWith('/_fonts/') ||
     pathname.startsWith('/vendor/') ||
     pathname.startsWith('/fonts/')
   );
+}
+
+function rewriteFontUrlsForOffline(body: Buffer, contentType: string): Buffer {
+  if (!contentType.includes('text/html') && !contentType.includes('text/plain')) {
+    return body;
+  }
+  let text = body.toString('utf-8');
+  if (!text.includes('fonts.googleapis.com')) {
+    return body;
+  }
+  text = text
+    .replace(
+      /https:\/\/fonts\.googleapis\.com\/css2\?family=Google\+Sans\+Flex:opsz,slnt,wght@6\.\.144,-10\.\.0,400\.\.600(?:&amp;|\\+u0026|&)display=swap/g,
+      '/_fonts/google-sans-flex.css'
+    )
+    .replace(
+      /https:\/\/fonts\.googleapis\.com\/css2\?family=Amiri\+Quran(?:&amp;|\\+u0026|&)display=swap/g,
+      '/_fonts/amiri-quran.css'
+    );
+  if (contentType.includes('text/html')) {
+    text = text.replace(
+      /<link rel="preconnect" href="https:\/\/fonts\.googleapis\.com"\/><link rel="preconnect" href="https:\/\/fonts\.gstatic\.com" crossOrigin=""\/>|<link rel="preconnect" href="https:\/\/fonts\.googleapis\.com"\/><link rel="preconnect" href="https:\/\/fonts\.gstatic\.com" crossorigin=""\/>/g,
+      ''
+    );
+  }
+  return Buffer.from(text, 'utf-8');
 }
 
 function renderOfflinePage(requestedPath: string): string {
@@ -1352,7 +1403,11 @@ self.addEventListener('fetch', function (e) {
         res.end();
         return;
       }
-      res.send(asset.body);
+      const responseBody =
+        asset.status === 200
+          ? rewriteFontUrlsForOffline(asset.body, asset.contentType)
+          : asset.body;
+      res.send(responseBody);
     } catch {
       res.status(502).type('text/plain').send('Failed to load resource.');
     }
