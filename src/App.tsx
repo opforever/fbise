@@ -20,6 +20,7 @@ import {
   Award,
   BookMarked
 } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 
 // Data structures for subjects and units
 interface Subject {
@@ -805,6 +806,7 @@ export default function App() {
           FBISE Fold Portal • Imported from GitHub repository <code className="text-indigo-400">opforever/fbise</code> • Powered by AI Studio
         </div>
       </footer>
+      <Analytics />
     </div>
   );
 }
