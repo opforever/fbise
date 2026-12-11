@@ -2,7 +2,7 @@
 node_modules/
 
 # Offline mirror cache (rebuilt locally via `npm run sync`)
-.cache/
+
 
 # Build output
 dist/
