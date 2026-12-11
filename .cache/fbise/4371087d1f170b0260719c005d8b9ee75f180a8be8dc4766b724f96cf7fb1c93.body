@@ -1,0 +1,5 @@
+:HL["/_next/static/chunks/2zjx6rwi4nbbn.css","style"]
+:HC["/",""]
+:HL["https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,slnt,wght@6..144,-10..0,400..600&display=swap","style"]
+:HL["https://fonts.googleapis.com/css2?family=Amiri+Quran&display=swap","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"subject","param":{"type":"d","key":"biology-12","siblings":["feedback","fit-mcq","mcq","practice","saved","search","search-index.json","settings"]},"prefetchHints":4160,"slots":{"children":{"name":"unit","param":{"type":"d","key":"unit-12-structural-and-computational-biology","siblings":["mcqs","papers"]},"prefetchHints":4192,"slots":{"children":{"name":"practice","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}}}},"staleTime":300,"buildId":"SIY1KvHMPi5oMuaUPm3ae"}
