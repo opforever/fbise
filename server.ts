@@ -1,3 +1,4 @@
+import dns from 'node:dns';
 import express from 'express';
 import type { Request, Response, NextFunction } from 'express';
 import fs from 'node:fs/promises';
@@ -5,13 +6,17 @@ import fsSync from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 
+// Prevent Node.js fetch() from hanging on broken IPv6 routes on Linux
+dns.setDefaultResultOrder('ipv4first');
+
 const UPSTREAM_ORIGIN = 'https://fbisefold.vercel.app';
 const PORT = Number(process.env.PORT) || 3000;
 const CACHE_DIR = path.resolve('.cache/fbise');
 const FEEDBACK_FILE = path.resolve('.cache/feedback.json');
-const MAX_CONCURRENT_UPSTREAM = 2;
-const UPSTREAM_DISPATCH_GAP_MS = 80;
-const MEMORY_CACHE_LIMIT = 150;
+const MAX_CONCURRENT_UPSTREAM = 5;
+const UPSTREAM_DISPATCH_GAP_MS = 30;
+const UPSTREAM_TIMEOUT_MS = 8000;
+const MEMORY_CACHE_LIMIT = 250;
 
 interface CachedAsset {
   status: number;
@@ -32,20 +37,44 @@ const memoryCache = new Map<string, CachedAsset>();
 const notFoundCache = new Map<string, number>();
 const inFlight = new Map<string, Promise<CachedAsset>>();
 
-// Polite concurrency-limited upstream fetch queue to avoid triggering Vercel bot challenge
-interface QueueTask<T> {
-  fn: () => Promise<T>;
-  resolve: (value: T) => void;
+interface QueueTask {
+  priority: number; // 0 = high (JS/CSS/HTML/icons), 1 = low (prefetch .txt / big JSON)
+  fn: () => Promise<CachedAsset>;
+  resolve: (value: CachedAsset) => void;
   reject: (err: unknown) => void;
 }
 
-const queue: QueueTask<CachedAsset>[] = [];
+const queue: QueueTask[] = [];
 let activeUpstream = 0;
 let lastDispatchTime = 0;
 
-function enqueueUpstream(fn: () => Promise<CachedAsset>): Promise<CachedAsset> {
+function getPathPriority(upstreamPath: string): number {
+  if (
+    upstreamPath.endsWith('.txt') ||
+    upstreamPath === '/search-index.json' ||
+    upstreamPath.startsWith('/mcq/')
+  ) {
+    return 1;
+  }
+  return 0;
+}
+
+function enqueueUpstream(
+  priority: number,
+  fn: () => Promise<CachedAsset>
+): Promise<CachedAsset> {
   return new Promise((resolve, reject) => {
-    queue.push({ fn, resolve, reject });
+    const task: QueueTask = { priority, fn, resolve, reject };
+    if (priority === 0) {
+      const firstLowIdx = queue.findIndex((t) => t.priority > 0);
+      if (firstLowIdx === -1) {
+        queue.push(task);
+      } else {
+        queue.splice(firstLowIdx, 0, task);
+      }
+    } else {
+      queue.push(task);
+    }
     drainQueue();
   });
 }
@@ -71,7 +100,9 @@ function drainQueue(): void {
     .then(task.resolve, task.reject)
     .finally(() => {
       activeUpstream--;
-      setTimeout(drainQueue, UPSTREAM_DISPATCH_GAP_MS);
+      if (queue.length > 0) {
+        setTimeout(drainQueue, UPSTREAM_DISPATCH_GAP_MS);
+      }
     });
 }
 
@@ -138,8 +169,10 @@ async function writeDiskCache(key: string, asset: CachedAsset): Promise<void> {
 }
 
 function buildUpstreamPath(req: Request): string {
-  const pathname = req.path || '/';
-  // Preserve query string only for /_next/image; all pages & assets on static Next.js are path-addressed
+  let pathname = req.path || '/';
+  if (pathname.length > 1 && pathname.endsWith('/')) {
+    pathname = pathname.slice(0, -1);
+  }
   if (pathname === '/_next/image' && req.originalUrl.includes('?')) {
     return req.originalUrl;
   }
@@ -148,47 +181,64 @@ function buildUpstreamPath(req: Request): string {
 
 async function fetchFromUpstreamWithRetry(upstreamPath: string): Promise<CachedAsset> {
   const url = `${UPSTREAM_ORIGIN}${upstreamPath}`;
-  const attempts = [0, 1200, 2600];
+  const delays = [0, 600];
 
-  for (let i = 0; i < attempts.length; i++) {
-    if (attempts[i] > 0) {
-      await new Promise((r) => setTimeout(r, attempts[i]));
+  for (let i = 0; i < delays.length; i++) {
+    if (delays[i] > 0) {
+      await new Promise((r) => setTimeout(r, delays[i]));
     }
 
-    const res = await fetch(url, {
-      method: 'GET',
-      headers: {
-        'User-Agent':
-          'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
-        Accept: '*/*',
-        'Accept-Language': 'en-US,en;q=0.9',
-      },
-      redirect: 'follow',
-    });
+    try {
+      const res = await fetch(url, {
+        method: 'GET',
+        headers: {
+          'User-Agent':
+            'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
+          Accept: '*/*',
+          'Accept-Language': 'en-US,en;q=0.9',
+        },
+        redirect: 'follow',
+        signal: AbortSignal.timeout(UPSTREAM_TIMEOUT_MS),
+      });
 
-    // Never treat Vercel Security Checkpoint or transient 429/5xx as cacheable
-    if (res.status === 403 || res.status === 429 || res.status >= 500) {
-      const mitigated = res.headers.get('x-vercel-mitigated');
-      if (i < attempts.length - 1) {
+      if (res.status === 403 || res.status === 429 || res.status >= 500) {
+        const mitigated = res.headers.get('x-vercel-mitigated');
+        if (i < delays.length - 1) {
+          continue;
+        }
+        console.warn(
+          `[FBISE Fold] Upstream ${res.status}${mitigated ? ' (' + mitigated + ')' : ''} for ${upstreamPath}`
+        );
+        const fallbackBuf = Buffer.from(await res.arrayBuffer());
+        return {
+          status: mitigated ? 503 : res.status,
+          contentType: res.headers.get('content-type') || 'text/plain; charset=utf-8',
+          body: fallbackBuf,
+          cachedAt: Date.now(),
+        };
+      }
+
+      const body = Buffer.from(await res.arrayBuffer());
+      const contentType = res.headers.get('content-type') || 'application/octet-stream';
+      return {
+        status: res.status,
+        contentType,
+        body,
+        cachedAt: Date.now(),
+      };
+    } catch (err) {
+      if (i < delays.length - 1) {
         continue;
       }
-      const fallbackBuf = Buffer.from(await res.arrayBuffer());
+      const msg = err instanceof Error ? err.message : String(err);
+      console.warn(`[FBISE Fold] Upstream fetch failed for ${upstreamPath}: ${msg}`);
       return {
-        status: mitigated ? 503 : res.status,
-        contentType: res.headers.get('content-type') || 'text/plain; charset=utf-8',
-        body: fallbackBuf,
+        status: 504,
+        contentType: 'text/plain; charset=utf-8',
+        body: Buffer.from(`Upstream timeout or network error for ${upstreamPath}`),
         cachedAt: Date.now(),
       };
     }
-
-    const body = Buffer.from(await res.arrayBuffer());
-    const contentType = res.headers.get('content-type') || 'application/octet-stream';
-    return {
-      status: res.status,
-      contentType,
-      body,
-      cachedAt: Date.now(),
-    };
   }
 
   return {
@@ -226,7 +276,8 @@ async function resolveAsset(upstreamPath: string): Promise<CachedAsset> {
     return existingFlight;
   }
 
-  const promise = enqueueUpstream(() => fetchFromUpstreamWithRetry(upstreamPath))
+  const priority = getPathPriority(upstreamPath);
+  const promise = enqueueUpstream(priority, () => fetchFromUpstreamWithRetry(upstreamPath))
     .then(async (asset) => {
       if (asset.status === 200) {
         setMemoryCache(upstreamPath, asset);
@@ -276,12 +327,10 @@ async function startServer(): Promise<void> {
   app.disable('x-powered-by');
   app.use(express.json({ limit: '64kb' }));
 
-  // Health endpoint
   app.get('/api/health', (_req: Request, res: Response) => {
     res.json({ ok: true, upstream: UPSTREAM_ORIGIN });
   });
 
-  // Feedback endpoint matching client chunk expectations
   app.post('/api/feedback', async (req: Request, res: Response) => {
     const body = (req.body || {}) as {
       action?: string;
@@ -327,7 +376,14 @@ async function startServer(): Promise<void> {
     res.json({ items });
   });
 
-  // Clean Service Worker that clears any stale caches in preview iframe
+  // Short-circuit Vercel analytics locally so browser doesn't stall or error
+  app.use('/_vercel', (_req: Request, res: Response) => {
+    res.setHeader('Content-Type', 'application/javascript; charset=utf-8');
+    res.setHeader('Cache-Control', 'public, max-age=86400');
+    res.send('/* analytics disabled locally */');
+  });
+
+  // Clean Service Worker that clears any stale caches in preview/local browser
   app.get('/sw.js', (_req: Request, res: Response) => {
     res.setHeader('Content-Type', 'application/javascript; charset=utf-8');
     res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
@@ -344,31 +400,6 @@ self.addEventListener('activate', function (e) {
 });
 `.trim());
   });
-
-  // Mount Vite middlewares in dev only for Vite internal paths if needed
-  if (process.env.NODE_ENV !== 'production') {
-    try {
-      const { createServer: createViteServer } = await import('vite');
-      const vite = await createViteServer({
-        server: { middlewareMode: true },
-        appType: 'custom',
-      });
-      app.use((req: Request, res: Response, next: NextFunction) => {
-        if (
-          req.path.startsWith('/@vite') ||
-          req.path.startsWith('/@react-refresh') ||
-          req.path.startsWith('/__vite') ||
-          req.path.startsWith('/src/')
-        ) {
-          vite.middlewares(req, res, next);
-          return;
-        }
-        next();
-      });
-    } catch {
-      // Vite optional if running compiled production bundle
-    }
-  }
 
   // Mirror/cache all GET and HEAD requests to fbisefold.vercel.app
   app.use(async (req: Request, res: Response, next: NextFunction) => {
@@ -402,14 +433,13 @@ self.addEventListener('activate', function (e) {
     }
   });
 
-  // Reject unsupported methods on non-API paths just like upstream
   app.use((_req: Request, res: Response) => {
     res.status(405).type('text/plain').send('Method Not Allowed');
   });
 
   app.listen(PORT, '0.0.0.0', () => {
-    console.log(`FBISE Fold server running on http://0.0.0.0:${PORT}`);
-    // Gently warm home page in background so first visitor gets instant response
+    console.log(`FBISE Fold server running on http://localhost:${PORT} (network: http://0.0.0.0:${PORT})`);
+    // Warm home page in background so initial visit is instant
     resolveAsset('/').catch(() => {});
   });
 }
