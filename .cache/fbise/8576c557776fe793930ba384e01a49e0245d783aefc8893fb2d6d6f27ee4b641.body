@@ -1,0 +1,53 @@
+1:"$Sreact.fragment"
+2:"$Sreact.view_transition"
+3:I[57144,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js","/_next/static/chunks/2l1l49rdnqv54.js"],"default"]
+4:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"ViewportBoundary"]
+a:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"MetadataBoundary"]
+8:X
+28:X
+28:C
+0:{"buildId":"SIY1KvHMPi5oMuaUPm3ae","data":[{"rsc":["$","$1","c",{"children":[["$","$2",null,{"enter":"page","exit":"page","default":"none","children":["$","div",null,{"className":"page-root","children":["$","$L3",null,{"k":"english-11-28","n":28,"subjectId":"english-11","subjectName":"Class 11 English","unitTitle":"The Three Questions (Leo Tolstoy)","unitHref":"/english-11/unit-28-the-three-questions-leo-tolstoy","cardsHref":"/english-11/unit-28-the-three-questions-leo-tolstoy/cards","items":[{"id":"u28-m1","n":"","src":"Textbook questions answered","prompt":"What was the King&#39;s proclamation?","options":[{"key":"A","html":"announcement of a great reward"},{"key":"B","html":"announcement of a severe punishment"},{"key":"C","html":"announcement of his wedding"},{"key":"D","html":"declaration of war"}],"answer":"A","why":"<p>He offered a great reward.</p>"},{"id":"u28-m2","n":"","src":"Textbook questions answered","prompt":"What kind of men came to the King for answers?","options":[{"key":"A","html":"learned"},{"key":"B","html":"courtiers"},{"key":"C","html":"illiterate"},{"key":"D","html":"qualified"}],"answer":"A","why":"<p>&quot;Learned men came to the king.&quot;</p>"},{"id":"u28-m3","n":"","src":"Textbook questions answered","prompt":"Which occupation was NOT suggested as an answer to the third question?","options":[{"key":"A","html":"science"},{"key":"B","html":"warfare"},{"key":"C","html":"religious worship"},{"key":"D","html":"service"}],"answer":"D","why":"<p>Service (helping others) is the hermit&#39;s answer, not the learned men&#39;s.</p>"},{"id":"u28-x1","n":"","src":"Q3 (b) practice and extra MCQs","prompt":"<em>Renowned</em> means:","options":[{"key":"A","html":"unknown"},{"key":"B","html":"famous"},{"key":"C","html":"rich"},{"key":"D","html":"old"}],"answer":"B","why":"<p>Well known.</p>"},{"id":"u28-x2","n":"","src":"Q3 (b) practice and extra MCQs","prompt":"The antonym of <em>revenge</em> is:","options":[{"key":"A","html":"vengeance"},{"key":"B","html":"forgiveness"},{"key":"C","html":"anger"},{"key":"D","html":"attack"}],"answer":"B","why":"<p>Forgiveness.</p>"},{"id":"u28-x3","n":"","src":"Q3 (b) practice and extra MCQs","prompt":"&quot;Not only is he a poet ______ a painter.&quot;","options":[{"key":"A","html":"but"},{"key":"B","html":"but also"},{"key":"C","html":"and also"},{"key":"D","html":"as well"}],"answer":"B","why":"<p>Not only ... but also.</p>"},{"id":"u28-x4","n":"","src":"Q3 (b) practice and extra MCQs","prompt":"&quot;You won&#39;t pass ______ you study.&quot;","options":[{"key":"A","html":"if"},{"key":"B","html":"unless"},{"key":"C","html":"until not"},{"key":"D","html":"when"}],"answer":"B","why":"<p>Unless = if not.</p>"},{"id":"u28-x5","n":"","src":"Q3 (b) practice and extra MCQs","prompt":"FANBOYS stands for:","options":[{"key":"A","html":"subordinating conjunctions"},{"key":"B","html":"coordinating conjunctions"},{"key":"C","html":"correlative conjunctions"},{"key":"D","html":"prepositions"}],"answer":"B","why":"<p>for, and, nor, but, or, yet, so.</p>"},{"id":"u28-x6","n":"","src":"Q3 (b) practice and extra MCQs","prompt":"According to the hermit, the most important time is:","options":[{"key":"A","html":"the past"},{"key":"B","html":"the future"},{"key":"C","html":"now"},{"key":"D","html":"the morning"}],"answer":"C","why":"<p>Now.</p>"},{"id":"u28-x7","n":"","src":"Q3 (b) practice and extra MCQs","prompt":"&quot;The Three Questions&quot; is narrated in the:","options":[{"key":"A","html":"first person"},{"key":"B","html":"second person"},{"key":"C","html":"third person"},{"key":"D","html":"stream of consciousness"}],"answer":"C","why":"<p>An outside narrator.</p>"}]}]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/2l1l49rdnqv54.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#111113"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Quiz: The Three Questions (Leo Tolstoy) (Class 11 English unit 28) | FBISE Fold"}],["$","meta","1",{"name":"description","content":"Multiple choice practice for FBISE class 11 English unit 28, with the reason for every answer."}],"$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24"]}]}]}],null]}],"isPartial":"$@25","staleTime":"$8","varyParams":null},{"rsc":"$L26","isPartial":"$@27","staleTime":"$8","varyParams":"$28"},{"rsc":"$L29","isPartial":"$@2a","staleTime":"$8","varyParams":"$28"},{"rsc":"$L2b","isPartial":"$@2c","staleTime":"$8","varyParams":"$28"}],"isUpgradeableISRFallback":false,"a":"$@2d","rootVaryParams":null,"needsRuntimeRequest":"$@2e"}
+2f:I[27201,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"IconMark"]
+30:I[39756,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+31:I[37457,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+6:null
+b:["$","meta","2",{"name":"application-name","content":"FBISE Fold"}]
+c:["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}]
+d:["$","meta","4",{"name":"robots","content":"noindex, follow"}]
+e:["$","link","5",{"rel":"canonical","href":"https://fbisefold.vercel.app/english-11/unit-28-the-three-questions-leo-tolstoy/practice"}]
+f:["$","meta","6",{"name":"format-detection","content":"telephone=no"}]
+10:["$","meta","7",{"name":"google-site-verification","content":"4SDF83X7jDAqWRvGJxbNqp9GIgkmGIQJydTd-JAj2lk"}]
+11:["$","meta","8",{"name":"mobile-web-app-capable","content":"yes"}]
+12:["$","meta","9",{"name":"apple-mobile-web-app-title","content":"FBISE Fold"}]
+13:["$","meta","10",{"name":"apple-mobile-web-app-status-bar-style","content":"black"}]
+14:["$","meta","11",{"property":"og:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+15:["$","meta","12",{"property":"og:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+16:["$","meta","13",{"property":"og:site_name","content":"FBISE Fold"}]
+17:["$","meta","14",{"property":"og:locale","content":"en_PK"}]
+18:["$","meta","15",{"property":"og:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+19:["$","meta","16",{"property":"og:image:width","content":"1200"}]
+1a:["$","meta","17",{"property":"og:image:height","content":"630"}]
+1b:["$","meta","18",{"property":"og:image:alt","content":"The FBISE Fold logo and name on a dark background"}]
+1c:["$","meta","19",{"property":"og:type","content":"website"}]
+1d:["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}]
+1e:["$","meta","21",{"name":"twitter:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+1f:["$","meta","22",{"name":"twitter:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+20:["$","meta","23",{"name":"twitter:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+21:["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.0pm81e1yi2l8y.ico","sizes":"64x64","type":"image/x-icon"}]
+22:["$","link","25",{"rel":"icon","href":"/icon.svg?icon.1loe72w0qzp9x.svg","sizes":"any","type":"image/svg+xml"}]
+23:["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.26ivozil-8uxh.png","sizes":"180x180","type":"image/png"}]
+24:["$","$L2f","27",{}]
+26:["$","$1","c",{"children":[null,["$","$L30",null,{"parallelRouterKey":"children","template":["$","$L31",null,{}]}]]}]
+29:["$","$1","c",{"children":[null,["$","$L30",null,{"parallelRouterKey":"children","template":["$","$L31",null,{}]}]]}]
+2b:["$","$1","c",{"children":[null,["$","$L30",null,{"parallelRouterKey":"children","template":["$","$L31",null,{}]}]]}]
+2e:true
+8:300
+8:C
+2d:0
+25:"$undefined"
+27:"$undefined"
+2a:"$undefined"
+2c:"$undefined"
+7:"$undefined"

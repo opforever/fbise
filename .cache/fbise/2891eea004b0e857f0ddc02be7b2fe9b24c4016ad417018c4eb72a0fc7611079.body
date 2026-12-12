@@ -1,0 +1,51 @@
+1:"$Sreact.fragment"
+2:"$Sreact.view_transition"
+3:I[57144,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js","/_next/static/chunks/2l1l49rdnqv54.js"],"default"]
+4:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"ViewportBoundary"]
+a:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"MetadataBoundary"]
+8:X
+26:X
+26:C
+0:{"buildId":"SIY1KvHMPi5oMuaUPm3ae","data":[{"rsc":["$","$1","c",{"children":[["$","$2",null,{"enter":"page","exit":"page","default":"none","children":["$","div",null,{"className":"page-root","children":["$","$L3",null,{"k":"english-10-10","n":10,"subjectId":"english-10","subjectName":"Class 10 English","unitTitle":"Prepositions and compound prepositions","unitHref":"/english-10/unit-10-prepositions-and-compound-prepositions","cardsHref":"/english-10/unit-10-prepositions-and-compound-prepositions/cards","items":[{"id":"u10-p-1","n":"1","src":"Practice MCQs","prompt":"He has been ill ___ Monday.","options":[{"key":"A","html":"for"},{"key":"B","html":"since"},{"key":"C","html":"from"},{"key":"D","html":"by"}],"answer":"B","why":"<p>Point of time.</p>"},{"id":"u10-p-2","n":"2","src":"Practice MCQs","prompt":"The match was cancelled ___ the rain.","options":[{"key":"A","html":"because"},{"key":"B","html":"because of"},{"key":"C","html":"despite"},{"key":"D","html":"although"}],"answer":"B","why":"<p>Followed by a noun.</p>"},{"id":"u10-p-3","n":"3","src":"Practice MCQs","prompt":"Distribute the sweets ___ the three children.","options":[{"key":"A","html":"between"},{"key":"B","html":"among"},{"key":"C","html":"beside"},{"key":"D","html":"with"}],"answer":"B","why":"<p>More than two.</p>"},{"id":"u10-p-4","n":"4","src":"Practice MCQs","prompt":"___ his illness, he attended the meeting.","options":[{"key":"A","html":"Despite of"},{"key":"B","html":"In spite of"},{"key":"C","html":"Although"},{"key":"D","html":"Because of"}],"answer":"B","why":"<p>In spite of + noun.</p>"},{"id":"u10-p-5","n":"5","src":"Practice MCQs","prompt":"She is good ___ mathematics.","options":[{"key":"A","html":"in"},{"key":"B","html":"at"},{"key":"C","html":"on"},{"key":"D","html":"for"}],"answer":"B","why":"<p>good at.</p>"},{"id":"u10-p-6","n":"6","src":"Practice MCQs","prompt":"He is senior ___ me.","options":[{"key":"A","html":"than"},{"key":"B","html":"to"},{"key":"C","html":"from"},{"key":"D","html":"of"}],"answer":"B","why":"<p>senior to.</p>"},{"id":"u10-p-7","n":"7","src":"Practice MCQs","prompt":"Which is a compound (phrase) preposition?","options":[{"key":"A","html":"under"},{"key":"B","html":"in front of"},{"key":"C","html":"with"},{"key":"D","html":"by"}],"answer":"B","why":"<p>Group of words.</p>"},{"id":"u10-p-8","n":"8","src":"Practice MCQs","prompt":"We will meet ___ 14 August.","options":[{"key":"A","html":"in"},{"key":"B","html":"at"},{"key":"C","html":"on"},{"key":"D","html":"by"}],"answer":"C","why":"<p>Dates take on.</p>"},{"id":"u10-p-9","n":"9","src":"Practice MCQs","prompt":"He jumped ___ the pool.","options":[{"key":"A","html":"in"},{"key":"B","html":"into"},{"key":"C","html":"on"},{"key":"D","html":"at"}],"answer":"B","why":"<p>Movement inside.</p>"},{"id":"u10-p-10","n":"10","src":"Practice MCQs","prompt":"___ Urdu, she speaks French.","options":[{"key":"A","html":"Beside"},{"key":"B","html":"Besides"},{"key":"C","html":"Between"},{"key":"D","html":"Behind"}],"answer":"B","why":"<p>In addition to.</p>"},{"id":"u10-pp-model-6","n":"","src":"FBISE SSC-II Model Paper (Curriculum 2022-23), Model paper, Q1 (vi)","prompt":"Choose the sentence having a compound preposition.","options":[{"key":"A","html":"She is sitting under the tree."},{"key":"B","html":"The cat jumped over the wall."},{"key":"C","html":"He came because of an emergency."},{"key":"D","html":"I will go to school tomorrow."}],"answer":"C","why":"<p><em>Because of</em> is a preposition of two words, followed by the noun phrase <em>an emergency</em>. <em>Under, over</em> and <em>to</em> are simple prepositions.</p>"}]}]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/2l1l49rdnqv54.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#111113"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Quiz: Prepositions and compound prepositions (Class 10 English unit 10) | FBISE Fold"}],["$","meta","1",{"name":"description","content":"Multiple choice practice for FBISE class 10 English unit 10, with the reason for every answer."}],["$","meta","2",{"name":"application-name","content":"FBISE Fold"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],"$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22"]}]}]}],null]}],"isPartial":"$@23","staleTime":"$8","varyParams":null},{"rsc":"$L24","isPartial":"$@25","staleTime":"$8","varyParams":"$26"},{"rsc":"$L27","isPartial":"$@28","staleTime":"$8","varyParams":"$26"},{"rsc":"$L29","isPartial":"$@2a","staleTime":"$8","varyParams":"$26"}],"isUpgradeableISRFallback":false,"a":"$@2b","rootVaryParams":null,"needsRuntimeRequest":"$@2c"}
+2d:I[27201,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"IconMark"]
+2e:I[39756,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+2f:I[37457,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+6:null
+b:["$","meta","4",{"name":"robots","content":"noindex, follow"}]
+c:["$","link","5",{"rel":"canonical","href":"https://fbisefold.vercel.app/english-10/unit-10-prepositions-and-compound-prepositions/practice"}]
+d:["$","meta","6",{"name":"format-detection","content":"telephone=no"}]
+e:["$","meta","7",{"name":"google-site-verification","content":"4SDF83X7jDAqWRvGJxbNqp9GIgkmGIQJydTd-JAj2lk"}]
+f:["$","meta","8",{"name":"mobile-web-app-capable","content":"yes"}]
+10:["$","meta","9",{"name":"apple-mobile-web-app-title","content":"FBISE Fold"}]
+11:["$","meta","10",{"name":"apple-mobile-web-app-status-bar-style","content":"black"}]
+12:["$","meta","11",{"property":"og:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+13:["$","meta","12",{"property":"og:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+14:["$","meta","13",{"property":"og:site_name","content":"FBISE Fold"}]
+15:["$","meta","14",{"property":"og:locale","content":"en_PK"}]
+16:["$","meta","15",{"property":"og:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+17:["$","meta","16",{"property":"og:image:width","content":"1200"}]
+18:["$","meta","17",{"property":"og:image:height","content":"630"}]
+19:["$","meta","18",{"property":"og:image:alt","content":"The FBISE Fold logo and name on a dark background"}]
+1a:["$","meta","19",{"property":"og:type","content":"website"}]
+1b:["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}]
+1c:["$","meta","21",{"name":"twitter:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+1d:["$","meta","22",{"name":"twitter:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+1e:["$","meta","23",{"name":"twitter:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+1f:["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.0pm81e1yi2l8y.ico","sizes":"64x64","type":"image/x-icon"}]
+20:["$","link","25",{"rel":"icon","href":"/icon.svg?icon.1loe72w0qzp9x.svg","sizes":"any","type":"image/svg+xml"}]
+21:["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.26ivozil-8uxh.png","sizes":"180x180","type":"image/png"}]
+22:["$","$L2d","27",{}]
+24:["$","$1","c",{"children":[null,["$","$L2e",null,{"parallelRouterKey":"children","template":["$","$L2f",null,{}]}]]}]
+27:["$","$1","c",{"children":[null,["$","$L2e",null,{"parallelRouterKey":"children","template":["$","$L2f",null,{}]}]]}]
+29:["$","$1","c",{"children":[null,["$","$L2e",null,{"parallelRouterKey":"children","template":["$","$L2f",null,{}]}]]}]
+2c:true
+8:300
+8:C
+2b:0
+23:"$undefined"
+25:"$undefined"
+28:"$undefined"
+2a:"$undefined"
+7:"$undefined"

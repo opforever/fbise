@@ -1,0 +1,42 @@
+1:"$Sreact.fragment"
+2:"$Sreact.view_transition"
+3:I[67996,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js","/_next/static/chunks/350_0h51imsg2.js"],"default"]
+4:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"ViewportBoundary"]
+a:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"MetadataBoundary"]
+8:X
+1d:X
+1d:C
+0:{"buildId":"SIY1KvHMPi5oMuaUPm3ae","data":[{"rsc":["$","$1","c",{"children":[["$","$2",null,{"enter":"page","exit":"page","default":"none","children":["$","div",null,{"className":"page-root","children":["$","$L3",null,{"k":"urdu-11-11","n":11,"subjectId":"urdu-11","subjectName":"Class 11 Urdu","unitTitle":"Akhlaq-e-Hasana","unitHref":"/urdu-11/unit-11-akhlaq-e-hasana","deck":[{"id":"t0:متفقاً","kind":"Key term","front":"متفقاً","back":"سب کی متفقہ رائے سے"},{"id":"t1:نکو سیرت","kind":"Key term","front":"نکو سیرت","back":"نیک سیرت، اچھے کردار والا"},{"id":"t2:متانت","kind":"Key term","front":"متانت","back":"سنجیدگی، وقار"},{"id":"t3:خاطر شکنی","kind":"Key term","front":"خاطر شکنی","back":"دل توڑنا"},{"id":"t4:ہم نشین","kind":"Key term","front":"ہم نشین","back":"ساتھ بیٹھنے والا"},{"id":"t5:متبرک","kind":"Key term","front":"متبرک","back":"برکت والا"},{"id":"t6:جاڑا","kind":"Key term","front":"جاڑا","back":"سردی کا موسم"},{"id":"t7:سفارت","kind":"Key term","front":"سفارت","back":"سفیروں کا وفد"},{"id":"t8:بہ نفسِ نفیس","kind":"Key term","front":"بہ نفسِ نفیس","back":"خود، ذاتی طور پر"},{"id":"t9:اصحابِ بدر","kind":"Key term","front":"اصحابِ بدر","back":"غزوۂ بدر میں شریک صحابہ"},{"id":"t10:اذن","kind":"Key term","front":"اذن","back":"اجازت"},{"id":"t11:قدم رنجہ فرمانا","kind":"Key term","front":"قدم رنجہ فرمانا","back":"تشریف لانا"},{"id":"t12:پیادہ","kind":"Key term","front":"پیادہ","back":"پیدل"},{"id":"t13:امتثالِ امر","kind":"Key term","front":"امتثالِ امر","back":"حکم کی تعمیل"},{"id":"t14:حسبِ دستور","kind":"Key term","front":"حسبِ دستور","back":"معمول کے مطابق"},{"id":"t15:استہزا","kind":"Key term","front":"استہزا","back":"مذاق اڑانا"},{"id":"t16:خوش لحن","kind":"Key term","front":"خوش لحن","back":"اچھی آواز والا، خوش الحان"},{"id":"t17:نخلستان","kind":"Key term","front":"نخلستان","back":"کھجوروں کا باغ"},{"id":"t18:قحط","kind":"Key term","front":"قحط","back":"کال، اناج کی کمی"},{"id":"t19:مدعا علیہ","kind":"Key term","front":"مدعا علیہ","back":"جس پر دعویٰ کیا جائے"},{"id":"t20:صاع","kind":"Key term","front":"صاع","back":"اناج ناپنے کا ایک عربی پیمانہ"},{"id":"t21:باریابی","kind":"Key term","front":"باریابی","back":"حاضری کی اجازت"},{"id":"t22:مُسقّف","kind":"Key term","front":"مُسقّف","back":"چھت والا"},{"id":"t23:شقی","kind":"Key term","front":"شقی","back":"سنگ دل، بد بخت"},{"id":"t24:ردائے مبارک","kind":"Key term","front":"ردائے مبارک","back":"آپ ﷺ کی چادر"},{"id":"t25:رضاعی","kind":"Key term","front":"رضاعی","back":"دودھ کے رشتے والا"},{"id":"t26:پیش دستی","kind":"Key term","front":"پیش دستی","back":"پہل کرنا"},{"id":"t27:صیغۂ تعمیم","kind":"Key term","front":"صیغۂ تعمیم","back":"بات کو عام انداز میں کہنا"},{"id":"t28:طریقۂ ابہام","kind":"Key term","front":"طریقۂ ابہام","back":"بات مبہم رکھنے کا انداز"},{"id":"t29:شخصِ مخصوص","kind":"Key term","front":"شخصِ مخصوص","back":"خاص فرد"}]}]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/350_0h51imsg2.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#111113"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Flashcards: Akhlaq-e-Hasana (Class 11 Urdu unit 11) | FBISE Fold"}],["$","meta","1",{"name":"description","content":"Key terms and formulas of FBISE class 11 Urdu unit 11 as flashcards."}],["$","meta","2",{"name":"application-name","content":"FBISE Fold"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, follow"}],["$","link","5",{"rel":"canonical","href":"https://fbisefold.vercel.app/urdu-11/unit-11-akhlaq-e-hasana/cards"}],["$","meta","6",{"name":"format-detection","content":"telephone=no"}],["$","meta","7",{"name":"google-site-verification","content":"4SDF83X7jDAqWRvGJxbNqp9GIgkmGIQJydTd-JAj2lk"}],["$","meta","8",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","9",{"name":"apple-mobile-web-app-title","content":"FBISE Fold"}],["$","meta","10",{"name":"apple-mobile-web-app-status-bar-style","content":"black"}],["$","meta","11",{"property":"og:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}],["$","meta","12",{"property":"og:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}],"$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19"]}]}]}],null]}],"isPartial":"$@1a","staleTime":"$8","varyParams":null},{"rsc":"$L1b","isPartial":"$@1c","staleTime":"$8","varyParams":"$1d"},{"rsc":"$L1e","isPartial":"$@1f","staleTime":"$8","varyParams":"$1d"},{"rsc":"$L20","isPartial":"$@21","staleTime":"$8","varyParams":"$1d"}],"isUpgradeableISRFallback":false,"a":"$@22","rootVaryParams":null,"needsRuntimeRequest":"$@23"}
+24:I[27201,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"IconMark"]
+25:I[39756,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+26:I[37457,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+6:null
+b:["$","meta","13",{"property":"og:site_name","content":"FBISE Fold"}]
+c:["$","meta","14",{"property":"og:locale","content":"en_PK"}]
+d:["$","meta","15",{"property":"og:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+e:["$","meta","16",{"property":"og:image:width","content":"1200"}]
+f:["$","meta","17",{"property":"og:image:height","content":"630"}]
+10:["$","meta","18",{"property":"og:image:alt","content":"The FBISE Fold logo and name on a dark background"}]
+11:["$","meta","19",{"property":"og:type","content":"website"}]
+12:["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}]
+13:["$","meta","21",{"name":"twitter:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+14:["$","meta","22",{"name":"twitter:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+15:["$","meta","23",{"name":"twitter:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+16:["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.0pm81e1yi2l8y.ico","sizes":"64x64","type":"image/x-icon"}]
+17:["$","link","25",{"rel":"icon","href":"/icon.svg?icon.1loe72w0qzp9x.svg","sizes":"any","type":"image/svg+xml"}]
+18:["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.26ivozil-8uxh.png","sizes":"180x180","type":"image/png"}]
+19:["$","$L24","27",{}]
+1b:["$","$1","c",{"children":[null,["$","$L25",null,{"parallelRouterKey":"children","template":["$","$L26",null,{}]}]]}]
+1e:["$","$1","c",{"children":[null,["$","$L25",null,{"parallelRouterKey":"children","template":["$","$L26",null,{}]}]]}]
+20:["$","$1","c",{"children":[null,["$","$L25",null,{"parallelRouterKey":"children","template":["$","$L26",null,{}]}]]}]
+23:true
+8:300
+8:C
+22:0
+1a:"$undefined"
+1c:"$undefined"
+1f:"$undefined"
+21:"$undefined"
+7:"$undefined"

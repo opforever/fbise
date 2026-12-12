@@ -1,0 +1,54 @@
+1:"$Sreact.fragment"
+2:"$Sreact.view_transition"
+3:I[57144,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js","/_next/static/chunks/2l1l49rdnqv54.js"],"default"]
+4:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"ViewportBoundary"]
+a:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"MetadataBoundary"]
+8:X
+29:X
+29:C
+0:{"buildId":"SIY1KvHMPi5oMuaUPm3ae","data":[{"rsc":["$","$1","c",{"children":[["$","$2",null,{"enter":"page","exit":"page","default":"none","children":["$","div",null,{"className":"page-root","children":["$","$L3",null,{"k":"english-11-31","n":31,"subjectId":"english-11","subjectName":"Class 11 English","unitTitle":"The Last Leaf (O. Henry)","unitHref":"/english-11/unit-31-the-last-leaf-o-henry","cardsHref":"/english-11/unit-31-the-last-leaf-o-henry/cards","items":[{"id":"u31-m1","n":"","src":"Textbook questions answered","prompt":"Which disease struck Greenwich Village? (The book prints this item incorrectly.)","options":[{"key":"A","html":"malaria"},{"key":"B","html":"pneumonia"},{"key":"C","html":"fever"},{"key":"D","html":"cholera"}],"answer":"B","why":"<p>&quot;Doctors called him Pneumonia.&quot;</p>"},{"id":"u31-m2","n":"","src":"Textbook questions answered","prompt":"Behrman painted the leaf because he wanted to save ______&#39;s life.","options":[{"key":"A","html":"Sue"},{"key":"B","html":"Johnsy"},{"key":"C","html":"a boy"},{"key":"D","html":"the doctor"}],"answer":"B","why":"<p>Johnsy believed she would die with the last leaf.</p>"},{"id":"u31-m3","n":"","src":"Textbook questions answered","prompt":"Towards winter a cold stranger named ______ entered Greenwich Village.","options":[{"key":"A","html":"Sue"},{"key":"B","html":"Behrman"},{"key":"C","html":"Pneumonia"},{"key":"D","html":"Johnsy"}],"answer":"C","why":"<p>Personification of the disease.</p>"},{"id":"u31-x1","n":"","src":"Extra practice MCQs","prompt":"O. Henry&#39;s real name was:","options":[{"key":"A","html":"William Sydney Porter"},{"key":"B","html":"Henry James"},{"key":"C","html":"Oscar Henry"},{"key":"D","html":"William Henry"}],"answer":"A","why":"<p>O. Henry is a pen name.</p>"},{"id":"u31-x2","n":"","src":"Extra practice MCQs","prompt":"&quot;Mr. Pneumonia ... touching people with his icy fingers&quot; is an example of:","options":[{"key":"A","html":"simile"},{"key":"B","html":"personification"},{"key":"C","html":"hyperbole"},{"key":"D","html":"alliteration"}],"answer":"B","why":"<p>A disease is given human actions.</p>"},{"id":"u31-x3","n":"","src":"Extra practice MCQs","prompt":"Johnsy wanted to paint:","options":[{"key":"A","html":"the Bay of Naples"},{"key":"B","html":"Greenwich Village"},{"key":"C","html":"the last leaf"},{"key":"D","html":"Behrman"}],"answer":"A","why":"<p>Her dream.</p>"},{"id":"u31-x4","n":"","src":"Extra practice MCQs","prompt":"Behrman lived on the ______ floor.","options":[{"key":"A","html":"top"},{"key":"B","html":"second"},{"key":"C","html":"first (ground)"},{"key":"D","html":"third"}],"answer":"C","why":"<p>He lived below the girls.</p>"},{"id":"u31-x5","n":"","src":"Extra practice MCQs","prompt":"The story is narrated in the:","options":[{"key":"A","html":"first person"},{"key":"B","html":"second person"},{"key":"C","html":"third person omniscient"},{"key":"D","html":"third person limited to Behrman"}],"answer":"C","why":"<p>An all-knowing narrator.</p>"},{"id":"u31-x6","n":"","src":"Extra practice MCQs","prompt":"When we arrived, the film ______.","options":[{"key":"A","html":"already started"},{"key":"B","html":"had already started"},{"key":"C","html":"has already started"},{"key":"D","html":"was already start"}],"answer":"B","why":"<p>Earlier of two past actions.</p>"},{"id":"u31-x7","n":"","src":"Extra practice MCQs","prompt":"Did you ______ the news?","options":[{"key":"A","html":"heard"},{"key":"B","html":"hear"},{"key":"C","html":"hearing"},{"key":"D","html":"hears"}],"answer":"B","why":"<p>did + V1.</p>"},{"id":"u31-x8","n":"","src":"Extra practice MCQs","prompt":"Please ______ the fan before leaving.","options":[{"key":"A","html":"switch off"},{"key":"B","html":"show off"},{"key":"C","html":"sort out"},{"key":"D","html":"stick to"}],"answer":"A","why":"<p>switch off = turn off.</p>"}]}]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/2l1l49rdnqv54.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#111113"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Quiz: The Last Leaf (O. Henry) (Class 11 English unit 31) | FBISE Fold"}],"$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25"]}]}]}],null]}],"isPartial":"$@26","staleTime":"$8","varyParams":null},{"rsc":"$L27","isPartial":"$@28","staleTime":"$8","varyParams":"$29"},{"rsc":"$L2a","isPartial":"$@2b","staleTime":"$8","varyParams":"$29"},{"rsc":"$L2c","isPartial":"$@2d","staleTime":"$8","varyParams":"$29"}],"isUpgradeableISRFallback":false,"a":"$@2e","rootVaryParams":null,"needsRuntimeRequest":"$@2f"}
+30:I[27201,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"IconMark"]
+31:I[39756,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+32:I[37457,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+6:null
+b:["$","meta","1",{"name":"description","content":"Multiple choice practice for FBISE class 11 English unit 31, with the reason for every answer."}]
+c:["$","meta","2",{"name":"application-name","content":"FBISE Fold"}]
+d:["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}]
+e:["$","meta","4",{"name":"robots","content":"noindex, follow"}]
+f:["$","link","5",{"rel":"canonical","href":"https://fbisefold.vercel.app/english-11/unit-31-the-last-leaf-o-henry/practice"}]
+10:["$","meta","6",{"name":"format-detection","content":"telephone=no"}]
+11:["$","meta","7",{"name":"google-site-verification","content":"4SDF83X7jDAqWRvGJxbNqp9GIgkmGIQJydTd-JAj2lk"}]
+12:["$","meta","8",{"name":"mobile-web-app-capable","content":"yes"}]
+13:["$","meta","9",{"name":"apple-mobile-web-app-title","content":"FBISE Fold"}]
+14:["$","meta","10",{"name":"apple-mobile-web-app-status-bar-style","content":"black"}]
+15:["$","meta","11",{"property":"og:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+16:["$","meta","12",{"property":"og:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+17:["$","meta","13",{"property":"og:site_name","content":"FBISE Fold"}]
+18:["$","meta","14",{"property":"og:locale","content":"en_PK"}]
+19:["$","meta","15",{"property":"og:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+1a:["$","meta","16",{"property":"og:image:width","content":"1200"}]
+1b:["$","meta","17",{"property":"og:image:height","content":"630"}]
+1c:["$","meta","18",{"property":"og:image:alt","content":"The FBISE Fold logo and name on a dark background"}]
+1d:["$","meta","19",{"property":"og:type","content":"website"}]
+1e:["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","21",{"name":"twitter:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+20:["$","meta","22",{"name":"twitter:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+21:["$","meta","23",{"name":"twitter:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+22:["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.0pm81e1yi2l8y.ico","sizes":"64x64","type":"image/x-icon"}]
+23:["$","link","25",{"rel":"icon","href":"/icon.svg?icon.1loe72w0qzp9x.svg","sizes":"any","type":"image/svg+xml"}]
+24:["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.26ivozil-8uxh.png","sizes":"180x180","type":"image/png"}]
+25:["$","$L30","27",{}]
+27:["$","$1","c",{"children":[null,["$","$L31",null,{"parallelRouterKey":"children","template":["$","$L32",null,{}]}]]}]
+2a:["$","$1","c",{"children":[null,["$","$L31",null,{"parallelRouterKey":"children","template":["$","$L32",null,{}]}]]}]
+2c:["$","$1","c",{"children":[null,["$","$L31",null,{"parallelRouterKey":"children","template":["$","$L32",null,{}]}]]}]
+2f:true
+8:300
+8:C
+2e:0
+26:"$undefined"
+28:"$undefined"
+2b:"$undefined"
+2d:"$undefined"
+7:"$undefined"

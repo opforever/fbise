@@ -1,0 +1,47 @@
+1:"$Sreact.fragment"
+2:"$Sreact.view_transition"
+3:I[67996,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js","/_next/static/chunks/350_0h51imsg2.js"],"default"]
+4:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"ViewportBoundary"]
+a:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"MetadataBoundary"]
+8:X
+22:X
+22:C
+0:{"buildId":"SIY1KvHMPi5oMuaUPm3ae","data":[{"rsc":["$","$1","c",{"children":[["$","$2",null,{"enter":"page","exit":"page","default":"none","children":["$","div",null,{"className":"page-root","children":["$","$L3",null,{"k":"tarjuma-12-16","n":16,"subjectId":"tarjuma-12","subjectName":"Class 12 Tarjama-tul-Quran","unitTitle":"Surah At-Talaq","unitHref":"/tarjuma-12/unit-16-surah-at-talaq","deck":[{"id":"t0:وَأَحْصُوا الْعِدَّةَ","kind":"Key term","front":"وَأَحْصُوا الْعِدَّةَ","back":"<span class=\"L L-en\" lang=\"en\">And count the waiting period (65:1)</span><span class=\"L L-ur\" lang=\"ur\" dir=\"rtl\">اور عدت کو شمار کرو (65:1)</span>"},{"id":"t1:يُوعَظُ","kind":"Key term","front":"يُوعَظُ","back":"<span class=\"L L-en\" lang=\"en\">Is instructed, admonished (65:2)</span><span class=\"L L-ur\" lang=\"ur\" dir=\"rtl\">نصیحت کی جاتی ہے (65:2)</span>"},{"id":"t2:بَلَغْنَ","kind":"Key term","front":"بَلَغْنَ","back":"<span class=\"L L-en\" lang=\"en\">They reach (their term) (65:2)</span><span class=\"L L-ur\" lang=\"ur\" dir=\"rtl\">پہنچنے لگیں (65:2)</span>"},{"id":"t3:الْعِدَّةُ","kind":"Key term","front":"الْعِدَّةُ","back":"<span class=\"L L-en\" lang=\"en\">The waiting period of a woman after divorce or her husband&#39;s death</span><span class=\"L L-ur\" lang=\"ur\" dir=\"rtl\">طلاق یا شوہر کی وفات کے بعد عورت کی انتظار کی مدت</span>"},{"id":"t4:طَلَاقٌ","kind":"Key term","front":"طَلَاقٌ","back":"<span class=\"L L-en\" lang=\"en\">Divorce, ending the marriage by the husband&#39;s word</span><span class=\"L L-ur\" lang=\"ur\" dir=\"rtl\">شوہر کے لفظ سے نکاح ختم کرنا</span>"},{"id":"t5:طُهْرٌ","kind":"Key term","front":"طُهْرٌ","back":"<span class=\"L L-en\" lang=\"en\">The state of purity between two monthly periods</span><span class=\"L L-ur\" lang=\"ur\" dir=\"rtl\">دو حیضوں کے درمیان کی پاکی</span>"},{"id":"t6:يَجْعَلْ لَهُ مَخْرَجًا","kind":"Key term","front":"يَجْعَلْ لَهُ مَخْرَجًا","back":"<span class=\"L L-en\" lang=\"en\">He makes a way out for him (65:2)</span><span class=\"L L-ur\" lang=\"ur\" dir=\"rtl\">وہ اس کے لیے راہ نکالتا ہے (65:2)</span>"},{"id":"t7:حَسْبُهُ","kind":"Key term","front":"حَسْبُهُ","back":"<span class=\"L L-en\" lang=\"en\">Sufficient for him (65:3)</span><span class=\"L L-ur\" lang=\"ur\" dir=\"rtl\">اس کے لیے کافی (65:3)</span>"},{"id":"t8:أُولَاتُ الْأَحْمَالِ","kind":"Key term","front":"أُولَاتُ الْأَحْمَالِ","back":"<span class=\"L L-en\" lang=\"en\">Those who are pregnant (65:4)</span><span class=\"L L-ur\" lang=\"ur\" dir=\"rtl\">حاملہ عورتیں (65:4)</span>"},{"id":"t9:ذَوَيْ عَدْلٍ","kind":"Key term","front":"ذَوَيْ عَدْلٍ","back":"<span class=\"L L-en\" lang=\"en\">Two just men (65:2)</span><span class=\"L L-ur\" lang=\"ur\" dir=\"rtl\">دو عادل آدمی (65:2)</span>"}]}]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/350_0h51imsg2.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#111113"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Flashcards: Surah At-Talaq (Class 12 Tarjama-tul-Quran unit 16) | FBISE Fold"}],["$","meta","1",{"name":"description","content":"Key terms and formulas of FBISE class 12 Tarjama-tul-Quran unit 16 as flashcards."}],["$","meta","2",{"name":"application-name","content":"FBISE Fold"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, follow"}],["$","link","5",{"rel":"canonical","href":"https://fbisefold.vercel.app/tarjuma-12/unit-16-surah-at-talaq/cards"}],["$","meta","6",{"name":"format-detection","content":"telephone=no"}],["$","meta","7",{"name":"google-site-verification","content":"4SDF83X7jDAqWRvGJxbNqp9GIgkmGIQJydTd-JAj2lk"}],"$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e"]}]}]}],null]}],"isPartial":"$@1f","staleTime":"$8","varyParams":null},{"rsc":"$L20","isPartial":"$@21","staleTime":"$8","varyParams":"$22"},{"rsc":"$L23","isPartial":"$@24","staleTime":"$8","varyParams":"$22"},{"rsc":"$L25","isPartial":"$@26","staleTime":"$8","varyParams":"$22"}],"isUpgradeableISRFallback":false,"a":"$@27","rootVaryParams":null,"needsRuntimeRequest":"$@28"}
+29:I[27201,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"IconMark"]
+2a:I[39756,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+2b:I[37457,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+6:null
+b:["$","meta","8",{"name":"mobile-web-app-capable","content":"yes"}]
+c:["$","meta","9",{"name":"apple-mobile-web-app-title","content":"FBISE Fold"}]
+d:["$","meta","10",{"name":"apple-mobile-web-app-status-bar-style","content":"black"}]
+e:["$","meta","11",{"property":"og:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+f:["$","meta","12",{"property":"og:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+10:["$","meta","13",{"property":"og:site_name","content":"FBISE Fold"}]
+11:["$","meta","14",{"property":"og:locale","content":"en_PK"}]
+12:["$","meta","15",{"property":"og:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+13:["$","meta","16",{"property":"og:image:width","content":"1200"}]
+14:["$","meta","17",{"property":"og:image:height","content":"630"}]
+15:["$","meta","18",{"property":"og:image:alt","content":"The FBISE Fold logo and name on a dark background"}]
+16:["$","meta","19",{"property":"og:type","content":"website"}]
+17:["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}]
+18:["$","meta","21",{"name":"twitter:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+19:["$","meta","22",{"name":"twitter:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+1a:["$","meta","23",{"name":"twitter:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+1b:["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.0pm81e1yi2l8y.ico","sizes":"64x64","type":"image/x-icon"}]
+1c:["$","link","25",{"rel":"icon","href":"/icon.svg?icon.1loe72w0qzp9x.svg","sizes":"any","type":"image/svg+xml"}]
+1d:["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.26ivozil-8uxh.png","sizes":"180x180","type":"image/png"}]
+1e:["$","$L29","27",{}]
+20:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+23:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+25:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+28:true
+8:300
+8:C
+27:0
+1f:"$undefined"
+21:"$undefined"
+24:"$undefined"
+26:"$undefined"
+7:"$undefined"

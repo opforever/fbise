@@ -1,0 +1,47 @@
+1:"$Sreact.fragment"
+2:"$Sreact.view_transition"
+3:I[67996,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js","/_next/static/chunks/350_0h51imsg2.js"],"default"]
+4:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"ViewportBoundary"]
+a:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"MetadataBoundary"]
+8:X
+22:X
+22:C
+0:{"buildId":"SIY1KvHMPi5oMuaUPm3ae","data":[{"rsc":["$","$1","c",{"children":[["$","$2",null,{"enter":"page","exit":"page","default":"none","children":["$","div",null,{"className":"page-root","children":["$","$L3",null,{"k":"urdu-12-19","n":19,"subjectId":"urdu-12","subjectName":"Class 12 Urdu","unitTitle":"Minar","unitHref":"/urdu-12/unit-19-minar","deck":[{"id":"t0:خواہشِ قلبی","kind":"Key term","front":"خواہشِ قلبی","back":"دل کی خواہش"},{"id":"t1:فرضِ منصبی","kind":"Key term","front":"فرضِ منصبی","back":"عہدے کی ذمہ داری"},{"id":"t2:عہدِ وفا","kind":"Key term","front":"عہدِ وفا","back":"وفاداری کا وعدہ"},{"id":"t3:سنگ و خشت","kind":"Key term","front":"سنگ و خشت","back":"پتھر اور اینٹ"},{"id":"t4:جہانِ نو","kind":"Key term","front":"جہانِ نو","back":"نئی دنیا"},{"id":"t5:افکارِ نو","kind":"Key term","front":"افکارِ نو","back":"نئے خیالات"},{"id":"t6:جلوہ گہِ جبریل","kind":"Key term","front":"جلوہ گہِ جبریل","back":"جبریل کے جلوے کی جگہ، مقدس مقام"},{"id":"t7:تعلقِ خاطر","kind":"Key term","front":"تعلقِ خاطر","back":"دلی لگاؤ"},{"id":"t8:رو کار","kind":"Key term","front":"رو کار","back":"عمارت کا سامنے کا حصہ"},{"id":"t9:چلمن","kind":"Key term","front":"چلمن","back":"بانس کی تیلیوں کا پردہ"},{"id":"t10:آثارِ قدیمہ","kind":"Key term","front":"آثارِ قدیمہ","back":"پرانے زمانے کی نشانیاں"},{"id":"t11:عصرِ نو","kind":"Key term","front":"عصرِ نو","back":"نیا زمانہ"},{"id":"t12:نشانِ خیر","kind":"Key term","front":"نشانِ خیر","back":"بھلائی کی نشانی"},{"id":"t13:بحث و تمحیص","kind":"Key term","front":"بحث و تمحیص","back":"بحث اور چھان بین"},{"id":"t14:سنگلاخ","kind":"Key term","front":"سنگلاخ","back":"سخت پتھریلا"},{"id":"t15:منعکس کرنا","kind":"Key term","front":"منعکس کرنا","back":"عکس واپس پھینکنا"},{"id":"t16:طمانیت","kind":"Key term","front":"طمانیت","back":"اطمینان"},{"id":"t17:جلیل","kind":"Key term","front":"جلیل","back":"عظیم، شان دار"},{"id":"t18:بازنطینی","kind":"Key term","front":"بازنطینی","back":"مشرقی رومی سلطنت کے لوگ"},{"id":"t19:فنِ حرب","kind":"Key term","front":"فنِ حرب","back":"جنگ کا فن"},{"id":"t20:کوتاہ قامت","kind":"Key term","front":"کوتاہ قامت","back":"چھوٹے قد کا"},{"id":"t21:سدِ سکندری","kind":"Key term","front":"سدِ سکندری","back":"سکندر سے منسوب دیوار، مضبوط رکاوٹ"},{"id":"t22:سنجاف","kind":"Key term","front":"سنجاف","back":"کپڑے کے کنارے کی گوٹ"},{"id":"t23:حیرت کدۂ ہنر","kind":"Key term","front":"حیرت کدۂ ہنر","back":"حیران کن فن پارہ"},{"id":"t24:نقب","kind":"Key term","front":"نقب","back":"دیوار میں سوراخ، سرنگ"},{"id":"t25:شیون","kind":"Key term","front":"شیون","back":"آہ و زاری"},{"id":"t26:بر شگال","kind":"Key term","front":"بر شگال","back":"برسات"},{"id":"t27:شہ نشین","kind":"Key term","front":"شہ نشین","back":"بالائی حصے کی بیٹھک"},{"id":"t28:خاک ریزہ","kind":"Key term","front":"خاک ریزہ","back":"دیوار کا روزن یا سوراخ"},{"id":"t29:جفاکشی","kind":"Key term","front":"جفاکشی","back":"محنت اور مشقت"},{"id":"t30:تخفیف","kind":"Key term","front":"تخفیف","back":"کمی، چھانٹی"},{"id":"t31:سبک سارانِ ساحل","kind":"Key term","front":"سبک سارانِ ساحل","back":"ساحل کے بے فکر لوگ"},{"id":"t32:لاشعور","kind":"Key term","front":"لاشعور","back":"ذہن کا غیر شعوری حصہ"},{"id":"t33:عرشہ","kind":"Key term","front":"عرشہ","back":"جہاز کی چھت"}]}]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/350_0h51imsg2.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#111113"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Flashcards: Minar (Class 12 Urdu unit 19) | FBISE Fold"}],["$","meta","1",{"name":"description","content":"Key terms and formulas of FBISE class 12 Urdu unit 19 as flashcards."}],["$","meta","2",{"name":"application-name","content":"FBISE Fold"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, follow"}],["$","link","5",{"rel":"canonical","href":"https://fbisefold.vercel.app/urdu-12/unit-19-minar/cards"}],["$","meta","6",{"name":"format-detection","content":"telephone=no"}],["$","meta","7",{"name":"google-site-verification","content":"4SDF83X7jDAqWRvGJxbNqp9GIgkmGIQJydTd-JAj2lk"}],"$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e"]}]}]}],null]}],"isPartial":"$@1f","staleTime":"$8","varyParams":null},{"rsc":"$L20","isPartial":"$@21","staleTime":"$8","varyParams":"$22"},{"rsc":"$L23","isPartial":"$@24","staleTime":"$8","varyParams":"$22"},{"rsc":"$L25","isPartial":"$@26","staleTime":"$8","varyParams":"$22"}],"isUpgradeableISRFallback":false,"a":"$@27","rootVaryParams":null,"needsRuntimeRequest":"$@28"}
+29:I[27201,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"IconMark"]
+2a:I[39756,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+2b:I[37457,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+6:null
+b:["$","meta","8",{"name":"mobile-web-app-capable","content":"yes"}]
+c:["$","meta","9",{"name":"apple-mobile-web-app-title","content":"FBISE Fold"}]
+d:["$","meta","10",{"name":"apple-mobile-web-app-status-bar-style","content":"black"}]
+e:["$","meta","11",{"property":"og:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+f:["$","meta","12",{"property":"og:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+10:["$","meta","13",{"property":"og:site_name","content":"FBISE Fold"}]
+11:["$","meta","14",{"property":"og:locale","content":"en_PK"}]
+12:["$","meta","15",{"property":"og:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+13:["$","meta","16",{"property":"og:image:width","content":"1200"}]
+14:["$","meta","17",{"property":"og:image:height","content":"630"}]
+15:["$","meta","18",{"property":"og:image:alt","content":"The FBISE Fold logo and name on a dark background"}]
+16:["$","meta","19",{"property":"og:type","content":"website"}]
+17:["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}]
+18:["$","meta","21",{"name":"twitter:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+19:["$","meta","22",{"name":"twitter:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+1a:["$","meta","23",{"name":"twitter:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+1b:["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.0pm81e1yi2l8y.ico","sizes":"64x64","type":"image/x-icon"}]
+1c:["$","link","25",{"rel":"icon","href":"/icon.svg?icon.1loe72w0qzp9x.svg","sizes":"any","type":"image/svg+xml"}]
+1d:["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.26ivozil-8uxh.png","sizes":"180x180","type":"image/png"}]
+1e:["$","$L29","27",{}]
+20:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+23:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+25:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+28:true
+8:300
+8:C
+27:0
+1f:"$undefined"
+21:"$undefined"
+24:"$undefined"
+26:"$undefined"
+7:"$undefined"

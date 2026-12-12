@@ -1,0 +1,37 @@
+1:"$Sreact.fragment"
+2:"$Sreact.view_transition"
+3:I[67996,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js","/_next/static/chunks/350_0h51imsg2.js"],"default"]
+4:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"ViewportBoundary"]
+a:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"MetadataBoundary"]
+8:X
+18:X
+18:C
+0:{"buildId":"SIY1KvHMPi5oMuaUPm3ae","data":[{"rsc":["$","$1","c",{"children":[["$","$2",null,{"enter":"page","exit":"page","default":"none","children":["$","div",null,{"className":"page-root","children":["$","$L3",null,{"k":"urdu-11-07","n":7,"subjectId":"urdu-11","subjectName":"Class 11 Urdu","unitTitle":"Grammar: figures of speech (ilm-e-bayan)","unitHref":"/urdu-11/unit-7-grammar-figures-of-speech-ilm-e-bayan","deck":[{"id":"t0:علمِ بیان","kind":"Key term","front":"علمِ بیان","back":"ایک بات کو مختلف طریقوں سے ادا کرنے کا علم: تشبیہ، استعارہ، کنایہ، مجازِ مرسل۔"},{"id":"t1:تشبیہ","kind":"Key term","front":"تشبیہ","back":"مشترک صفت کی بنا پر ایک چیز کو دوسری کی مانند قرار دینا۔"},{"id":"t2:مشبہ","kind":"Key term","front":"مشبہ","back":"جسے تشبیہ دی جائے۔"},{"id":"t3:مشبہ بہ","kind":"Key term","front":"مشبہ بہ","back":"جس سے تشبیہ دی جائے۔"},{"id":"t4:وجہِ شبہ","kind":"Key term","front":"وجہِ شبہ","back":"دونوں میں مشترک صفت۔"},{"id":"t5:طرفینِ تشبیہ","kind":"Key term","front":"طرفینِ تشبیہ","back":"مشبہ اور مشبہ بہ۔"},{"id":"t6:استعارہ","kind":"Key term","front":"استعارہ","back":"تشبیہ کے تعلق سے لفظ کو مجازی معنی میں برتنا، حرفِ تشبیہ کے بغیر؛ تین ارکان۔"},{"id":"t7:مستعار لہ","kind":"Key term","front":"مستعار لہ","back":"جس کے لیے لفظ ادھار لیا گیا (مشبہ)۔"},{"id":"t8:مستعار منہ","kind":"Key term","front":"مستعار منہ","back":"جس سے لفظ ادھار لیا گیا (مشبہ بہ)۔"},{"id":"t9:وجہِ جامع","kind":"Key term","front":"وجہِ جامع","back":"استعارے میں مشترک صفت۔"},{"id":"t10:کنایہ","kind":"Key term","front":"کنایہ","back":"چھپی ہوئی بات؛ حقیقی معنی ممکن مگر مراد دوسرے معنی۔"},{"id":"t11:مجازِ مرسل","kind":"Key term","front":"مجازِ مرسل","back":"تشبیہ کے سوا تعلق: کل جز، ظرف مظروف، سبب مسبب۔"},{"id":"t12:تلمیح","kind":"Key term","front":"تلمیح","back":"کسی مشہور واقعے، قصے یا شخصیت کی طرف اشارہ۔"},{"id":"t13:مراعات النظیر","kind":"Key term","front":"مراعات النظیر","back":"ایک ہی ماحول یا سلسلے کی چیزوں کا ذکر۔"},{"id":"t14:تکرار","kind":"Key term","front":"تکرار","back":"ایک ہی لفظ کو بار بار لانا۔"},{"id":"t15:تضاد","kind":"Key term","front":"تضاد","back":"الٹ معنی والے الفاظ ساتھ لانا۔"}]}]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/350_0h51imsg2.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#111113"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Flashcards: Grammar: figures of speech (ilm-e-bayan) (Class 11 Urdu unit 7) | FBISE Fold"}],["$","meta","1",{"name":"description","content":"Key terms and formulas of FBISE class 11 Urdu unit 7 as flashcards."}],["$","meta","2",{"name":"application-name","content":"FBISE Fold"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, follow"}],["$","link","5",{"rel":"canonical","href":"https://fbisefold.vercel.app/urdu-11/unit-7-grammar-figures-of-speech-ilm-e-bayan/cards"}],["$","meta","6",{"name":"format-detection","content":"telephone=no"}],["$","meta","7",{"name":"google-site-verification","content":"4SDF83X7jDAqWRvGJxbNqp9GIgkmGIQJydTd-JAj2lk"}],["$","meta","8",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","9",{"name":"apple-mobile-web-app-title","content":"FBISE Fold"}],["$","meta","10",{"name":"apple-mobile-web-app-status-bar-style","content":"black"}],["$","meta","11",{"property":"og:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}],["$","meta","12",{"property":"og:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}],["$","meta","13",{"property":"og:site_name","content":"FBISE Fold"}],["$","meta","14",{"property":"og:locale","content":"en_PK"}],["$","meta","15",{"property":"og:image","content":"https://fbisefold.vercel.app/brand/og.png"}],["$","meta","16",{"property":"og:image:width","content":"1200"}],["$","meta","17",{"property":"og:image:height","content":"630"}],"$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14"]}]}]}],null]}],"isPartial":"$@15","staleTime":"$8","varyParams":null},{"rsc":"$L16","isPartial":"$@17","staleTime":"$8","varyParams":"$18"},{"rsc":"$L19","isPartial":"$@1a","staleTime":"$8","varyParams":"$18"},{"rsc":"$L1b","isPartial":"$@1c","staleTime":"$8","varyParams":"$18"}],"isUpgradeableISRFallback":false,"a":"$@1d","rootVaryParams":null,"needsRuntimeRequest":"$@1e"}
+1f:I[27201,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"IconMark"]
+20:I[39756,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+21:I[37457,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+6:null
+b:["$","meta","18",{"property":"og:image:alt","content":"The FBISE Fold logo and name on a dark background"}]
+c:["$","meta","19",{"property":"og:type","content":"website"}]
+d:["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}]
+e:["$","meta","21",{"name":"twitter:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+f:["$","meta","22",{"name":"twitter:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+10:["$","meta","23",{"name":"twitter:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+11:["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.0pm81e1yi2l8y.ico","sizes":"64x64","type":"image/x-icon"}]
+12:["$","link","25",{"rel":"icon","href":"/icon.svg?icon.1loe72w0qzp9x.svg","sizes":"any","type":"image/svg+xml"}]
+13:["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.26ivozil-8uxh.png","sizes":"180x180","type":"image/png"}]
+14:["$","$L1f","27",{}]
+16:["$","$1","c",{"children":[null,["$","$L20",null,{"parallelRouterKey":"children","template":["$","$L21",null,{}]}]]}]
+19:["$","$1","c",{"children":[null,["$","$L20",null,{"parallelRouterKey":"children","template":["$","$L21",null,{}]}]]}]
+1b:["$","$1","c",{"children":[null,["$","$L20",null,{"parallelRouterKey":"children","template":["$","$L21",null,{}]}]]}]
+1e:true
+8:300
+8:C
+1d:0
+15:"$undefined"
+17:"$undefined"
+1a:"$undefined"
+1c:"$undefined"
+7:"$undefined"

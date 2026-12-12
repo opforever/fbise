@@ -1,0 +1,44 @@
+1:"$Sreact.fragment"
+2:"$Sreact.view_transition"
+3:I[74297,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js","/_next/static/chunks/2--2udcvkz9ct.js","/_next/static/chunks/44im0w-osk6yo.js"],"default"]
+4:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"ViewportBoundary"]
+a:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"MetadataBoundary"]
+:HL["/_next/static/chunks/2scz57skaz6cc.css","style"]
+8:X
+1e:X
+1e:C
+0:{"buildId":"SIY1KvHMPi5oMuaUPm3ae","data":[{"rsc":["$","$1","c",{"children":[["$","$2",null,{"enter":"page","exit":"page","default":"none","children":["$","div",null,{"className":"page-root","children":["$","$L3",null,{"m":{"s":"biology-11","name":"Biology","full":"Class 11 Biology","grade":11,"bilingual":false,"rtl":false,"bp":{"name":"Biology","total":80,"straight":56,"scenarios":6,"marks":0.5,"minutes":100,"straightByUnit":{"1":5,"2":6,"3":2,"4":4,"5":2,"6":4,"7":4,"8":4,"9":5,"10":4,"11":2,"12":5,"13":4,"14":2,"15":3},"scenarioUnits":"any","note":"The board gives no unit weights for biology, so units are weighted by their length in the book."},"units":[{"n":1,"title":"Cell and sub-cellular organelles","titleHtml":"Cell and sub-cellular organelles","slug":"unit-1-cell-and-sub-cellular-organelles","total":77,"by":{"m":52,"e":18,"p":7},"scen":3,"scenQ":12,"lv":[7,24,9]},{"n":2,"title":"Biological molecules","titleHtml":"Biological molecules","slug":"unit-2-biological-molecules","total":72,"by":{"m":52,"e":15,"p":5},"scen":3,"scenQ":12,"lv":[11,19,10]},{"n":3,"title":"Enzymes","titleHtml":"Enzymes","slug":"unit-3-enzymes","total":76,"by":{"m":52,"e":20,"p":4},"scen":3,"scenQ":12,"lv":[10,22,8]},{"n":4,"title":"Bioenergetics","titleHtml":"Bioenergetics","slug":"unit-4-bioenergetics","total":67,"by":{"m":52,"e":12,"p":3},"scen":3,"scenQ":12,"lv":[10,20,10]},{"n":5,"title":"Acellular life","titleHtml":"Acellular life","slug":"unit-5-acellular-life","total":66,"by":{"m":52,"e":11,"p":3},"scen":3,"scenQ":12,"lv":[10,18,12]},{"n":6,"title":"Prokaryotes","titleHtml":"Prokaryotes","slug":"unit-6-prokaryotes","total":68,"by":{"m":52,"e":10,"p":6},"scen":3,"scenQ":12,"lv":[8,18,14]},{"n":7,"title":"Protists and fungi","titleHtml":"Protists and fungi","slug":"unit-7-protists-and-fungi","total":67,"by":{"m":52,"e":10,"p":5},"scen":3,"scenQ":12,"lv":[10,18,12]},{"n":8,"title":"Kingdom Plantae","titleHtml":"Kingdom Plantae","slug":"unit-8-kingdom-plantae","total":68,"by":{"m":52,"e":14,"p":2},"scen":3,"scenQ":12,"lv":[10,19,11]},{"n":9,"title":"Diversity in plant functions","titleHtml":"Diversity in plant functions","slug":"unit-9-diversity-in-plant-functions","total":72,"by":{"m":52,"e":15,"p":5},"scen":3,"scenQ":12,"lv":[11,16,13]},{"n":10,"title":"Animalia","titleHtml":"Animalia","slug":"unit-10-animalia","total":73,"by":{"m":52,"e":16,"p":5},"scen":3,"scenQ":12,"lv":[8,20,12]},{"n":11,"title":"Reproduction","titleHtml":"Reproduction","slug":"unit-11-reproduction","total":67,"by":{"m":38,"e":25,"p":4},"scen":2,"scenQ":8,"lv":[8,13,9]},{"n":12,"title":"Inheritance","titleHtml":"Inheritance","slug":"unit-12-inheritance","total":71,"by":{"m":52,"e":13,"p":6},"scen":3,"scenQ":12,"lv":[10,19,11]},{"n":13,"title":"Chromosome and DNA","titleHtml":"Chromosome and DNA","slug":"unit-13-chromosome-and-dna","total":69,"by":{"m":52,"e":11,"p":6},"scen":3,"scenQ":12,"lv":[10,22,8]},{"n":14,"title":"Evolution","titleHtml":"Evolution","slug":"unit-14-evolution","total":51,"by":{"m":38,"e":10,"p":3},"scen":2,"scenQ":8,"lv":[8,13,9]},{"n":15,"title":"Ecology","titleHtml":"Ecology","slug":"unit-15-ecology","total":64,"by":{"m":52,"e":10,"p":2},"scen":3,"scenQ":12,"lv":[10,17,13]}],"total":1028,"by":{"m":752,"e":210,"p":66}}}]}]}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2scz57skaz6cc.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2--2udcvkz9ct.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/44im0w-osk6yo.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#111113"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Biology MCQ test | FBISE Fold"}],["$","meta","1",{"name":"description","content":"FBISE notes for class 10 (SSC-II), class 11 (HSSC-I) and class 12 (HSSC-II), with solved exercise and past paper questions for each unit."}],["$","meta","2",{"name":"application-name","content":"FBISE Fold"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, follow"}],["$","link","5",{"rel":"canonical","href":"https://fbisefold.vercel.app/biology-11/mcqs"}],["$","meta","6",{"name":"format-detection","content":"telephone=no"}],["$","meta","7",{"name":"google-site-verification","content":"4SDF83X7jDAqWRvGJxbNqp9GIgkmGIQJydTd-JAj2lk"}],["$","meta","8",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","9",{"name":"apple-mobile-web-app-title","content":"FBISE Fold"}],["$","meta","10",{"name":"apple-mobile-web-app-status-bar-style","content":"black"}],["$","meta","11",{"property":"og:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}],"$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a"]}]}]}],null]}],"isPartial":"$@1b","staleTime":"$8","varyParams":null},{"rsc":"$L1c","isPartial":"$@1d","staleTime":"$8","varyParams":"$1e"},{"rsc":"$L1f","isPartial":"$@20","staleTime":"$8","varyParams":"$1e"},{"rsc":"$L21","isPartial":"$@22","staleTime":"$8","varyParams":"$1e"}],"isUpgradeableISRFallback":false,"a":"$@23","rootVaryParams":null,"needsRuntimeRequest":"$@24"}
+25:I[27201,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"IconMark"]
+26:I[39756,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+27:I[37457,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+6:null
+b:["$","meta","12",{"property":"og:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+c:["$","meta","13",{"property":"og:site_name","content":"FBISE Fold"}]
+d:["$","meta","14",{"property":"og:locale","content":"en_PK"}]
+e:["$","meta","15",{"property":"og:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+f:["$","meta","16",{"property":"og:image:width","content":"1200"}]
+10:["$","meta","17",{"property":"og:image:height","content":"630"}]
+11:["$","meta","18",{"property":"og:image:alt","content":"The FBISE Fold logo and name on a dark background"}]
+12:["$","meta","19",{"property":"og:type","content":"website"}]
+13:["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}]
+14:["$","meta","21",{"name":"twitter:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+15:["$","meta","22",{"name":"twitter:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+16:["$","meta","23",{"name":"twitter:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+17:["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.0pm81e1yi2l8y.ico","sizes":"64x64","type":"image/x-icon"}]
+18:["$","link","25",{"rel":"icon","href":"/icon.svg?icon.1loe72w0qzp9x.svg","sizes":"any","type":"image/svg+xml"}]
+19:["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.26ivozil-8uxh.png","sizes":"180x180","type":"image/png"}]
+1a:["$","$L25","27",{}]
+1c:["$","$1","c",{"children":[null,["$","$L26",null,{"parallelRouterKey":"children","template":["$","$L27",null,{}]}]]}]
+1f:["$","$1","c",{"children":[null,["$","$L26",null,{"parallelRouterKey":"children","template":["$","$L27",null,{}]}]]}]
+21:["$","$1","c",{"children":[null,["$","$L26",null,{"parallelRouterKey":"children","template":["$","$L27",null,{}]}]]}]
+24:true
+8:300
+8:C
+23:0
+1b:"$undefined"
+1d:"$undefined"
+20:"$undefined"
+22:"$undefined"
+7:"$undefined"

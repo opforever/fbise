@@ -1,0 +1,41 @@
+1:"$Sreact.fragment"
+2:"$Sreact.view_transition"
+3:I[67996,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js","/_next/static/chunks/350_0h51imsg2.js"],"default"]
+4:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"ViewportBoundary"]
+a:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"MetadataBoundary"]
+8:X
+1c:X
+1c:C
+0:{"buildId":"SIY1KvHMPi5oMuaUPm3ae","data":[{"rsc":["$","$1","c",{"children":[["$","$2",null,{"enter":"page","exit":"page","default":"none","children":["$","div",null,{"className":"page-root","children":["$","$L3",null,{"k":"urdu-11-05","n":5,"subjectId":"urdu-11","subjectName":"Class 11 Urdu","unitTitle":"Grammar: huroof (interjections and other particles) and punctuation","unitHref":"/urdu-11/unit-5-grammar-huroof-interjections-and-other-particles-and-punctuation","deck":[{"id":"t0:حرفِ فجائیہ","kind":"Key term","front":"حرفِ فجائیہ","back":"اچانک جذبات ظاہر کرنے والا حرف، بعد میں (!)۔"},{"id":"t1:ندا","kind":"Key term","front":"ندا","back":"پکارنا: اے، او، ارے، اجی۔"},{"id":"t2:تحسین","kind":"Key term","front":"تحسین","back":"تعریف، داد: شاباش، واہ، آفرین۔"},{"id":"t3:نفرین","kind":"Key term","front":"نفرین","back":"نفرت، ملامت: تف، لعنت، چھی۔"},{"id":"t4:تاسف","kind":"Key term","front":"تاسف","back":"افسوس، غم: ہائے، حیف، وائے، افسوس۔"},{"id":"t5:انبساط","kind":"Key term","front":"انبساط","back":"خوشی: آہا، اہا ہا، الحمدللہ۔"},{"id":"t6:تنبیہ","kind":"Key term","front":"تنبیہ","back":"خبردار کرنا: خبردار، ہوشیار، زنہار۔"},{"id":"t7:استعجاب","kind":"Key term","front":"استعجاب","back":"حیرت: ہیں، ارے، اوہو، اللہ اکبر۔"},{"id":"t8:تہنیت","kind":"Key term","front":"تہنیت","back":"مبارک باد: مبارک ہو، خیر مبارک۔"},{"id":"t9:تمنا","kind":"Key term","front":"تمنا","back":"آرزو: کاش، خدا کرے، آمین۔"},{"id":"t10:قسم","kind":"Key term","front":"قسم","back":"یقین دلانا: بخدا، واللہ، خدا کی قسم۔"},{"id":"t11:منادیٰ","kind":"Key term","front":"منادیٰ","back":"جسے حرفِ ندا سے پکارا جائے۔"},{"id":"t12:حرفِ تردید","kind":"Key term","front":"حرفِ تردید","back":"دو میں سے ایک چننا: یا، خواہ، چاہے۔"},{"id":"t13:حرفِ شرط","kind":"Key term","front":"حرفِ شرط","back":"شرط بتانا: اگر، جب، جب تک؛ جواب میں &quot;تو&quot; (جزا)۔"},{"id":"t14:حرفِ بیان","kind":"Key term","front":"حرفِ بیان","back":"وضاحت شروع کرنا: کہ۔"},{"id":"t15:رموزِ اوقاف","kind":"Key term","front":"رموزِ اوقاف","back":"تحریر میں ٹھہراؤ اور لہجہ دکھانے والی علامتیں۔"},{"id":"t16:سکتہ","kind":"Key term","front":"سکتہ","back":"(،) سب سے چھوٹا ٹھہراؤ۔"},{"id":"t17:وقفہ","kind":"Key term","front":"وقفہ","back":"(؛) سکتے سے بڑا ٹھہراؤ۔"},{"id":"t18:تفصیلیہ","kind":"Key term","front":"تفصیلیہ","back":"(:-) تفصیل یا فہرست سے پہلے۔"}]}]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/350_0h51imsg2.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#111113"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Flashcards: Grammar: huroof (interjections and other particles) and punctuation (Class 11 Urdu unit 5) | FBISE Fold"}],["$","meta","1",{"name":"description","content":"Key terms and formulas of FBISE class 11 Urdu unit 5 as flashcards."}],["$","meta","2",{"name":"application-name","content":"FBISE Fold"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, follow"}],["$","link","5",{"rel":"canonical","href":"https://fbisefold.vercel.app/urdu-11/unit-5-grammar-huroof-interjections-and-other-particles-and-punctuation/cards"}],["$","meta","6",{"name":"format-detection","content":"telephone=no"}],["$","meta","7",{"name":"google-site-verification","content":"4SDF83X7jDAqWRvGJxbNqp9GIgkmGIQJydTd-JAj2lk"}],["$","meta","8",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","9",{"name":"apple-mobile-web-app-title","content":"FBISE Fold"}],["$","meta","10",{"name":"apple-mobile-web-app-status-bar-style","content":"black"}],["$","meta","11",{"property":"og:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}],["$","meta","12",{"property":"og:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}],["$","meta","13",{"property":"og:site_name","content":"FBISE Fold"}],"$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18"]}]}]}],null]}],"isPartial":"$@19","staleTime":"$8","varyParams":null},{"rsc":"$L1a","isPartial":"$@1b","staleTime":"$8","varyParams":"$1c"},{"rsc":"$L1d","isPartial":"$@1e","staleTime":"$8","varyParams":"$1c"},{"rsc":"$L1f","isPartial":"$@20","staleTime":"$8","varyParams":"$1c"}],"isUpgradeableISRFallback":false,"a":"$@21","rootVaryParams":null,"needsRuntimeRequest":"$@22"}
+23:I[27201,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"IconMark"]
+24:I[39756,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+25:I[37457,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+6:null
+b:["$","meta","14",{"property":"og:locale","content":"en_PK"}]
+c:["$","meta","15",{"property":"og:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+d:["$","meta","16",{"property":"og:image:width","content":"1200"}]
+e:["$","meta","17",{"property":"og:image:height","content":"630"}]
+f:["$","meta","18",{"property":"og:image:alt","content":"The FBISE Fold logo and name on a dark background"}]
+10:["$","meta","19",{"property":"og:type","content":"website"}]
+11:["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}]
+12:["$","meta","21",{"name":"twitter:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+13:["$","meta","22",{"name":"twitter:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+14:["$","meta","23",{"name":"twitter:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+15:["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.0pm81e1yi2l8y.ico","sizes":"64x64","type":"image/x-icon"}]
+16:["$","link","25",{"rel":"icon","href":"/icon.svg?icon.1loe72w0qzp9x.svg","sizes":"any","type":"image/svg+xml"}]
+17:["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.26ivozil-8uxh.png","sizes":"180x180","type":"image/png"}]
+18:["$","$L23","27",{}]
+1a:["$","$1","c",{"children":[null,["$","$L24",null,{"parallelRouterKey":"children","template":["$","$L25",null,{}]}]]}]
+1d:["$","$1","c",{"children":[null,["$","$L24",null,{"parallelRouterKey":"children","template":["$","$L25",null,{}]}]]}]
+1f:["$","$1","c",{"children":[null,["$","$L24",null,{"parallelRouterKey":"children","template":["$","$L25",null,{}]}]]}]
+22:true
+8:300
+8:C
+21:0
+19:"$undefined"
+1b:"$undefined"
+1e:"$undefined"
+20:"$undefined"
+7:"$undefined"

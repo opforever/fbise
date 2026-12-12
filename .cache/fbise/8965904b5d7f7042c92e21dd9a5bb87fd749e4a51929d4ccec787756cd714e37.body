@@ -1,0 +1,43 @@
+1:"$Sreact.fragment"
+2:"$Sreact.view_transition"
+3:I[67996,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js","/_next/static/chunks/350_0h51imsg2.js"],"default"]
+4:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"ViewportBoundary"]
+a:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"MetadataBoundary"]
+8:X
+1e:X
+1e:C
+0:{"buildId":"SIY1KvHMPi5oMuaUPm3ae","data":[{"rsc":["$","$1","c",{"children":[["$","$2",null,{"enter":"page","exit":"page","default":"none","children":["$","div",null,{"className":"page-root","children":["$","$L3",null,{"k":"urdu-11-14","n":14,"subjectId":"urdu-11","subjectName":"Class 11 Urdu","unitTitle":"Dehleez","unitHref":"/urdu-11/unit-14-dehleez","deck":[{"id":"t0:دہلیز","kind":"Key term","front":"دہلیز","back":"دروازے کی چوکھٹ؛ گھر کی حد اور عزت کی علامت"},{"id":"t1:خر دماغ","kind":"Key term","front":"خر دماغ","back":"ضدی، اکھڑ مزاج"},{"id":"t2:Litigation","kind":"Key term","front":"Litigation","back":"مقدمے بازی"},{"id":"t3:پوسٹ ماسٹری","kind":"Key term","front":"پوسٹ ماسٹری","back":"ڈاک خانے کی افسری"},{"id":"t4:ہاتھ پھیلانا","kind":"Key term","front":"ہاتھ پھیلانا","back":"کسی سے مانگنا"},{"id":"t5:کولہو کا بیل","kind":"Key term","front":"کولہو کا بیل","back":"دن رات ایک ہی دائرے میں محنت کرنے والا"},{"id":"t6:احسن","kind":"Key term","front":"احسن","back":"بہترین"},{"id":"t7:ہندسوں کو ضربیں دینا","kind":"Key term","front":"ہندسوں کو ضربیں دینا","back":"دولت کا حساب لگا کر اسے بڑھانا"},{"id":"t8:سفید پوشی","kind":"Key term","front":"سفید پوشی","back":"غربت میں عزت اور بھرم قائم رکھنا"},{"id":"t9:نبھ جانا","kind":"Key term","front":"نبھ جانا","back":"گزارہ ہو جانا"},{"id":"t10:جذباتیت","kind":"Key term","front":"جذباتیت","back":"حد سے زیادہ جذباتی ہونا"},{"id":"t11:زینہ","kind":"Key term","front":"زینہ","back":"سیڑھی"},{"id":"t12:عبارت ہونا","kind":"Key term","front":"عبارت ہونا","back":"پہچانا جانا، مراد ہونا"},{"id":"t13:تختۂ مشق","kind":"Key term","front":"تختۂ مشق","back":"وہ چیز جس پر تجربے کیے جائیں"},{"id":"t14:کانوں کان خبر نہ ہونا","kind":"Key term","front":"کانوں کان خبر نہ ہونا","back":"کسی کو بالکل پتہ نہ چلنا"},{"id":"t15:تیر کی طرح سیدھا ہونا","kind":"Key term","front":"تیر کی طرح سیدھا ہونا","back":"پوری طرح قابو میں آ جانا"},{"id":"t16:عنایت","kind":"Key term","front":"عنایت","back":"مہربانی"},{"id":"t17:آڑ لینا","kind":"Key term","front":"آڑ لینا","back":"پردہ یا بہانہ بنانا"},{"id":"t18:غصہ تھوک دینا","kind":"Key term","front":"غصہ تھوک دینا","back":"غصہ ختم کر دینا"},{"id":"t19:تنگ دست","kind":"Key term","front":"تنگ دست","back":"غریب، مفلس"},{"id":"t20:ندامت","kind":"Key term","front":"ندامت","back":"شرمندگی"},{"id":"t21:پچھتاوا","kind":"Key term","front":"پچھتاوا","back":"افسوس"},{"id":"t22:منطق","kind":"Key term","front":"منطق","back":"دلیل، سوچنے کا انداز"},{"id":"t23:دلدل","kind":"Key term","front":"دلدل","back":"کیچڑ والی زمین جس میں آدمی دھنس جائے"},{"id":"t24:منتیں کرنا","kind":"Key term","front":"منتیں کرنا","back":"عاجزی سے درخواست کرنا"},{"id":"t25:گنجائش","kind":"Key term","front":"گنجائش","back":"جگہ، موقع"},{"id":"t26:نظریں چرانا","kind":"Key term","front":"نظریں چرانا","back":"آنکھ نہ ملانا"},{"id":"t27:نام پر مٹی ڈالنا","kind":"Key term","front":"نام پر مٹی ڈالنا","back":"عزت خاک میں ملانا"}]}]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/350_0h51imsg2.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#111113"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Flashcards: Dehleez (Class 11 Urdu unit 14) | FBISE Fold"}],["$","meta","1",{"name":"description","content":"Key terms and formulas of FBISE class 11 Urdu unit 14 as flashcards."}],["$","meta","2",{"name":"application-name","content":"FBISE Fold"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, follow"}],["$","link","5",{"rel":"canonical","href":"https://fbisefold.vercel.app/urdu-11/unit-14-dehleez/cards"}],["$","meta","6",{"name":"format-detection","content":"telephone=no"}],["$","meta","7",{"name":"google-site-verification","content":"4SDF83X7jDAqWRvGJxbNqp9GIgkmGIQJydTd-JAj2lk"}],["$","meta","8",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","9",{"name":"apple-mobile-web-app-title","content":"FBISE Fold"}],["$","meta","10",{"name":"apple-mobile-web-app-status-bar-style","content":"black"}],["$","meta","11",{"property":"og:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}],"$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a"]}]}]}],null]}],"isPartial":"$@1b","staleTime":"$8","varyParams":null},{"rsc":"$L1c","isPartial":"$@1d","staleTime":"$8","varyParams":"$1e"},{"rsc":"$L1f","isPartial":"$@20","staleTime":"$8","varyParams":"$1e"},{"rsc":"$L21","isPartial":"$@22","staleTime":"$8","varyParams":"$1e"}],"isUpgradeableISRFallback":false,"a":"$@23","rootVaryParams":null,"needsRuntimeRequest":"$@24"}
+25:I[27201,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"IconMark"]
+26:I[39756,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+27:I[37457,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+6:null
+b:["$","meta","12",{"property":"og:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+c:["$","meta","13",{"property":"og:site_name","content":"FBISE Fold"}]
+d:["$","meta","14",{"property":"og:locale","content":"en_PK"}]
+e:["$","meta","15",{"property":"og:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+f:["$","meta","16",{"property":"og:image:width","content":"1200"}]
+10:["$","meta","17",{"property":"og:image:height","content":"630"}]
+11:["$","meta","18",{"property":"og:image:alt","content":"The FBISE Fold logo and name on a dark background"}]
+12:["$","meta","19",{"property":"og:type","content":"website"}]
+13:["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}]
+14:["$","meta","21",{"name":"twitter:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+15:["$","meta","22",{"name":"twitter:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+16:["$","meta","23",{"name":"twitter:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+17:["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.0pm81e1yi2l8y.ico","sizes":"64x64","type":"image/x-icon"}]
+18:["$","link","25",{"rel":"icon","href":"/icon.svg?icon.1loe72w0qzp9x.svg","sizes":"any","type":"image/svg+xml"}]
+19:["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.26ivozil-8uxh.png","sizes":"180x180","type":"image/png"}]
+1a:["$","$L25","27",{}]
+1c:["$","$1","c",{"children":[null,["$","$L26",null,{"parallelRouterKey":"children","template":["$","$L27",null,{}]}]]}]
+1f:["$","$1","c",{"children":[null,["$","$L26",null,{"parallelRouterKey":"children","template":["$","$L27",null,{}]}]]}]
+21:["$","$1","c",{"children":[null,["$","$L26",null,{"parallelRouterKey":"children","template":["$","$L27",null,{}]}]]}]
+24:true
+8:300
+8:C
+23:0
+1b:"$undefined"
+1d:"$undefined"
+20:"$undefined"
+22:"$undefined"
+7:"$undefined"

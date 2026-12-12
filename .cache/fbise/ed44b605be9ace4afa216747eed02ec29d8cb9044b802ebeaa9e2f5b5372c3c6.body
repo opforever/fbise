@@ -1,0 +1,44 @@
+1:"$Sreact.fragment"
+2:"$Sreact.view_transition"
+3:I[57144,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js","/_next/static/chunks/2l1l49rdnqv54.js"],"default"]
+4:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"ViewportBoundary"]
+a:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"MetadataBoundary"]
+8:X
+1f:X
+1f:C
+0:{"buildId":"SIY1KvHMPi5oMuaUPm3ae","data":[{"rsc":["$","$1","c",{"children":[["$","$2",null,{"enter":"page","exit":"page","default":"none","children":["$","div",null,{"className":"page-root","children":["$","$L3",null,{"k":"english-11-24","n":24,"subjectId":"english-11","subjectName":"Class 11 English","unitTitle":"Clean Water and Sanitation (SDG 6)","unitHref":"/english-11/unit-24-clean-water-and-sanitation-sdg-6","cardsHref":"/english-11/unit-24-clean-water-and-sanitation-sdg-6/cards","items":[{"id":"u24-x1","n":"","src":"Extra practice MCQs","prompt":"<em>Scarcity</em> is opposite in meaning to:","options":[{"key":"A","html":"shortage"},{"key":"B","html":"abundance"},{"key":"C","html":"dearth"},{"key":"D","html":"lack"}],"answer":"B","why":"<p>Scarcity means shortage; abundance is plenty.</p>"},{"id":"u24-x2","n":"","src":"Extra practice MCQs","prompt":"&quot;The girls sleep.&quot; The verb is:","options":[{"key":"A","html":"transitive"},{"key":"B","html":"intransitive"},{"key":"C","html":"linking"},{"key":"D","html":"auxiliary"}],"answer":"B","why":"<p>No object.</p>"},{"id":"u24-x3","n":"","src":"Extra practice MCQs","prompt":"&quot;To see is to believe.&quot; The underlined verbs are:","options":[{"key":"A","html":"finite"},{"key":"B","html":"gerunds"},{"key":"C","html":"infinitives"},{"key":"D","html":"participles"}],"answer":"C","why":"<p>to + base verb.</p>"},{"id":"u24-x4","n":"","src":"Extra practice MCQs","prompt":"Which word has a negative connotation?","options":[{"key":"A","html":"slim"},{"key":"B","html":"slender"},{"key":"C","html":"skinny"},{"key":"D","html":"thin"}],"answer":"C","why":"<p>Skinny suggests unattractively thin.</p>"},{"id":"u24-x5","n":"","src":"Extra practice MCQs","prompt":"A passage that first describes the water crisis and then lists what governments should do follows the ______ pattern.","options":[{"key":"A","html":"chronological"},{"key":"B","html":"problem-solution"},{"key":"C","html":"spatial"},{"key":"D","html":"comparison"}],"answer":"B","why":"<p>Problem, then solution.</p>"},{"id":"u24-x6","n":"","src":"Extra practice MCQs","prompt":"<em>Exacerbate</em> means:","options":[{"key":"A","html":"improve"},{"key":"B","html":"worsen"},{"key":"C","html":"measure"},{"key":"D","html":"reduce"}],"answer":"B","why":"<p>To make worse.</p>"},{"id":"u24-x7","n":"","src":"Extra practice MCQs","prompt":"SDG 6 is about:","options":[{"key":"A","html":"quality education"},{"key":"B","html":"clean water and sanitation"},{"key":"C","html":"zero hunger"},{"key":"D","html":"climate action"}],"answer":"B","why":"<p>Goal 6.</p>"},{"id":"u24-x8","n":"","src":"Extra practice MCQs","prompt":"A précis should normally be about ______ of the original.","options":[{"key":"A","html":"the same length"},{"key":"B","html":"one third"},{"key":"C","html":"twice"},{"key":"D","html":"one tenth"}],"answer":"B","why":"<p>About one third (one fourth to one half).</p>"}]}]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/2l1l49rdnqv54.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#111113"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Quiz: Clean Water and Sanitation (SDG 6) (Class 11 English unit 24) | FBISE Fold"}],["$","meta","1",{"name":"description","content":"Multiple choice practice for FBISE class 11 English unit 24, with the reason for every answer."}],["$","meta","2",{"name":"application-name","content":"FBISE Fold"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, follow"}],["$","link","5",{"rel":"canonical","href":"https://fbisefold.vercel.app/english-11/unit-24-clean-water-and-sanitation-sdg-6/practice"}],["$","meta","6",{"name":"format-detection","content":"telephone=no"}],["$","meta","7",{"name":"google-site-verification","content":"4SDF83X7jDAqWRvGJxbNqp9GIgkmGIQJydTd-JAj2lk"}],["$","meta","8",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","9",{"name":"apple-mobile-web-app-title","content":"FBISE Fold"}],["$","meta","10",{"name":"apple-mobile-web-app-status-bar-style","content":"black"}],"$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b"]}]}]}],null]}],"isPartial":"$@1c","staleTime":"$8","varyParams":null},{"rsc":"$L1d","isPartial":"$@1e","staleTime":"$8","varyParams":"$1f"},{"rsc":"$L20","isPartial":"$@21","staleTime":"$8","varyParams":"$1f"},{"rsc":"$L22","isPartial":"$@23","staleTime":"$8","varyParams":"$1f"}],"isUpgradeableISRFallback":false,"a":"$@24","rootVaryParams":null,"needsRuntimeRequest":"$@25"}
+26:I[27201,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"IconMark"]
+27:I[39756,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+28:I[37457,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+6:null
+b:["$","meta","11",{"property":"og:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+c:["$","meta","12",{"property":"og:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+d:["$","meta","13",{"property":"og:site_name","content":"FBISE Fold"}]
+e:["$","meta","14",{"property":"og:locale","content":"en_PK"}]
+f:["$","meta","15",{"property":"og:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+10:["$","meta","16",{"property":"og:image:width","content":"1200"}]
+11:["$","meta","17",{"property":"og:image:height","content":"630"}]
+12:["$","meta","18",{"property":"og:image:alt","content":"The FBISE Fold logo and name on a dark background"}]
+13:["$","meta","19",{"property":"og:type","content":"website"}]
+14:["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}]
+15:["$","meta","21",{"name":"twitter:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+16:["$","meta","22",{"name":"twitter:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+17:["$","meta","23",{"name":"twitter:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+18:["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.0pm81e1yi2l8y.ico","sizes":"64x64","type":"image/x-icon"}]
+19:["$","link","25",{"rel":"icon","href":"/icon.svg?icon.1loe72w0qzp9x.svg","sizes":"any","type":"image/svg+xml"}]
+1a:["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.26ivozil-8uxh.png","sizes":"180x180","type":"image/png"}]
+1b:["$","$L26","27",{}]
+1d:["$","$1","c",{"children":[null,["$","$L27",null,{"parallelRouterKey":"children","template":["$","$L28",null,{}]}]]}]
+20:["$","$1","c",{"children":[null,["$","$L27",null,{"parallelRouterKey":"children","template":["$","$L28",null,{}]}]]}]
+22:["$","$1","c",{"children":[null,["$","$L27",null,{"parallelRouterKey":"children","template":["$","$L28",null,{}]}]]}]
+25:true
+8:300
+8:C
+24:0
+1c:"$undefined"
+1e:"$undefined"
+21:"$undefined"
+23:"$undefined"
+7:"$undefined"

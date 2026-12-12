@@ -1,0 +1,42 @@
+1:"$Sreact.fragment"
+2:"$Sreact.view_transition"
+3:I[74297,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js","/_next/static/chunks/2--2udcvkz9ct.js","/_next/static/chunks/44im0w-osk6yo.js"],"default"]
+4:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"ViewportBoundary"]
+a:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"MetadataBoundary"]
+:HL["/_next/static/chunks/2scz57skaz6cc.css","style"]
+8:X
+1c:X
+1c:C
+0:{"buildId":"SIY1KvHMPi5oMuaUPm3ae","data":[{"rsc":["$","$1","c",{"children":[["$","$2",null,{"enter":"page","exit":"page","default":"none","children":["$","div",null,{"className":"page-root","children":["$","$L3",null,{"m":{"s":"maths-11","name":"Mathematics","full":"Class 11 Mathematics","grade":11,"bilingual":false,"rtl":false,"bp":{"name":"Mathematics","total":64,"straight":40,"scenarios":6,"marks":0.75,"minutes":100,"straightByUnit":{"1":3,"2":3,"3":6,"4":4,"5":3,"6":6,"7":4,"8":6,"9":5},"scenarioUnits":[1,2,4,3,9,6],"note":"Board weightage (model paper): Complex Numbers 7, Matrices 7, Sequences 8, Induction and Binomial 4, Division of Polynomials 3, Vectors 10, Fundamental Laws of Trigonometry 6, Trigonometric Functions 9, Permutation and Combination 10."},"units":[{"n":1,"title":"Complex numbers","titleHtml":"Complex numbers","slug":"unit-1-complex-numbers","total":84,"by":{"m":66,"e":10,"p":8},"scen":4,"scenQ":16,"lv":[12,22,16]},{"n":2,"title":"Matrices and determinants","titleHtml":"Matrices and determinants","slug":"unit-2-matrices-and-determinants","total":83,"by":{"m":66,"e":10,"p":7},"scen":4,"scenQ":16,"lv":[11,25,14]},{"n":3,"title":"Vectors in space","titleHtml":"Vectors in space","slug":"unit-3-vectors-in-space","total":87,"by":{"m":66,"e":10,"p":11},"scen":4,"scenQ":16,"lv":[13,22,15]},{"n":4,"title":"Sequences and series","titleHtml":"Sequences and series","slug":"unit-4-sequences-and-series","total":94,"by":{"m":66,"e":17,"p":11},"scen":4,"scenQ":16,"lv":[12,23,15]},{"n":5,"title":"Division of polynomials","titleHtml":"Division of polynomials","slug":"unit-5-division-of-polynomials","total":67,"by":{"m":53,"e":8,"p":6},"scen":2,"scenQ":8,"lv":[10,20,15]},{"n":6,"title":"Permutation and combination","titleHtml":"Permutation and combination","slug":"unit-6-permutation-and-combination","total":83,"by":{"m":66,"e":10,"p":7},"scen":4,"scenQ":16,"lv":[12,19,19]},{"n":7,"title":"Mathematical induction and binomial theorem","titleHtml":"Mathematical induction and binomial theorem","slug":"unit-7-mathematical-induction-and-binomial-theorem","total":69,"by":{"m":53,"e":10,"p":6},"scen":2,"scenQ":8,"lv":[10,21,14]},{"n":8,"title":"Fundamental laws of trigonometry","titleHtml":"Fundamental laws of trigonometry","slug":"unit-8-fundamental-laws-of-trigonometry","total":74,"by":{"m":53,"e":12,"p":9},"scen":2,"scenQ":8,"lv":[10,20,15]},{"n":9,"title":"Trigonometric functions","titleHtml":"Trigonometric functions","slug":"unit-9-trigonometric-functions","total":95,"by":{"m":66,"e":18,"p":11},"scen":4,"scenQ":16,"lv":[12,24,14]}],"total":736,"by":{"m":555,"e":105,"p":76}}}]}]}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2scz57skaz6cc.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2--2udcvkz9ct.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/44im0w-osk6yo.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#111113"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Mathematics MCQ test | FBISE Fold"}],["$","meta","1",{"name":"description","content":"FBISE notes for class 10 (SSC-II), class 11 (HSSC-I) and class 12 (HSSC-II), with solved exercise and past paper questions for each unit."}],["$","meta","2",{"name":"application-name","content":"FBISE Fold"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, follow"}],["$","link","5",{"rel":"canonical","href":"https://fbisefold.vercel.app/maths-11/mcqs"}],["$","meta","6",{"name":"format-detection","content":"telephone=no"}],["$","meta","7",{"name":"google-site-verification","content":"4SDF83X7jDAqWRvGJxbNqp9GIgkmGIQJydTd-JAj2lk"}],["$","meta","8",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","9",{"name":"apple-mobile-web-app-title","content":"FBISE Fold"}],["$","meta","10",{"name":"apple-mobile-web-app-status-bar-style","content":"black"}],["$","meta","11",{"property":"og:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}],["$","meta","12",{"property":"og:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}],["$","meta","13",{"property":"og:site_name","content":"FBISE Fold"}],"$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18"]}]}]}],null]}],"isPartial":"$@19","staleTime":"$8","varyParams":null},{"rsc":"$L1a","isPartial":"$@1b","staleTime":"$8","varyParams":"$1c"},{"rsc":"$L1d","isPartial":"$@1e","staleTime":"$8","varyParams":"$1c"},{"rsc":"$L1f","isPartial":"$@20","staleTime":"$8","varyParams":"$1c"}],"isUpgradeableISRFallback":false,"a":"$@21","rootVaryParams":null,"needsRuntimeRequest":"$@22"}
+23:I[27201,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"IconMark"]
+24:I[39756,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+25:I[37457,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+6:null
+b:["$","meta","14",{"property":"og:locale","content":"en_PK"}]
+c:["$","meta","15",{"property":"og:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+d:["$","meta","16",{"property":"og:image:width","content":"1200"}]
+e:["$","meta","17",{"property":"og:image:height","content":"630"}]
+f:["$","meta","18",{"property":"og:image:alt","content":"The FBISE Fold logo and name on a dark background"}]
+10:["$","meta","19",{"property":"og:type","content":"website"}]
+11:["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}]
+12:["$","meta","21",{"name":"twitter:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+13:["$","meta","22",{"name":"twitter:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+14:["$","meta","23",{"name":"twitter:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+15:["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.0pm81e1yi2l8y.ico","sizes":"64x64","type":"image/x-icon"}]
+16:["$","link","25",{"rel":"icon","href":"/icon.svg?icon.1loe72w0qzp9x.svg","sizes":"any","type":"image/svg+xml"}]
+17:["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.26ivozil-8uxh.png","sizes":"180x180","type":"image/png"}]
+18:["$","$L23","27",{}]
+1a:["$","$1","c",{"children":[null,["$","$L24",null,{"parallelRouterKey":"children","template":["$","$L25",null,{}]}]]}]
+1d:["$","$1","c",{"children":[null,["$","$L24",null,{"parallelRouterKey":"children","template":["$","$L25",null,{}]}]]}]
+1f:["$","$1","c",{"children":[null,["$","$L24",null,{"parallelRouterKey":"children","template":["$","$L25",null,{}]}]]}]
+22:true
+8:300
+8:C
+21:0
+19:"$undefined"
+1b:"$undefined"
+1e:"$undefined"
+20:"$undefined"
+7:"$undefined"

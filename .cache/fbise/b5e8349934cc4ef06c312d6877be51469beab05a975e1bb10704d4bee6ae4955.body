@@ -1,0 +1,48 @@
+1:"$Sreact.fragment"
+2:"$Sreact.view_transition"
+3:I[57144,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js","/_next/static/chunks/2l1l49rdnqv54.js"],"default"]
+4:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"ViewportBoundary"]
+a:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"MetadataBoundary"]
+8:X
+23:X
+23:C
+0:{"buildId":"SIY1KvHMPi5oMuaUPm3ae","data":[{"rsc":["$","$1","c",{"children":[["$","$2",null,{"enter":"page","exit":"page","default":"none","children":["$","div",null,{"className":"page-root","children":["$","$L3",null,{"k":"english-12-41","n":41,"subjectId":"english-12","subjectName":"Class 12 English","unitTitle":"Rubaiyat of Omar Khayyam (Edward FitzGerald)","unitHref":"/english-12/unit-41-rubaiyat-of-omar-khayyam-edward-fitzgerald","cardsHref":"/english-12/unit-41-rubaiyat-of-omar-khayyam-edward-fitzgerald/cards","items":[{"id":"r41-x1","n":"","src":"Extra practice MCQs","prompt":"The Rubaiyat was translated into English by:","options":[{"key":"A","html":"Omar Khayyam"},{"key":"B","html":"Edward FitzGerald"},{"key":"C","html":"Wordsworth"},{"key":"D","html":"Tennyson"}],"answer":"B","why":"<p>Khayyam wrote in Persian; FitzGerald translated.</p>"},{"id":"r41-x2","n":"","src":"Extra practice MCQs","prompt":"&quot;Rubai&quot; means:","options":[{"key":"A","html":"couplet"},{"key":"B","html":"quatrain"},{"key":"C","html":"sonnet"},{"key":"D","html":"ode"}],"answer":"B","why":"<p>A four-line stanza.</p>"},{"id":"r41-x3","n":"","src":"Extra practice MCQs","prompt":"The rhyme scheme of most quatrains is:","options":[{"key":"A","html":"ABAB"},{"key":"B","html":"AABB"},{"key":"C","html":"AABA"},{"key":"D","html":"ABBA"}],"answer":"C","why":"<p>Rubaiyat stanza.</p>"},{"id":"r41-x4","n":"","src":"Extra practice MCQs","prompt":"&quot;The Hunter of the East&quot; refers to:","options":[{"key":"A","html":"the moon"},{"key":"B","html":"a Sultan"},{"key":"C","html":"the sun"},{"key":"D","html":"the morning star"}],"answer":"C","why":"<p>The rising sun.</p>"},{"id":"r41-x5","n":"","src":"Extra practice MCQs","prompt":"&quot;Like Snow upon the Desert&#39;s dusty Face&quot; is a:","options":[{"key":"A","html":"metaphor"},{"key":"B","html":"simile"},{"key":"C","html":"paradox"},{"key":"D","html":"pun"}],"answer":"B","why":"<p>Uses like.</p>"},{"id":"r41-x6","n":"","src":"Extra practice MCQs","prompt":"The Moving Finger stands for:","options":[{"key":"A","html":"a teacher"},{"key":"B","html":"fate"},{"key":"C","html":"a writer"},{"key":"D","html":"the sun"}],"answer":"B","why":"<p>Fate or time.</p>"},{"id":"r41-x7","n":"","src":"Extra practice MCQs","prompt":"<em>Whither</em> means:","options":[{"key":"A","html":"from where"},{"key":"B","html":"to where"},{"key":"C","html":"why"},{"key":"D","html":"whether"}],"answer":"B","why":"<p>Whence = from where; whither = to where.</p>"},{"id":"r41-x8","n":"","src":"Extra practice MCQs","prompt":"<em>Anon</em> means:","options":[{"key":"A","html":"anonymous"},{"key":"B","html":"soon"},{"key":"C","html":"never"},{"key":"D","html":"alone"}],"answer":"B","why":"<p>Archaic for soon.</p>"},{"id":"r41-x9","n":"","src":"Extra practice MCQs","prompt":"She ______ speak four languages.","options":[{"key":"A","html":"can"},{"key":"B","html":"cans"},{"key":"C","html":"can to"},{"key":"D","html":"could to"}],"answer":"A","why":"<p>Modal + base verb.</p>"},{"id":"r41-x10","n":"","src":"Extra practice MCQs","prompt":"&quot;It&#39;s no use crying over spilt milk&quot; matches which quatrain?","options":[{"key":"A","html":"Awake"},{"key":"B","html":"Worldly Hope"},{"key":"C","html":"Moving Finger"},{"key":"D","html":"Door and Veil"}],"answer":"C","why":"<p>Tears cannot wash out a word.</p>"}]}]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/2l1l49rdnqv54.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#111113"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Quiz: Rubaiyat of Omar Khayyam (Edward FitzGerald) (Class 12 English unit 41) | FBISE Fold"}],["$","meta","1",{"name":"description","content":"Multiple choice practice for FBISE class 12 English unit 41, with the reason for every answer."}],["$","meta","2",{"name":"application-name","content":"FBISE Fold"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, follow"}],["$","link","5",{"rel":"canonical","href":"https://fbisefold.vercel.app/english-12/unit-41-rubaiyat-of-omar-khayyam-edward-fitzgerald/practice"}],["$","meta","6",{"name":"format-detection","content":"telephone=no"}],"$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f"]}]}]}],null]}],"isPartial":"$@20","staleTime":"$8","varyParams":null},{"rsc":"$L21","isPartial":"$@22","staleTime":"$8","varyParams":"$23"},{"rsc":"$L24","isPartial":"$@25","staleTime":"$8","varyParams":"$23"},{"rsc":"$L26","isPartial":"$@27","staleTime":"$8","varyParams":"$23"}],"isUpgradeableISRFallback":false,"a":"$@28","rootVaryParams":null,"needsRuntimeRequest":"$@29"}
+2a:I[27201,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"IconMark"]
+2b:I[39756,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+2c:I[37457,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+6:null
+b:["$","meta","7",{"name":"google-site-verification","content":"4SDF83X7jDAqWRvGJxbNqp9GIgkmGIQJydTd-JAj2lk"}]
+c:["$","meta","8",{"name":"mobile-web-app-capable","content":"yes"}]
+d:["$","meta","9",{"name":"apple-mobile-web-app-title","content":"FBISE Fold"}]
+e:["$","meta","10",{"name":"apple-mobile-web-app-status-bar-style","content":"black"}]
+f:["$","meta","11",{"property":"og:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+10:["$","meta","12",{"property":"og:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+11:["$","meta","13",{"property":"og:site_name","content":"FBISE Fold"}]
+12:["$","meta","14",{"property":"og:locale","content":"en_PK"}]
+13:["$","meta","15",{"property":"og:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+14:["$","meta","16",{"property":"og:image:width","content":"1200"}]
+15:["$","meta","17",{"property":"og:image:height","content":"630"}]
+16:["$","meta","18",{"property":"og:image:alt","content":"The FBISE Fold logo and name on a dark background"}]
+17:["$","meta","19",{"property":"og:type","content":"website"}]
+18:["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}]
+19:["$","meta","21",{"name":"twitter:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+1a:["$","meta","22",{"name":"twitter:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+1b:["$","meta","23",{"name":"twitter:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+1c:["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.0pm81e1yi2l8y.ico","sizes":"64x64","type":"image/x-icon"}]
+1d:["$","link","25",{"rel":"icon","href":"/icon.svg?icon.1loe72w0qzp9x.svg","sizes":"any","type":"image/svg+xml"}]
+1e:["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.26ivozil-8uxh.png","sizes":"180x180","type":"image/png"}]
+1f:["$","$L2a","27",{}]
+21:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+24:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+26:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+29:true
+8:300
+8:C
+28:0
+20:"$undefined"
+22:"$undefined"
+25:"$undefined"
+27:"$undefined"
+7:"$undefined"

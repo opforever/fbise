@@ -1,0 +1,42 @@
+1:"$Sreact.fragment"
+2:"$Sreact.view_transition"
+3:I[57144,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js","/_next/static/chunks/2l1l49rdnqv54.js"],"default"]
+4:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"ViewportBoundary"]
+a:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"MetadataBoundary"]
+8:X
+1d:X
+1d:C
+0:{"buildId":"SIY1KvHMPi5oMuaUPm3ae","data":[{"rsc":["$","$1","c",{"children":[["$","$2",null,{"enter":"page","exit":"page","default":"none","children":["$","div",null,{"className":"page-root","children":["$","$L3",null,{"k":"urdu-12-18","n":18,"subjectId":"urdu-12","subjectName":"Class 12 Urdu","unitTitle":"Coffee","unitHref":"/urdu-12/unit-18-coffee","cardsHref":"/urdu-12/unit-18-coffee/cards","items":[{"id":"bk-1","n":"1","src":"کتاب کی مشق کے سوالات","prompt":"&quot;یہ کہاں کی منطق ہے کہ جو چیز ـــــ کو پسند ہو وہ حلق میں انڈیل لی جائے۔&quot;","options":[{"key":"A","html":"آنکھ"},{"key":"B","html":"ناک"},{"key":"C","html":"دل"},{"key":"D","html":"دماغ"}],"answer":"B","why":"<p>بحث خوشبو کی تھی، اس لیے مصنف کہتے ہیں کہ جو چیز ناک کو پسند ہو اسے حلق میں انڈیلنا منطق نہیں۔</p>"},{"id":"bk-2","n":"2","src":"کتاب کی مشق کے سوالات","prompt":"یو پی کے شرفا رغبت سے کھاتے ہیں:","options":[{"key":"A","html":"روٹی اور سالن"},{"key":"B","html":"رائتہ اور کھیر"},{"key":"C","html":"چاول اور رائتہ"},{"key":"D","html":"کھیر اور رس ملائی"}],"answer":"B","why":"<p>دوست کے مطابق سوندھا پن &quot;لگی ہوئی کھیر اور دھنگارے ہوئے رائتے&quot; میں ہوتا ہے جنھیں یو پی کے شرفا رغبت سے کھاتے ہیں۔</p>"},{"id":"bk-3","n":"3","src":"کتاب کی مشق کے سوالات","prompt":"مصنف کے نزدیک کافی کے خوش ذائقہ ہونے کا تجربہ، پلا کر کیا جائے:","options":[{"key":"A","html":"کسی بچے کو"},{"key":"B","html":"کسی بڑے کو"},{"key":"C","html":"کسی جوان کو"},{"key":"D","html":"کسی بوڑھے کو"}],"answer":"A","why":"<p>مصنف کہتے ہیں: &quot;کسی بچے کو پلا کر اس کی صورت دیکھ لیجیے&quot;، کیوں کہ پینے کی چیزوں میں بچے برے بھلے کی بہتر تمیز رکھتے ہیں۔</p>"},{"id":"bk-4","n":"4","src":"کتاب کی مشق کے سوالات","prompt":"سمجھ دار آدمی نہایت اعتماد سے ہنس کر ٹال دیتا ہے:","options":[{"key":"A","html":"سچے الزام کو"},{"key":"B","html":"جھوٹے الزام کو"},{"key":"C","html":"بڑے الزام کو"},{"key":"D","html":"چھوٹے الزام کو"}],"answer":"B","why":"<p>سبق: &quot;جھوٹے الزام کو سمجھ دار آدمی نہایت اعتماد سے ہنس کر ٹال دیتا ہے مگر سچے الزام سے تن بدن میں آگ لگ جاتی ہے۔&quot;</p>"},{"id":"bk-5","n":"5","src":"کتاب کی مشق کے سوالات","prompt":"آپ بامحاورہ اردو میں بیک وقت کھا اور پی سکتے ہیں:","options":[{"key":"A","html":"ستو اور فالودہ کو"},{"key":"B","html":"چاول اور چائے کو"},{"key":"C","html":"کافی اور شربت کو"},{"key":"D","html":"قلفی اور دودھ کو"}],"answer":"A","why":"<p>مصنف کے مطابق ستو اور فالودہ ٹھوس غذا اور ٹھنڈے شربت کے درمیان سمجھوتا ہیں جنھیں بیک وقت کھایا اور پیا جا سکتا ہے۔</p>"}]}]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/2l1l49rdnqv54.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#111113"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Quiz: Coffee (Class 12 Urdu unit 18) | FBISE Fold"}],["$","meta","1",{"name":"description","content":"Multiple choice practice for FBISE class 12 Urdu unit 18, with the reason for every answer."}],["$","meta","2",{"name":"application-name","content":"FBISE Fold"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, follow"}],["$","link","5",{"rel":"canonical","href":"https://fbisefold.vercel.app/urdu-12/unit-18-coffee/practice"}],["$","meta","6",{"name":"format-detection","content":"telephone=no"}],["$","meta","7",{"name":"google-site-verification","content":"4SDF83X7jDAqWRvGJxbNqp9GIgkmGIQJydTd-JAj2lk"}],["$","meta","8",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","9",{"name":"apple-mobile-web-app-title","content":"FBISE Fold"}],["$","meta","10",{"name":"apple-mobile-web-app-status-bar-style","content":"black"}],["$","meta","11",{"property":"og:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}],["$","meta","12",{"property":"og:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}],"$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19"]}]}]}],null]}],"isPartial":"$@1a","staleTime":"$8","varyParams":null},{"rsc":"$L1b","isPartial":"$@1c","staleTime":"$8","varyParams":"$1d"},{"rsc":"$L1e","isPartial":"$@1f","staleTime":"$8","varyParams":"$1d"},{"rsc":"$L20","isPartial":"$@21","staleTime":"$8","varyParams":"$1d"}],"isUpgradeableISRFallback":false,"a":"$@22","rootVaryParams":null,"needsRuntimeRequest":"$@23"}
+24:I[27201,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"IconMark"]
+25:I[39756,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+26:I[37457,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+6:null
+b:["$","meta","13",{"property":"og:site_name","content":"FBISE Fold"}]
+c:["$","meta","14",{"property":"og:locale","content":"en_PK"}]
+d:["$","meta","15",{"property":"og:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+e:["$","meta","16",{"property":"og:image:width","content":"1200"}]
+f:["$","meta","17",{"property":"og:image:height","content":"630"}]
+10:["$","meta","18",{"property":"og:image:alt","content":"The FBISE Fold logo and name on a dark background"}]
+11:["$","meta","19",{"property":"og:type","content":"website"}]
+12:["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}]
+13:["$","meta","21",{"name":"twitter:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+14:["$","meta","22",{"name":"twitter:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+15:["$","meta","23",{"name":"twitter:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+16:["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.0pm81e1yi2l8y.ico","sizes":"64x64","type":"image/x-icon"}]
+17:["$","link","25",{"rel":"icon","href":"/icon.svg?icon.1loe72w0qzp9x.svg","sizes":"any","type":"image/svg+xml"}]
+18:["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.26ivozil-8uxh.png","sizes":"180x180","type":"image/png"}]
+19:["$","$L24","27",{}]
+1b:["$","$1","c",{"children":[null,["$","$L25",null,{"parallelRouterKey":"children","template":["$","$L26",null,{}]}]]}]
+1e:["$","$1","c",{"children":[null,["$","$L25",null,{"parallelRouterKey":"children","template":["$","$L26",null,{}]}]]}]
+20:["$","$1","c",{"children":[null,["$","$L25",null,{"parallelRouterKey":"children","template":["$","$L26",null,{}]}]]}]
+23:true
+8:300
+8:C
+22:0
+1a:"$undefined"
+1c:"$undefined"
+1f:"$undefined"
+21:"$undefined"
+7:"$undefined"

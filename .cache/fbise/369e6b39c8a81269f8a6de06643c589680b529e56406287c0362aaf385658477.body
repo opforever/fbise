@@ -1,0 +1,51 @@
+1:"$Sreact.fragment"
+2:"$Sreact.view_transition"
+3:I[57144,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js","/_next/static/chunks/2l1l49rdnqv54.js"],"default"]
+4:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"ViewportBoundary"]
+a:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"MetadataBoundary"]
+8:X
+26:X
+26:C
+0:{"buildId":"SIY1KvHMPi5oMuaUPm3ae","data":[{"rsc":["$","$1","c",{"children":[["$","$2",null,{"enter":"page","exit":"page","default":"none","children":["$","div",null,{"className":"page-root","children":["$","$L3",null,{"k":"english-12-21","n":21,"subjectId":"english-12","subjectName":"Class 12 English","unitTitle":"Lingkuan Gorge (Tu Peng-cheng)","unitHref":"/english-12/unit-21-lingkuan-gorge-tu-peng-cheng","cardsHref":"/english-12/unit-21-lingkuan-gorge-tu-peng-cheng/cards","items":[{"id":"p21-m1","n":"","src":"Textbook questions answered","prompt":"Construction in the gorge was going on:","options":[{"key":"A","html":"feverishly"},{"key":"B","html":"childishly"},{"key":"C","html":"slowly"},{"key":"D","html":"patiently"}],"answer":"A","why":"<p>Text: &quot;going on feverishly&quot;.</p>"},{"id":"p21-m2","n":"","src":"Textbook questions answered","prompt":"I noticed a path leading to a ______ in the cliffside.","options":[{"key":"A","html":"city"},{"key":"B","html":"home"},{"key":"C","html":"cave"},{"key":"D","html":"village"}],"answer":"C","why":"<p>A cave.</p>"},{"id":"p21-m3","n":"","src":"Textbook questions answered","prompt":"&quot;As soon as we get our ______ line connected up with heaven, I&#39;ll ask for you.&quot;","options":[{"key":"A","html":"straight"},{"key":"B","html":"telephone"},{"key":"C","html":"clear"},{"key":"D","html":"weak"}],"answer":"B","why":"<p>A joke about phoning heaven.</p>"},{"id":"p21-m4","n":"","src":"Textbook questions answered","prompt":"The reader&#39;s curiosity remains aroused till the end because of:","options":[{"key":"A","html":"effective substance"},{"key":"B","html":"interesting dialogues"},{"key":"C","html":"the strong character of the little boy"},{"key":"D","html":"a good beginning"}],"answer":"C","why":"<p>The boy carries the story (any well-argued option earns credit; C is best).</p>"},{"id":"p21-x1","n":"","src":"Extra practice MCQs","prompt":"Lingkuan Gorge is written by:","options":[{"key":"A","html":"Lu Hsun"},{"key":"B","html":"Tu Peng-cheng"},{"key":"C","html":"Mao Dun"},{"key":"D","html":"Lin Yutang"}],"answer":"B","why":"<p>Tu Peng-cheng.</p>"},{"id":"p21-x2","n":"","src":"Extra practice MCQs","prompt":"The story is narrated in the:","options":[{"key":"A","html":"first person"},{"key":"B","html":"second person"},{"key":"C","html":"third person"},{"key":"D","html":"omniscient voice"}],"answer":"A","why":"<p>&quot;I&quot;.</p>"},{"id":"p21-x3","n":"","src":"Extra practice MCQs","prompt":"Cheng-yu&#39;s father worked as a:","options":[{"key":"A","html":"traffic controller"},{"key":"B","html":"driller on the cliffs"},{"key":"C","html":"telephone operator"},{"key":"D","html":"cook"}],"answer":"B","why":"<p>He opens up mountains.</p>"},{"id":"p21-x4","n":"","src":"Extra practice MCQs","prompt":"<em>Obliterated</em> means:","options":[{"key":"A","html":"revealed"},{"key":"B","html":"wiped out"},{"key":"C","html":"decorated"},{"key":"D","html":"darkened"}],"answer":"B","why":"<p>Erased.</p>"},{"id":"p21-x5","n":"","src":"Extra practice MCQs","prompt":"He enjoys ______ in the rain.","options":[{"key":"A","html":"to walk"},{"key":"B","html":"walking"},{"key":"C","html":"walk"},{"key":"D","html":"walked"}],"answer":"B","why":"<p>enjoy + gerund.</p>"},{"id":"p21-x6","n":"","src":"Extra practice MCQs","prompt":"By next June we ______ here for ten years.","options":[{"key":"A","html":"will work"},{"key":"B","html":"will be working"},{"key":"C","html":"will have been working"},{"key":"D","html":"have worked"}],"answer":"C","why":"<p>Duration up to a future point.</p>"}]}]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/2l1l49rdnqv54.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#111113"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Quiz: Lingkuan Gorge (Tu Peng-cheng) (Class 12 English unit 21) | FBISE Fold"}],["$","meta","1",{"name":"description","content":"Multiple choice practice for FBISE class 12 English unit 21, with the reason for every answer."}],["$","meta","2",{"name":"application-name","content":"FBISE Fold"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],"$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22"]}]}]}],null]}],"isPartial":"$@23","staleTime":"$8","varyParams":null},{"rsc":"$L24","isPartial":"$@25","staleTime":"$8","varyParams":"$26"},{"rsc":"$L27","isPartial":"$@28","staleTime":"$8","varyParams":"$26"},{"rsc":"$L29","isPartial":"$@2a","staleTime":"$8","varyParams":"$26"}],"isUpgradeableISRFallback":false,"a":"$@2b","rootVaryParams":null,"needsRuntimeRequest":"$@2c"}
+2d:I[27201,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"IconMark"]
+2e:I[39756,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+2f:I[37457,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+6:null
+b:["$","meta","4",{"name":"robots","content":"noindex, follow"}]
+c:["$","link","5",{"rel":"canonical","href":"https://fbisefold.vercel.app/english-12/unit-21-lingkuan-gorge-tu-peng-cheng/practice"}]
+d:["$","meta","6",{"name":"format-detection","content":"telephone=no"}]
+e:["$","meta","7",{"name":"google-site-verification","content":"4SDF83X7jDAqWRvGJxbNqp9GIgkmGIQJydTd-JAj2lk"}]
+f:["$","meta","8",{"name":"mobile-web-app-capable","content":"yes"}]
+10:["$","meta","9",{"name":"apple-mobile-web-app-title","content":"FBISE Fold"}]
+11:["$","meta","10",{"name":"apple-mobile-web-app-status-bar-style","content":"black"}]
+12:["$","meta","11",{"property":"og:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+13:["$","meta","12",{"property":"og:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+14:["$","meta","13",{"property":"og:site_name","content":"FBISE Fold"}]
+15:["$","meta","14",{"property":"og:locale","content":"en_PK"}]
+16:["$","meta","15",{"property":"og:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+17:["$","meta","16",{"property":"og:image:width","content":"1200"}]
+18:["$","meta","17",{"property":"og:image:height","content":"630"}]
+19:["$","meta","18",{"property":"og:image:alt","content":"The FBISE Fold logo and name on a dark background"}]
+1a:["$","meta","19",{"property":"og:type","content":"website"}]
+1b:["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}]
+1c:["$","meta","21",{"name":"twitter:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+1d:["$","meta","22",{"name":"twitter:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+1e:["$","meta","23",{"name":"twitter:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+1f:["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.0pm81e1yi2l8y.ico","sizes":"64x64","type":"image/x-icon"}]
+20:["$","link","25",{"rel":"icon","href":"/icon.svg?icon.1loe72w0qzp9x.svg","sizes":"any","type":"image/svg+xml"}]
+21:["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.26ivozil-8uxh.png","sizes":"180x180","type":"image/png"}]
+22:["$","$L2d","27",{}]
+24:["$","$1","c",{"children":[null,["$","$L2e",null,{"parallelRouterKey":"children","template":["$","$L2f",null,{}]}]]}]
+27:["$","$1","c",{"children":[null,["$","$L2e",null,{"parallelRouterKey":"children","template":["$","$L2f",null,{}]}]]}]
+29:["$","$1","c",{"children":[null,["$","$L2e",null,{"parallelRouterKey":"children","template":["$","$L2f",null,{}]}]]}]
+2c:true
+8:300
+8:C
+2b:0
+23:"$undefined"
+25:"$undefined"
+28:"$undefined"
+2a:"$undefined"
+7:"$undefined"

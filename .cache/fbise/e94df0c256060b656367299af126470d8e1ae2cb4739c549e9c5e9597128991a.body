@@ -1,0 +1,46 @@
+1:"$Sreact.fragment"
+2:"$Sreact.view_transition"
+3:I[57144,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js","/_next/static/chunks/2l1l49rdnqv54.js"],"default"]
+4:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"ViewportBoundary"]
+a:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"MetadataBoundary"]
+8:X
+21:X
+21:C
+0:{"buildId":"SIY1KvHMPi5oMuaUPm3ae","data":[{"rsc":["$","$1","c",{"children":[["$","$2",null,{"enter":"page","exit":"page","default":"none","children":["$","div",null,{"className":"page-root","children":["$","$L3",null,{"k":"english-12-22","n":22,"subjectId":"english-12","subjectName":"Class 12 English","unitTitle":"Population Explosion in Pakistan (Dawn)","unitHref":"/english-12/unit-22-population-explosion-in-pakistan-dawn","cardsHref":"/english-12/unit-22-population-explosion-in-pakistan-dawn/cards","items":[{"id":"p22-m1","n":"","src":"Textbook questions answered","prompt":"<em>Toxic</em> means:","options":[{"key":"A","html":"dangerous (poisonous)"},{"key":"B","html":"septic"},{"key":"C","html":"precise"},{"key":"D","html":"clean"}],"answer":"A","why":"<p>Poisonous, dangerous.</p>"},{"id":"p22-m2","n":"","src":"Textbook questions answered","prompt":"<em>Hamper</em> means:","options":[{"key":"A","html":"flatten"},{"key":"B","html":"hinder"},{"key":"C","html":"connect"},{"key":"D","html":"carry"}],"answer":"B","why":"<p>Hinder.</p>"},{"id":"p22-m3","n":"","src":"Textbook questions answered","prompt":"<em>Menace</em> means:","options":[{"key":"A","html":"hazard"},{"key":"B","html":"pollution"},{"key":"C","html":"mischief"},{"key":"D","html":"medicine"}],"answer":"A","why":"<p>A threat or hazard.</p>"},{"id":"p22-m4","n":"","src":"Textbook questions answered","prompt":"<em>Stagnant</em> means:","options":[{"key":"A","html":"filthy"},{"key":"B","html":"static"},{"key":"C","html":"difficult"},{"key":"D","html":"rising"}],"answer":"B","why":"<p>Not moving.</p>"},{"id":"p22-x1","n":"","src":"Extra practice MCQs","prompt":"The first World Population Day was marked on:","options":[{"key":"A","html":"11 July 1987"},{"key":"B","html":"11 July 2023"},{"key":"C","html":"1 January 1987"},{"key":"D","html":"5 June 1987"}],"answer":"A","why":"<p>When the world reached 5 billion.</p>"},{"id":"p22-x2","n":"","src":"Extra practice MCQs","prompt":"The main organisational pattern of the article is:","options":[{"key":"A","html":"spatial"},{"key":"B","html":"problem and solution"},{"key":"C","html":"chronological only"},{"key":"D","html":"classification"}],"answer":"B","why":"<p>Problem with solutions (and cause-effect).</p>"},{"id":"p22-x3","n":"","src":"Extra practice MCQs","prompt":"According to UNICEF, the number of out-of-school children in Pakistan is:","options":[{"key":"A","html":"2.28 million"},{"key":"B","html":"22.8 million"},{"key":"C","html":"13.7 million"},{"key":"D","html":"5.4 million"}],"answer":"B","why":"<p>22.8 million aged 5 to 16.</p>"},{"id":"p22-x4","n":"","src":"Extra practice MCQs","prompt":"Antonym of <em>liability</em>:","options":[{"key":"A","html":"burden"},{"key":"B","html":"asset"},{"key":"C","html":"debt"},{"key":"D","html":"duty"}],"answer":"B","why":"<p>Asset.</p>"},{"id":"p22-x5","n":"","src":"Extra practice MCQs","prompt":"&quot;Burn the midnight oil&quot; means:","options":[{"key":"A","html":"waste fuel"},{"key":"B","html":"work late at night"},{"key":"C","html":"start a fire"},{"key":"D","html":"sleep early"}],"answer":"B","why":"<p>Idiom.</p>"}]}]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/2l1l49rdnqv54.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#111113"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Quiz: Population Explosion in Pakistan (Dawn) (Class 12 English unit 22) | FBISE Fold"}],["$","meta","1",{"name":"description","content":"Multiple choice practice for FBISE class 12 English unit 22, with the reason for every answer."}],["$","meta","2",{"name":"application-name","content":"FBISE Fold"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, follow"}],["$","link","5",{"rel":"canonical","href":"https://fbisefold.vercel.app/english-12/unit-22-population-explosion-in-pakistan-dawn/practice"}],["$","meta","6",{"name":"format-detection","content":"telephone=no"}],["$","meta","7",{"name":"google-site-verification","content":"4SDF83X7jDAqWRvGJxbNqp9GIgkmGIQJydTd-JAj2lk"}],["$","meta","8",{"name":"mobile-web-app-capable","content":"yes"}],"$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d"]}]}]}],null]}],"isPartial":"$@1e","staleTime":"$8","varyParams":null},{"rsc":"$L1f","isPartial":"$@20","staleTime":"$8","varyParams":"$21"},{"rsc":"$L22","isPartial":"$@23","staleTime":"$8","varyParams":"$21"},{"rsc":"$L24","isPartial":"$@25","staleTime":"$8","varyParams":"$21"}],"isUpgradeableISRFallback":false,"a":"$@26","rootVaryParams":null,"needsRuntimeRequest":"$@27"}
+28:I[27201,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"IconMark"]
+29:I[39756,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+2a:I[37457,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+6:null
+b:["$","meta","9",{"name":"apple-mobile-web-app-title","content":"FBISE Fold"}]
+c:["$","meta","10",{"name":"apple-mobile-web-app-status-bar-style","content":"black"}]
+d:["$","meta","11",{"property":"og:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+e:["$","meta","12",{"property":"og:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+f:["$","meta","13",{"property":"og:site_name","content":"FBISE Fold"}]
+10:["$","meta","14",{"property":"og:locale","content":"en_PK"}]
+11:["$","meta","15",{"property":"og:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+12:["$","meta","16",{"property":"og:image:width","content":"1200"}]
+13:["$","meta","17",{"property":"og:image:height","content":"630"}]
+14:["$","meta","18",{"property":"og:image:alt","content":"The FBISE Fold logo and name on a dark background"}]
+15:["$","meta","19",{"property":"og:type","content":"website"}]
+16:["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}]
+17:["$","meta","21",{"name":"twitter:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+18:["$","meta","22",{"name":"twitter:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+19:["$","meta","23",{"name":"twitter:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+1a:["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.0pm81e1yi2l8y.ico","sizes":"64x64","type":"image/x-icon"}]
+1b:["$","link","25",{"rel":"icon","href":"/icon.svg?icon.1loe72w0qzp9x.svg","sizes":"any","type":"image/svg+xml"}]
+1c:["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.26ivozil-8uxh.png","sizes":"180x180","type":"image/png"}]
+1d:["$","$L28","27",{}]
+1f:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+22:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+24:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+27:true
+8:300
+8:C
+26:0
+1e:"$undefined"
+20:"$undefined"
+23:"$undefined"
+25:"$undefined"
+7:"$undefined"

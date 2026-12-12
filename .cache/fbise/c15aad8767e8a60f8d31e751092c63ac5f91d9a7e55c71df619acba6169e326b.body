@@ -1,0 +1,49 @@
+1:"$Sreact.fragment"
+2:"$Sreact.view_transition"
+3:I[57144,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js","/_next/static/chunks/2l1l49rdnqv54.js"],"default"]
+4:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"ViewportBoundary"]
+a:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"MetadataBoundary"]
+8:X
+24:X
+24:C
+0:{"buildId":"SIY1KvHMPi5oMuaUPm3ae","data":[{"rsc":["$","$1","c",{"children":[["$","$2",null,{"enter":"page","exit":"page","default":"none","children":["$","div",null,{"className":"page-root","children":["$","$L3",null,{"k":"english-12-30","n":30,"subjectId":"english-12","subjectName":"Class 12 English","unitTitle":"After Twenty Years (O. Henry)","unitHref":"/english-12/unit-30-after-twenty-years-o-henry","cardsHref":"/english-12/unit-30-after-twenty-years-o-henry/cards","items":[{"id":"p30-m2","n":"","src":"Textbook questions answered","prompt":"The man in the doorway struck a match and lit his cigar. Why (in effect)?","options":[{"key":"A","html":"to reveal a secret"},{"key":"B","html":"to show his diamond scarf pin"},{"key":"C","html":"to see the other person in that dim light"}],"answer":"C","why":"<p>The book&#39;s key; ironically it was the policeman who saw Bob&#39;s face.</p>"},{"id":"p30-m3","n":"","src":"Textbook questions answered","prompt":"&quot;Haven&#39;t you heard from your friend since you left?&quot; The policeman asks this because:","options":[{"key":"A","html":"he was trying to gain time"},{"key":"B","html":"he wanted to be sure he had found the man he was looking for"},{"key":"C","html":"he wanted to show his watch"}],"answer":"B","why":"<p>Jimmy was confirming Bob&#39;s identity.</p>"},{"id":"p30-m4","n":"","src":"Textbook questions answered","prompt":"Bob calls Jimmy a plodder. He means that Jimmy:","options":[{"key":"A","html":"is conceited"},{"key":"B","html":"is forgetful"},{"key":"C","html":"works slowly and steadily"}],"answer":"C","why":"<p>A slow, steady worker (the book misprints the names).</p>"},{"id":"p30-x1","n":"","src":"Extra practice MCQs","prompt":"O. Henry&#39;s real name was:","options":[{"key":"A","html":"William Sydney Porter"},{"key":"B","html":"Samuel Clemens"},{"key":"C","html":"Floyd Dell"},{"key":"D","html":"Henry James"}],"answer":"A","why":"<p>Pen name.</p>"},{"id":"p30-x2","n":"","src":"Extra practice MCQs","prompt":"The friends had promised to meet after:","options":[{"key":"A","html":"ten years"},{"key":"B","html":"twenty years"},{"key":"C","html":"twelve years"},{"key":"D","html":"five years"}],"answer":"B","why":"<p>Title.</p>"},{"id":"p30-x3","n":"","src":"Extra practice MCQs","prompt":"Bob realised the man was not Jimmy because of his:","options":[{"key":"A","html":"voice"},{"key":"B","html":"height"},{"key":"C","html":"nose"},{"key":"D","html":"scar"}],"answer":"C","why":"<p>Roman vs pug nose.</p>"},{"id":"p30-x4","n":"","src":"Extra practice MCQs","prompt":"Bob was wanted by the police in:","options":[{"key":"A","html":"New York"},{"key":"B","html":"Chicago"},{"key":"C","html":"the West"},{"key":"D","html":"Boston"}],"answer":"B","why":"<p>Chicago wired.</p>"},{"id":"p30-x5","n":"","src":"Extra practice MCQs","prompt":"No sooner had the bell rung ______ the students rushed out.","options":[{"key":"A","html":"when"},{"key":"B","html":"than"},{"key":"C","html":"then"},{"key":"D","html":"so"}],"answer":"B","why":"<p>no sooner ... than.</p>"},{"id":"p30-x6","n":"","src":"Extra practice MCQs","prompt":"Neither the teacher nor the students ______ present.","options":[{"key":"A","html":"was"},{"key":"B","html":"were"},{"key":"C","html":"is"},{"key":"D","html":"has been"}],"answer":"B","why":"<p>Nearer subject plural.</p>"}]}]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/2l1l49rdnqv54.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#111113"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Quiz: After Twenty Years (O. Henry) (Class 12 English unit 30) | FBISE Fold"}],["$","meta","1",{"name":"description","content":"Multiple choice practice for FBISE class 12 English unit 30, with the reason for every answer."}],["$","meta","2",{"name":"application-name","content":"FBISE Fold"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, follow"}],["$","link","5",{"rel":"canonical","href":"https://fbisefold.vercel.app/english-12/unit-30-after-twenty-years-o-henry/practice"}],"$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20"]}]}]}],null]}],"isPartial":"$@21","staleTime":"$8","varyParams":null},{"rsc":"$L22","isPartial":"$@23","staleTime":"$8","varyParams":"$24"},{"rsc":"$L25","isPartial":"$@26","staleTime":"$8","varyParams":"$24"},{"rsc":"$L27","isPartial":"$@28","staleTime":"$8","varyParams":"$24"}],"isUpgradeableISRFallback":false,"a":"$@29","rootVaryParams":null,"needsRuntimeRequest":"$@2a"}
+2b:I[27201,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"IconMark"]
+2c:I[39756,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+2d:I[37457,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+6:null
+b:["$","meta","6",{"name":"format-detection","content":"telephone=no"}]
+c:["$","meta","7",{"name":"google-site-verification","content":"4SDF83X7jDAqWRvGJxbNqp9GIgkmGIQJydTd-JAj2lk"}]
+d:["$","meta","8",{"name":"mobile-web-app-capable","content":"yes"}]
+e:["$","meta","9",{"name":"apple-mobile-web-app-title","content":"FBISE Fold"}]
+f:["$","meta","10",{"name":"apple-mobile-web-app-status-bar-style","content":"black"}]
+10:["$","meta","11",{"property":"og:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+11:["$","meta","12",{"property":"og:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+12:["$","meta","13",{"property":"og:site_name","content":"FBISE Fold"}]
+13:["$","meta","14",{"property":"og:locale","content":"en_PK"}]
+14:["$","meta","15",{"property":"og:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+15:["$","meta","16",{"property":"og:image:width","content":"1200"}]
+16:["$","meta","17",{"property":"og:image:height","content":"630"}]
+17:["$","meta","18",{"property":"og:image:alt","content":"The FBISE Fold logo and name on a dark background"}]
+18:["$","meta","19",{"property":"og:type","content":"website"}]
+19:["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}]
+1a:["$","meta","21",{"name":"twitter:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+1b:["$","meta","22",{"name":"twitter:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+1c:["$","meta","23",{"name":"twitter:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+1d:["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.0pm81e1yi2l8y.ico","sizes":"64x64","type":"image/x-icon"}]
+1e:["$","link","25",{"rel":"icon","href":"/icon.svg?icon.1loe72w0qzp9x.svg","sizes":"any","type":"image/svg+xml"}]
+1f:["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.26ivozil-8uxh.png","sizes":"180x180","type":"image/png"}]
+20:["$","$L2b","27",{}]
+22:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+25:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+27:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+2a:true
+8:300
+8:C
+29:0
+21:"$undefined"
+23:"$undefined"
+26:"$undefined"
+28:"$undefined"
+7:"$undefined"

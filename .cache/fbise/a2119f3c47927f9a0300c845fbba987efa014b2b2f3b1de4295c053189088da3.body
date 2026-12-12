@@ -1,0 +1,53 @@
+1:"$Sreact.fragment"
+2:"$Sreact.view_transition"
+3:I[67996,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js","/_next/static/chunks/350_0h51imsg2.js"],"default"]
+4:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"ViewportBoundary"]
+a:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"MetadataBoundary"]
+8:X
+28:X
+28:C
+0:{"buildId":"SIY1KvHMPi5oMuaUPm3ae","data":[{"rsc":["$","$1","c",{"children":[["$","$2",null,{"enter":"page","exit":"page","default":"none","children":["$","div",null,{"className":"page-root","children":["$","$L3",null,{"k":"tarjuma-12-12","n":12,"subjectId":"tarjuma-12","subjectName":"Class 12 Tarjama-tul-Quran","unitTitle":"Surah As-Saff","unitHref":"/tarjuma-12/unit-12-surah-as-saff","deck":[{"id":"t0:بُنْيَانٌ مَّرْصُوْصٌ","kind":"Key term","front":"بُنْيَانٌ مَّرْصُوْصٌ","back":"<span class=\"L L-en\" lang=\"en\">A structure joined firmly (a solid wall)</span><span class=\"L L-ur\" lang=\"ur\" dir=\"rtl\">سیسہ پلائی ہوئی دیوار</span>"},{"id":"t1:وَمَنْ أَظْلَمُ","kind":"Key term","front":"وَمَنْ أَظْلَمُ","back":"<span class=\"L L-en\" lang=\"en\">And who is more unjust</span><span class=\"L L-ur\" lang=\"ur\" dir=\"rtl\">اور بڑا ظالم کون ہو گا</span>"},{"id":"t2:لِيُطْفِـُٔوْا","kind":"Key term","front":"لِيُطْفِـُٔوْا","back":"<span class=\"L L-en\" lang=\"en\">To extinguish</span><span class=\"L L-ur\" lang=\"ur\" dir=\"rtl\">کہ بجھا دیں</span>"},{"id":"t3:صَفًّا","kind":"Key term","front":"صَفًّا","back":"<span class=\"L L-en\" lang=\"en\">In a row (61:4), the source of the name</span><span class=\"L L-ur\" lang=\"ur\" dir=\"rtl\">صف بستہ (61:4)، وجہ تسمیہ</span>"},{"id":"t4:مَقْتًا","kind":"Key term","front":"مَقْتًا","back":"<span class=\"L L-en\" lang=\"en\">Great hatred or anger (61:3)</span><span class=\"L L-ur\" lang=\"ur\" dir=\"rtl\">سخت ناراضی، بیزاری (61:3)</span>"},{"id":"t5:أَنْصَارَ اللّٰهِ","kind":"Key term","front":"أَنْصَارَ اللّٰهِ","back":"<span class=\"L L-en\" lang=\"en\">Helpers of Allah (61:14)</span><span class=\"L L-ur\" lang=\"ur\" dir=\"rtl\">اللہ کے مددگار (61:14)</span>"},{"id":"t6:اَلْحَوَارِيُّوْنَ","kind":"Key term","front":"اَلْحَوَارِيُّوْنَ","back":"<span class=\"L L-en\" lang=\"en\">The disciples of Hazrat Isa (AS) (61:14)</span><span class=\"L L-ur\" lang=\"ur\" dir=\"rtl\">حضرت عیسیٰ علیہ السلام کے حواری (61:14)</span>"},{"id":"t7:تِجَارَةٍ","kind":"Key term","front":"تِجَارَةٍ","back":"<span class=\"L L-en\" lang=\"en\">Trade, a bargain (61:10)</span><span class=\"L L-ur\" lang=\"ur\" dir=\"rtl\">تجارت، سودا (61:10)</span>"},{"id":"t8:Ahmad / احمد","kind":"Key term","front":"<span class=\"L L-en\" lang=\"en\">Ahmad</span><span class=\"L L-ur\" lang=\"ur\" dir=\"rtl\">احمد</span>","back":"<span class=\"L L-en\" lang=\"en\">The name of the Prophet Muhammad (ﷺ) foretold by Hazrat Isa (AS) (61:6).</span><span class=\"L L-ur\" lang=\"ur\" dir=\"rtl\">نبی کریم حضرت محمد ﷺ کا وہ نام جس کی بشارت حضرت عیسیٰ علیہ السلام نے دی (61:6)۔</span>"},{"id":"t9:The musabbihat / مسبحات","kind":"Key term","front":"<span class=\"L L-en\" lang=\"en\">The musabbihat</span><span class=\"L L-ur\" lang=\"ur\" dir=\"rtl\">مسبحات</span>","back":"<span class=\"L L-en\" lang=\"en\">The surahs that begin with the glorification of Allah: Al-Hadid, Al-Hashr, As-Saff, Al-Jumu&#39;ah, At-Taghabun.</span><span class=\"L L-ur\" lang=\"ur\" dir=\"rtl\">اللہ کی تسبیح سے شروع ہونے والی سورتیں: الحدید، الحشر، الصف، الجمعہ، التغابن۔</span>"}]}]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/350_0h51imsg2.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#111113"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Flashcards: Surah As-Saff (Class 12 Tarjama-tul-Quran unit 12) | FBISE Fold"}],["$","meta","1",{"name":"description","content":"Key terms and formulas of FBISE class 12 Tarjama-tul-Quran unit 12 as flashcards."}],"$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24"]}]}]}],null]}],"isPartial":"$@25","staleTime":"$8","varyParams":null},{"rsc":"$L26","isPartial":"$@27","staleTime":"$8","varyParams":"$28"},{"rsc":"$L29","isPartial":"$@2a","staleTime":"$8","varyParams":"$28"},{"rsc":"$L2b","isPartial":"$@2c","staleTime":"$8","varyParams":"$28"}],"isUpgradeableISRFallback":false,"a":"$@2d","rootVaryParams":null,"needsRuntimeRequest":"$@2e"}
+2f:I[27201,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"IconMark"]
+30:I[39756,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+31:I[37457,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+6:null
+b:["$","meta","2",{"name":"application-name","content":"FBISE Fold"}]
+c:["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}]
+d:["$","meta","4",{"name":"robots","content":"noindex, follow"}]
+e:["$","link","5",{"rel":"canonical","href":"https://fbisefold.vercel.app/tarjuma-12/unit-12-surah-as-saff/cards"}]
+f:["$","meta","6",{"name":"format-detection","content":"telephone=no"}]
+10:["$","meta","7",{"name":"google-site-verification","content":"4SDF83X7jDAqWRvGJxbNqp9GIgkmGIQJydTd-JAj2lk"}]
+11:["$","meta","8",{"name":"mobile-web-app-capable","content":"yes"}]
+12:["$","meta","9",{"name":"apple-mobile-web-app-title","content":"FBISE Fold"}]
+13:["$","meta","10",{"name":"apple-mobile-web-app-status-bar-style","content":"black"}]
+14:["$","meta","11",{"property":"og:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+15:["$","meta","12",{"property":"og:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+16:["$","meta","13",{"property":"og:site_name","content":"FBISE Fold"}]
+17:["$","meta","14",{"property":"og:locale","content":"en_PK"}]
+18:["$","meta","15",{"property":"og:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+19:["$","meta","16",{"property":"og:image:width","content":"1200"}]
+1a:["$","meta","17",{"property":"og:image:height","content":"630"}]
+1b:["$","meta","18",{"property":"og:image:alt","content":"The FBISE Fold logo and name on a dark background"}]
+1c:["$","meta","19",{"property":"og:type","content":"website"}]
+1d:["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}]
+1e:["$","meta","21",{"name":"twitter:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+1f:["$","meta","22",{"name":"twitter:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+20:["$","meta","23",{"name":"twitter:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+21:["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.0pm81e1yi2l8y.ico","sizes":"64x64","type":"image/x-icon"}]
+22:["$","link","25",{"rel":"icon","href":"/icon.svg?icon.1loe72w0qzp9x.svg","sizes":"any","type":"image/svg+xml"}]
+23:["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.26ivozil-8uxh.png","sizes":"180x180","type":"image/png"}]
+24:["$","$L2f","27",{}]
+26:["$","$1","c",{"children":[null,["$","$L30",null,{"parallelRouterKey":"children","template":["$","$L31",null,{}]}]]}]
+29:["$","$1","c",{"children":[null,["$","$L30",null,{"parallelRouterKey":"children","template":["$","$L31",null,{}]}]]}]
+2b:["$","$1","c",{"children":[null,["$","$L30",null,{"parallelRouterKey":"children","template":["$","$L31",null,{}]}]]}]
+2e:true
+8:300
+8:C
+2d:0
+25:"$undefined"
+27:"$undefined"
+2a:"$undefined"
+2c:"$undefined"
+7:"$undefined"

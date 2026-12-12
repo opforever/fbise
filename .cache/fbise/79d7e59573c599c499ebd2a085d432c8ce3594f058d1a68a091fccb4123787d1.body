@@ -1,0 +1,42 @@
+1:"$Sreact.fragment"
+2:"$Sreact.view_transition"
+3:I[57144,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js","/_next/static/chunks/2l1l49rdnqv54.js"],"default"]
+4:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"ViewportBoundary"]
+a:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"MetadataBoundary"]
+8:X
+1d:X
+1d:C
+0:{"buildId":"SIY1KvHMPi5oMuaUPm3ae","data":[{"rsc":["$","$1","c",{"children":[["$","$2",null,{"enter":"page","exit":"page","default":"none","children":["$","div",null,{"className":"page-root","children":["$","$L3",null,{"k":"urdu-12-15","n":15,"subjectId":"urdu-12","subjectName":"Class 12 Urdu","unitTitle":"Shakhon par jale hue basere","unitHref":"/urdu-12/unit-15-shakhon-par-jale-hue-basere","cardsHref":"/urdu-12/unit-15-shakhon-par-jale-hue-basere/cards","items":[{"id":"u15-bk-m1","n":"i","src":"کتاب کی مشق کے سوالات","prompt":"سبق &quot;شاخوں پہ جلے ہوئے بسیرے&quot; صنفِ ادب کے لحاظ سے ہے:","options":[{"key":"A","html":"ڈراما"},{"key":"B","html":"افسانہ"},{"key":"C","html":"لوک کہانی"},{"key":"D","html":"ناول"}],"answer":"D","why":"<p>یہ سبق شمس الرحمٰن فاروقی کے ناول &quot;کئی چاند تھے سرِ آسماں&quot; کا ایک حصہ ہے۔</p>"},{"id":"u15-bk-m2","n":"ii","src":"کتاب کی مشق کے سوالات","prompt":"حضور عالی جاہ نے کس کو جواں بخت کی ولی عہدی کی سفارش کا شقہ لکھوا دیا؟","options":[{"key":"A","html":"خلیفۂ وقت کو"},{"key":"B","html":"کمپنی انگریز بہادر کو"},{"key":"C","html":"ملکۂ برطانیہ کو"},{"key":"D","html":"وائسرائے ہند کو"}],"answer":"B","why":"<p>&quot;بہت غور و خوض کے بعد حضور عالی جاہ نے کمپنی انگریز بہادر کو جواں بخت کی ولی عہدی کی سفارش کا شقہ لکھوا دیا۔&quot;</p>"},{"id":"u15-bk-m3","n":"iii","src":"کتاب کی مشق کے سوالات","prompt":"ولی عہدی کے معاملے پر جو کاغذات و سفارشات دہلی میں صاحب کلاں بہادر کو موصول ہوئے وہ آگے کہاں بھیج دیے گئے؟","options":[{"key":"A","html":"آگرہ"},{"key":"B","html":"کلکتہ"},{"key":"C","html":"لاہور"},{"key":"D","html":"امرت سر"}],"answer":"A","why":"<p>یہ کاغذات ضابطے کے تحت لفٹن گورنر بہادر صوبہ جات شمال مغرب کی خدمت میں آگرے بھیج دیے گئے۔</p>"},{"id":"u15-bk-m4","n":"iv","src":"کتاب کی مشق کے سوالات","prompt":"لوبان اور اگر بتی کے دھوئیں میں رات بھر کس کا شور رہا؟","options":[{"key":"A","html":"ڈھول باجے کا"},{"key":"B","html":"گریہ و بکا کا"},{"key":"C","html":"گانے بجانے کا"},{"key":"D","html":"چیخ و پکار کا"}],"answer":"B","why":"<p>چہلم کی انتالیسویں رات &quot;لوبان اور اگر بتی کے دھوئیں میں رات بھر گریہ و بکا کا شور رہا&quot;۔</p>"},{"id":"u15-bk-m5","n":"v","src":"کتاب کی مشق کے سوالات","prompt":"چہلم کے کون سے دن وزیر خانم کی خدمت میں ملکۂ دوراں کا پیغام آیا؟","options":[{"key":"A","html":"پہلے"},{"key":"B","html":"دوسرے"},{"key":"C","html":"تیسرے"},{"key":"D","html":"چوتھے"}],"answer":"C","why":"<p>&quot;چہلم کے تیسرے دن وزیر خانم کی خدمت میں ملکۂ دوراں کا پیغام آیا کہ آپ کی یاد ہو رہی ہے۔&quot;</p>"}]}]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/2l1l49rdnqv54.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#111113"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Quiz: Shakhon par jale hue basere (Class 12 Urdu unit 15) | FBISE Fold"}],["$","meta","1",{"name":"description","content":"Multiple choice practice for FBISE class 12 Urdu unit 15, with the reason for every answer."}],["$","meta","2",{"name":"application-name","content":"FBISE Fold"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, follow"}],["$","link","5",{"rel":"canonical","href":"https://fbisefold.vercel.app/urdu-12/unit-15-shakhon-par-jale-hue-basere/practice"}],["$","meta","6",{"name":"format-detection","content":"telephone=no"}],["$","meta","7",{"name":"google-site-verification","content":"4SDF83X7jDAqWRvGJxbNqp9GIgkmGIQJydTd-JAj2lk"}],["$","meta","8",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","9",{"name":"apple-mobile-web-app-title","content":"FBISE Fold"}],["$","meta","10",{"name":"apple-mobile-web-app-status-bar-style","content":"black"}],["$","meta","11",{"property":"og:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}],["$","meta","12",{"property":"og:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}],"$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19"]}]}]}],null]}],"isPartial":"$@1a","staleTime":"$8","varyParams":null},{"rsc":"$L1b","isPartial":"$@1c","staleTime":"$8","varyParams":"$1d"},{"rsc":"$L1e","isPartial":"$@1f","staleTime":"$8","varyParams":"$1d"},{"rsc":"$L20","isPartial":"$@21","staleTime":"$8","varyParams":"$1d"}],"isUpgradeableISRFallback":false,"a":"$@22","rootVaryParams":null,"needsRuntimeRequest":"$@23"}
+24:I[27201,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"IconMark"]
+25:I[39756,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+26:I[37457,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+6:null
+b:["$","meta","13",{"property":"og:site_name","content":"FBISE Fold"}]
+c:["$","meta","14",{"property":"og:locale","content":"en_PK"}]
+d:["$","meta","15",{"property":"og:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+e:["$","meta","16",{"property":"og:image:width","content":"1200"}]
+f:["$","meta","17",{"property":"og:image:height","content":"630"}]
+10:["$","meta","18",{"property":"og:image:alt","content":"The FBISE Fold logo and name on a dark background"}]
+11:["$","meta","19",{"property":"og:type","content":"website"}]
+12:["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}]
+13:["$","meta","21",{"name":"twitter:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+14:["$","meta","22",{"name":"twitter:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+15:["$","meta","23",{"name":"twitter:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+16:["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.0pm81e1yi2l8y.ico","sizes":"64x64","type":"image/x-icon"}]
+17:["$","link","25",{"rel":"icon","href":"/icon.svg?icon.1loe72w0qzp9x.svg","sizes":"any","type":"image/svg+xml"}]
+18:["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.26ivozil-8uxh.png","sizes":"180x180","type":"image/png"}]
+19:["$","$L24","27",{}]
+1b:["$","$1","c",{"children":[null,["$","$L25",null,{"parallelRouterKey":"children","template":["$","$L26",null,{}]}]]}]
+1e:["$","$1","c",{"children":[null,["$","$L25",null,{"parallelRouterKey":"children","template":["$","$L26",null,{}]}]]}]
+20:["$","$1","c",{"children":[null,["$","$L25",null,{"parallelRouterKey":"children","template":["$","$L26",null,{}]}]]}]
+23:true
+8:300
+8:C
+22:0
+1a:"$undefined"
+1c:"$undefined"
+1f:"$undefined"
+21:"$undefined"
+7:"$undefined"

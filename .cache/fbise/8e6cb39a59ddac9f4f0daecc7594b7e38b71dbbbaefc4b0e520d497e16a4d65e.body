@@ -1,0 +1,39 @@
+1:"$Sreact.fragment"
+2:"$Sreact.view_transition"
+3:I[57144,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js","/_next/static/chunks/2l1l49rdnqv54.js"],"default"]
+4:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"ViewportBoundary"]
+a:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"MetadataBoundary"]
+8:X
+1a:X
+1a:C
+0:{"buildId":"SIY1KvHMPi5oMuaUPm3ae","data":[{"rsc":["$","$1","c",{"children":[["$","$2",null,{"enter":"page","exit":"page","default":"none","children":["$","div",null,{"className":"page-root","children":["$","$L3",null,{"k":"english-10-04","n":4,"subjectId":"english-10","subjectName":"Class 10 English","unitTitle":"Essay writing (Q7, 10 marks)","unitHref":"/english-10/unit-4-essay-writing-q7-10-marks","cardsHref":"/english-10/unit-4-essay-writing-q7-10-marks/cards","items":[{"id":"u04-p-1","n":"1","src":"Practice MCQs","prompt":"The sentence that states the main point of the whole essay is the:","options":[{"key":"A","html":"topic sentence"},{"key":"B","html":"thesis statement"},{"key":"C","html":"conclusion"},{"key":"D","html":"title"}],"answer":"B","why":"<p>The thesis statement, usually at the end of the introduction, states the main point of the essay.</p>"},{"id":"u04-p-2","n":"2","src":"Practice MCQs","prompt":"The first sentence of a body paragraph that tells what the paragraph is about is the:","options":[{"key":"A","html":"thesis statement"},{"key":"B","html":"topic sentence"},{"key":"C","html":"supporting detail"},{"key":"D","html":"hook"}],"answer":"B","why":"<p>Each paragraph has its own topic sentence.</p>"},{"id":"u04-p-3","n":"3","src":"Practice MCQs","prompt":"Which device shows contrast?","options":[{"key":"A","html":"Moreover"},{"key":"B","html":"Therefore"},{"key":"C","html":"However"},{"key":"D","html":"For example"}],"answer":"C","why":"<p>&quot;However&quot; introduces an opposite idea.</p>"},{"id":"u04-p-4","n":"4","src":"Practice MCQs","prompt":"The best plan for &quot;Water Shortage in Pakistan&quot; is:","options":[{"key":"A","html":"causes, effects, solutions"},{"key":"B","html":"my house, my school, my city"},{"key":"C","html":"history only"},{"key":"D","html":"one long paragraph"}],"answer":"A","why":"<p>A problem topic is organised as causes, effects and solutions.</p>"},{"id":"u04-p-5","n":"5","src":"Practice MCQs","prompt":"Which is NOT suitable in a formal essay?","options":[{"key":"A","html":"Furthermore"},{"key":"B","html":"can&#39;t"},{"key":"C","html":"In conclusion"},{"key":"D","html":"consequently"}],"answer":"B","why":"<p>Contractions are avoided in formal writing.</p>"}]}]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/2l1l49rdnqv54.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#111113"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Quiz: Essay writing (Q7, 10 marks) (Class 10 English unit 4) | FBISE Fold"}],["$","meta","1",{"name":"description","content":"Multiple choice practice for FBISE class 10 English unit 4, with the reason for every answer."}],["$","meta","2",{"name":"application-name","content":"FBISE Fold"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, follow"}],["$","link","5",{"rel":"canonical","href":"https://fbisefold.vercel.app/english-10/unit-4-essay-writing-q7-10-marks/practice"}],["$","meta","6",{"name":"format-detection","content":"telephone=no"}],["$","meta","7",{"name":"google-site-verification","content":"4SDF83X7jDAqWRvGJxbNqp9GIgkmGIQJydTd-JAj2lk"}],["$","meta","8",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","9",{"name":"apple-mobile-web-app-title","content":"FBISE Fold"}],["$","meta","10",{"name":"apple-mobile-web-app-status-bar-style","content":"black"}],["$","meta","11",{"property":"og:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}],["$","meta","12",{"property":"og:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}],["$","meta","13",{"property":"og:site_name","content":"FBISE Fold"}],["$","meta","14",{"property":"og:locale","content":"en_PK"}],["$","meta","15",{"property":"og:image","content":"https://fbisefold.vercel.app/brand/og.png"}],"$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16"]}]}]}],null]}],"isPartial":"$@17","staleTime":"$8","varyParams":null},{"rsc":"$L18","isPartial":"$@19","staleTime":"$8","varyParams":"$1a"},{"rsc":"$L1b","isPartial":"$@1c","staleTime":"$8","varyParams":"$1a"},{"rsc":"$L1d","isPartial":"$@1e","staleTime":"$8","varyParams":"$1a"}],"isUpgradeableISRFallback":false,"a":"$@1f","rootVaryParams":null,"needsRuntimeRequest":"$@20"}
+21:I[27201,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"IconMark"]
+22:I[39756,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+23:I[37457,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+6:null
+b:["$","meta","16",{"property":"og:image:width","content":"1200"}]
+c:["$","meta","17",{"property":"og:image:height","content":"630"}]
+d:["$","meta","18",{"property":"og:image:alt","content":"The FBISE Fold logo and name on a dark background"}]
+e:["$","meta","19",{"property":"og:type","content":"website"}]
+f:["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}]
+10:["$","meta","21",{"name":"twitter:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+11:["$","meta","22",{"name":"twitter:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+12:["$","meta","23",{"name":"twitter:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+13:["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.0pm81e1yi2l8y.ico","sizes":"64x64","type":"image/x-icon"}]
+14:["$","link","25",{"rel":"icon","href":"/icon.svg?icon.1loe72w0qzp9x.svg","sizes":"any","type":"image/svg+xml"}]
+15:["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.26ivozil-8uxh.png","sizes":"180x180","type":"image/png"}]
+16:["$","$L21","27",{}]
+18:["$","$1","c",{"children":[null,["$","$L22",null,{"parallelRouterKey":"children","template":["$","$L23",null,{}]}]]}]
+1b:["$","$1","c",{"children":[null,["$","$L22",null,{"parallelRouterKey":"children","template":["$","$L23",null,{}]}]]}]
+1d:["$","$1","c",{"children":[null,["$","$L22",null,{"parallelRouterKey":"children","template":["$","$L23",null,{}]}]]}]
+20:true
+8:300
+8:C
+1f:0
+17:"$undefined"
+19:"$undefined"
+1c:"$undefined"
+1e:"$undefined"
+7:"$undefined"

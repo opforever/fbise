@@ -1,0 +1,48 @@
+1:"$Sreact.fragment"
+2:"$Sreact.view_transition"
+3:I[67996,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js","/_next/static/chunks/350_0h51imsg2.js"],"default"]
+4:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"ViewportBoundary"]
+a:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"MetadataBoundary"]
+8:X
+23:X
+23:C
+0:{"buildId":"SIY1KvHMPi5oMuaUPm3ae","data":[{"rsc":["$","$1","c",{"children":[["$","$2",null,{"enter":"page","exit":"page","default":"none","children":["$","div",null,{"className":"page-root","children":["$","$L3",null,{"k":"maths-10-11","n":11,"subjectId":"maths-10","subjectName":"Class 10 Mathematics","unitTitle":"Practical geometry of circles","unitHref":"/maths-10/unit-11-practical-geometry-of-circles","deck":[{"id":"t0:Right bisector","kind":"Key term","front":"Right bisector","back":"The line that cuts a segment into two equal parts at a right angle. Every point on it is the same distance from the two end points. The right bisectors of chords meet at the centre of a circle."},{"id":"t1:Non-collinear points","kind":"Key term","front":"Non-collinear points","back":"Points that do not lie on one straight line. One and only one circle passes through three of them."},{"id":"t2:Arc","kind":"Key term","front":"Arc","back":"A part of the circumference of a circle."},{"id":"t3:Chord","kind":"Key term","front":"Chord","back":"A line segment joining two points of a circle."},{"id":"t4:Radial segment","kind":"Key term","front":"Radial segment","back":"A line segment from the centre of a circle to a point on it (a radius). A tangent is perpendicular to the radial segment at its point of contact."},{"id":"t5:Tangent","kind":"Key term","front":"Tangent","back":"A line that touches a circle at exactly one point, called the point of contact, and is perpendicular to the radial segment there."},{"id":"t6:Common tangent","kind":"Key term","front":"Common tangent","back":"A line that is a tangent to two circles at the same time."},{"id":"t7:Direct common tangent (external tangent)","kind":"Key term","front":"Direct common tangent (external tangent)","back":"A common tangent that has both circles on the same side of it. Two equal circles have two parallel direct common tangents."},{"id":"t8:Transverse common tangent (internal tang","kind":"Key term","front":"Transverse common tangent (internal tangent)","back":"A common tangent that has the circles on opposite sides of it and crosses the line of centres between the circles."},{"id":"t9:Touching circles","kind":"Key term","front":"Touching circles","back":"Two circles that meet at only one point. They touch externally when the centres are on opposite sides of the point of contact and internally when they are on the same side. The centres and the point of contact are collinear."},{"id":"t10:Intersecting circles","kind":"Key term","front":"Intersecting circles","back":"Two circles that cut each other at two points. The line joining the two points is their common chord."},{"id":"t11:Equal circles","kind":"Key term","front":"Equal circles","back":"Circles of the same radius."}]}]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/350_0h51imsg2.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#111113"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Flashcards: Practical geometry of circles (Class 10 Mathematics unit 11) | FBISE Fold"}],["$","meta","1",{"name":"description","content":"Key terms and formulas of FBISE class 10 Mathematics unit 11 as flashcards."}],["$","meta","2",{"name":"application-name","content":"FBISE Fold"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, follow"}],["$","link","5",{"rel":"canonical","href":"https://fbisefold.vercel.app/maths-10/unit-11-practical-geometry-of-circles/cards"}],["$","meta","6",{"name":"format-detection","content":"telephone=no"}],"$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f"]}]}]}],null]}],"isPartial":"$@20","staleTime":"$8","varyParams":null},{"rsc":"$L21","isPartial":"$@22","staleTime":"$8","varyParams":"$23"},{"rsc":"$L24","isPartial":"$@25","staleTime":"$8","varyParams":"$23"},{"rsc":"$L26","isPartial":"$@27","staleTime":"$8","varyParams":"$23"}],"isUpgradeableISRFallback":false,"a":"$@28","rootVaryParams":null,"needsRuntimeRequest":"$@29"}
+2a:I[27201,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"IconMark"]
+2b:I[39756,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+2c:I[37457,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+6:null
+b:["$","meta","7",{"name":"google-site-verification","content":"4SDF83X7jDAqWRvGJxbNqp9GIgkmGIQJydTd-JAj2lk"}]
+c:["$","meta","8",{"name":"mobile-web-app-capable","content":"yes"}]
+d:["$","meta","9",{"name":"apple-mobile-web-app-title","content":"FBISE Fold"}]
+e:["$","meta","10",{"name":"apple-mobile-web-app-status-bar-style","content":"black"}]
+f:["$","meta","11",{"property":"og:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+10:["$","meta","12",{"property":"og:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+11:["$","meta","13",{"property":"og:site_name","content":"FBISE Fold"}]
+12:["$","meta","14",{"property":"og:locale","content":"en_PK"}]
+13:["$","meta","15",{"property":"og:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+14:["$","meta","16",{"property":"og:image:width","content":"1200"}]
+15:["$","meta","17",{"property":"og:image:height","content":"630"}]
+16:["$","meta","18",{"property":"og:image:alt","content":"The FBISE Fold logo and name on a dark background"}]
+17:["$","meta","19",{"property":"og:type","content":"website"}]
+18:["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}]
+19:["$","meta","21",{"name":"twitter:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+1a:["$","meta","22",{"name":"twitter:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+1b:["$","meta","23",{"name":"twitter:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+1c:["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.0pm81e1yi2l8y.ico","sizes":"64x64","type":"image/x-icon"}]
+1d:["$","link","25",{"rel":"icon","href":"/icon.svg?icon.1loe72w0qzp9x.svg","sizes":"any","type":"image/svg+xml"}]
+1e:["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.26ivozil-8uxh.png","sizes":"180x180","type":"image/png"}]
+1f:["$","$L2a","27",{}]
+21:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+24:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+26:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+29:true
+8:300
+8:C
+28:0
+20:"$undefined"
+22:"$undefined"
+25:"$undefined"
+27:"$undefined"
+7:"$undefined"

@@ -1,0 +1,49 @@
+1:"$Sreact.fragment"
+2:"$Sreact.view_transition"
+3:I[57144,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js","/_next/static/chunks/2l1l49rdnqv54.js"],"default"]
+4:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"ViewportBoundary"]
+a:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"MetadataBoundary"]
+8:X
+24:X
+24:C
+0:{"buildId":"SIY1KvHMPi5oMuaUPm3ae","data":[{"rsc":["$","$1","c",{"children":[["$","$2",null,{"enter":"page","exit":"page","default":"none","children":["$","div",null,{"className":"page-root","children":["$","$L3",null,{"k":"urdu-12-24","n":24,"subjectId":"urdu-12","subjectName":"Class 12 Urdu","unitTitle":"Nisar main teri galiyon ke (Faiz)","unitHref":"/urdu-12/unit-24-nisar-main-teri-galiyon-ke-faiz","cardsHref":"/urdu-12/unit-24-nisar-main-teri-galiyon-ke-faiz/cards","items":[{"id":"bm-1","n":"1","src":"کتاب کی مشق کے کثیر الانتخابی سوالات","prompt":"وہ صنف جس میں اللہ تعالیٰ کی تعریف کی جاتی ہے، کہلاتی ہے:","options":[{"key":"A","html":"منقبت"},{"key":"B","html":"حمد"},{"key":"C","html":"نعت"},{"key":"D","html":"شہر آشوب"}],"answer":"B","why":"<p>اللہ کی تعریف حمد، رسول اکرم ﷺ کی نعت اور صحابہ و اولیا کی منقبت کہلاتی ہے۔</p>"},{"id":"bm-2","n":"2","src":"کتاب کی مشق کے کثیر الانتخابی سوالات","prompt":"قصیدہ کس زبان کے لفظ &quot;قصد&quot; سے نکلا ہے؟","options":[{"key":"A","html":"فارسی"},{"key":"B","html":"ترکی"},{"key":"C","html":"عربی"},{"key":"D","html":"فرانسیسی"}],"answer":"C","why":"<p>قصیدہ عربی لفظ قصد (ارادہ کرنا) سے ہے۔</p>"},{"id":"bm-3","n":"3","src":"کتاب کی مشق کے کثیر الانتخابی سوالات","prompt":"کسی کی موت پر اظہار غم اور رونے کی نظم کہلاتی ہے:","options":[{"key":"A","html":"قصیدہ"},{"key":"B","html":"مرثیہ"},{"key":"C","html":"مناجات"},{"key":"D","html":"ہجو"}],"answer":"B","why":"<p>مرنے والے کا غم اور اس کے اوصاف کا بیان مرثیہ کہلاتا ہے۔</p>"},{"id":"bm-4","n":"4","src":"کتاب کی مشق کے کثیر الانتخابی سوالات","prompt":"تشبیب، گریز، مدح اور حسن طلب کس صنف کے اجزا ہیں؟","options":[{"key":"A","html":"منقبت"},{"key":"B","html":"ہجو"},{"key":"C","html":"قصیدہ"},{"key":"D","html":"مرثیہ"}],"answer":"C","why":"<p>تشبیب، گریز، مدح، حسن طلب اور دعا قصیدے کے اجزا ہیں۔</p>"},{"id":"bm-5","n":"5","src":"کتاب کی مشق کے کثیر الانتخابی سوالات","prompt":"جس نظم میں کسی کا مذاق اڑایا جائے اور برائی بیان کی جائے، کہلاتی ہے:","options":[{"key":"A","html":"قصیدہ"},{"key":"B","html":"شہر آشوب"},{"key":"C","html":"مرثیہ"},{"key":"D","html":"ہجو"}],"answer":"D","why":"<p>ہجو قصیدے کی ضد ہے: اس میں کسی کی برائی اور مذاق ہوتا ہے۔</p>"},{"id":"bm-6","n":"6","src":"کتاب کی مشق کے کثیر الانتخابی سوالات","prompt":"وہ صنف جس کے ہر شعر کا قافیہ الگ ہوتا ہے:","options":[{"key":"A","html":"مثنوی"},{"key":"B","html":"ملی نغمہ"},{"key":"C","html":"منقبت"},{"key":"D","html":"قصیدہ"}],"answer":"A","why":"<p>مثنوی کے ہر شعر کے دونوں مصرعے ہم قافیہ ہوتے ہیں مگر ہر شعر کا قافیہ بدل جاتا ہے۔</p>"},{"id":"bm-7","n":"7","src":"کتاب کی مشق کے کثیر الانتخابی سوالات","prompt":"لفظ &quot;مثنیٰ&quot; کا مطلب ہے:","options":[{"key":"A","html":"دو"},{"key":"B","html":"تین"},{"key":"C","html":"چار"},{"key":"D","html":"پانچ"}],"answer":"A","why":"<p>مثنیٰ کا مطلب دو دو ہے؛ اسی سے مثنوی بنا کیونکہ ہر شعر کے دو مصرعے ہم قافیہ ہوتے ہیں۔</p>"},{"id":"bm-8","n":"8","src":"کتاب کی مشق کے کثیر الانتخابی سوالات","prompt":"قصہ در قصہ بیان کرنے کے لیے کون سی صنف موزوں ہے؟","options":[{"key":"A","html":"مثنوی"},{"key":"B","html":"قصیدہ"},{"key":"C","html":"منقبت"},{"key":"D","html":"ملی نغمہ"}],"answer":"A","why":"<p>مثنوی میں قافیہ ہر شعر میں بدلتا ہے، اس لیے طویل قصے آسانی سے بیان ہو جاتے ہیں۔</p>"}]}]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/2l1l49rdnqv54.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#111113"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Quiz: Nisar main teri galiyon ke (Faiz) (Class 12 Urdu unit 24) | FBISE Fold"}],["$","meta","1",{"name":"description","content":"Multiple choice practice for FBISE class 12 Urdu unit 24, with the reason for every answer."}],["$","meta","2",{"name":"application-name","content":"FBISE Fold"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, follow"}],["$","link","5",{"rel":"canonical","href":"https://fbisefold.vercel.app/urdu-12/unit-24-nisar-main-teri-galiyon-ke-faiz/practice"}],"$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20"]}]}]}],null]}],"isPartial":"$@21","staleTime":"$8","varyParams":null},{"rsc":"$L22","isPartial":"$@23","staleTime":"$8","varyParams":"$24"},{"rsc":"$L25","isPartial":"$@26","staleTime":"$8","varyParams":"$24"},{"rsc":"$L27","isPartial":"$@28","staleTime":"$8","varyParams":"$24"}],"isUpgradeableISRFallback":false,"a":"$@29","rootVaryParams":null,"needsRuntimeRequest":"$@2a"}
+2b:I[27201,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"IconMark"]
+2c:I[39756,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+2d:I[37457,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+6:null
+b:["$","meta","6",{"name":"format-detection","content":"telephone=no"}]
+c:["$","meta","7",{"name":"google-site-verification","content":"4SDF83X7jDAqWRvGJxbNqp9GIgkmGIQJydTd-JAj2lk"}]
+d:["$","meta","8",{"name":"mobile-web-app-capable","content":"yes"}]
+e:["$","meta","9",{"name":"apple-mobile-web-app-title","content":"FBISE Fold"}]
+f:["$","meta","10",{"name":"apple-mobile-web-app-status-bar-style","content":"black"}]
+10:["$","meta","11",{"property":"og:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+11:["$","meta","12",{"property":"og:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+12:["$","meta","13",{"property":"og:site_name","content":"FBISE Fold"}]
+13:["$","meta","14",{"property":"og:locale","content":"en_PK"}]
+14:["$","meta","15",{"property":"og:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+15:["$","meta","16",{"property":"og:image:width","content":"1200"}]
+16:["$","meta","17",{"property":"og:image:height","content":"630"}]
+17:["$","meta","18",{"property":"og:image:alt","content":"The FBISE Fold logo and name on a dark background"}]
+18:["$","meta","19",{"property":"og:type","content":"website"}]
+19:["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}]
+1a:["$","meta","21",{"name":"twitter:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+1b:["$","meta","22",{"name":"twitter:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+1c:["$","meta","23",{"name":"twitter:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+1d:["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.0pm81e1yi2l8y.ico","sizes":"64x64","type":"image/x-icon"}]
+1e:["$","link","25",{"rel":"icon","href":"/icon.svg?icon.1loe72w0qzp9x.svg","sizes":"any","type":"image/svg+xml"}]
+1f:["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.26ivozil-8uxh.png","sizes":"180x180","type":"image/png"}]
+20:["$","$L2b","27",{}]
+22:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+25:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+27:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+2a:true
+8:300
+8:C
+29:0
+21:"$undefined"
+23:"$undefined"
+26:"$undefined"
+28:"$undefined"
+7:"$undefined"

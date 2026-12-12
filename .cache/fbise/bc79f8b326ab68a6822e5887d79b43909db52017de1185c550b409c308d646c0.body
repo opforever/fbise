@@ -1,0 +1,38 @@
+1:"$Sreact.fragment"
+2:"$Sreact.view_transition"
+3:I[67996,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js","/_next/static/chunks/350_0h51imsg2.js"],"default"]
+4:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"ViewportBoundary"]
+a:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"MetadataBoundary"]
+8:X
+19:X
+19:C
+0:{"buildId":"SIY1KvHMPi5oMuaUPm3ae","data":[{"rsc":["$","$1","c",{"children":[["$","$2",null,{"enter":"page","exit":"page","default":"none","children":["$","div",null,{"className":"page-root","children":["$","$L3",null,{"k":"urdu-11-12","n":12,"subjectId":"urdu-11","subjectName":"Class 11 Urdu","unitTitle":"Naya Qanoon","unitHref":"/urdu-11/unit-12-naya-qanoon","deck":[{"id":"t0:مدبرانہ","kind":"Key term","front":"مدبرانہ","back":"سوچ سمجھ والا، دانش مندانہ"},{"id":"t1:متانت","kind":"Key term","front":"متانت","back":"سنجیدگی"},{"id":"t2:تمتمانا","kind":"Key term","front":"تمتمانا","back":"جوش یا غصے سے چہرہ سرخ ہونا"},{"id":"t3:مفکرانہ","kind":"Key term","front":"مفکرانہ","back":"سوچنے والے کے انداز میں"},{"id":"t4:ولایت","kind":"Key term","front":"ولایت","back":"بیرونِ ملک، خاص طور پر انگلستان"},{"id":"t5:تنفر","kind":"Key term","front":"تنفر","back":"نفرت"},{"id":"t6:مکدر","kind":"Key term","front":"مکدر","back":"رنجیدہ، میلا"},{"id":"t7:رعب گانٹھنا","kind":"Key term","front":"رعب گانٹھنا","back":"دبدبہ جمانا"},{"id":"t8:مارواڑی","kind":"Key term","front":"مارواڑی","back":"راجستھان کے مارواڑ علاقے کے لوگ، عموماً تاجر اور ساہوکار"},{"id":"t9:بیاج","kind":"Key term","front":"بیاج","back":"سود"},{"id":"t10:کھٹیا","kind":"Key term","front":"کھٹیا","back":"چارپائی"},{"id":"t11:تھوتھنی","kind":"Key term","front":"تھوتھنی","back":"جانور کا منہ اور ناک کا اگلا حصہ"},{"id":"t12:پیش خیمہ","kind":"Key term","front":"پیش خیمہ","back":"کسی بات کی ابتدائی علامت"},{"id":"t13:سرخ پوش","kind":"Key term","front":"سرخ پوش","back":"سرخ لباس والی ایک سیاسی تحریک کے کارکن"},{"id":"t14:ٹوڈی","kind":"Key term","front":"ٹوڈی","back":"انگریزوں کا خوشامدی"},{"id":"t15:فیڈریشن","kind":"Key term","front":"فیڈریشن","back":"وفاق"},{"id":"t16:ساز","kind":"Key term","front":"ساز","back":"گھوڑے کا زین اور سامان"},{"id":"t17:کلغی","kind":"Key term","front":"کلغی","back":"گھوڑے یا ٹوپی پر لگنے والے پروں کا گچھا"},{"id":"t18:اکڑفوں","kind":"Key term","front":"اکڑفوں","back":"غرور، اکڑ"},{"id":"t19:چشم زدن","kind":"Key term","front":"چشم زدن","back":"پلک جھپکنا"},{"id":"t20:ششدر و متحیر","kind":"Key term","front":"ششدر و متحیر","back":"حیران و پریشان"},{"id":"t21:حوالات","kind":"Key term","front":"حوالات","back":"تھانے کی کوٹھڑی"},{"id":"t22:خلیل خاں فاختہ اڑانا","kind":"Key term","front":"خلیل خاں فاختہ اڑانا","back":"عیش و اقتدار کے دن ہونا"}]}]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/350_0h51imsg2.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#111113"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Flashcards: Naya Qanoon (Class 11 Urdu unit 12) | FBISE Fold"}],["$","meta","1",{"name":"description","content":"Key terms and formulas of FBISE class 11 Urdu unit 12 as flashcards."}],["$","meta","2",{"name":"application-name","content":"FBISE Fold"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, follow"}],["$","link","5",{"rel":"canonical","href":"https://fbisefold.vercel.app/urdu-11/unit-12-naya-qanoon/cards"}],["$","meta","6",{"name":"format-detection","content":"telephone=no"}],["$","meta","7",{"name":"google-site-verification","content":"4SDF83X7jDAqWRvGJxbNqp9GIgkmGIQJydTd-JAj2lk"}],["$","meta","8",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","9",{"name":"apple-mobile-web-app-title","content":"FBISE Fold"}],["$","meta","10",{"name":"apple-mobile-web-app-status-bar-style","content":"black"}],["$","meta","11",{"property":"og:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}],["$","meta","12",{"property":"og:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}],["$","meta","13",{"property":"og:site_name","content":"FBISE Fold"}],["$","meta","14",{"property":"og:locale","content":"en_PK"}],["$","meta","15",{"property":"og:image","content":"https://fbisefold.vercel.app/brand/og.png"}],["$","meta","16",{"property":"og:image:width","content":"1200"}],"$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15"]}]}]}],null]}],"isPartial":"$@16","staleTime":"$8","varyParams":null},{"rsc":"$L17","isPartial":"$@18","staleTime":"$8","varyParams":"$19"},{"rsc":"$L1a","isPartial":"$@1b","staleTime":"$8","varyParams":"$19"},{"rsc":"$L1c","isPartial":"$@1d","staleTime":"$8","varyParams":"$19"}],"isUpgradeableISRFallback":false,"a":"$@1e","rootVaryParams":null,"needsRuntimeRequest":"$@1f"}
+20:I[27201,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"IconMark"]
+21:I[39756,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+22:I[37457,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+6:null
+b:["$","meta","17",{"property":"og:image:height","content":"630"}]
+c:["$","meta","18",{"property":"og:image:alt","content":"The FBISE Fold logo and name on a dark background"}]
+d:["$","meta","19",{"property":"og:type","content":"website"}]
+e:["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}]
+f:["$","meta","21",{"name":"twitter:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+10:["$","meta","22",{"name":"twitter:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+11:["$","meta","23",{"name":"twitter:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+12:["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.0pm81e1yi2l8y.ico","sizes":"64x64","type":"image/x-icon"}]
+13:["$","link","25",{"rel":"icon","href":"/icon.svg?icon.1loe72w0qzp9x.svg","sizes":"any","type":"image/svg+xml"}]
+14:["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.26ivozil-8uxh.png","sizes":"180x180","type":"image/png"}]
+15:["$","$L20","27",{}]
+17:["$","$1","c",{"children":[null,["$","$L21",null,{"parallelRouterKey":"children","template":["$","$L22",null,{}]}]]}]
+1a:["$","$1","c",{"children":[null,["$","$L21",null,{"parallelRouterKey":"children","template":["$","$L22",null,{}]}]]}]
+1c:["$","$1","c",{"children":[null,["$","$L21",null,{"parallelRouterKey":"children","template":["$","$L22",null,{}]}]]}]
+1f:true
+8:300
+8:C
+1e:0
+16:"$undefined"
+18:"$undefined"
+1b:"$undefined"
+1d:"$undefined"
+7:"$undefined"

@@ -1,0 +1,49 @@
+1:"$Sreact.fragment"
+2:"$Sreact.view_transition"
+3:I[57144,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js","/_next/static/chunks/2l1l49rdnqv54.js"],"default"]
+4:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"ViewportBoundary"]
+a:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"MetadataBoundary"]
+8:X
+24:X
+24:C
+0:{"buildId":"SIY1KvHMPi5oMuaUPm3ae","data":[{"rsc":["$","$1","c",{"children":[["$","$2",null,{"enter":"page","exit":"page","default":"none","children":["$","div",null,{"className":"page-root","children":["$","$L3",null,{"k":"english-12-26","n":26,"subjectId":"english-12","subjectName":"Class 12 English","unitTitle":"Tobacco and Your Health (a report)","unitHref":"/english-12/unit-26-tobacco-and-your-health-a-report","cardsHref":"/english-12/unit-26-tobacco-and-your-health-a-report/cards","items":[{"id":"p26-v1","n":"","src":"Textbook questions answered","prompt":"<em>require</em> (line 3) means:","options":[{"key":"A","html":"make somebody do something"},{"key":"B","html":"want strongly"},{"key":"C","html":"give advice"},{"key":"D","html":"let something be done"}],"answer":"A","why":"<p>Governments make makers warn.</p>"},{"id":"p26-v2","n":"","src":"Textbook questions answered","prompt":"<em>vessel</em> (line 16) means:","options":[{"key":"A","html":"something in which liquid is kept"},{"key":"B","html":"body cells with proteins"},{"key":"C","html":"narrow tubes in the body"},{"key":"D","html":"a container"}],"answer":"C","why":"<p>Blood vessels.</p>"},{"id":"p26-v3","n":"","src":"Textbook questions answered","prompt":"<em>quit</em> means:","options":[{"key":"A","html":"seem"},{"key":"B","html":"stop"},{"key":"C","html":"quarrel"},{"key":"D","html":"think"}],"answer":"B","why":"<p>Stop.</p>"},{"id":"p26-v4","n":"","src":"Textbook questions answered","prompt":"<em>fall out</em> (teeth) means:","options":[{"key":"A","html":"drop"},{"key":"B","html":"pack"},{"key":"C","html":"break up"},{"key":"D","html":"come down"}],"answer":"A","why":"<p>Drop out.</p>"},{"id":"p26-v5","n":"","src":"Textbook questions answered","prompt":"<em>prohibit</em> means:","options":[{"key":"A","html":"refuse"},{"key":"B","html":"forbid"},{"key":"C","html":"protect"},{"key":"D","html":"hide"}],"answer":"B","why":"<p>Forbid.</p>"},{"id":"p26-x1","n":"","src":"Extra practice MCQs","prompt":"The substance that replaces oxygen in the blood is:","options":[{"key":"A","html":"nicotine"},{"key":"B","html":"tar"},{"key":"C","html":"carbon monoxide"},{"key":"D","html":"mucus"}],"answer":"C","why":"<p>CO.</p>"},{"id":"p26-x2","n":"","src":"Extra practice MCQs","prompt":"Cilia are:","options":[{"key":"A","html":"blood cells"},{"key":"B","html":"hair-like parts in the breathing tubes"},{"key":"C","html":"cancer cells"},{"key":"D","html":"nerves"}],"answer":"B","why":"<p>They sweep dust out.</p>"},{"id":"p26-x3","n":"","src":"Extra practice MCQs","prompt":"About ______ of a cigarette&#39;s smoke goes into the air.","options":[{"key":"A","html":"one-third"},{"key":"B","html":"half"},{"key":"C","html":"two-thirds"},{"key":"D","html":"all"}],"answer":"C","why":"<p>Two-thirds.</p>"},{"id":"p26-x4","n":"","src":"Extra practice MCQs","prompt":"He has lived here ______ 2015.","options":[{"key":"A","html":"for"},{"key":"B","html":"since"},{"key":"C","html":"from"},{"key":"D","html":"by"}],"answer":"B","why":"<p>Point of time.</p>"},{"id":"p26-x5","n":"","src":"Extra practice MCQs","prompt":"She works ______ a nurse.","options":[{"key":"A","html":"like"},{"key":"B","html":"as"},{"key":"C","html":"by"},{"key":"D","html":"for"}],"answer":"B","why":"<p>Role.</p>"},{"id":"p26-x6","n":"","src":"Extra practice MCQs","prompt":"By the time we arrived, the film ______.","options":[{"key":"A","html":"started"},{"key":"B","html":"had started"},{"key":"C","html":"was starting"},{"key":"D","html":"has started"}],"answer":"B","why":"<p>Earlier past: past perfect.</p>"}]}]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/2l1l49rdnqv54.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#111113"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Quiz: Tobacco and Your Health (a report) (Class 12 English unit 26) | FBISE Fold"}],["$","meta","1",{"name":"description","content":"Multiple choice practice for FBISE class 12 English unit 26, with the reason for every answer."}],["$","meta","2",{"name":"application-name","content":"FBISE Fold"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, follow"}],["$","link","5",{"rel":"canonical","href":"https://fbisefold.vercel.app/english-12/unit-26-tobacco-and-your-health-a-report/practice"}],"$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20"]}]}]}],null]}],"isPartial":"$@21","staleTime":"$8","varyParams":null},{"rsc":"$L22","isPartial":"$@23","staleTime":"$8","varyParams":"$24"},{"rsc":"$L25","isPartial":"$@26","staleTime":"$8","varyParams":"$24"},{"rsc":"$L27","isPartial":"$@28","staleTime":"$8","varyParams":"$24"}],"isUpgradeableISRFallback":false,"a":"$@29","rootVaryParams":null,"needsRuntimeRequest":"$@2a"}
+2b:I[27201,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"IconMark"]
+2c:I[39756,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+2d:I[37457,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+6:null
+b:["$","meta","6",{"name":"format-detection","content":"telephone=no"}]
+c:["$","meta","7",{"name":"google-site-verification","content":"4SDF83X7jDAqWRvGJxbNqp9GIgkmGIQJydTd-JAj2lk"}]
+d:["$","meta","8",{"name":"mobile-web-app-capable","content":"yes"}]
+e:["$","meta","9",{"name":"apple-mobile-web-app-title","content":"FBISE Fold"}]
+f:["$","meta","10",{"name":"apple-mobile-web-app-status-bar-style","content":"black"}]
+10:["$","meta","11",{"property":"og:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+11:["$","meta","12",{"property":"og:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+12:["$","meta","13",{"property":"og:site_name","content":"FBISE Fold"}]
+13:["$","meta","14",{"property":"og:locale","content":"en_PK"}]
+14:["$","meta","15",{"property":"og:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+15:["$","meta","16",{"property":"og:image:width","content":"1200"}]
+16:["$","meta","17",{"property":"og:image:height","content":"630"}]
+17:["$","meta","18",{"property":"og:image:alt","content":"The FBISE Fold logo and name on a dark background"}]
+18:["$","meta","19",{"property":"og:type","content":"website"}]
+19:["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}]
+1a:["$","meta","21",{"name":"twitter:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+1b:["$","meta","22",{"name":"twitter:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+1c:["$","meta","23",{"name":"twitter:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+1d:["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.0pm81e1yi2l8y.ico","sizes":"64x64","type":"image/x-icon"}]
+1e:["$","link","25",{"rel":"icon","href":"/icon.svg?icon.1loe72w0qzp9x.svg","sizes":"any","type":"image/svg+xml"}]
+1f:["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.26ivozil-8uxh.png","sizes":"180x180","type":"image/png"}]
+20:["$","$L2b","27",{}]
+22:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+25:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+27:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+2a:true
+8:300
+8:C
+29:0
+21:"$undefined"
+23:"$undefined"
+26:"$undefined"
+28:"$undefined"
+7:"$undefined"

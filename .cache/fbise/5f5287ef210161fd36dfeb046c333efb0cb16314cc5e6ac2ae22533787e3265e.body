@@ -1,0 +1,47 @@
+1:"$Sreact.fragment"
+2:"$Sreact.view_transition"
+3:I[57144,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js","/_next/static/chunks/2l1l49rdnqv54.js"],"default"]
+4:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"ViewportBoundary"]
+a:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"MetadataBoundary"]
+8:X
+22:X
+22:C
+0:{"buildId":"SIY1KvHMPi5oMuaUPm3ae","data":[{"rsc":["$","$1","c",{"children":[["$","$2",null,{"enter":"page","exit":"page","default":"none","children":["$","div",null,{"className":"page-root","children":["$","$L3",null,{"k":"urdu-12-16","n":16,"subjectId":"urdu-12","subjectName":"Class 12 Urdu","unitTitle":"Shuru qisse ka","unitHref":"/urdu-12/unit-16-shuru-qisse-ka","cardsHref":"/urdu-12/unit-16-shuru-qisse-ka/cards","items":[{"id":"u16-bk-m1","n":"i","src":"کتاب کی مشق کے سوالات","prompt":"سبق &quot;شروع قصے کا&quot; صنفِ ادب کے لحاظ سے ہے:","options":[{"key":"A","html":"ڈراما"},{"key":"B","html":"افسانہ"},{"key":"C","html":"داستان"},{"key":"D","html":"ناول"}],"answer":"C","why":"<p>یہ سبق میر امن دہلوی کی داستان &quot;باغ و بہار&quot; (قصہ چہار درویش) کا ابتدائی حصہ ہے۔</p>"},{"id":"u16-bk-m2","n":"ii","src":"کتاب کی مشق کے سوالات","prompt":"دنیا کی ہر آسائش ہونے کے باوجود بادشاہ کی قسمت کے باغ میں کیا نہیں تھا؟","options":[{"key":"A","html":"فرزند"},{"key":"B","html":"موسم بہار"},{"key":"C","html":"مال و دولت"},{"key":"D","html":"شاہی خزانہ"}],"answer":"A","why":"<p>&quot;لیکن فرزند (کہ زندگانی کا پھل ہے) اس کی قسمت کے باغ میں نہ تھا۔&quot;</p>"},{"id":"u16-bk-m3","n":"iii","src":"کتاب کی مشق کے سوالات","prompt":"بادشاہ آزاد بخت روزہ کھولنے کے وقت کھاتے:","options":[{"key":"A","html":"خاصہ"},{"key":"B","html":"ایک چھوہارا"},{"key":"C","html":"مرغ مسلم"},{"key":"D","html":"بہترین کھانا"}],"answer":"B","why":"<p>&quot;شام کو روزہ کھولنے کے وقت ایک چھہارا کھاتے اور تین گھونٹ پانی پیتے۔&quot;</p>"},{"id":"u16-bk-m4","n":"iv","src":"کتاب کی مشق کے سوالات","prompt":"رفتہ رفتہ تمام ملک میں خبر پھیل گئی کہ بادشاہ نے بادشاہت سے ہاتھ کھینچ کر اختیار کر لی ہے:","options":[{"key":"A","html":"وزارتِ اعلیٰ"},{"key":"B","html":"سالاری"},{"key":"C","html":"گوشہ نشینی"},{"key":"D","html":"خاک ساری"}],"answer":"C","why":"<p>&quot;بادشاہ نے بادشاہت سے ہاتھ کھینچ کر گوشہ نشینی اختیار کی۔&quot;</p>"},{"id":"u16-bk-m5","n":"v","src":"کتاب کی مشق کے سوالات","prompt":"بادشاہ آزاد بخت کے وزیر کا نام تھا:","options":[{"key":"A","html":"عقل مند"},{"key":"B","html":"ذی عقل"},{"key":"C","html":"عالی بخت"},{"key":"D","html":"خرد مند"}],"answer":"D","why":"<p>وزیر کا نام خرد مند تھا اور وہ &quot;اسمِ با مسمّیٰ&quot; تھا، یعنی جیسا نام ویسا عقل مند۔</p>"},{"id":"u16-bk-m6","n":"vi","src":"کتاب کی مشق کے سوالات","prompt":"بادشاہ آزاد بخت ایک رات چپکے سے قلعے سے نکل کر کہاں پہنچے؟","options":[{"key":"A","html":"ایک محل میں"},{"key":"B","html":"دوسرے شہر میں"},{"key":"C","html":"ایک گورستان میں"},{"key":"D","html":"ایک میدان میں"}],"answer":"C","why":"<p>بادشاہ نے میدان کی راہ لی اور &quot;جاتے جاتے ایک گورستان میں پہنچے&quot;؛ میدان راستہ تھا، منزل گورستان۔</p>"},{"id":"u16-bk-m7","n":"vii","src":"کتاب کی مشق کے سوالات","prompt":"کتنے فقیر اپنے اپنے سر زانو پہ دھرے، عالمِ بے ہوشی میں خاموش بیٹھے تھے؟","options":[{"key":"A","html":"تین"},{"key":"B","html":"چار"},{"key":"C","html":"پانچ"},{"key":"D","html":"چھے"}],"answer":"B","why":"<p>یہ قصہ چہار درویش ہے: &quot;دیکھا تو چار فقیر بے نوا، کفنیاں گلے میں ڈالے اور سر زانو پر دھرے&quot;۔</p>"}]}]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/2l1l49rdnqv54.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#111113"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Quiz: Shuru qisse ka (Class 12 Urdu unit 16) | FBISE Fold"}],["$","meta","1",{"name":"description","content":"Multiple choice practice for FBISE class 12 Urdu unit 16, with the reason for every answer."}],["$","meta","2",{"name":"application-name","content":"FBISE Fold"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, follow"}],["$","link","5",{"rel":"canonical","href":"https://fbisefold.vercel.app/urdu-12/unit-16-shuru-qisse-ka/practice"}],["$","meta","6",{"name":"format-detection","content":"telephone=no"}],["$","meta","7",{"name":"google-site-verification","content":"4SDF83X7jDAqWRvGJxbNqp9GIgkmGIQJydTd-JAj2lk"}],"$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e"]}]}]}],null]}],"isPartial":"$@1f","staleTime":"$8","varyParams":null},{"rsc":"$L20","isPartial":"$@21","staleTime":"$8","varyParams":"$22"},{"rsc":"$L23","isPartial":"$@24","staleTime":"$8","varyParams":"$22"},{"rsc":"$L25","isPartial":"$@26","staleTime":"$8","varyParams":"$22"}],"isUpgradeableISRFallback":false,"a":"$@27","rootVaryParams":null,"needsRuntimeRequest":"$@28"}
+29:I[27201,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"IconMark"]
+2a:I[39756,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+2b:I[37457,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+6:null
+b:["$","meta","8",{"name":"mobile-web-app-capable","content":"yes"}]
+c:["$","meta","9",{"name":"apple-mobile-web-app-title","content":"FBISE Fold"}]
+d:["$","meta","10",{"name":"apple-mobile-web-app-status-bar-style","content":"black"}]
+e:["$","meta","11",{"property":"og:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+f:["$","meta","12",{"property":"og:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+10:["$","meta","13",{"property":"og:site_name","content":"FBISE Fold"}]
+11:["$","meta","14",{"property":"og:locale","content":"en_PK"}]
+12:["$","meta","15",{"property":"og:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+13:["$","meta","16",{"property":"og:image:width","content":"1200"}]
+14:["$","meta","17",{"property":"og:image:height","content":"630"}]
+15:["$","meta","18",{"property":"og:image:alt","content":"The FBISE Fold logo and name on a dark background"}]
+16:["$","meta","19",{"property":"og:type","content":"website"}]
+17:["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}]
+18:["$","meta","21",{"name":"twitter:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+19:["$","meta","22",{"name":"twitter:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+1a:["$","meta","23",{"name":"twitter:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+1b:["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.0pm81e1yi2l8y.ico","sizes":"64x64","type":"image/x-icon"}]
+1c:["$","link","25",{"rel":"icon","href":"/icon.svg?icon.1loe72w0qzp9x.svg","sizes":"any","type":"image/svg+xml"}]
+1d:["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.26ivozil-8uxh.png","sizes":"180x180","type":"image/png"}]
+1e:["$","$L29","27",{}]
+20:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+23:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+25:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+28:true
+8:300
+8:C
+27:0
+1f:"$undefined"
+21:"$undefined"
+24:"$undefined"
+26:"$undefined"
+7:"$undefined"

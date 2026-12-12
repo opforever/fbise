@@ -1,0 +1,41 @@
+1:"$Sreact.fragment"
+2:"$Sreact.view_transition"
+3:I[57144,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js","/_next/static/chunks/2l1l49rdnqv54.js"],"default"]
+4:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"ViewportBoundary"]
+a:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"MetadataBoundary"]
+8:X
+1c:X
+1c:C
+0:{"buildId":"SIY1KvHMPi5oMuaUPm3ae","data":[{"rsc":["$","$1","c",{"children":[["$","$2",null,{"enter":"page","exit":"page","default":"none","children":["$","div",null,{"className":"page-root","children":["$","$L3",null,{"k":"urdu-12-14","n":14,"subjectId":"urdu-12","subjectName":"Class 12 Urdu","unitTitle":"Rustam aur Sohrab","unitHref":"/urdu-12/unit-14-rustam-aur-sohrab","cardsHref":"/urdu-12/unit-14-rustam-aur-sohrab/cards","items":[{"id":"u14-bk-9-1","n":"9 (i)","src":"کتاب کی مشق کے سوالات","prompt":"کس نثری قصے میں کسی خاص نقطۂ نظر کے تحت زندگی کی حقیقی اور واقعاتی عکاسی کی جاتی ہے؟","options":[{"key":"A","html":"ڈراما"},{"key":"B","html":"افسانہ"},{"key":"C","html":"ناول"},{"key":"D","html":"داستان"}],"answer":"C","why":"<p>ناول کی معروف تعریف یہی ہے کہ یہ ایسا نثری قصہ ہے جس میں کسی خاص نقطۂ نظر کے تحت زندگی کی حقیقی اور واقعاتی عکاسی کی جاتی ہے۔ داستان میں مافوق الفطرت عناصر ہوتے ہیں اور افسانہ زندگی کا صرف ایک پہلو پیش کرتا ہے۔</p>"},{"id":"u14-bk-9-2","n":"9 (ii)","src":"کتاب کی مشق کے سوالات","prompt":"ڈرامے کی ابتدا کس ملک سے ہوئی؟","options":[{"key":"A","html":"ایران"},{"key":"B","html":"یونان"},{"key":"C","html":"فرانس"},{"key":"D","html":"روس"}],"answer":"B","why":"<p>ڈرامے کی ابتدا قدیم یونان سے ہوئی۔</p>"},{"id":"u14-bk-9-3","n":"9 (iii)","src":"کتاب کی مشق کے سوالات","prompt":"قدیم زمانے میں لوگ کس کو خوش کرنے کے لیے ڈراما کھیلا کرتے تھے؟","options":[{"key":"A","html":"دیوتاؤں کو"},{"key":"B","html":"بتوں کو"},{"key":"C","html":"خداؤں کو"},{"key":"D","html":"رشتے داروں کو"}],"answer":"A","why":"<p>قدیم یونان میں ڈرامے دیوتاؤں کو خوش کرنے کے لیے مذہبی تہواروں پر کھیلے جاتے تھے۔</p>"},{"id":"u14-bk-9-4","n":"9 (iv)","src":"کتاب کی مشق کے سوالات","prompt":"ڈرامے کی کتنی مشہور اقسام ہیں؟","options":[{"key":"A","html":"ایک"},{"key":"B","html":"دو"},{"key":"C","html":"تین"},{"key":"D","html":"چار"}],"answer":"B","why":"<p>ڈرامے کی دو مشہور قسمیں ہیں: المیہ (غم ناک انجام) اور طربیہ (خوش گوار انجام)۔ &quot;رستم و سہراب&quot; المیہ ہے۔</p>"},{"id":"u14-bk-9-5","n":"9 (v)","src":"کتاب کی مشق کے سوالات","prompt":"ادبی اصطلاح میں زندگی کا ایک جزو پیش کرنے والی کہانی کو کیا کہتے ہیں؟","options":[{"key":"A","html":"داستان"},{"key":"B","html":"ناول"},{"key":"C","html":"افسانہ"},{"key":"D","html":"ناولٹ"}],"answer":"C","why":"<p>افسانہ مختصر کہانی ہے جو زندگی کا ایک جزو یا ایک پہلو پیش کرتی ہے؛ ناول پوری زندگی یا اس کے کئی پہلوؤں کو سمیٹتا ہے۔</p>"}]}]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/2l1l49rdnqv54.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#111113"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Quiz: Rustam aur Sohrab (Class 12 Urdu unit 14) | FBISE Fold"}],["$","meta","1",{"name":"description","content":"Multiple choice practice for FBISE class 12 Urdu unit 14, with the reason for every answer."}],["$","meta","2",{"name":"application-name","content":"FBISE Fold"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, follow"}],["$","link","5",{"rel":"canonical","href":"https://fbisefold.vercel.app/urdu-12/unit-14-rustam-aur-sohrab/practice"}],["$","meta","6",{"name":"format-detection","content":"telephone=no"}],["$","meta","7",{"name":"google-site-verification","content":"4SDF83X7jDAqWRvGJxbNqp9GIgkmGIQJydTd-JAj2lk"}],["$","meta","8",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","9",{"name":"apple-mobile-web-app-title","content":"FBISE Fold"}],["$","meta","10",{"name":"apple-mobile-web-app-status-bar-style","content":"black"}],["$","meta","11",{"property":"og:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}],["$","meta","12",{"property":"og:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}],["$","meta","13",{"property":"og:site_name","content":"FBISE Fold"}],"$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18"]}]}]}],null]}],"isPartial":"$@19","staleTime":"$8","varyParams":null},{"rsc":"$L1a","isPartial":"$@1b","staleTime":"$8","varyParams":"$1c"},{"rsc":"$L1d","isPartial":"$@1e","staleTime":"$8","varyParams":"$1c"},{"rsc":"$L1f","isPartial":"$@20","staleTime":"$8","varyParams":"$1c"}],"isUpgradeableISRFallback":false,"a":"$@21","rootVaryParams":null,"needsRuntimeRequest":"$@22"}
+23:I[27201,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"IconMark"]
+24:I[39756,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+25:I[37457,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+6:null
+b:["$","meta","14",{"property":"og:locale","content":"en_PK"}]
+c:["$","meta","15",{"property":"og:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+d:["$","meta","16",{"property":"og:image:width","content":"1200"}]
+e:["$","meta","17",{"property":"og:image:height","content":"630"}]
+f:["$","meta","18",{"property":"og:image:alt","content":"The FBISE Fold logo and name on a dark background"}]
+10:["$","meta","19",{"property":"og:type","content":"website"}]
+11:["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}]
+12:["$","meta","21",{"name":"twitter:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+13:["$","meta","22",{"name":"twitter:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+14:["$","meta","23",{"name":"twitter:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+15:["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.0pm81e1yi2l8y.ico","sizes":"64x64","type":"image/x-icon"}]
+16:["$","link","25",{"rel":"icon","href":"/icon.svg?icon.1loe72w0qzp9x.svg","sizes":"any","type":"image/svg+xml"}]
+17:["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.26ivozil-8uxh.png","sizes":"180x180","type":"image/png"}]
+18:["$","$L23","27",{}]
+1a:["$","$1","c",{"children":[null,["$","$L24",null,{"parallelRouterKey":"children","template":["$","$L25",null,{}]}]]}]
+1d:["$","$1","c",{"children":[null,["$","$L24",null,{"parallelRouterKey":"children","template":["$","$L25",null,{}]}]]}]
+1f:["$","$1","c",{"children":[null,["$","$L24",null,{"parallelRouterKey":"children","template":["$","$L25",null,{}]}]]}]
+22:true
+8:300
+8:C
+21:0
+19:"$undefined"
+1b:"$undefined"
+1e:"$undefined"
+20:"$undefined"
+7:"$undefined"

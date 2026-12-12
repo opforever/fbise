@@ -1,0 +1,49 @@
+1:"$Sreact.fragment"
+2:"$Sreact.view_transition"
+3:I[67996,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js","/_next/static/chunks/350_0h51imsg2.js"],"default"]
+4:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"ViewportBoundary"]
+a:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"MetadataBoundary"]
+8:X
+24:X
+24:C
+0:{"buildId":"SIY1KvHMPi5oMuaUPm3ae","data":[{"rsc":["$","$1","c",{"children":[["$","$2",null,{"enter":"page","exit":"page","default":"none","children":["$","div",null,{"className":"page-root","children":["$","$L3",null,{"k":"urdu-12-18","n":18,"subjectId":"urdu-12","subjectName":"Class 12 Urdu","unitTitle":"Coffee","unitHref":"/urdu-12/unit-18-coffee","deck":[{"id":"t0:قوتِ شامہ","kind":"Key term","front":"قوتِ شامہ","back":"سونگھنے کی طاقت"},{"id":"t1:رفعِ شر","kind":"Key term","front":"رفعِ شر","back":"جھگڑا ختم کرنا"},{"id":"t2:منطق","kind":"Key term","front":"منطق","back":"دلیل اور استدلال کا علم"},{"id":"t3:ذوق","kind":"Key term","front":"ذوق","back":"پسند، کسی چیز سے لطف اٹھانے کی صلاحیت"},{"id":"t4:ماکولات","kind":"Key term","front":"ماکولات","back":"کھانے کی چیزیں"},{"id":"t5:معقولات","kind":"Key term","front":"معقولات","back":"عقلی باتیں، فلسفیانہ بحث"},{"id":"t6:کھرچن","kind":"Key term","front":"کھرچن","back":"دیگچی کی تہ میں لگ جانے والا کھانا"},{"id":"t7:دھنگار","kind":"Key term","front":"دھنگار","back":"دھواں دے کر کھانے کو سوندھا کرنا"},{"id":"t8:رغبت","kind":"Key term","front":"رغبت","back":"شوق، رجحان"},{"id":"t9:کج بحثی","kind":"Key term","front":"کج بحثی","back":"بلا وجہ کی بحث"},{"id":"t10:مشرب","kind":"Key term","front":"مشرب","back":"مسلک، طریقہ"},{"id":"t11:جملۂ معترضہ","kind":"Key term","front":"جملۂ معترضہ","back":"بات کے بیچ میں آ جانے والا غیر متعلق جملہ"},{"id":"t12:استصوابِ رائے عامہ","kind":"Key term","front":"استصوابِ رائے عامہ","back":"عوام کی رائے معلوم کرنا، رائے شماری"},{"id":"t13:ناعاقبت اندیشی","kind":"Key term","front":"ناعاقبت اندیشی","back":"انجام پر نظر نہ رکھنا"},{"id":"t14:قابلِ التفات","kind":"Key term","front":"قابلِ التفات","back":"توجہ کے لائق"},{"id":"t15:چراغ پا ہونا","kind":"Key term","front":"چراغ پا ہونا","back":"سخت غصے میں آنا"},{"id":"t16:محمول کرنا","kind":"Key term","front":"محمول کرنا","back":"کسی بات کو کسی وجہ سے منسوب کرنا یا سمجھنا"},{"id":"t17:حلفیہ","kind":"Key term","front":"حلفیہ","back":"قسم کھا کر"},{"id":"t18:نفسِ امارہ","kind":"Key term","front":"نفسِ امارہ","back":"برائی پر اکسانے والا نفس"},{"id":"t19:زہر مار کرنا","kind":"Key term","front":"زہر مار کرنا","back":"ناگواری سے کھانا"},{"id":"t20:مردم آزار","kind":"Key term","front":"مردم آزار","back":"لوگوں کو ستانے والا"},{"id":"t21:عطائی","kind":"Key term","front":"عطائی","back":"نیم حکیم"},{"id":"t22:سفوف","kind":"Key term","front":"سفوف","back":"پسی ہوئی دوا"},{"id":"t23:مؤخر الذکر","kind":"Key term","front":"مؤخر الذکر","back":"جس کا ذکر بعد میں ہوا"},{"id":"t24:پارکھ","kind":"Key term","front":"پارکھ","back":"پرکھنے والا"},{"id":"t25:تشنگانِ علم","kind":"Key term","front":"تشنگانِ علم","back":"علم کے پیاسے"},{"id":"t26:بقراطی لہجہ","kind":"Key term","front":"بقراطی لہجہ","back":"عالمانہ اور فلسفیانہ انداز (طنزاً)"},{"id":"t27:مفرح","kind":"Key term","front":"مفرح","back":"فرحت اور تازگی دینے والا"},{"id":"t28:کیمیا گری","kind":"Key term","front":"کیمیا گری","back":"دھات کو سونا بنانے کا فن"},{"id":"t29:قوام","kind":"Key term","front":"قوام","back":"گاڑھا آمیزہ، شیرا"},{"id":"t30:تہذیبِ حواس","kind":"Key term","front":"تہذیبِ حواس","back":"حواس کی تربیت"},{"id":"t31:تلخیِ کام و دہن","kind":"Key term","front":"تلخیِ کام و دہن","back":"منہ اور تالو کی کڑواہٹ"},{"id":"t32:ازبس","kind":"Key term","front":"ازبس","back":"بے حد"},{"id":"t33:راقم السطور","kind":"Key term","front":"راقم السطور","back":"یہ سطریں لکھنے والا"}]}]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/350_0h51imsg2.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#111113"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Flashcards: Coffee (Class 12 Urdu unit 18) | FBISE Fold"}],["$","meta","1",{"name":"description","content":"Key terms and formulas of FBISE class 12 Urdu unit 18 as flashcards."}],["$","meta","2",{"name":"application-name","content":"FBISE Fold"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, follow"}],["$","link","5",{"rel":"canonical","href":"https://fbisefold.vercel.app/urdu-12/unit-18-coffee/cards"}],"$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20"]}]}]}],null]}],"isPartial":"$@21","staleTime":"$8","varyParams":null},{"rsc":"$L22","isPartial":"$@23","staleTime":"$8","varyParams":"$24"},{"rsc":"$L25","isPartial":"$@26","staleTime":"$8","varyParams":"$24"},{"rsc":"$L27","isPartial":"$@28","staleTime":"$8","varyParams":"$24"}],"isUpgradeableISRFallback":false,"a":"$@29","rootVaryParams":null,"needsRuntimeRequest":"$@2a"}
+2b:I[27201,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"IconMark"]
+2c:I[39756,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+2d:I[37457,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+6:null
+b:["$","meta","6",{"name":"format-detection","content":"telephone=no"}]
+c:["$","meta","7",{"name":"google-site-verification","content":"4SDF83X7jDAqWRvGJxbNqp9GIgkmGIQJydTd-JAj2lk"}]
+d:["$","meta","8",{"name":"mobile-web-app-capable","content":"yes"}]
+e:["$","meta","9",{"name":"apple-mobile-web-app-title","content":"FBISE Fold"}]
+f:["$","meta","10",{"name":"apple-mobile-web-app-status-bar-style","content":"black"}]
+10:["$","meta","11",{"property":"og:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+11:["$","meta","12",{"property":"og:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+12:["$","meta","13",{"property":"og:site_name","content":"FBISE Fold"}]
+13:["$","meta","14",{"property":"og:locale","content":"en_PK"}]
+14:["$","meta","15",{"property":"og:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+15:["$","meta","16",{"property":"og:image:width","content":"1200"}]
+16:["$","meta","17",{"property":"og:image:height","content":"630"}]
+17:["$","meta","18",{"property":"og:image:alt","content":"The FBISE Fold logo and name on a dark background"}]
+18:["$","meta","19",{"property":"og:type","content":"website"}]
+19:["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}]
+1a:["$","meta","21",{"name":"twitter:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+1b:["$","meta","22",{"name":"twitter:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+1c:["$","meta","23",{"name":"twitter:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+1d:["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.0pm81e1yi2l8y.ico","sizes":"64x64","type":"image/x-icon"}]
+1e:["$","link","25",{"rel":"icon","href":"/icon.svg?icon.1loe72w0qzp9x.svg","sizes":"any","type":"image/svg+xml"}]
+1f:["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.26ivozil-8uxh.png","sizes":"180x180","type":"image/png"}]
+20:["$","$L2b","27",{}]
+22:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+25:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+27:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+2a:true
+8:300
+8:C
+29:0
+21:"$undefined"
+23:"$undefined"
+26:"$undefined"
+28:"$undefined"
+7:"$undefined"

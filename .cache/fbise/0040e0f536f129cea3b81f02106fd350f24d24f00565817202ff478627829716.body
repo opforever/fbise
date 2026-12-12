@@ -1,0 +1,48 @@
+1:"$Sreact.fragment"
+2:"$Sreact.view_transition"
+3:I[67996,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js","/_next/static/chunks/350_0h51imsg2.js"],"default"]
+4:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"ViewportBoundary"]
+a:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"MetadataBoundary"]
+8:X
+23:X
+23:C
+0:{"buildId":"SIY1KvHMPi5oMuaUPm3ae","data":[{"rsc":["$","$1","c",{"children":[["$","$2",null,{"enter":"page","exit":"page","default":"none","children":["$","div",null,{"className":"page-root","children":["$","$L3",null,{"k":"tarjuma-12-17","n":17,"subjectId":"tarjuma-12","subjectName":"Class 12 Tarjama-tul-Quran","unitTitle":"Surah At-Tahrim","unitHref":"/tarjuma-12/unit-17-surah-at-tahrim","deck":[{"id":"t0:لِمَ تُحَرِّمُ","kind":"Key term","front":"لِمَ تُحَرِّمُ","back":"<span class=\"L L-en\" lang=\"en\">Why do you prohibit (66:1)</span><span class=\"L L-ur\" lang=\"ur\" dir=\"rtl\">آپ کیوں حرام ٹھہراتے ہیں (66:1)</span>"},{"id":"t1:لَا يَعْصُونَ","kind":"Key term","front":"لَا يَعْصُونَ","back":"<span class=\"L L-en\" lang=\"en\">They do not disobey (66:6)</span><span class=\"L L-ur\" lang=\"ur\" dir=\"rtl\">وہ نافرمانی نہیں کرتے (66:6)</span>"},{"id":"t2:تَوْبَةً نَّصُوحًا","kind":"Key term","front":"تَوْبَةً نَّصُوحًا","back":"<span class=\"L L-en\" lang=\"en\">Sincere repentance (66:8)</span><span class=\"L L-ur\" lang=\"ur\" dir=\"rtl\">سچی توبہ (66:8)</span>"},{"id":"t3:تَحْلِيلَةَ أَيْمَانِكُمْ","kind":"Key term","front":"تَحْلِيلَةَ أَيْمَانِكُمْ","back":"<span class=\"L L-en\" lang=\"en\">The dissolution of your oaths (66:2)</span><span class=\"L L-ur\" lang=\"ur\" dir=\"rtl\">تمہاری قسموں کا کھولنا یعنی کفارہ (66:2)</span>"},{"id":"t4:وَقُودُهَا النَّاسُ وَالْحِجَارَةُ","kind":"Key term","front":"وَقُودُهَا النَّاسُ وَالْحِجَارَةُ","back":"<span class=\"L L-en\" lang=\"en\">Its fuel is people and stones (66:6)</span><span class=\"L L-ur\" lang=\"ur\" dir=\"rtl\">اس کا ایندھن انسان اور پتھر ہیں (66:6)</span>"},{"id":"t5:مَلَائِكَةٌ غِلَاظٌ شِدَادٌ","kind":"Key term","front":"مَلَائِكَةٌ غِلَاظٌ شِدَادٌ","back":"<span class=\"L L-en\" lang=\"en\">Angels, harsh and severe (66:6)</span><span class=\"L L-ur\" lang=\"ur\" dir=\"rtl\">سخت اور تند خو فرشتے (66:6)</span>"},{"id":"t6:جَاهِدِ","kind":"Key term","front":"جَاهِدِ","back":"<span class=\"L L-en\" lang=\"en\">Strive (66:9)</span><span class=\"L L-ur\" lang=\"ur\" dir=\"rtl\">جہاد کرو (66:9)</span>"},{"id":"t7:اغْلُظْ عَلَيْهِمْ","kind":"Key term","front":"اغْلُظْ عَلَيْهِمْ","back":"<span class=\"L L-en\" lang=\"en\">Be harsh, firm with them (66:9)</span><span class=\"L L-ur\" lang=\"ur\" dir=\"rtl\">ان پر سختی کرو (66:9)</span>"},{"id":"t8:مَغَافِير","kind":"Key term","front":"مَغَافِير","back":"<span class=\"L L-en\" lang=\"en\">A gum with an unpleasant smell (the honey incident)</span><span class=\"L L-ur\" lang=\"ur\" dir=\"rtl\">ناگوار بو والا گوند (شہد کا واقعہ)</span>"},{"id":"t9:قَانِتَاتٌ","kind":"Key term","front":"قَانِتَاتٌ","back":"<span class=\"L L-en\" lang=\"en\">Devoutly obedient women (66:5, 66:12)</span><span class=\"L L-ur\" lang=\"ur\" dir=\"rtl\">فرماں بردار عورتیں (66:5، 66:12)</span>"}]}]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/350_0h51imsg2.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#111113"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Flashcards: Surah At-Tahrim (Class 12 Tarjama-tul-Quran unit 17) | FBISE Fold"}],["$","meta","1",{"name":"description","content":"Key terms and formulas of FBISE class 12 Tarjama-tul-Quran unit 17 as flashcards."}],["$","meta","2",{"name":"application-name","content":"FBISE Fold"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, follow"}],["$","link","5",{"rel":"canonical","href":"https://fbisefold.vercel.app/tarjuma-12/unit-17-surah-at-tahrim/cards"}],["$","meta","6",{"name":"format-detection","content":"telephone=no"}],"$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f"]}]}]}],null]}],"isPartial":"$@20","staleTime":"$8","varyParams":null},{"rsc":"$L21","isPartial":"$@22","staleTime":"$8","varyParams":"$23"},{"rsc":"$L24","isPartial":"$@25","staleTime":"$8","varyParams":"$23"},{"rsc":"$L26","isPartial":"$@27","staleTime":"$8","varyParams":"$23"}],"isUpgradeableISRFallback":false,"a":"$@28","rootVaryParams":null,"needsRuntimeRequest":"$@29"}
+2a:I[27201,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"IconMark"]
+2b:I[39756,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+2c:I[37457,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+6:null
+b:["$","meta","7",{"name":"google-site-verification","content":"4SDF83X7jDAqWRvGJxbNqp9GIgkmGIQJydTd-JAj2lk"}]
+c:["$","meta","8",{"name":"mobile-web-app-capable","content":"yes"}]
+d:["$","meta","9",{"name":"apple-mobile-web-app-title","content":"FBISE Fold"}]
+e:["$","meta","10",{"name":"apple-mobile-web-app-status-bar-style","content":"black"}]
+f:["$","meta","11",{"property":"og:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+10:["$","meta","12",{"property":"og:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+11:["$","meta","13",{"property":"og:site_name","content":"FBISE Fold"}]
+12:["$","meta","14",{"property":"og:locale","content":"en_PK"}]
+13:["$","meta","15",{"property":"og:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+14:["$","meta","16",{"property":"og:image:width","content":"1200"}]
+15:["$","meta","17",{"property":"og:image:height","content":"630"}]
+16:["$","meta","18",{"property":"og:image:alt","content":"The FBISE Fold logo and name on a dark background"}]
+17:["$","meta","19",{"property":"og:type","content":"website"}]
+18:["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}]
+19:["$","meta","21",{"name":"twitter:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+1a:["$","meta","22",{"name":"twitter:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+1b:["$","meta","23",{"name":"twitter:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+1c:["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.0pm81e1yi2l8y.ico","sizes":"64x64","type":"image/x-icon"}]
+1d:["$","link","25",{"rel":"icon","href":"/icon.svg?icon.1loe72w0qzp9x.svg","sizes":"any","type":"image/svg+xml"}]
+1e:["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.26ivozil-8uxh.png","sizes":"180x180","type":"image/png"}]
+1f:["$","$L2a","27",{}]
+21:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+24:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+26:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+29:true
+8:300
+8:C
+28:0
+20:"$undefined"
+22:"$undefined"
+25:"$undefined"
+27:"$undefined"
+7:"$undefined"

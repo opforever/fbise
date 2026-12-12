@@ -1,0 +1,43 @@
+1:"$Sreact.fragment"
+2:"$Sreact.view_transition"
+3:I[57144,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js","/_next/static/chunks/2l1l49rdnqv54.js"],"default"]
+4:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"ViewportBoundary"]
+a:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"MetadataBoundary"]
+8:X
+1e:X
+1e:C
+0:{"buildId":"SIY1KvHMPi5oMuaUPm3ae","data":[{"rsc":["$","$1","c",{"children":[["$","$2",null,{"enter":"page","exit":"page","default":"none","children":["$","div",null,{"className":"page-root","children":["$","$L3",null,{"k":"urdu-10-06","n":6,"subjectId":"urdu-10","subjectName":"Class 10 Urdu","unitTitle":"Grammar: punctuation marks","unitHref":"/urdu-10/unit-6-grammar-punctuation-marks","cardsHref":"/urdu-10/unit-6-grammar-punctuation-marks/cards","items":[{"id":"pp-m6","n":"6","src":"FBISE SSC-II model paper (Assessment Framework 2022-23), Model paper, Q.1 (6)","prompt":"درج ذیل میں سے استعجابیہ کی علامت ہے:","options":[{"key":"A","html":"( )"},{"key":"B","html":"؟"},{"key":"C","html":"!"},{"key":"D","html":":"}],"answer":"C","why":"<p>حیرت یا جذبے کے لیے ! لگتی ہے۔ ( ) قوسین، ؟ استفہامیہ اور : رابطہ ہے۔</p>"},{"id":"pp-b5","n":"5","src":"FBISE SSC-II 2026, Set B, Q.1 (5)","prompt":"جس جملے میں کسی جذبے، خوف، حیرت، محبت، نفرت، خوشی یا غمی کی کیفیت ظاہر ہو، اس جملے کو کہتے ہیں:","options":[{"key":"A","html":"ندائیہ/فجائیہ"},{"key":"B","html":"سوالیہ"},{"key":"C","html":"تفصیلیہ"},{"key":"D","html":"سکتہ"}],"answer":"A","why":"<p>جذبے والا جملہ ندائیہ یا فجائیہ کہلاتا ہے اور اس کے آخر میں ! لگتی ہے۔ سوالیہ میں سوال ہوتا ہے؛ تفصیلیہ اور سکتہ علامتوں کے نام ہیں۔</p>"},{"id":"pp-b12","n":"12","src":"FBISE SSC-II 2026, Set B, Q.1 (12)","prompt":"استعجابیہ کی علامت کی نشان دہی کریں:","options":[{"key":"A","html":"&quot; &quot;"},{"key":"B","html":"؟"},{"key":"C","html":"!"},{"key":"D","html":"؛"}],"answer":"C","why":"<p>استعجابیہ (حیرت) کی علامت ! ہے۔ &quot; &quot; واوین، ؟ استفہامیہ اور ؛ وقفہ ہے۔</p>"},{"id":"pp-d13","n":"13","src":"FBISE SSC-II 2026, Set D, Q.1 (13)","prompt":"&quot;استفہامیہ&quot; کی علامت کی نشان دہی کریں:","options":[{"key":"A","html":"&quot; &quot;"},{"key":"B","html":"؟"},{"key":"C","html":"!"},{"key":"D","html":"( )"}],"answer":"B","why":"<p>استفہام یعنی سوال: سوالیہ جملے کے آخر میں ؟ لگتا ہے۔</p>"},{"id":"pp-m-8","n":"8","src":"FBISE SSC-II 2026, Set M, Q.1 (8)","prompt":"حیرت کے اظہار کے لیے استعمال ہونے والی علامت کا نام:","options":[{"key":"A","html":"وقفہ (؛)"},{"key":"B","html":"سوالیہ (؟)"},{"key":"C","html":"واوین (&quot; &quot;)"},{"key":"D","html":"استعجابیہ (!)"}],"answer":"D","why":"<p>کتاب کے الفاظ: حیرت یا حیرانی کے اظہار کے لیے استعجابیہ (!) استعمال ہوتی ہے۔</p>"},{"id":"pp-m-12","n":"12","src":"FBISE SSC-II 2026, Set M, Q.1 (12)","prompt":"تخلص کے لیے کون سی علامت استعمال ہوتی ہے؟","options":[{"key":"A","html":"ؔ"},{"key":"B","html":":-"},{"key":"C","html":"؟"},{"key":"D","html":"&quot; &quot;"}],"answer":"A","why":"<p>شاعر کے تخلص کے اوپر ؔ لگتی ہے (غالبؔ، حسرتؔ)۔ :- تفصیلیہ، ؟ استفہامیہ اور &quot; &quot; واوین ہیں۔</p>"}]}]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/2l1l49rdnqv54.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#111113"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Quiz: Grammar: punctuation marks (Class 10 Urdu unit 6) | FBISE Fold"}],["$","meta","1",{"name":"description","content":"Multiple choice practice for FBISE class 10 Urdu unit 6, with the reason for every answer."}],["$","meta","2",{"name":"application-name","content":"FBISE Fold"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, follow"}],["$","link","5",{"rel":"canonical","href":"https://fbisefold.vercel.app/urdu-10/unit-6-grammar-punctuation-marks/practice"}],["$","meta","6",{"name":"format-detection","content":"telephone=no"}],["$","meta","7",{"name":"google-site-verification","content":"4SDF83X7jDAqWRvGJxbNqp9GIgkmGIQJydTd-JAj2lk"}],["$","meta","8",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","9",{"name":"apple-mobile-web-app-title","content":"FBISE Fold"}],["$","meta","10",{"name":"apple-mobile-web-app-status-bar-style","content":"black"}],["$","meta","11",{"property":"og:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}],"$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a"]}]}]}],null]}],"isPartial":"$@1b","staleTime":"$8","varyParams":null},{"rsc":"$L1c","isPartial":"$@1d","staleTime":"$8","varyParams":"$1e"},{"rsc":"$L1f","isPartial":"$@20","staleTime":"$8","varyParams":"$1e"},{"rsc":"$L21","isPartial":"$@22","staleTime":"$8","varyParams":"$1e"}],"isUpgradeableISRFallback":false,"a":"$@23","rootVaryParams":null,"needsRuntimeRequest":"$@24"}
+25:I[27201,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"IconMark"]
+26:I[39756,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+27:I[37457,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+6:null
+b:["$","meta","12",{"property":"og:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+c:["$","meta","13",{"property":"og:site_name","content":"FBISE Fold"}]
+d:["$","meta","14",{"property":"og:locale","content":"en_PK"}]
+e:["$","meta","15",{"property":"og:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+f:["$","meta","16",{"property":"og:image:width","content":"1200"}]
+10:["$","meta","17",{"property":"og:image:height","content":"630"}]
+11:["$","meta","18",{"property":"og:image:alt","content":"The FBISE Fold logo and name on a dark background"}]
+12:["$","meta","19",{"property":"og:type","content":"website"}]
+13:["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}]
+14:["$","meta","21",{"name":"twitter:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+15:["$","meta","22",{"name":"twitter:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+16:["$","meta","23",{"name":"twitter:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+17:["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.0pm81e1yi2l8y.ico","sizes":"64x64","type":"image/x-icon"}]
+18:["$","link","25",{"rel":"icon","href":"/icon.svg?icon.1loe72w0qzp9x.svg","sizes":"any","type":"image/svg+xml"}]
+19:["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.26ivozil-8uxh.png","sizes":"180x180","type":"image/png"}]
+1a:["$","$L25","27",{}]
+1c:["$","$1","c",{"children":[null,["$","$L26",null,{"parallelRouterKey":"children","template":["$","$L27",null,{}]}]]}]
+1f:["$","$1","c",{"children":[null,["$","$L26",null,{"parallelRouterKey":"children","template":["$","$L27",null,{}]}]]}]
+21:["$","$1","c",{"children":[null,["$","$L26",null,{"parallelRouterKey":"children","template":["$","$L27",null,{}]}]]}]
+24:true
+8:300
+8:C
+23:0
+1b:"$undefined"
+1d:"$undefined"
+20:"$undefined"
+22:"$undefined"
+7:"$undefined"

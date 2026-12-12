@@ -1,0 +1,39 @@
+1:"$Sreact.fragment"
+2:"$Sreact.view_transition"
+3:I[57144,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js","/_next/static/chunks/2l1l49rdnqv54.js"],"default"]
+4:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"ViewportBoundary"]
+a:I[97367,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"MetadataBoundary"]
+8:X
+1a:X
+1a:C
+0:{"buildId":"SIY1KvHMPi5oMuaUPm3ae","data":[{"rsc":["$","$1","c",{"children":[["$","$2",null,{"enter":"page","exit":"page","default":"none","children":["$","div",null,{"className":"page-root","children":["$","$L3",null,{"k":"english-10-51","n":51,"subjectId":"english-10","subjectName":"Class 10 English","unitTitle":"The Oyster and the Pearl (William Saroyan)","unitHref":"/english-10/unit-51-the-oyster-and-the-pearl-william-saroyan","cardsHref":"/english-10/unit-51-the-oyster-and-the-pearl-william-saroyan/cards","items":[{"id":"u51-p-1","n":"1","src":"Extra MCQs","prompt":"The Oyster and the Pearl was written by:","options":[{"key":"A","html":"Langston Hughes"},{"key":"B","html":"William Saroyan"},{"key":"C","html":"Paulo Coelho"},{"key":"D","html":"Robert Frost"}],"answer":"B","why":"<p>William Saroyan.</p>"},{"id":"u51-p-2","n":"2","src":"Extra MCQs","prompt":"The play is set in a:","options":[{"key":"A","html":"school"},{"key":"B","html":"barber shop"},{"key":"C","html":"church"},{"key":"D","html":"beach hut"}],"answer":"B","why":"<p>Harry&#39;s barber shop.</p>"},{"id":"u51-p-3","n":"3","src":"Extra MCQs","prompt":"The population of O.K.-by-the-Sea is:","options":[{"key":"A","html":"909"},{"key":"B","html":"990"},{"key":"C","html":"1,909"},{"key":"D","html":"9,090"}],"answer":"A","why":"<p>909.</p>"},{"id":"u51-p-4","n":"4","src":"Extra MCQs","prompt":"Harry&#39;s philosophy is the:","options":[{"key":"A","html":"work-hard way"},{"key":"B","html":"take-it-easy way"},{"key":"C","html":"money-first way"},{"key":"D","html":"truth-only way"}],"answer":"B","why":"<p>Take-it-easy way.</p>"},{"id":"u51-p-5","n":"5","src":"Extra MCQs","prompt":"Clark Larrabee wrote on the kitchen wall:","options":[{"key":"A","html":"Let bygones be bygones"},{"key":"B","html":"Enough&#39;s enough"},{"key":"C","html":"Come home"},{"key":"D","html":"Goodbye"}],"answer":"B","why":"<p>Enough&#39;s enough.</p>"},{"id":"u51-p-6","n":"6","src":"Extra MCQs","prompt":"The writer bought the oyster for:","options":[{"key":"A","html":"30 dollars"},{"key":"B","html":"100 dollars"},{"key":"C","html":"300 dollars"},{"key":"D","html":"75 dollars"}],"answer":"C","why":"<p>300 dollars.</p>"},{"id":"u51-p-7","n":"7","src":"Extra MCQs","prompt":"Miss McCutcheon wanted a:","options":[{"key":"A","html":"poodle haircut"},{"key":"B","html":"new parasol"},{"key":"C","html":"shell"},{"key":"D","html":"book"}],"answer":"A","why":"<p>Poodle haircut.</p>"}]}]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/2l1l49rdnqv54.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#111113"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Quiz: The Oyster and the Pearl (William Saroyan) (Class 10 English unit 51) | FBISE Fold"}],["$","meta","1",{"name":"description","content":"Multiple choice practice for FBISE class 10 English unit 51, with the reason for every answer."}],["$","meta","2",{"name":"application-name","content":"FBISE Fold"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, follow"}],["$","link","5",{"rel":"canonical","href":"https://fbisefold.vercel.app/english-10/unit-51-the-oyster-and-the-pearl-william-saroyan/practice"}],["$","meta","6",{"name":"format-detection","content":"telephone=no"}],["$","meta","7",{"name":"google-site-verification","content":"4SDF83X7jDAqWRvGJxbNqp9GIgkmGIQJydTd-JAj2lk"}],["$","meta","8",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","9",{"name":"apple-mobile-web-app-title","content":"FBISE Fold"}],["$","meta","10",{"name":"apple-mobile-web-app-status-bar-style","content":"black"}],["$","meta","11",{"property":"og:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}],["$","meta","12",{"property":"og:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}],["$","meta","13",{"property":"og:site_name","content":"FBISE Fold"}],["$","meta","14",{"property":"og:locale","content":"en_PK"}],["$","meta","15",{"property":"og:image","content":"https://fbisefold.vercel.app/brand/og.png"}],"$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16"]}]}]}],null]}],"isPartial":"$@17","staleTime":"$8","varyParams":null},{"rsc":"$L18","isPartial":"$@19","staleTime":"$8","varyParams":"$1a"},{"rsc":"$L1b","isPartial":"$@1c","staleTime":"$8","varyParams":"$1a"},{"rsc":"$L1d","isPartial":"$@1e","staleTime":"$8","varyParams":"$1a"}],"isUpgradeableISRFallback":false,"a":"$@1f","rootVaryParams":null,"needsRuntimeRequest":"$@20"}
+21:I[27201,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"IconMark"]
+22:I[39756,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+23:I[37457,["/_next/static/chunks/2y0f5l98dxuwt.js","/_next/static/chunks/36f9_ey-e-za_.js","/_next/static/chunks/1-e7rzt7sfd5q.js"],"default"]
+6:null
+b:["$","meta","16",{"property":"og:image:width","content":"1200"}]
+c:["$","meta","17",{"property":"og:image:height","content":"630"}]
+d:["$","meta","18",{"property":"og:image:alt","content":"The FBISE Fold logo and name on a dark background"}]
+e:["$","meta","19",{"property":"og:type","content":"website"}]
+f:["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}]
+10:["$","meta","21",{"name":"twitter:title","content":"FBISE Fold, SSC-II, HSSC-I and HSSC-II notes"}]
+11:["$","meta","22",{"name":"twitter:description","content":"FBISE class 10, 11 and 12 notes, with solved exercise and past paper questions for each unit."}]
+12:["$","meta","23",{"name":"twitter:image","content":"https://fbisefold.vercel.app/brand/og.png"}]
+13:["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.0pm81e1yi2l8y.ico","sizes":"64x64","type":"image/x-icon"}]
+14:["$","link","25",{"rel":"icon","href":"/icon.svg?icon.1loe72w0qzp9x.svg","sizes":"any","type":"image/svg+xml"}]
+15:["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.26ivozil-8uxh.png","sizes":"180x180","type":"image/png"}]
+16:["$","$L21","27",{}]
+18:["$","$1","c",{"children":[null,["$","$L22",null,{"parallelRouterKey":"children","template":["$","$L23",null,{}]}]]}]
+1b:["$","$1","c",{"children":[null,["$","$L22",null,{"parallelRouterKey":"children","template":["$","$L23",null,{}]}]]}]
+1d:["$","$1","c",{"children":[null,["$","$L22",null,{"parallelRouterKey":"children","template":["$","$L23",null,{}]}]]}]
+20:true
+8:300
+8:C
+1f:0
+17:"$undefined"
+19:"$undefined"
+1c:"$undefined"
+1e:"$undefined"
+7:"$undefined"
