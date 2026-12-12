@@ -776,13 +776,49 @@ async function runOfflineSync(syncAllArchive: boolean): Promise<SyncSummary> {
   }
 
   try {
-    // Phase 1: Core app shell, Next.js RSC payloads (.txt, __next._full.txt & __next._tree.txt), search index, all 11 MCQ banks, all 21 subjects
+    function buildRouteSyncTargets(routePath: string): string[] {
+      const clean = routePath === '/' ? '/' : routePath.replace(/\/+$/, '');
+      const base = clean === '/' ? '' : clean;
+      const targets = [
+        clean,
+        clean === '/' ? '/index.txt' : `${clean}.txt`,
+        `${base}/__next._full.txt`,
+        `${base}/__next._tree.txt`,
+        `${base}/__next._index.txt`,
+      ];
+
+      const parts = clean === '/' ? [] : clean.slice(1).split('/');
+      if (parts.length === 0) {
+        targets.push('/__next.__PAGE__.txt');
+      } else if (parts.length === 1) {
+        const seg = parts[0];
+        if (['practice', 'search', 'saved', 'settings', 'feedback'].includes(seg)) {
+          targets.push(`/${seg}/__next.${seg}.__PAGE__.txt`);
+        } else {
+          targets.push(`/${seg}/__next.$d$subject.__PAGE__.txt`);
+        }
+      } else if (parts.length === 2) {
+        const [sub, seg] = parts;
+        if (seg === 'papers' || seg === 'mcqs') {
+          targets.push(`/${sub}/${seg}/__next.$d$subject.${seg}.__PAGE__.txt`);
+        } else {
+          targets.push(`/${sub}/${seg}/__next.$d$subject.$d$unit.__PAGE__.txt`);
+        }
+      } else if (parts.length === 3) {
+        const [sub, seg2, seg3] = parts;
+        if (seg2 === 'mcqs' && seg3 === 'test') {
+          targets.push(`/${sub}/mcqs/test/__next.$d$subject.mcqs.test.__PAGE__.txt`);
+        } else {
+          targets.push(`/${sub}/${seg2}/${seg3}/__next.$d$subject.$d$unit.${seg3}.__PAGE__.txt`);
+        }
+      }
+
+      return targets;
+    }
+
+    // Phase 1: Core app shell, all Next.js RSC payloads (.txt, _full, _tree, _index, __PAGE__), search index, all 11 MCQ banks, all 21 subjects
     const coreUrls: string[] = [
-      '/',
-      '/index.txt',
-      '/__next._full.txt',
-      '/__next._tree.txt',
-      '/__next.__PAGE__.txt',
+      ...buildRouteSyncTargets('/'),
       '/manifest.webmanifest',
       '/icon.svg',
       '/favicon.ico',
@@ -794,45 +830,21 @@ async function runOfflineSync(syncAllArchive: boolean): Promise<SyncSummary> {
       '/_fonts/amiri-quran.css',
       '/vendor/smiles-drawer.min.js',
       '/search-index.json',
-      '/practice',
-      '/practice.txt',
-      '/practice/__next._full.txt',
-      '/practice/__next._tree.txt',
-      '/search',
-      '/search.txt',
-      '/search/__next._full.txt',
-      '/search/__next._tree.txt',
-      '/saved',
-      '/saved.txt',
-      '/saved/__next._full.txt',
-      '/saved/__next._tree.txt',
-      '/settings',
-      '/settings.txt',
-      '/settings/__next._full.txt',
-      '/settings/__next._tree.txt',
-      '/feedback',
-      '/feedback.txt',
-      '/feedback/__next._full.txt',
-      '/feedback/__next._tree.txt',
+      ...buildRouteSyncTargets('/practice'),
+      ...buildRouteSyncTargets('/search'),
+      ...buildRouteSyncTargets('/saved'),
+      ...buildRouteSyncTargets('/settings'),
+      ...buildRouteSyncTargets('/feedback'),
     ];
 
     for (const sub of SUBJECT_MCQ_FILES) {
       coreUrls.push(`/mcq/${sub}.json`);
-      coreUrls.push(`/${sub}/mcqs`);
-      coreUrls.push(`/${sub}/mcqs.txt`);
-      coreUrls.push(`/${sub}/mcqs/__next._full.txt`);
-      coreUrls.push(`/${sub}/mcqs/__next._tree.txt`);
-      coreUrls.push(`/${sub}/mcqs/test`);
-      coreUrls.push(`/${sub}/mcqs/test.txt`);
-      coreUrls.push(`/${sub}/mcqs/test/__next._full.txt`);
-      coreUrls.push(`/${sub}/mcqs/test/__next._tree.txt`);
+      coreUrls.push(...buildRouteSyncTargets(`/${sub}/mcqs`));
+      coreUrls.push(...buildRouteSyncTargets(`/${sub}/mcqs/test`));
     }
 
     for (const sub of SUBJECT_SLUGS) {
-      coreUrls.push(`/${sub}`);
-      coreUrls.push(`/${sub}.txt`);
-      coreUrls.push(`/${sub}/__next._full.txt`);
-      coreUrls.push(`/${sub}/__next._tree.txt`);
+      coreUrls.push(...buildRouteSyncTargets(`/${sub}`));
     }
 
     const uniqueCore = [...new Set(coreUrls)];
@@ -906,19 +918,10 @@ async function runOfflineSync(syncAllArchive: boolean): Promise<SyncSummary> {
     const archiveUrls: string[] = [];
     for (const u of routeSet) {
       if (!u || u === '/') continue;
-      archiveUrls.push(u);
-      archiveUrls.push(`${u}.txt`);
-      archiveUrls.push(`${u}/__next._full.txt`);
-      archiveUrls.push(`${u}/__next._tree.txt`);
+      archiveUrls.push(...buildRouteSyncTargets(u));
       if (u.includes('/unit-')) {
-        archiveUrls.push(`${u}/cards`);
-        archiveUrls.push(`${u}/cards.txt`);
-        archiveUrls.push(`${u}/cards/__next._full.txt`);
-        archiveUrls.push(`${u}/cards/__next._tree.txt`);
-        archiveUrls.push(`${u}/practice`);
-        archiveUrls.push(`${u}/practice.txt`);
-        archiveUrls.push(`${u}/practice/__next._full.txt`);
-        archiveUrls.push(`${u}/practice/__next._tree.txt`);
+        archiveUrls.push(...buildRouteSyncTargets(`${u}/cards`));
+        archiveUrls.push(...buildRouteSyncTargets(`${u}/practice`));
       }
     }
 
@@ -1214,7 +1217,7 @@ function rewriteFontUrlsForOffline(body: Buffer, contentType: string): Buffer {
 }
 
 const SERVICE_WORKER_JS = `/* Offline cache for FBISE Fold */
-var VERSION = 'fold-next-2';
+var VERSION = 'fold-next-3';
 self.addEventListener('install', function () { self.skipWaiting(); });
 self.addEventListener('activate', function (e) {
   e.waitUntil(caches.keys().then(function (keys) {
@@ -1234,7 +1237,12 @@ self.addEventListener('fetch', function (e) {
   var url = new URL(req.url);
   var fonts = /fonts\\.(googleapis|gstatic)\\.com$/.test(url.hostname);
   if (url.origin !== location.origin && !fonts) return;
-  if (url.pathname.indexOf('/_vercel/') === 0 || url.pathname.indexOf('/api/') === 0) return;
+  if (
+    url.pathname.indexOf('/_vercel/') === 0 ||
+    url.pathname.indexOf('/api/') === 0 ||
+    url.pathname.indexOf('/86b5977aab9ce032/') === 0 ||
+    url.pathname.indexOf('/6acb791c0b57d95b/') === 0
+  ) return;
   if (fonts || url.pathname.indexOf('/_next/static/') === 0 || url.pathname.indexOf('/_fonts/') === 0 || url.pathname.indexOf('/vendor/') === 0 || url.pathname.indexOf('/fonts/') === 0) {
     e.respondWith(caches.match(req).then(function (hit) { return hit || fetch(req).then(function (res) { return put(req, res); }); }));
     return;
@@ -1296,22 +1304,21 @@ async function exportStaticDist(outDir = path.resolve('dist')): Promise<void> {
   }
 
   await fs.writeFile(path.join(outDir, 'sw.js'), SERVICE_WORKER_JS, 'utf-8');
-  await fs.mkdir(path.join(outDir, '_vercel/insights'), { recursive: true });
-  await fs.writeFile(
-    path.join(outDir, '_vercel/insights/script.js'),
-                     '/* analytics disabled locally */',
-                     'utf-8'
-  );
-  await fs.mkdir(path.join(outDir, '_vercel/speed-insights'), { recursive: true });
-  await fs.writeFile(
-    path.join(outDir, '_vercel/speed-insights/script.js'),
-                     '/* speed insights disabled locally */',
-                     'utf-8'
-  );
+  const noopScript = '/* analytics disabled locally */';
+  for (const stubPath of [
+    '_vercel/insights/script.js',
+    '_vercel/speed-insights/script.js',
+    '86b5977aab9ce032/script.js',
+    '6acb791c0b57d95b/script.js',
+  ]) {
+    const dest = path.join(outDir, stubPath);
+    await fs.mkdir(path.dirname(dest), { recursive: true });
+    await fs.writeFile(dest, noopScript, 'utf-8');
+  }
   await fs.writeFile(path.join(outDir, '404.html'), renderOfflinePage('/404'), 'utf-8');
 
   console.log(
-    `[FBISE Fold] Static export ready: ${exported + 4} files (${formatMb(totalBytes)}) written to ${outDir}`
+    `[FBISE Fold] Static export ready: ${exported + 6} files (${formatMb(totalBytes)}) written to ${outDir}`
   );
   process.exit(0);
 }
@@ -1435,7 +1442,7 @@ async function startServer(): Promise<void> {
   });
 
   // Short-circuit Vercel analytics locally so browser doesn't stall or error offline
-  app.use('/_vercel', (_req: Request, res: Response) => {
+  app.use(['/_vercel', '/86b5977aab9ce032', '/6acb791c0b57d95b'], (_req: Request, res: Response) => {
     res.setHeader('Content-Type', 'application/javascript; charset=utf-8');
     res.setHeader('Cache-Control', 'public, max-age=86400');
     res.send('/* analytics disabled locally */');
@@ -1510,4 +1517,3 @@ async function startServer(): Promise<void> {
 }
 
 startServer();
-
